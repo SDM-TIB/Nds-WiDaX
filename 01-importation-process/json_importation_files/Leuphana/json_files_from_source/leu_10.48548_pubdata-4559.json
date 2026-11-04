@@ -1,0 +1,678 @@
+{
+    "header": {
+        "identifier": "oai:pubdata.leuphana.de:20.500.14123/17184",
+        "datestamp": "2026-10-26T06:15:35Z",
+        "setSpecs": [
+            "com_123456789_3",
+            "col_123456789_4"
+        ]
+    },
+    "dc": {
+        "contributor": [
+            {
+                "value": "Ulrich, Jonathan",
+                "qualifier": "author",
+                "authority": "virtual::21841",
+                "confidence": "-1"
+            },
+            {
+                "value": "Kause, Astrid",
+                "qualifier": "author",
+                "authority": "virtual::21843",
+                "confidence": "-1"
+            }
+        ],
+        "date": [
+            {
+                "value": "2026-10-26T05:46:04Z",
+                "qualifier": "accessioned"
+            },
+            {
+                "value": "2026-10-26",
+                "qualifier": "issued"
+            }
+        ],
+        "identifier": [
+            {
+                "value": "https://hdl.handle.net/20.500.14123/17184",
+                "qualifier": "uri"
+            },
+            {
+                "value": "https://doi.org/10.48548/pubdata-4559",
+                "qualifier": "uri"
+            }
+        ],
+        "title": [
+            {
+                "value": "People's estimates of the likelihood of extreme weather events in Germany",
+                "lang": "en"
+            }
+        ],
+        "type": [
+            {
+                "value": "Dataset"
+            },
+            {
+                "value": "Instrument"
+            }
+        ]
+    },
+    "local": {
+        "ResourceType": [
+            {
+                "value": "Survey Data",
+                "qualifier": "kindsOfData"
+            },
+            {
+                "value": "Survey Instruments / Measuring Instruments",
+                "qualifier": "kindsOfData"
+            },
+            {
+                "value": "Context Materials / Supporting information",
+                "qualifier": "kindsOfData"
+            }
+        ],
+        "DataCollector": [
+            {
+                "value": "Ulrich, Jonathan",
+                "authority": "virtual::21844",
+                "confidence": "-1"
+            },
+            {
+                "value": "Kause, Astrid",
+                "authority": "virtual::21845",
+                "confidence": "-1"
+            }
+        ],
+        "Subject": [
+            {
+                "value": "Nachhaltigkeitspsychologie",
+                "qualifier": "topic"
+            },
+            {
+                "value": "Klimawandel",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Wahrnehmung",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Risiko",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Extremwetterereignis",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Wahrscheinlichkeit",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Kausalität",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Auswirkung",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Dürre",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Hitzewelle",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Starkregen",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Climate Change",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Perception",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Risk",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Extreme Weather Event",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Likelihood",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Causality",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Impact",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Drought",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Heatwave",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Heavy Rainfall",
+                "qualifier": "keyword",
+                "lang": "en"
+            }
+        ],
+        "Description": [
+            {
+                "value": "The data were collected using the online tool SoSci Survey. The original German questionnaire and codebook were translated into English and are included in this collection.",
+                "qualifier": "note",
+                "lang": "en"
+            }
+        ],
+        "GeoLocation": [
+            {
+                "value": "DEU",
+                "qualifier": "country"
+            }
+        ],
+        "PublishingType": [
+            {
+                "value": "First publication"
+            }
+        ],
+        "CreationContext": [
+            {
+                "value": "Research"
+            }
+        ],
+        "Affiliation": [
+            {
+                "value": "Institute of Sustainability Psychology (ISP)",
+                "authority": "virtual::21846",
+                "confidence": "-1"
+            },
+            {
+                "value": "Fakultät Nachhaltigkeit",
+                "authority": "virtual::21847",
+                "confidence": "-1"
+            }
+        ],
+        "technical": [
+            {
+                "value": {
+                    "entityType": [
+                        "Person"
+                    ],
+                    "familyName": [
+                        "Ulrich"
+                    ],
+                    "givenName": [
+                        "Jonathan"
+                    ],
+                    "orcid": [
+                        "0009-0002-1221-2329"
+                    ]
+                },
+                "qualifier": "dc_contributor_author",
+                "authority": "virtual::21841",
+                "confidence": "-1"
+            },
+            {
+                "value": {
+                    "entityType": [
+                        "Person"
+                    ],
+                    "familyName": [
+                        "Kause"
+                    ],
+                    "givenName": [
+                        "Astrid"
+                    ],
+                    "orcid": [
+                        "0000-0002-0121-2406"
+                    ],
+                    "gnd": [
+                        "1399674609"
+                    ]
+                },
+                "qualifier": "dc_contributor_author",
+                "authority": "virtual::21843",
+                "confidence": "-1"
+            }
+        ]
+    },
+    "DataCite": {
+        "Description": [
+            {
+                "value": "This dataset focuses on people's estimates of the likelihood of three extreme weather events in Germany: a spring drought in 2025, a heavy rainfall event in 2024, and a heatwave in 2025. Participants were randomly allocated to one of the three events. Participants estimated the likelihood that these events would have had in the climate before human-caused climate change, would have in the present climate, and might have in a future climate. Participants provided their likelihood estimates as a numeric estimate (\"X in 100 years\") and on a verbal scale (very unlikely - very likely). They rated their confidence in these numeric estimates and verbal scale assessments. They could also provide an open text answer explaining their strategy for the numeric estimates. Whether they first provided the numeric estimates or verbal scale assessments was randomized. The dataset also includes information on participant's age, gender, education, federal state, political orientation, climate change knowledge, climate change beliefs, numeracy and whether they experienced the respective event. The data was collected in February and March 2026 in Germany and includes adults (age: 18+). The data was quota-sampled regarding age, gender, education and federal state. The questionnaire and the codebook are included.",
+                "qualifier": "Abstract",
+                "lang": "en"
+            },
+            {
+                "value": "Computer-assisted questionnaire",
+                "qualifier": "Methods"
+            }
+        ],
+        "Date": [
+            {
+                "value": "2026-02-20 - 2026-03-13",
+                "qualifier": "Collected"
+            }
+        ],
+        "Language": [
+            {
+                "value": "deu"
+            },
+            {
+                "value": "eng"
+            }
+        ],
+        "PublicationYear": [
+            {
+                "value": "2026"
+            }
+        ],
+        "Publisher": [
+            {
+                "value": "Medien- und Informationszentrum, Leuphana Universität Lüneburg"
+            }
+        ]
+    },
+    "dspace": {
+        "entity": [
+            {
+                "value": "Publication",
+                "qualifier": "type"
+            }
+        ]
+    },
+    "relation": {
+        "isAuthorOfPublication": [
+            {
+                "value": "03a30424-fd81-4053-b435-e1ad26a24f06",
+                "authority": "virtual::21841",
+                "confidence": "-1"
+            },
+            {
+                "value": "c45561a5-bda2-4eaf-90df-1b900c99bacc",
+                "authority": "virtual::21843",
+                "confidence": "-1"
+            },
+            {
+                "value": "03a30424-fd81-4053-b435-e1ad26a24f06",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21841",
+                "confidence": "-1"
+            },
+            {
+                "value": "c45561a5-bda2-4eaf-90df-1b900c99bacc",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21843",
+                "confidence": "-1"
+            }
+        ],
+        "isAffiliationOfPublication": [
+            {
+                "value": "c5770d0c-232e-4d6c-ad29-701b509c6426",
+                "authority": "virtual::21846",
+                "confidence": "-1"
+            },
+            {
+                "value": "ae74fec2-edcd-49d1-8508-f9f42cb46807",
+                "authority": "virtual::21847",
+                "confidence": "-1"
+            },
+            {
+                "value": "c5770d0c-232e-4d6c-ad29-701b509c6426",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21846",
+                "confidence": "-1"
+            },
+            {
+                "value": "ae74fec2-edcd-49d1-8508-f9f42cb46807",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21847",
+                "confidence": "-1"
+            }
+        ],
+        "isDataCollectorOfPublication": [
+            {
+                "value": "03a30424-fd81-4053-b435-e1ad26a24f06",
+                "authority": "virtual::21844",
+                "confidence": "-1"
+            },
+            {
+                "value": "c45561a5-bda2-4eaf-90df-1b900c99bacc",
+                "authority": "virtual::21845",
+                "confidence": "-1"
+            },
+            {
+                "value": "03a30424-fd81-4053-b435-e1ad26a24f06",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21844",
+                "confidence": "-1"
+            },
+            {
+                "value": "c45561a5-bda2-4eaf-90df-1b900c99bacc",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21845",
+                "confidence": "-1"
+            }
+        ]
+    },
+    "others": {
+        "has-open-bitstream-licenses": [
+            {
+                "value": "true"
+            }
+        ],
+        "access-status": [
+            {
+                "value": "open.access"
+            }
+        ]
+    },
+    "doi_metadata": {
+        "doi": "10.48548/pubdata-4559",
+        "title": "People's estimates of the likelihood of extreme weather events in Germany",
+        "publisher": {
+            "name": "Medien- und Informationszentrum, Leuphana Universität Lüneburg"
+        },
+        "publicationYear": 2026,
+        "resourceType": "Collection",
+        "creators": [
+            {
+                "name": "Ulrich, Jonathan",
+                "givenName": "Jonathan",
+                "familyName": "Ulrich",
+                "nameIdentifiers": [
+                    {
+                        "schemeUri": "https://orcid.org",
+                        "nameIdentifier": "https://orcid.org/0009-0002-1221-2329",
+                        "nameIdentifierScheme": "ORCID"
+                    }
+                ],
+                "affiliation": []
+            },
+            {
+                "name": "Kause, Astrid",
+                "givenName": "Astrid",
+                "familyName": "Kause",
+                "nameIdentifiers": [
+                    {
+                        "schemeUri": "https://orcid.org",
+                        "nameIdentifier": "https://orcid.org/0000-0002-0121-2406",
+                        "nameIdentifierScheme": "ORCID"
+                    },
+                    {
+                        "schemeUri": "https://d-nb.info/gnd/",
+                        "nameIdentifier": "1399674609",
+                        "nameIdentifierScheme": "GND"
+                    }
+                ],
+                "affiliation": []
+            }
+        ],
+        "contributors": [
+            {
+                "name": "Medien- und Informationszentrum",
+                "nameType": "Organizational",
+                "affiliation": [
+                    {
+                        "name": "Leuphana Universität Lüneburg",
+                        "affiliationIdentifier": "https://ror.org/02w2y2t16",
+                        "affiliationIdentifierScheme": "ROR"
+                    }
+                ],
+                "contributorType": "DataCurator",
+                "nameIdentifiers": []
+            },
+            {
+                "name": "Medien- und Informationszentrum",
+                "nameType": "Organizational",
+                "affiliation": [
+                    {
+                        "name": "Leuphana Universität Lüneburg",
+                        "affiliationIdentifier": "https://ror.org/02w2y2t16",
+                        "affiliationIdentifierScheme": "ROR"
+                    }
+                ],
+                "contributorType": "DataManager",
+                "nameIdentifiers": []
+            },
+            {
+                "name": "Medien- und Informationszentrum",
+                "nameType": "Organizational",
+                "affiliation": [
+                    {
+                        "name": "Leuphana Universität Lüneburg",
+                        "affiliationIdentifier": "https://ror.org/02w2y2t16",
+                        "affiliationIdentifierScheme": "ROR"
+                    }
+                ],
+                "contributorType": "HostingInstitution",
+                "nameIdentifiers": []
+            },
+            {
+                "name": "Technische Informationsbibliothek (TIB) Hannover",
+                "nameType": "Organizational",
+                "affiliation": [
+                    {
+                        "name": "Niedersächsische Ministerium für Wissenschaft und Kultur",
+                        "affiliationIdentifier": "https://ror.org/0116z8r77",
+                        "affiliationIdentifierScheme": "ROR"
+                    }
+                ],
+                "contributorType": "RegistrationAgency",
+                "nameIdentifiers": [
+                    {
+                        "schemeUri": "https://ror.org",
+                        "nameIdentifier": "https://ror.org/04aj4c181",
+                        "nameIdentifierScheme": "ROR"
+                    }
+                ]
+            },
+            {
+                "name": "Ulrich, Jonathan",
+                "contributorType": "DataCollector",
+                "affiliation": [],
+                "nameIdentifiers": []
+            },
+            {
+                "name": "Kause, Astrid",
+                "contributorType": "DataCollector",
+                "affiliation": [],
+                "nameIdentifiers": []
+            }
+        ],
+        "descriptions": [
+            {
+                "lang": "en",
+                "description": "This dataset focuses on people's estimates of the likelihood of three extreme weather events in Germany: a spring drought in 2025, a heavy rainfall event in 2024, and a heatwave in 2025. Participants were randomly allocated to one of the three events. Participants estimated the likelihood that these events would have had in the climate before human-caused climate change, would have in the present climate, and might have in a future climate. Participants provided their likelihood estimates as a numeric estimate (\"X in 100 years\") and on a verbal scale (very unlikely - very likely). They rated their confidence in these numeric estimates and verbal scale assessments. They could also provide an open text answer explaining their strategy for the numeric estimates. Whether they first provided the numeric estimates or verbal scale assessments was randomized. The dataset also includes information on participant's age, gender, education, federal state, political orientation, climate change knowledge, climate change beliefs, numeracy and whether they experienced the respective event. The data was collected in February and March 2026 in Germany and includes adults (age: 18+). The data was quota-sampled regarding age, gender, education and federal state. The questionnaire and the codebook are included.",
+                "descriptionType": "Abstract"
+            },
+            {
+                "description": "Computer-assisted questionnaire",
+                "descriptionType": "Methods"
+            }
+        ],
+        "subjects": [
+            {
+                "subject": "Klimawandel"
+            },
+            {
+                "subject": "Wahrnehmung"
+            },
+            {
+                "subject": "Risiko"
+            },
+            {
+                "subject": "Extremwetterereignis"
+            },
+            {
+                "subject": "Wahrscheinlichkeit"
+            },
+            {
+                "subject": "Kausalität"
+            },
+            {
+                "subject": "Auswirkung"
+            },
+            {
+                "subject": "Dürre"
+            },
+            {
+                "subject": "Hitzewelle"
+            },
+            {
+                "subject": "Starkregen"
+            },
+            {
+                "subject": "Climate Change"
+            },
+            {
+                "subject": "Perception"
+            },
+            {
+                "subject": "Risk"
+            },
+            {
+                "subject": "Extreme Weather Event"
+            },
+            {
+                "subject": "Likelihood"
+            },
+            {
+                "subject": "Causality"
+            },
+            {
+                "subject": "Impact"
+            },
+            {
+                "subject": "Drought"
+            },
+            {
+                "subject": "Heatwave"
+            },
+            {
+                "subject": "Heavy Rainfall"
+            }
+        ],
+        "dates": [
+            {
+                "date": "2026-10-26",
+                "dateType": "Accepted"
+            },
+            {
+                "date": "2026-10-26",
+                "dateType": "Issued"
+            },
+            {
+                "date": "2026-02-20/2026-03-13",
+                "dateType": "Collected"
+            }
+        ],
+        "language": "mul",
+        "relatedIdentifiers": [],
+        "rightsList": [
+            {
+                "rights": "Anonymous"
+            },
+            {
+                "lang": "en-US",
+                "rights": "Creative Commons Attribution 4.0 International",
+                "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+                "schemeUri": "https://spdx.org/licenses/",
+                "rightsIdentifier": "cc-by-4.0",
+                "rightsIdentifierScheme": "SPDX"
+            },
+            {
+                "rights": "Anonymous"
+            },
+            {
+                "lang": "en-US",
+                "rights": "Creative Commons Attribution 4.0 International",
+                "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+                "schemeUri": "https://spdx.org/licenses/",
+                "rightsIdentifier": "cc-by-4.0",
+                "rightsIdentifierScheme": "SPDX"
+            },
+            {
+                "rights": "Anonymous"
+            },
+            {
+                "lang": "en-US",
+                "rights": "Creative Commons Attribution 4.0 International",
+                "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+                "schemeUri": "https://spdx.org/licenses/",
+                "rightsIdentifier": "cc-by-4.0",
+                "rightsIdentifierScheme": "SPDX"
+            },
+            {
+                "rights": "Anonymous"
+            },
+            {
+                "lang": "en-US",
+                "rights": "Creative Commons Attribution 4.0 International",
+                "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+                "schemeUri": "https://spdx.org/licenses/",
+                "rightsIdentifier": "cc-by-4.0",
+                "rightsIdentifierScheme": "SPDX"
+            },
+            {
+                "rights": "Anonymous"
+            },
+            {
+                "lang": "en-US",
+                "rights": "Creative Commons Attribution 4.0 International",
+                "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+                "schemeUri": "https://spdx.org/licenses/",
+                "rightsIdentifier": "cc-by-4.0",
+                "rightsIdentifierScheme": "SPDX"
+            }
+        ],
+        "geoLocations": [
+            {
+                "geoLocationPlace": "DEU"
+            }
+        ],
+        "fundingReferences": [],
+        "url": "https://pubdata.leuphana.de/handle/20.500.14123/17184",
+        "schemaVersion": "http://datacite.org/schema/kernel-4",
+        "state": "findable",
+        "created": "2026-10-26T06:15:15.000Z",
+        "registered": "2026-10-26T06:15:34.000Z",
+        "updated": "2026-10-26T07:15:15.000Z"
+    },
+    "doi": "10.48548/pubdata-4559",
+    "license_uri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "license": "Creative Commons Attribution 4.0 International"
+}

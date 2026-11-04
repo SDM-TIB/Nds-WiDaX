@@ -1,7 +1,7 @@
 {
-    "repository_name": "Leuphana (The repository of the Leuphana University L\u00fcneburg)",
-    "type": "vdataset",
-    "source_metadata_created": "2026",
+    "repository_name": "PubData (Research data repository of Leuphana University Lüneburg)",
+    "type": "dataset",
+    "source_metadata_created": "",
     "source_metadata_modified": "",
     "owner_org": "leuphana",
     "authors": [
@@ -14,23 +14,23 @@
     ],
     "author_email": "",
     "doi": "10.48548/pubdata-4073",
-    "doi_date_published": "2026",
+    "doi_date_published": "",
     "doi_publisher": "",
     "doi_status": "True",
     "license_id": "https://creativecommons.org/licenses/by/4.0/legalcode",
     "license_title": "Creative Commons Attribution 4.0 International",
     "name": "leu-doi-10-48548-pubdata-4073",
-    "notes": "The dataset was collected through a household survey conducted in Rwanda between January 26 and February 28, 2026, using the Kobo Collect Household Survey questionnaire. The dataset represents the impact of ecosystem restoration approaches (agroforestry, watershed protection, woodlots, and homegardens) on social cohesion. The researchers used social cohesion indicators or their proxies to evaluate the impact of ecosystem restoration on social cohesion. The study focused on the Rutsiro and Ngororero districts in western Rwanda, both mountainous areas.",
+    "notes": "The dataset was collected through a household survey conducted in rwanda between january 26 and february 28, 2026, using the kobo collect household survey questionnaire. the dataset represents the impact of ecosystem restoration approaches (agroforestry, watershed protection, woodlots, and homegardens) on social cohesion. the researchers used social cohesion indicators or their proxies to evaluate the impact of ecosystem restoration on social cohesion. the study focused on the rutsiro and ngororero districts in western rwanda, both mountainous areas.",
     "organization": {
         "approval_status": "approved",
-        "description": "The repository of the Leuphana University L\u00fcneburg.",
-        "display_name": "Leuphana (The repository of the Leuphana University L\u00fcneburg)",
+        "description": "PubData is the insti­tutional repo­sitory of Leuphana Uni­versity Lüneburg providing services for the archiving and publishing of results, objects and datasets generated during all research, study and teaching activities in the scientific spectrum of the Leuphana with the aim to share, disseminate and reuse research and teaching objects and resources. This includes literature, research data and contextual materials and other publication formats, called “alternative“ in the PubData context, e.g. audio recordings, web resources like blogs or websites as well as cartographic materials or open educational resources and many more.",
+        "display_name": "PubData (Research data repository of Leuphana University Lüneburg)",
         "image_display_url": "logo-leuphana.png",
         "image_url": "logo-leuphana.png",
         "is_organization": true,
         "name": "leuphana",
         "state": "active",
-        "title": "Leuphana (The repository of the Leuphana University L\u00fcneburg)",
+        "title": "PubData (Research data repository of Leuphana University Lüneburg)",
         "type": "organization"
     },
     "title": "Impact of ecosystem restoration on social cohesion. the case of rwanda",
@@ -39,13 +39,13 @@
     "publication_year": "2026",
     "subject_areas": [
         {
-            "subject_area_name": "Sozial-\u00f6kologisches System"
+            "subject_area_name": "Sozial-ökologisches System"
         }
     ],
     "tags": [
         {
-            "display_name": "Sozial-konomisches System",
-            "name": "Sozial-konomisches System",
+            "display_name": "Sozial-ökonomisches System",
+            "name": "Sozial-ökonomisches System",
             "state": "active",
             "vocabulary_id": null
         },
@@ -56,8 +56,8 @@
             "vocabulary_id": null
         },
         {
-            "display_name": "kosystem",
-            "name": "kosystem",
+            "display_name": "Ökosystem",
+            "name": "Ökosystem",
             "state": "active",
             "vocabulary_id": null
         },
@@ -122,8 +122,8 @@
             "vocabulary_id": null
         },
         {
-            "display_name": "Nutzflche",
-            "name": "Nutzflche",
+            "display_name": "Nutzfläche",
+            "name": "Nutzfläche",
             "state": "active",
             "vocabulary_id": null
         },
@@ -208,7 +208,7 @@
     ],
     "publishers": [
         {
-            "publisher": "Medien- und Informationszentrum, Leuphana Universit\u00e4t L\u00fcneburg"
+            "publisher": "Medien- und Informationszentrum, Leuphana Universität Lüneburg"
         }
     ],
     "resource_type": "Dataset"

@@ -1,36 +1,36 @@
 {
-    "repository_name": "Leuphana (The repository of the Leuphana University L\u00fcneburg)",
-    "type": "vdataset",
-    "source_metadata_created": "2024",
+    "repository_name": "PubData (Research data repository of Leuphana University Lüneburg)",
+    "type": "dataset",
+    "source_metadata_created": "",
     "source_metadata_modified": "",
     "owner_org": "leuphana",
     "authors": [
         {
-            "author": "Br\u00fcck, Maria",
+            "author": "Brück, Maria",
             "givenName": "Maria",
-            "familyName": "Br\u00fcck",
+            "familyName": "Brück",
             "orcid": "0000-0001-8656-8972"
         }
     ],
     "author_email": "",
     "doi": "10.48548/pubdata-150",
-    "doi_date_published": "2024",
+    "doi_date_published": "",
     "doi_publisher": "",
     "doi_status": "True",
     "license_id": "https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode",
     "license_title": "Creative Commons Attribution Non Commercial Share Alike 4.0 International",
     "name": "leu-doi-10-48548-pubdata-150",
-    "notes": "Der Datensatz f\u00fchrt drei verschiedene Datenarten zusammen, um sie f\u00fcr eine Analyse von \u00d6kosystemdienstleistungen und damit zusammenh\u00e4ngenden \u00f6kologischen und sozialen Aspekten heute und in der Zukunft zu nutzen. Der erste Teil (Datasheet 1) umfasst Daten zur Bereitstellung von elf lokal relevanten \u00d6kosystemdienstleistungen in 66 Kebeles (kleinste Verwaltungseinheiten in \u00c4thiopien) heute und unter vier Zukunftszenarien, welche auf Basis diverser Prim\u00e4r- und Sekund\u00e4rdaten (siehe integrierte Dokumentation) erhoben und ermittelt wurden. Der zweite Teil (Datasheet 2) ist das Produkt einer Interviewbefragung mit 164 teilnehmenden Personen. Der Fragebogen bestand aus einer \u00dcbung, um die Werttypen (instrumental, relational, intrinsisch) zu erfassen, die jedem von insgesamt zehn \u00d6kosystemdienstleistungen zugeschrieben werden. Der dritte Teil (Datasheet 3) ist das Ergebnis von semi-strukturierten Interviews und quantifiziert Stakeholdergruppen (Regierungsorganisationen, private, gemeinschaftsbasierte, Nicht-Regierungs-Organisationen) mit einem Interesse an \u00d6kosystemdienstleistungen in der Studienregion.",
+    "notes": "The dataset brings together three different types of data to be used for an analysis of ecosystem services and related environmental and social aspects today and in the future. the first part (datasheet 1) contains data on the provision of eleven locally relevant ecosystem services in 66 kebeles (the smallest administrative units in ethiopia) today and under four future scenarios, which were collected and determined on the basis of various primary and secondary data (see details in the integrated documentation). data sheet 2 is the product of an interview survey with 164 respondents. the questionnaire consisted of an exercise to assess the types of values (instrumental, relational, intrinsic) attributed to each of 10 ecosystem services. datasheet 3 is the result of semi-structured interviews and quantifies stakeholder groups (governmental, private, community-based, non-governmental organizations) with an interest in ecosystem services in the study region.",
     "organization": {
         "approval_status": "approved",
-        "description": "The repository of the Leuphana University L\u00fcneburg.",
-        "display_name": "Leuphana (The repository of the Leuphana University L\u00fcneburg)",
+        "description": "PubData is the insti­tutional repo­sitory of Leuphana Uni­versity Lüneburg providing services for the archiving and publishing of results, objects and datasets generated during all research, study and teaching activities in the scientific spectrum of the Leuphana with the aim to share, disseminate and reuse research and teaching objects and resources. This includes literature, research data and contextual materials and other publication formats, called “alternative“ in the PubData context, e.g. audio recordings, web resources like blogs or websites as well as cartographic materials or open educational resources and many more.",
+        "display_name": "PubData (Research data repository of Leuphana University Lüneburg)",
         "image_display_url": "logo-leuphana.png",
         "image_url": "logo-leuphana.png",
         "is_organization": true,
         "name": "leuphana",
         "state": "active",
-        "title": "Leuphana (The repository of the Leuphana University L\u00fcneburg)",
+        "title": "PubData (Research data repository of Leuphana University Lüneburg)",
         "type": "organization"
     },
     "title": "Ecosystem service provision, values and stakeholders in gera, gumay, and setema woreda, ethiopia",
@@ -44,14 +44,14 @@
     ],
     "tags": [
         {
-            "display_name": "kosystem",
-            "name": "kosystem",
+            "display_name": "Ökosystem",
+            "name": "Ökosystem",
             "state": "active",
             "vocabulary_id": null
         },
         {
-            "display_name": "thiopien",
-            "name": "thiopien",
+            "display_name": "Äthiopien",
+            "name": "Äthiopien",
             "state": "active",
             "vocabulary_id": null
         },
@@ -74,8 +74,8 @@
             "vocabulary_id": null
         },
         {
-            "display_name": "kologie",
-            "name": "kologie",
+            "display_name": "Ökologie",
+            "name": "Ökologie",
             "state": "active",
             "vocabulary_id": null
         },
@@ -98,8 +98,8 @@
             "vocabulary_id": null
         },
         {
-            "display_name": "Biokonomie",
-            "name": "Biokonomie",
+            "display_name": "Bioökonomie",
+            "name": "Bioökonomie",
             "state": "active",
             "vocabulary_id": null
         },
@@ -166,7 +166,7 @@
     ],
     "publishers": [
         {
-            "publisher": "Medien- und Informationszentrum, Leuphana Universit\u00e4t L\u00fcneburg"
+            "publisher": "Medien- und Informationszentrum, Leuphana Universität Lüneburg"
         }
     ],
     "resource_type": "Dataset"

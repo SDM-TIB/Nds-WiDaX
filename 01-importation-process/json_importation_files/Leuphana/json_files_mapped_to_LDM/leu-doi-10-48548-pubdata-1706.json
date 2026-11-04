@@ -1,7 +1,7 @@
 {
-    "repository_name": "Leuphana (The repository of the Leuphana University L\u00fcneburg)",
-    "type": "vdataset",
-    "source_metadata_created": "2025",
+    "repository_name": "PubData (Research data repository of Leuphana University Lüneburg)",
+    "type": "dataset",
+    "source_metadata_created": "",
     "source_metadata_modified": "",
     "owner_org": "leuphana",
     "authors": [
@@ -30,31 +30,31 @@
             "orcid": "0000-0002-3660-5971"
         },
         {
-            "author": "Mart\u00edn-L\u00f3pez, Berta",
+            "author": "Martín-López, Berta",
             "givenName": "Berta",
-            "familyName": "Mart\u00edn-L\u00f3pez",
+            "familyName": "Martín-López",
             "orcid": "0000-0003-2622-0135"
         }
     ],
     "author_email": "",
     "doi": "10.48548/pubdata-1706",
-    "doi_date_published": "2025",
+    "doi_date_published": "",
     "doi_publisher": "",
     "doi_status": "True",
     "license_id": "https://creativecommons.org/licenses/by/4.0/legalcode",
     "license_title": "Creative Commons Attribution 4.0 International",
     "name": "leu-doi-10-48548-pubdata-1706",
-    "notes": "The dataset entails 623 face-to-face surveys conducted in Mount Kilimanjaro, Tanzania, with four social actors: farmers (n=362), nature conservationists (n=50), tour guides (n=55), and tourists (n=156). It contains preferences for 25 context-specific nature's contributions to people (NCP), expression of two instrumental, two intrinsic, and sixteen relational values, and profile attributes.",
+    "notes": "The dataset entails 623 face-to-face surveys conducted in mount kilimanjaro, tanzania, with four social actors: farmers (n=362), nature conservationists (n=50), tour guides (n=55), and tourists (n=156). it contains preferences for 25 context-specific nature's contributions to people (ncp), expression of two instrumental, two intrinsic, and sixteen relational values, and profile attributes.",
     "organization": {
         "approval_status": "approved",
-        "description": "The repository of the Leuphana University L\u00fcneburg.",
-        "display_name": "Leuphana (The repository of the Leuphana University L\u00fcneburg)",
+        "description": "PubData is the insti­tutional repo­sitory of Leuphana Uni­versity Lüneburg providing services for the archiving and publishing of results, objects and datasets generated during all research, study and teaching activities in the scientific spectrum of the Leuphana with the aim to share, disseminate and reuse research and teaching objects and resources. This includes literature, research data and contextual materials and other publication formats, called “alternative“ in the PubData context, e.g. audio recordings, web resources like blogs or websites as well as cartographic materials or open educational resources and many more.",
+        "display_name": "PubData (Research data repository of Leuphana University Lüneburg)",
         "image_display_url": "logo-leuphana.png",
         "image_url": "logo-leuphana.png",
         "is_organization": true,
         "name": "leuphana",
         "state": "active",
-        "title": "Leuphana (The repository of the Leuphana University L\u00fcneburg)",
+        "title": "PubData (Research data repository of Leuphana University Lüneburg)",
         "type": "organization"
     },
     "title": "Broadening the justifications for inclusive conservation: values associated with nature's contributions to people_dataset",
@@ -80,8 +80,8 @@
             "vocabulary_id": null
         },
         {
-            "display_name": "kosystem",
-            "name": "kosystem",
+            "display_name": "Ökosystem",
+            "name": "Ökosystem",
             "state": "active",
             "vocabulary_id": null
         },
@@ -122,20 +122,20 @@
             "vocabulary_id": null
         },
         {
-            "display_name": "Naturleistungen fr den Menschen NCP",
-            "name": "Naturleistungen fr den Menschen NCP",
+            "display_name": "Naturleistungen für den Menschen NCP",
+            "name": "Naturleistungen für den Menschen NCP",
             "state": "active",
             "vocabulary_id": null
         },
         {
-            "display_name": "Prferenz",
-            "name": "Prferenz",
+            "display_name": "Präferenz",
+            "name": "Präferenz",
             "state": "active",
             "vocabulary_id": null
         },
         {
-            "display_name": "Sozial-kologisches System",
-            "name": "Sozial-kologisches System",
+            "display_name": "Sozial-ökologisches System",
+            "name": "Sozial-ökologisches System",
             "state": "active",
             "vocabulary_id": null
         },
@@ -238,7 +238,7 @@
     ],
     "publishers": [
         {
-            "publisher": "Medien- und Informationszentrum, Leuphana Universit\u00e4t L\u00fcneburg"
+            "publisher": "Medien- und Informationszentrum, Leuphana Universität Lüneburg"
         }
     ],
     "resource_type": "Dataset"

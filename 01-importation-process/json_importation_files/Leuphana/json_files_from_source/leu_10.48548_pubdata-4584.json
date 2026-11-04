@@ -1,0 +1,771 @@
+{
+    "header": {
+        "identifier": "oai:pubdata.leuphana.de:20.500.14123/17215",
+        "datestamp": "2026-10-28T08:15:37Z",
+        "setSpecs": [
+            "com_123456789_3",
+            "col_123456789_4"
+        ]
+    },
+    "dc": {
+        "contributor": [
+            {
+                "value": "Warneke, Konstantin",
+                "qualifier": "author",
+                "authority": "virtual::21943",
+                "confidence": "-1"
+            },
+            {
+                "value": "Siegel, Stanislav Dimitri",
+                "qualifier": "author",
+                "authority": "virtual::21944",
+                "confidence": "-1"
+            },
+            {
+                "value": "Afonso, José",
+                "qualifier": "author",
+                "authority": "virtual::21945",
+                "confidence": "-1"
+            },
+            {
+                "value": "Herbsleb, Marco",
+                "qualifier": "author",
+                "authority": "virtual::21946",
+                "confidence": "-1"
+            },
+            {
+                "value": "Wallot, Sebastian",
+                "qualifier": "author",
+                "authority": "virtual::21947",
+                "confidence": "-1"
+            }
+        ],
+        "date": [
+            {
+                "value": "2026-10-28T08:05:20Z",
+                "qualifier": "accessioned"
+            },
+            {
+                "value": "2026-10-28",
+                "qualifier": "issued"
+            }
+        ],
+        "identifier": [
+            {
+                "value": "https://hdl.handle.net/20.500.14123/17215",
+                "qualifier": "uri"
+            },
+            {
+                "value": "https://doi.org/10.48548/pubdata-4584",
+                "qualifier": "uri"
+            }
+        ],
+        "title": [
+            {
+                "value": "How much habituation is enough? An R application for ad hoc content-related limits of acceptance in behavioral research - Supplementary Material",
+                "lang": "en"
+            }
+        ],
+        "type": [
+            {
+                "value": "Dataset"
+            }
+        ]
+    },
+    "local": {
+        "ResourceType": [
+            {
+                "value": "Simulation Data",
+                "qualifier": "kindsOfData"
+            }
+        ],
+        "Subject": [
+            {
+                "value": "Evaluationsforschung",
+                "qualifier": "topic"
+            },
+            {
+                "value": "Messung",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Messinstrument",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Messverfahren",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Test",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Evaluation",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Reliabilität",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Habituation",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Datenqualität",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Empirische Forschung",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Psychologische Forschung",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Kognitive Forschung",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Measurement",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Measurement Tool",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Measurement Method",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Test",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Evaluation",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Reliability",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Habituation",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Data Quality",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Empirical Research",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Psychological Research",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Cognitive Research",
+                "qualifier": "keyword",
+                "lang": "en"
+            }
+        ],
+        "Description": [
+            {
+                "value": "This document was previously published in 2026 under CC-BY 4.0 license, as a supplement to the linked original article.",
+                "qualifier": "note",
+                "lang": "en"
+            }
+        ],
+        "PublishingType": [
+            {
+                "value": "Parallel publication"
+            }
+        ],
+        "CreationContext": [
+            {
+                "value": "Research"
+            }
+        ],
+        "Affiliation": [
+            {
+                "value": "Institute of Sustainability Psychology (ISP)",
+                "authority": "virtual::21948",
+                "confidence": "-1"
+            },
+            {
+                "value": "Fakultät Nachhaltigkeit",
+                "authority": "virtual::21949",
+                "confidence": "-1"
+            }
+        ],
+        "technical": [
+            {
+                "value": {
+                    "entityType": [
+                        "Person"
+                    ],
+                    "familyName": [
+                        "Warneke"
+                    ],
+                    "givenName": [
+                        "Konstantin"
+                    ],
+                    "orcid": [
+                        "0000-0003-4964-2867"
+                    ],
+                    "gnd": [
+                        "1295723034"
+                    ]
+                },
+                "qualifier": "dc_contributor_author",
+                "authority": "virtual::21943",
+                "confidence": "-1"
+            },
+            {
+                "value": {
+                    "entityType": [
+                        "Person"
+                    ],
+                    "familyName": [
+                        "Siegel"
+                    ],
+                    "givenName": [
+                        "Stanislav Dimitri"
+                    ],
+                    "orcid": [
+                        "0009-0008-0906-9203"
+                    ],
+                    "gnd": [
+                        "1354880633"
+                    ]
+                },
+                "qualifier": "dc_contributor_author",
+                "authority": "virtual::21944",
+                "confidence": "-1"
+            },
+            {
+                "value": {
+                    "entityType": [
+                        "Person"
+                    ],
+                    "familyName": [
+                        "Afonso"
+                    ],
+                    "givenName": [
+                        "José"
+                    ],
+                    "orcid": [
+                        "0000-0002-2038-393X"
+                    ]
+                },
+                "qualifier": "dc_contributor_author",
+                "authority": "virtual::21945",
+                "confidence": "-1"
+            },
+            {
+                "value": {
+                    "entityType": [
+                        "Person"
+                    ],
+                    "familyName": [
+                        "Herbsleb"
+                    ],
+                    "givenName": [
+                        "Marco"
+                    ],
+                    "orcid": [
+                        "0009-0009-4376-8582"
+                    ],
+                    "gnd": [
+                        "1022936026"
+                    ]
+                },
+                "qualifier": "dc_contributor_author",
+                "authority": "virtual::21946",
+                "confidence": "-1"
+            },
+            {
+                "value": {
+                    "entityType": [
+                        "Person"
+                    ],
+                    "familyName": [
+                        "Wallot"
+                    ],
+                    "givenName": [
+                        "Sebastian"
+                    ],
+                    "orcid": [
+                        "0000-0002-3626-3940"
+                    ],
+                    "gnd": [
+                        "1369418612"
+                    ]
+                },
+                "qualifier": "dc_contributor_author",
+                "authority": "virtual::21947",
+                "confidence": "-1"
+            }
+        ]
+    },
+    "DataCite": {
+        "Description": [
+            {
+                "value": "The document is supplement to the article \"How much habituation is enough? An R application for ad hoc content-related limits of acceptance in behavioral research\" introducing a software package that allows predefining acceptable measurement limits (limits of acceptance) in behavioral research to evaluate the sufficiency of task habituation to gauge individual error sources. The package implements a comprehensive test–retest evaluation in order to improve transparency of data quality reporting in psychological and cognitive research. The provided material consists of simulated data to illustrate the different scenarios of the Bland-Altman Analysis provided in the manuscript, and the reliability metrics for the different scenarios calculated on the data.",
+                "qualifier": "Abstract",
+                "lang": "en"
+            },
+            {
+                "value": "Simulation",
+                "qualifier": "Methods"
+            }
+        ],
+        "Language": [
+            {
+                "value": "eng"
+            }
+        ],
+        "PublicationYear": [
+            {
+                "value": "2026"
+            }
+        ],
+        "Publisher": [
+            {
+                "value": "Medien- und Informationszentrum, Leuphana Universität Lüneburg"
+            }
+        ],
+        "RelatedIdentifier": [
+            {
+                "value": {
+                    "freetext": [
+                        "Warneke, K., Siegel, S., Afonso, J., Herbsleb, M., & Wallot, S. (2026). How much habituation is enough? An R application for ad hoc content-related limits of acceptance in behavioral research. Behavior Research Methods, 58(11), Article 307."
+                    ],
+                    "relatedIdentifier": [
+                        "10.3758/s13428-026-03170-2"
+                    ],
+                    "relatedIdentifierType": [
+                        "DOI"
+                    ],
+                    "relationType": [
+                        "IsSupplementTo"
+                    ]
+                }
+            }
+        ]
+    },
+    "dspace": {
+        "entity": [
+            {
+                "value": "Publication",
+                "qualifier": "type"
+            }
+        ]
+    },
+    "relation": {
+        "isAuthorOfPublication": [
+            {
+                "value": "a5772333-dc3a-4b94-b075-4b7fcd4cd058",
+                "authority": "virtual::21943",
+                "confidence": "-1"
+            },
+            {
+                "value": "19313694-d4c8-4f26-8271-20da424ac2c8",
+                "authority": "virtual::21944",
+                "confidence": "-1"
+            },
+            {
+                "value": "cd1c6b2d-74f9-4a25-aee5-f718a440803f",
+                "authority": "virtual::21945",
+                "confidence": "-1"
+            },
+            {
+                "value": "a0e396fd-6d7d-4319-9bef-8e27660ac08d",
+                "authority": "virtual::21946",
+                "confidence": "-1"
+            },
+            {
+                "value": "292a255a-6f6a-414b-8469-efc7c2d2821c",
+                "authority": "virtual::21947",
+                "confidence": "-1"
+            },
+            {
+                "value": "a5772333-dc3a-4b94-b075-4b7fcd4cd058",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21943",
+                "confidence": "-1"
+            },
+            {
+                "value": "19313694-d4c8-4f26-8271-20da424ac2c8",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21944",
+                "confidence": "-1"
+            },
+            {
+                "value": "cd1c6b2d-74f9-4a25-aee5-f718a440803f",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21945",
+                "confidence": "-1"
+            },
+            {
+                "value": "a0e396fd-6d7d-4319-9bef-8e27660ac08d",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21946",
+                "confidence": "-1"
+            },
+            {
+                "value": "292a255a-6f6a-414b-8469-efc7c2d2821c",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21947",
+                "confidence": "-1"
+            }
+        ],
+        "isAffiliationOfPublication": [
+            {
+                "value": "c5770d0c-232e-4d6c-ad29-701b509c6426",
+                "authority": "virtual::21948",
+                "confidence": "-1"
+            },
+            {
+                "value": "ae74fec2-edcd-49d1-8508-f9f42cb46807",
+                "authority": "virtual::21949",
+                "confidence": "-1"
+            },
+            {
+                "value": "c5770d0c-232e-4d6c-ad29-701b509c6426",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21948",
+                "confidence": "-1"
+            },
+            {
+                "value": "ae74fec2-edcd-49d1-8508-f9f42cb46807",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21949",
+                "confidence": "-1"
+            }
+        ],
+        "isPOfIR_IsSupplementedBy_": [
+            {
+                "value": "185c6a9d-ee4a-4941-af29-ce6b9e74f64e",
+                "authority": "virtual::21950",
+                "confidence": "-1"
+            },
+            {
+                "value": "185c6a9d-ee4a-4941-af29-ce6b9e74f64e",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21950",
+                "confidence": "-1"
+            }
+        ]
+    },
+    "others": {
+        "has-open-bitstream-licenses": [
+            {
+                "value": "true"
+            }
+        ],
+        "access-status": [
+            {
+                "value": "open.access"
+            }
+        ]
+    },
+    "doi_metadata": {
+        "doi": "10.48548/pubdata-4584",
+        "title": "How much habituation is enough? An R application for ad hoc content-related limits of acceptance in behavioral research - Supplementary Material",
+        "publisher": {
+            "name": "Medien- und Informationszentrum, Leuphana Universität Lüneburg"
+        },
+        "publicationYear": 2026,
+        "resourceType": "Dataset",
+        "creators": [
+            {
+                "name": "Warneke, Konstantin",
+                "givenName": "Konstantin",
+                "familyName": "Warneke",
+                "nameIdentifiers": [
+                    {
+                        "schemeUri": "https://orcid.org",
+                        "nameIdentifier": "https://orcid.org/0000-0003-4964-2867",
+                        "nameIdentifierScheme": "ORCID"
+                    },
+                    {
+                        "schemeUri": "https://d-nb.info/gnd/",
+                        "nameIdentifier": "1295723034",
+                        "nameIdentifierScheme": "GND"
+                    }
+                ],
+                "affiliation": []
+            },
+            {
+                "name": "Siegel, Stanislav Dimitri",
+                "givenName": "Stanislav Dimitri",
+                "familyName": "Siegel",
+                "nameIdentifiers": [
+                    {
+                        "schemeUri": "https://orcid.org",
+                        "nameIdentifier": "https://orcid.org/0009-0008-0906-9203",
+                        "nameIdentifierScheme": "ORCID"
+                    },
+                    {
+                        "schemeUri": "https://d-nb.info/gnd/",
+                        "nameIdentifier": "1354880633",
+                        "nameIdentifierScheme": "GND"
+                    }
+                ],
+                "affiliation": []
+            },
+            {
+                "name": "Afonso, José",
+                "givenName": "José",
+                "familyName": "Afonso",
+                "nameIdentifiers": [
+                    {
+                        "schemeUri": "https://orcid.org",
+                        "nameIdentifier": "https://orcid.org/0000-0002-2038-393X",
+                        "nameIdentifierScheme": "ORCID"
+                    }
+                ],
+                "affiliation": []
+            },
+            {
+                "name": "Herbsleb, Marco",
+                "givenName": "Marco",
+                "familyName": "Herbsleb",
+                "nameIdentifiers": [
+                    {
+                        "schemeUri": "https://orcid.org",
+                        "nameIdentifier": "https://orcid.org/0009-0009-4376-8582",
+                        "nameIdentifierScheme": "ORCID"
+                    },
+                    {
+                        "schemeUri": "https://d-nb.info/gnd/",
+                        "nameIdentifier": "1022936026",
+                        "nameIdentifierScheme": "GND"
+                    }
+                ],
+                "affiliation": []
+            },
+            {
+                "name": "Wallot, Sebastian",
+                "givenName": "Sebastian",
+                "familyName": "Wallot",
+                "nameIdentifiers": [
+                    {
+                        "schemeUri": "https://orcid.org",
+                        "nameIdentifier": "https://orcid.org/0000-0002-3626-3940",
+                        "nameIdentifierScheme": "ORCID"
+                    },
+                    {
+                        "schemeUri": "https://d-nb.info/gnd/",
+                        "nameIdentifier": "1369418612",
+                        "nameIdentifierScheme": "GND"
+                    }
+                ],
+                "affiliation": []
+            }
+        ],
+        "contributors": [
+            {
+                "name": "Medien- und Informationszentrum",
+                "nameType": "Organizational",
+                "affiliation": [
+                    {
+                        "name": "Leuphana Universität Lüneburg",
+                        "affiliationIdentifier": "https://ror.org/02w2y2t16",
+                        "affiliationIdentifierScheme": "ROR"
+                    }
+                ],
+                "contributorType": "DataCurator",
+                "nameIdentifiers": []
+            },
+            {
+                "name": "Medien- und Informationszentrum",
+                "nameType": "Organizational",
+                "affiliation": [
+                    {
+                        "name": "Leuphana Universität Lüneburg",
+                        "affiliationIdentifier": "https://ror.org/02w2y2t16",
+                        "affiliationIdentifierScheme": "ROR"
+                    }
+                ],
+                "contributorType": "DataManager",
+                "nameIdentifiers": []
+            },
+            {
+                "name": "Medien- und Informationszentrum",
+                "nameType": "Organizational",
+                "affiliation": [
+                    {
+                        "name": "Leuphana Universität Lüneburg",
+                        "affiliationIdentifier": "https://ror.org/02w2y2t16",
+                        "affiliationIdentifierScheme": "ROR"
+                    }
+                ],
+                "contributorType": "HostingInstitution",
+                "nameIdentifiers": []
+            },
+            {
+                "name": "Technische Informationsbibliothek (TIB) Hannover",
+                "nameType": "Organizational",
+                "affiliation": [
+                    {
+                        "name": "Niedersächsische Ministerium für Wissenschaft und Kultur",
+                        "affiliationIdentifier": "https://ror.org/0116z8r77",
+                        "affiliationIdentifierScheme": "ROR"
+                    }
+                ],
+                "contributorType": "RegistrationAgency",
+                "nameIdentifiers": [
+                    {
+                        "schemeUri": "https://ror.org",
+                        "nameIdentifier": "https://ror.org/04aj4c181",
+                        "nameIdentifierScheme": "ROR"
+                    }
+                ]
+            }
+        ],
+        "descriptions": [
+            {
+                "lang": "en",
+                "description": "The document is supplement to the article \"How much habituation is enough? An R application for ad hoc content-related limits of acceptance in behavioral research\" introducing a software package that allows predefining acceptable measurement limits (limits of acceptance) in behavioral research to evaluate the sufficiency of task habituation to gauge individual error sources. The package implements a comprehensive test–retest evaluation in order to improve transparency of data quality reporting in psychological and cognitive research. The provided material consists of simulated data to illustrate the different scenarios of the Bland-Altman Analysis provided in the manuscript, and the reliability metrics for the different scenarios calculated on the data.",
+                "descriptionType": "Abstract"
+            },
+            {
+                "description": "Simulation",
+                "descriptionType": "Methods"
+            },
+            {
+                "description": "ESM original name: 13428_2026_3170_MOESM1_ESM.pdf, converted to pdf.",
+                "descriptionType": "TechnicalInfo"
+            }
+        ],
+        "subjects": [
+            {
+                "subject": "Messung"
+            },
+            {
+                "subject": "Messinstrument"
+            },
+            {
+                "subject": "Messverfahren"
+            },
+            {
+                "subject": "Test"
+            },
+            {
+                "subject": "Evaluation"
+            },
+            {
+                "subject": "Reliabilität"
+            },
+            {
+                "subject": "Habituation"
+            },
+            {
+                "subject": "Datenqualität"
+            },
+            {
+                "subject": "Empirische Forschung"
+            },
+            {
+                "subject": "Psychologische Forschung"
+            },
+            {
+                "subject": "Kognitive Forschung"
+            },
+            {
+                "subject": "Measurement"
+            },
+            {
+                "subject": "Measurement Tool"
+            },
+            {
+                "subject": "Measurement Method"
+            },
+            {
+                "subject": "Reliability"
+            },
+            {
+                "subject": "Data Quality"
+            },
+            {
+                "subject": "Empirical Research"
+            },
+            {
+                "subject": "Psychological Research"
+            },
+            {
+                "subject": "Cognitive Research"
+            }
+        ],
+        "dates": [
+            {
+                "date": "2026-10-28",
+                "dateType": "Accepted"
+            },
+            {
+                "date": "2026-10-28",
+                "dateType": "Issued"
+            }
+        ],
+        "language": "en",
+        "relatedIdentifiers": [
+            {
+                "relationType": "IsSupplementTo",
+                "relatedIdentifier": "10.3758/s13428-026-03170-2",
+                "relatedIdentifierType": "DOI"
+            }
+        ],
+        "rightsList": [
+            {
+                "rights": "Anonymous"
+            },
+            {
+                "lang": "en-US",
+                "rights": "Creative Commons Attribution 4.0 International",
+                "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+                "schemeUri": "https://spdx.org/licenses/",
+                "rightsIdentifier": "cc-by-4.0",
+                "rightsIdentifierScheme": "SPDX"
+            }
+        ],
+        "geoLocations": [],
+        "fundingReferences": [],
+        "url": "https://pubdata.leuphana.de/handle/20.500.14123/17215",
+        "schemaVersion": "http://datacite.org/schema/kernel-4",
+        "state": "findable",
+        "created": "2026-10-28T08:15:36.000Z",
+        "registered": "2026-10-28T08:15:37.000Z",
+        "updated": "2026-10-28T09:15:12.000Z"
+    },
+    "doi": "10.48548/pubdata-4584",
+    "license_uri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "license": "Creative Commons Attribution 4.0 International"
+}

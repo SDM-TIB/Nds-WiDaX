@@ -1,0 +1,522 @@
+{
+    "header": {
+        "identifier": "oai:pubdata.leuphana.de:20.500.14123/17084",
+        "datestamp": "2026-10-20T13:15:37Z",
+        "setSpecs": [
+            "com_123456789_3",
+            "col_123456789_4"
+        ]
+    },
+    "dc": {
+        "contributor": [
+            {
+                "value": "Velte, Patrick",
+                "qualifier": "author",
+                "authority": "virtual::21592",
+                "confidence": "-1"
+            }
+        ],
+        "date": [
+            {
+                "value": "2026-10-20T13:05:02Z",
+                "qualifier": "accessioned"
+            },
+            {
+                "value": "2026-10-20",
+                "qualifier": "issued"
+            }
+        ],
+        "identifier": [
+            {
+                "value": "https://hdl.handle.net/20.500.14123/17084",
+                "qualifier": "uri"
+            },
+            {
+                "value": "https://doi.org/10.48548/pubdata-4514",
+                "qualifier": "uri"
+            }
+        ],
+        "title": [
+            {
+                "value": "Corporate social responsibility (CSR) and earnings management: A structured literature review with a focus on contextual factors - Included studies of the literature review",
+                "lang": "en"
+            }
+        ],
+        "type": [
+            {
+                "value": "Dataset"
+            }
+        ]
+    },
+    "local": {
+        "ResourceType": [
+            {
+                "value": "Statistical Evaluations / Tables",
+                "qualifier": "kindsOfData"
+            }
+        ],
+        "Subject": [
+            {
+                "value": "Unternehmensführung",
+                "qualifier": "topic"
+            },
+            {
+                "value": "Literaturanalyse",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Forschungsliteratur",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Unternehmensführung",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Soziale Verantwortung",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Gewinn",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Management",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Berichtswesen",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Nachhaltigkeit",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Literature Review",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Research Literature",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Corporate Governance",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Social Responsibility",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Earning",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Management",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Reporting",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Sustainability",
+                "qualifier": "keyword",
+                "lang": "en"
+            }
+        ],
+        "Description": [
+            {
+                "value": "This document was previously published in 2024 under CC-BY-NC 4.0 license, as a supplement to the linked original article.",
+                "qualifier": "note",
+                "lang": "en"
+            }
+        ],
+        "PublishingType": [
+            {
+                "value": "Parallel publication"
+            }
+        ],
+        "CreationContext": [
+            {
+                "value": "Research"
+            }
+        ],
+        "Affiliation": [
+            {
+                "value": "Institut für Management, Accounting & Finance (IMAF)",
+                "authority": "virtual::21598",
+                "confidence": "-1"
+            },
+            {
+                "value": "Fakultät Management und Technologie",
+                "authority": "virtual::21595",
+                "confidence": "-1"
+            }
+        ],
+        "technical": [
+            {
+                "value": {
+                    "entityType": [
+                        "Person"
+                    ],
+                    "familyName": [
+                        "Velte"
+                    ],
+                    "givenName": [
+                        "Patrick"
+                    ],
+                    "orcid": [
+                        "0000-0001-5960-8449"
+                    ],
+                    "gnd": [
+                        "132664674"
+                    ]
+                },
+                "qualifier": "dc_contributor_author",
+                "authority": "virtual::21592",
+                "confidence": "-1"
+            }
+        ]
+    },
+    "DataCite": {
+        "Date": [
+            {
+                "value": "2008 - 2023",
+                "qualifier": "Coverage"
+            }
+        ],
+        "Description": [
+            {
+                "value": "This document consists of the table of the studies that have been used for the structured literature review of the paper \"Corporate social responsibility (CSR) and earnings management: A structured literature review with a focus on contextual factors\". The researchers started with an initial sample of 167 studies. They only recognized archival based (quantitative) empirical studies due to comparability reasons. Moreover, archival research represents the dominant research method to measure the link between CSR and earnings management. Thus, 21 non-archival studies were excluded. Moreover, they only addressed studies on earnings management proxies. Some papers have relied on audit proxies as a substitute of financial reporting quality. To increase the comparability of included studies, they deleted 23 studies. They also focused on articles published in peer-reviewed journal articles in English language based on international journal rankings. In this context, the researchers refered to well-known international journal rankings (Journal Citation Reports, VHB-Jourqual, SCImago Journal Rank, TI Journal List, Journal Quality List, ABDC Journal Quality List, and Financial Times Research Rank) and excluded any study not included in at least one of these lists. This lead to the exclusion of 16 studies. Consequently, the researchers stressed a total of 107 studies as the final sample.",
+                "qualifier": "Abstract",
+                "lang": "en"
+            },
+            {
+                "value": "Literature analysis / Systematic review",
+                "qualifier": "Methods"
+            }
+        ],
+        "Language": [
+            {
+                "value": "eng"
+            }
+        ],
+        "PublicationYear": [
+            {
+                "value": "2026"
+            }
+        ],
+        "Publisher": [
+            {
+                "value": "Medien- und Informationszentrum, Leuphana Universität Lüneburg"
+            }
+        ],
+        "RelatedIdentifier": [
+            {
+                "value": {
+                    "freetext": [
+                        "Velte, P. (2024). Corporate social responsibility (CSR) and earnings management: A structured literature review with a focus on contextual factors. Corporate Social Responsibility and Environmental Management, 31(6)."
+                    ],
+                    "relatedIdentifier": [
+                        "10.1002/csr.2903"
+                    ],
+                    "relatedIdentifierType": [
+                        "DOI"
+                    ],
+                    "relationType": [
+                        "IsSupplementTo"
+                    ]
+                }
+            }
+        ]
+    },
+    "dspace": {
+        "entity": [
+            {
+                "value": "Publication",
+                "qualifier": "type"
+            }
+        ]
+    },
+    "relation": {
+        "isAuthorOfPublication": [
+            {
+                "value": "a064e25c-8734-4382-8267-ffdf9f7d9793",
+                "authority": "virtual::21592",
+                "confidence": "-1"
+            },
+            {
+                "value": "a064e25c-8734-4382-8267-ffdf9f7d9793",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21592",
+                "confidence": "-1"
+            }
+        ],
+        "isAffiliationOfPublication": [
+            {
+                "value": "d0eec690-6264-48df-aa1e-7dab762f915d",
+                "authority": "virtual::21598",
+                "confidence": "-1"
+            },
+            {
+                "value": "297a5384-5714-4e1f-a667-b9d5046f4bda",
+                "authority": "virtual::21595",
+                "confidence": "-1"
+            },
+            {
+                "value": "d0eec690-6264-48df-aa1e-7dab762f915d"
+            },
+            {
+                "value": "297a5384-5714-4e1f-a667-b9d5046f4bda",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21595",
+                "confidence": "-1"
+            },
+            {
+                "value": "d0eec690-6264-48df-aa1e-7dab762f915d",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21598",
+                "confidence": "-1"
+            }
+        ],
+        "isPOfIR_IsSupplementedBy_": [
+            {
+                "value": "eae58486-30ee-48ac-b3dd-8e8c136e6d33",
+                "authority": "virtual::21607",
+                "confidence": "-1"
+            },
+            {
+                "value": "eae58486-30ee-48ac-b3dd-8e8c136e6d33",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21607",
+                "confidence": "-1"
+            }
+        ]
+    },
+    "others": {
+        "has-open-bitstream-licenses": [
+            {
+                "value": "true"
+            }
+        ],
+        "access-status": [
+            {
+                "value": "open.access"
+            }
+        ]
+    },
+    "doi_metadata": {
+        "doi": "10.48548/pubdata-4514",
+        "title": "Corporate social responsibility (CSR) and earnings management: A structured literature review with a focus on contextual factors - Included studies of the literature review",
+        "publisher": {
+            "name": "Medien- und Informationszentrum, Leuphana Universität Lüneburg"
+        },
+        "publicationYear": 2026,
+        "resourceType": "Dataset",
+        "creators": [
+            {
+                "name": "Velte, Patrick",
+                "givenName": "Patrick",
+                "familyName": "Velte",
+                "nameIdentifiers": [
+                    {
+                        "schemeUri": "https://orcid.org",
+                        "nameIdentifier": "https://orcid.org/0000-0001-5960-8449",
+                        "nameIdentifierScheme": "ORCID"
+                    },
+                    {
+                        "schemeUri": "https://d-nb.info/gnd/",
+                        "nameIdentifier": "132664674",
+                        "nameIdentifierScheme": "GND"
+                    }
+                ],
+                "affiliation": []
+            }
+        ],
+        "contributors": [
+            {
+                "name": "Medien- und Informationszentrum",
+                "nameType": "Organizational",
+                "affiliation": [
+                    {
+                        "name": "Leuphana Universität Lüneburg",
+                        "affiliationIdentifier": "https://ror.org/02w2y2t16",
+                        "affiliationIdentifierScheme": "ROR"
+                    }
+                ],
+                "contributorType": "DataCurator",
+                "nameIdentifiers": []
+            },
+            {
+                "name": "Medien- und Informationszentrum",
+                "nameType": "Organizational",
+                "affiliation": [
+                    {
+                        "name": "Leuphana Universität Lüneburg",
+                        "affiliationIdentifier": "https://ror.org/02w2y2t16",
+                        "affiliationIdentifierScheme": "ROR"
+                    }
+                ],
+                "contributorType": "DataManager",
+                "nameIdentifiers": []
+            },
+            {
+                "name": "Medien- und Informationszentrum",
+                "nameType": "Organizational",
+                "affiliation": [
+                    {
+                        "name": "Leuphana Universität Lüneburg",
+                        "affiliationIdentifier": "https://ror.org/02w2y2t16",
+                        "affiliationIdentifierScheme": "ROR"
+                    }
+                ],
+                "contributorType": "HostingInstitution",
+                "nameIdentifiers": []
+            },
+            {
+                "name": "Technische Informationsbibliothek (TIB) Hannover",
+                "nameType": "Organizational",
+                "affiliation": [
+                    {
+                        "name": "Niedersächsische Ministerium für Wissenschaft und Kultur",
+                        "affiliationIdentifier": "https://ror.org/0116z8r77",
+                        "affiliationIdentifierScheme": "ROR"
+                    }
+                ],
+                "contributorType": "RegistrationAgency",
+                "nameIdentifiers": [
+                    {
+                        "schemeUri": "https://ror.org",
+                        "nameIdentifier": "https://ror.org/04aj4c181",
+                        "nameIdentifierScheme": "ROR"
+                    }
+                ]
+            }
+        ],
+        "descriptions": [
+            {
+                "lang": "en",
+                "description": "This document consists of the table of the studies that have been used for the structured literature review of the paper \"Corporate social responsibility (CSR) and earnings management: A structured literature review with a focus on contextual factors\". The researchers started with an initial sample of 167 studies. They only recognized archival based (quantitative) empirical studies due to comparability reasons. Moreover, archival research represents the dominant research method to measure the link between CSR and earnings management. Thus, 21 non-archival studies were excluded. Moreover, they only addressed studies on earnings management proxies. Some papers have relied on audit proxies as a substitute of financial reporting quality. To increase the comparability of included studies, they deleted 23 studies. They also focused on articles published in peer-reviewed journal articles in English language based on international journal rankings. In this context, the researchers refered to well-known international journal rankings (Journal Citation Reports, VHB-Jourqual, SCImago Journal Rank, TI Journal List, Journal Quality List, ABDC Journal Quality List, and Financial Times Research Rank) and excluded any study not included in at least one of these lists. This lead to the exclusion of 16 studies. Consequently, the researchers stressed a total of 107 studies as the final sample.",
+                "descriptionType": "Abstract"
+            },
+            {
+                "description": "Literature analysis / Systematic review",
+                "descriptionType": "Methods"
+            },
+            {
+                "description": "ESM original name: csr2903-sup-0001-supinfo.pdf",
+                "descriptionType": "TechnicalInfo"
+            }
+        ],
+        "subjects": [
+            {
+                "subject": "Literaturanalyse"
+            },
+            {
+                "subject": "Forschungsliteratur"
+            },
+            {
+                "subject": "Unternehmensführung"
+            },
+            {
+                "subject": "Soziale Verantwortung"
+            },
+            {
+                "subject": "Gewinn"
+            },
+            {
+                "subject": "Management"
+            },
+            {
+                "subject": "Berichtswesen"
+            },
+            {
+                "subject": "Nachhaltigkeit"
+            },
+            {
+                "subject": "Literature Review"
+            },
+            {
+                "subject": "Research Literature"
+            },
+            {
+                "subject": "Corporate Governance"
+            },
+            {
+                "subject": "Social Responsibility"
+            },
+            {
+                "subject": "Earning"
+            },
+            {
+                "subject": "Reporting"
+            },
+            {
+                "subject": "Sustainability"
+            }
+        ],
+        "dates": [
+            {
+                "date": "2026-10-20",
+                "dateType": "Accepted"
+            },
+            {
+                "date": "2026-10-20",
+                "dateType": "Issued"
+            },
+            {
+                "date": "2008/2023",
+                "dateType": "Coverage"
+            }
+        ],
+        "language": "en",
+        "relatedIdentifiers": [
+            {
+                "relationType": "IsSupplementTo",
+                "relatedIdentifier": "10.1002/csr.2903",
+                "relatedIdentifierType": "DOI"
+            }
+        ],
+        "rightsList": [
+            {
+                "rights": "Anonymous"
+            },
+            {
+                "lang": "en-US",
+                "rights": "Creative Commons Attribution Non Commercial 4.0 International",
+                "rightsUri": "https://creativecommons.org/licenses/by-nc/4.0/legalcode",
+                "schemeUri": "https://spdx.org/licenses/",
+                "rightsIdentifier": "cc-by-nc-4.0",
+                "rightsIdentifierScheme": "SPDX"
+            }
+        ],
+        "geoLocations": [],
+        "fundingReferences": [],
+        "url": "https://pubdata.leuphana.de/handle/20.500.14123/17084",
+        "schemaVersion": "http://datacite.org/schema/kernel-4",
+        "state": "findable",
+        "created": "2026-10-20T13:15:15.000Z",
+        "registered": "2026-10-20T13:15:37.000Z",
+        "updated": "2026-10-20T14:15:14.000Z"
+    },
+    "doi": "10.48548/pubdata-4514",
+    "license_uri": "https://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "license": "Creative Commons Attribution Non Commercial 4.0 International"
+}

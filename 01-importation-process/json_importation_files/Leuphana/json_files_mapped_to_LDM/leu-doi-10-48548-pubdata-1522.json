@@ -1,7 +1,7 @@
 {
-    "repository_name": "Leuphana (The repository of the Leuphana University L\u00fcneburg)",
-    "type": "vdataset",
-    "source_metadata_created": "2024",
+    "repository_name": "PubData (Research data repository of Leuphana University Lüneburg)",
+    "type": "dataset",
+    "source_metadata_created": "",
     "source_metadata_modified": "",
     "owner_org": "leuphana",
     "authors": [
@@ -20,23 +20,23 @@
     ],
     "author_email": "",
     "doi": "10.48548/pubdata-1522",
-    "doi_date_published": "2024",
+    "doi_date_published": "",
     "doi_publisher": "",
     "doi_status": "True",
     "license_id": "https://creativecommons.org/licenses/by/4.0/legalcode",
     "license_title": "Creative Commons Attribution 4.0 International",
     "name": "leu-doi-10-48548-pubdata-1522",
-    "notes": "Der Datensatz beinhaltet Umfrageergebnisse samt zugeh\u00f6rigem Fragebogen und Codebook des \"Betrieblichen Nachhaltigkeitsbarometers Niedersachsen\" (BNBN), einer standardisierten Online-Befragung von Personen aus dem Management sowie aus Betriebs- und Personalr\u00e4ten in nieders\u00e4chsischen Unternehmen. Der vorliegende Datensatz bezieht sich dabei ausschlie\u00dflich auf die Befragung der Personengruppe aus dem Management. Ziel dieser Umfrage war es, einen \u00dcberblick \u00fcber den Stand der Umsetzung von Nachhaltigkeit und Klimaschutz in der Wirtschaft in Niedersachsen aus Perspektive der Befragten zu erhalten. Die Daten wurden im Fr\u00fchjahr 2024 in Kooperation mit dem Nieders\u00e4chsischen Ministerium f\u00fcr Umwelt, Energie und Klimaschutz und der Niedersachsen Allianz f\u00fcr Nachhaltigkeit erhoben und statistisch ausgewertet. Das methodische Vorgehen und die Ergebnisse der Auswertung k\u00f6nnen im begleitenden Bericht \"Betriebliches Nachhaltigkeitsbarometer Niedersachsen 2024\" eingesehen werden.",
+    "notes": "Der datensatz beinhaltet umfrageergebnisse samt zugehörigem fragebogen und codebook des \"betrieblichen nachhaltigkeitsbarometers niedersachsen\" (bnbn), einer standardisierten online-befragung von personen aus dem management sowie aus betriebs- und personalräten in niedersächsischen unternehmen. der vorliegende datensatz bezieht sich dabei ausschließlich auf die befragung der personengruppe aus dem management. ziel dieser umfrage war es, einen überblick über den stand der umsetzung von nachhaltigkeit und klimaschutz in der wirtschaft in niedersachsen aus perspektive der befragten zu erhalten. die daten wurden im frühjahr 2024 in kooperation mit dem niedersächsischen ministerium für umwelt, energie und klimaschutz und der niedersachsen allianz für nachhaltigkeit erhoben und statistisch ausgewertet. das methodische vorgehen und die ergebnisse der auswertung können im begleitenden bericht \"betriebliches nachhaltigkeitsbarometer niedersachsen 2024\" eingesehen werden.",
     "organization": {
         "approval_status": "approved",
-        "description": "The repository of the Leuphana University L\u00fcneburg.",
-        "display_name": "Leuphana (The repository of the Leuphana University L\u00fcneburg)",
+        "description": "PubData is the insti­tutional repo­sitory of Leuphana Uni­versity Lüneburg providing services for the archiving and publishing of results, objects and datasets generated during all research, study and teaching activities in the scientific spectrum of the Leuphana with the aim to share, disseminate and reuse research and teaching objects and resources. This includes literature, research data and contextual materials and other publication formats, called “alternative“ in the PubData context, e.g. audio recordings, web resources like blogs or websites as well as cartographic materials or open educational resources and many more.",
+        "display_name": "PubData (Research data repository of Leuphana University Lüneburg)",
         "image_display_url": "logo-leuphana.png",
         "image_url": "logo-leuphana.png",
         "is_organization": true,
         "name": "leuphana",
         "state": "active",
-        "title": "Leuphana (The repository of the Leuphana University L\u00fcneburg)",
+        "title": "PubData (Research data repository of Leuphana University Lüneburg)",
         "type": "organization"
     },
     "title": "Bnbn 2024: management-datensatz",
@@ -68,8 +68,8 @@
             "vocabulary_id": null
         },
         {
-            "display_name": "Fhrungskraft",
-            "name": "Fhrungskraft",
+            "display_name": "Führungskraft",
+            "name": "Führungskraft",
             "state": "active",
             "vocabulary_id": null
         },
@@ -148,7 +148,7 @@
     ],
     "publishers": [
         {
-            "publisher": "Medien- und Informationszentrum, Leuphana Universit\u00e4t L\u00fcneburg"
+            "publisher": "Medien- und Informationszentrum, Leuphana Universität Lüneburg"
         }
     ],
     "resource_type": "Dataset"

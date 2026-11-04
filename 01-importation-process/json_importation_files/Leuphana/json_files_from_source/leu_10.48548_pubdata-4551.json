@@ -1,0 +1,880 @@
+{
+    "header": {
+        "identifier": "oai:pubdata.leuphana.de:20.500.14123/17176",
+        "datestamp": "2026-10-23T12:15:36Z",
+        "setSpecs": [
+            "com_123456789_3",
+            "col_123456789_4"
+        ]
+    },
+    "dc": {
+        "contributor": [
+            {
+                "value": "Santillán-Carvantes, Patricia",
+                "qualifier": "author",
+                "authority": "virtual::21838",
+                "confidence": "-1"
+            },
+            {
+                "value": "Tauro, Alejandra",
+                "qualifier": "author",
+                "authority": "virtual::21830",
+                "confidence": "-1"
+            },
+            {
+                "value": "Balvanera, Patricia",
+                "qualifier": "author",
+                "authority": "virtual::21831",
+                "confidence": "-1"
+            },
+            {
+                "value": "Requena-Mullor, Juan M.",
+                "qualifier": "author",
+                "authority": "virtual::21832",
+                "confidence": "-1"
+            },
+            {
+                "value": "Castro, Antonio J.",
+                "qualifier": "author",
+                "authority": "virtual::21833",
+                "confidence": "-1"
+            },
+            {
+                "value": "Quintas‑Soriano, Cristina",
+                "qualifier": "author",
+                "authority": "virtual::21834",
+                "confidence": "-1"
+            },
+            {
+                "value": "Martín-López, Berta",
+                "qualifier": "author",
+                "authority": "virtual::21835",
+                "confidence": "-1"
+            }
+        ],
+        "date": [
+            {
+                "value": "2026-10-23T11:40:52Z",
+                "qualifier": "accessioned"
+            },
+            {
+                "value": "2026-10-23",
+                "qualifier": "issued"
+            }
+        ],
+        "identifier": [
+            {
+                "value": "https://hdl.handle.net/20.500.14123/17176",
+                "qualifier": "uri"
+            },
+            {
+                "value": "https://doi.org/10.48548/pubdata-4551",
+                "qualifier": "uri"
+            }
+        ],
+        "title": [
+            {
+                "value": "Electronic Supplementary Material: Impact of land transformation, management and governance on subjective wellbeing across social–ecological systems",
+                "lang": "en"
+            }
+        ],
+        "type": [
+            {
+                "value": "Dataset"
+            }
+        ]
+    },
+    "local": {
+        "ResourceType": [
+            {
+                "value": "Interview Data",
+                "qualifier": "kindsOfData"
+            },
+            {
+                "value": "Context Materials / Supporting information",
+                "qualifier": "kindsOfData"
+            }
+        ],
+        "Subject": [
+            {
+                "value": "Nachhaltige Transformation",
+                "qualifier": "topic"
+            },
+            {
+                "value": "Kleinbäuerliche Strukturen",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Landwirt",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Mexiko",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Wohlbefinden",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Wahrnehmung",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Sozial-ökologisches System",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Auswirkung",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Transformation",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Landwirtschaft",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Steuerungsprozesse",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Smallholder Structures",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Farmer",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Mexico",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Wellbeing",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Perception",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Social-ecological System",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Impact",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Transformation",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Agriculture",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Governance",
+                "qualifier": "keyword",
+                "lang": "en"
+            }
+        ],
+        "Description": [
+            {
+                "value": "This document was previously published in 2024 under CC-BY 4.0 license, as a supplement to the linked original article.",
+                "qualifier": "note",
+                "lang": "en"
+            }
+        ],
+        "GeoLocation": [
+            {
+                "value": "MEX",
+                "qualifier": "country"
+            },
+            {
+                "value": "Chamela-Cuixmala-Region",
+                "qualifier": "region"
+            }
+        ],
+        "PublishingType": [
+            {
+                "value": "Parallel publication"
+            }
+        ],
+        "CreationContext": [
+            {
+                "value": "Research"
+            }
+        ],
+        "Affiliation": [
+            {
+                "value": "Social-Ecological Systems Institute (SESI)",
+                "authority": "virtual::21836",
+                "confidence": "-1"
+            },
+            {
+                "value": "Fakultät Nachhaltigkeit",
+                "authority": "virtual::21837",
+                "confidence": "-1"
+            }
+        ],
+        "technical": [
+            {
+                "value": {
+                    "nameVariant": [
+                        "Santillán-Carvantes, Patricia"
+                    ],
+                    "entityType": [
+                        "Person"
+                    ],
+                    "familyName": [
+                        "Santillán-Carvantes"
+                    ],
+                    "givenName": [
+                        "Patricia"
+                    ],
+                    "orcid": [
+                        "0000-0002-9886-5023"
+                    ],
+                    "gnd": [
+                        "1308443757"
+                    ]
+                },
+                "qualifier": "dc_contributor_author",
+                "authority": "virtual::21838",
+                "confidence": "-1"
+            },
+            {
+                "value": {
+                    "entityType": [
+                        "Person"
+                    ],
+                    "familyName": [
+                        "Tauro"
+                    ],
+                    "givenName": [
+                        "Alejandra"
+                    ],
+                    "orcid": [
+                        "0000-0002-6436-9515"
+                    ]
+                },
+                "qualifier": "dc_contributor_author",
+                "authority": "virtual::21830",
+                "confidence": "-1"
+            },
+            {
+                "value": {
+                    "nameVariant": [
+                        "Balvanera, Patricia"
+                    ],
+                    "entityType": [
+                        "Person"
+                    ],
+                    "familyName": [
+                        "Balvanera"
+                    ],
+                    "givenName": [
+                        "Patricia"
+                    ],
+                    "orcid": [
+                        "0000-0001-6408-6876"
+                    ]
+                },
+                "qualifier": "dc_contributor_author",
+                "authority": "virtual::21831",
+                "confidence": "-1"
+            },
+            {
+                "value": {
+                    "entityType": [
+                        "Person"
+                    ],
+                    "familyName": [
+                        "Requena-Mullor"
+                    ],
+                    "givenName": [
+                        "Juan M."
+                    ],
+                    "orcid": [
+                        "0000-0002-5120-7947"
+                    ]
+                },
+                "qualifier": "dc_contributor_author",
+                "authority": "virtual::21832",
+                "confidence": "-1"
+            },
+            {
+                "value": {
+                    "entityType": [
+                        "Person"
+                    ],
+                    "familyName": [
+                        "Castro"
+                    ],
+                    "givenName": [
+                        "Antonio J."
+                    ],
+                    "orcid": [
+                        "0000-0003-1587-8564"
+                    ]
+                },
+                "qualifier": "dc_contributor_author",
+                "authority": "virtual::21833",
+                "confidence": "-1"
+            },
+            {
+                "value": {
+                    "entityType": [
+                        "Person"
+                    ],
+                    "familyName": [
+                        "Quintas‑Soriano"
+                    ],
+                    "givenName": [
+                        "Cristina"
+                    ],
+                    "orcid": [
+                        "0000-0002-3437-7629"
+                    ]
+                },
+                "qualifier": "dc_contributor_author",
+                "authority": "virtual::21834",
+                "confidence": "-1"
+            },
+            {
+                "value": {
+                    "entityType": [
+                        "Person"
+                    ],
+                    "familyName": [
+                        "Martín-López"
+                    ],
+                    "givenName": [
+                        "Berta"
+                    ],
+                    "orcid": [
+                        "0000-0003-2622-0135"
+                    ]
+                },
+                "qualifier": "dc_contributor_author",
+                "authority": "virtual::21835",
+                "confidence": "-1"
+            }
+        ]
+    },
+    "DataCite": {
+        "Description": [
+            {
+                "value": "This document provides the supplementary materials to the article \"Impact of land transformation, management and governance on subjective wellbeing across social-ecological systems\" exploring how smallholders inhabiting tropical dry forests in Mexico perceive their subjective wellbeing (SWB) and how it changes across a spectrum of social-ecological systems (SES) that undergo different land transformations, management intensities, and governance dynamics. The supplementary materials provide information and data from semi-structured in-depth face-to-face interviews conducted between February and June 2015 (n =25) in the Chamela-Cuixmala region intending to study the perceptions of smallholders about subjective wellbeing. The researchers focused only on so-called \"ejidatarios\" (i.e., men, smallholders) in the surrounding areas of the Chamela-Cuixmala biosphere reserve. The responses were analyzed through a deductive-inductive content analysis.",
+                "qualifier": "Abstract",
+                "lang": "en"
+            },
+            {
+                "value": "Interview",
+                "qualifier": "Methods"
+            },
+            {
+                "value": "Content coding",
+                "qualifier": "Methods"
+            }
+        ],
+        "Date": [
+            {
+                "value": "2015-02 - 2015-06",
+                "qualifier": "Collected"
+            }
+        ],
+        "Language": [
+            {
+                "value": "eng"
+            }
+        ],
+        "PublicationYear": [
+            {
+                "value": "2026"
+            }
+        ],
+        "Publisher": [
+            {
+                "value": "Medien- und Informationszentrum, Leuphana Universität Lüneburg"
+            }
+        ],
+        "RelatedIdentifier": [
+            {
+                "value": {
+                    "freetext": [
+                        "Santillán-Carvantes, P., Tauro, A., Balvanera, P., Requena-Mullor, J. M., Castro, A. J., Quintas-Soriano, C., & Martín-López, B. (2024). Impact of land transformation, management and governance on subjective wellbeing across social–ecological systems. Sustainability Science, 20(2), 469–483"
+                    ],
+                    "relatedIdentifier": [
+                        "10.1002/pan3.70197"
+                    ],
+                    "relatedIdentifierType": [
+                        "DOI"
+                    ],
+                    "relationType": [
+                        "IsSupplementTo"
+                    ]
+                }
+            }
+        ]
+    },
+    "dspace": {
+        "entity": [
+            {
+                "value": "Publication",
+                "qualifier": "type"
+            }
+        ]
+    },
+    "relation": {
+        "isAuthorOfPublication": [
+            {
+                "value": "745caabc-d178-46b8-8e29-37c442ecdb6a",
+                "authority": "virtual::21838",
+                "confidence": "-1"
+            },
+            {
+                "value": "cb23cfbd-2522-4c11-aaa2-99d2c5f79735",
+                "authority": "virtual::21830",
+                "confidence": "-1"
+            },
+            {
+                "value": "cf5b8dc6-c019-4967-b478-e1624d67b91a",
+                "authority": "virtual::21831",
+                "confidence": "-1"
+            },
+            {
+                "value": "38f31d5d-f7ad-43c8-83c7-fc6eb8eb01fc",
+                "authority": "virtual::21832",
+                "confidence": "-1"
+            },
+            {
+                "value": "cb1e1d08-c28f-4e2c-8560-b66c3ef942dc",
+                "authority": "virtual::21833",
+                "confidence": "-1"
+            },
+            {
+                "value": "4b2ffb9c-25f2-4a20-803a-17fb49d74cea",
+                "authority": "virtual::21834",
+                "confidence": "-1"
+            },
+            {
+                "value": "f6e6d55f-a10d-412d-9f0a-3c65cb6bb985",
+                "authority": "virtual::21835",
+                "confidence": "-1"
+            },
+            {
+                "value": "cb23cfbd-2522-4c11-aaa2-99d2c5f79735",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21830",
+                "confidence": "-1"
+            },
+            {
+                "value": "cf5b8dc6-c019-4967-b478-e1624d67b91a",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21831",
+                "confidence": "-1"
+            },
+            {
+                "value": "38f31d5d-f7ad-43c8-83c7-fc6eb8eb01fc",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21832",
+                "confidence": "-1"
+            },
+            {
+                "value": "cb1e1d08-c28f-4e2c-8560-b66c3ef942dc",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21833",
+                "confidence": "-1"
+            },
+            {
+                "value": "4b2ffb9c-25f2-4a20-803a-17fb49d74cea",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21834",
+                "confidence": "-1"
+            },
+            {
+                "value": "f6e6d55f-a10d-412d-9f0a-3c65cb6bb985",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21835",
+                "confidence": "-1"
+            },
+            {
+                "value": "745caabc-d178-46b8-8e29-37c442ecdb6a",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21838",
+                "confidence": "-1"
+            }
+        ],
+        "isAffiliationOfPublication": [
+            {
+                "value": "d307ee20-c3d1-4dec-aba0-d4658631b0d6",
+                "authority": "virtual::21836",
+                "confidence": "-1"
+            },
+            {
+                "value": "ae74fec2-edcd-49d1-8508-f9f42cb46807",
+                "authority": "virtual::21837",
+                "confidence": "-1"
+            },
+            {
+                "value": "d307ee20-c3d1-4dec-aba0-d4658631b0d6",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21836",
+                "confidence": "-1"
+            },
+            {
+                "value": "ae74fec2-edcd-49d1-8508-f9f42cb46807",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21837",
+                "confidence": "-1"
+            }
+        ],
+        "isPOfIR_IsSupplementedBy_": [
+            {
+                "value": "1281afc5-2c89-43e0-b324-1976133e33d7",
+                "authority": "virtual::21839",
+                "confidence": "-1"
+            },
+            {
+                "value": "1281afc5-2c89-43e0-b324-1976133e33d7",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21839",
+                "confidence": "-1"
+            }
+        ]
+    },
+    "others": {
+        "has-open-bitstream-licenses": [
+            {
+                "value": "true"
+            }
+        ],
+        "access-status": [
+            {
+                "value": "open.access"
+            }
+        ]
+    },
+    "doi_metadata": {
+        "doi": "10.48548/pubdata-4551",
+        "title": "Electronic Supplementary Material: Impact of land transformation, management and governance on subjective wellbeing across social–ecological systems",
+        "publisher": {
+            "name": "Medien- und Informationszentrum, Leuphana Universität Lüneburg"
+        },
+        "publicationYear": 2026,
+        "resourceType": "Dataset",
+        "creators": [
+            {
+                "name": "Santillán-Carvantes, Patricia",
+                "givenName": "Patricia",
+                "familyName": "Santillán-Carvantes",
+                "nameIdentifiers": [
+                    {
+                        "schemeUri": "https://orcid.org",
+                        "nameIdentifier": "https://orcid.org/0000-0002-9886-5023",
+                        "nameIdentifierScheme": "ORCID"
+                    },
+                    {
+                        "schemeUri": "https://d-nb.info/gnd/",
+                        "nameIdentifier": "1308443757",
+                        "nameIdentifierScheme": "GND"
+                    }
+                ],
+                "affiliation": []
+            },
+            {
+                "name": "Tauro, Alejandra",
+                "givenName": "Alejandra",
+                "familyName": "Tauro",
+                "nameIdentifiers": [
+                    {
+                        "schemeUri": "https://orcid.org",
+                        "nameIdentifier": "https://orcid.org/0000-0002-6436-9515",
+                        "nameIdentifierScheme": "ORCID"
+                    }
+                ],
+                "affiliation": []
+            },
+            {
+                "name": "Balvanera, Patricia",
+                "givenName": "Patricia",
+                "familyName": "Balvanera",
+                "nameIdentifiers": [
+                    {
+                        "schemeUri": "https://orcid.org",
+                        "nameIdentifier": "https://orcid.org/0000-0001-6408-6876",
+                        "nameIdentifierScheme": "ORCID"
+                    }
+                ],
+                "affiliation": []
+            },
+            {
+                "name": "Requena-Mullor, Juan M.",
+                "givenName": "Juan M.",
+                "familyName": "Requena-Mullor",
+                "nameIdentifiers": [
+                    {
+                        "schemeUri": "https://orcid.org",
+                        "nameIdentifier": "https://orcid.org/0000-0002-5120-7947",
+                        "nameIdentifierScheme": "ORCID"
+                    }
+                ],
+                "affiliation": []
+            },
+            {
+                "name": "Castro, Antonio J.",
+                "givenName": "Antonio J.",
+                "familyName": "Castro",
+                "nameIdentifiers": [
+                    {
+                        "schemeUri": "https://orcid.org",
+                        "nameIdentifier": "https://orcid.org/0000-0003-1587-8564",
+                        "nameIdentifierScheme": "ORCID"
+                    }
+                ],
+                "affiliation": []
+            },
+            {
+                "name": "Quintas‑Soriano, Cristina",
+                "givenName": "Cristina",
+                "familyName": "Quintas‑Soriano",
+                "nameIdentifiers": [
+                    {
+                        "schemeUri": "https://orcid.org",
+                        "nameIdentifier": "https://orcid.org/0000-0002-3437-7629",
+                        "nameIdentifierScheme": "ORCID"
+                    }
+                ],
+                "affiliation": []
+            },
+            {
+                "name": "Martín-López, Berta",
+                "givenName": "Berta",
+                "familyName": "Martín-López",
+                "nameIdentifiers": [
+                    {
+                        "schemeUri": "https://orcid.org",
+                        "nameIdentifier": "https://orcid.org/0000-0003-2622-0135",
+                        "nameIdentifierScheme": "ORCID"
+                    }
+                ],
+                "affiliation": []
+            }
+        ],
+        "contributors": [
+            {
+                "name": "Medien- und Informationszentrum",
+                "nameType": "Organizational",
+                "affiliation": [
+                    {
+                        "name": "Leuphana Universität Lüneburg",
+                        "affiliationIdentifier": "https://ror.org/02w2y2t16",
+                        "affiliationIdentifierScheme": "ROR"
+                    }
+                ],
+                "contributorType": "DataCurator",
+                "nameIdentifiers": []
+            },
+            {
+                "name": "Medien- und Informationszentrum",
+                "nameType": "Organizational",
+                "affiliation": [
+                    {
+                        "name": "Leuphana Universität Lüneburg",
+                        "affiliationIdentifier": "https://ror.org/02w2y2t16",
+                        "affiliationIdentifierScheme": "ROR"
+                    }
+                ],
+                "contributorType": "DataManager",
+                "nameIdentifiers": []
+            },
+            {
+                "name": "Medien- und Informationszentrum",
+                "nameType": "Organizational",
+                "affiliation": [
+                    {
+                        "name": "Leuphana Universität Lüneburg",
+                        "affiliationIdentifier": "https://ror.org/02w2y2t16",
+                        "affiliationIdentifierScheme": "ROR"
+                    }
+                ],
+                "contributorType": "HostingInstitution",
+                "nameIdentifiers": []
+            },
+            {
+                "name": "Technische Informationsbibliothek (TIB) Hannover",
+                "nameType": "Organizational",
+                "affiliation": [
+                    {
+                        "name": "Niedersächsische Ministerium für Wissenschaft und Kultur",
+                        "affiliationIdentifier": "https://ror.org/0116z8r77",
+                        "affiliationIdentifierScheme": "ROR"
+                    }
+                ],
+                "contributorType": "RegistrationAgency",
+                "nameIdentifiers": [
+                    {
+                        "schemeUri": "https://ror.org",
+                        "nameIdentifier": "https://ror.org/04aj4c181",
+                        "nameIdentifierScheme": "ROR"
+                    }
+                ]
+            }
+        ],
+        "descriptions": [
+            {
+                "lang": "en",
+                "description": "This document provides the supplementary materials to the article \"Impact of land transformation, management and governance on subjective wellbeing across social-ecological systems\" exploring how smallholders inhabiting tropical dry forests in Mexico perceive their subjective wellbeing (SWB) and how it changes across a spectrum of social-ecological systems (SES) that undergo different land transformations, management intensities, and governance dynamics. The supplementary materials provide information and data from semi-structured in-depth face-to-face interviews conducted between February and June 2015 (n =25) in the Chamela-Cuixmala region intending to study the perceptions of smallholders about subjective wellbeing. The researchers focused only on so-called \"ejidatarios\" (i.e., men, smallholders) in the surrounding areas of the Chamela-Cuixmala biosphere reserve. The responses were analyzed through a deductive-inductive content analysis.",
+                "descriptionType": "Abstract"
+            },
+            {
+                "description": "Interview",
+                "descriptionType": "Methods"
+            },
+            {
+                "description": "Content coding",
+                "descriptionType": "Methods"
+            },
+            {
+                "description": "ESM original name: 11625_2024_1584_MOESM1_ESM.docx, converted to pdf.",
+                "descriptionType": "TechnicalInfo"
+            }
+        ],
+        "subjects": [
+            {
+                "subject": "Kleinbäuerliche Strukturen"
+            },
+            {
+                "subject": "Landwirt"
+            },
+            {
+                "subject": "Mexiko"
+            },
+            {
+                "subject": "Wohlbefinden"
+            },
+            {
+                "subject": "Wahrnehmung"
+            },
+            {
+                "subject": "Sozial-ökologisches System"
+            },
+            {
+                "subject": "Auswirkung"
+            },
+            {
+                "subject": "Transformation"
+            },
+            {
+                "subject": "Landwirtschaft"
+            },
+            {
+                "subject": "Steuerungsprozesse"
+            },
+            {
+                "subject": "Smallholder Structures"
+            },
+            {
+                "subject": "Farmer"
+            },
+            {
+                "subject": "Mexico"
+            },
+            {
+                "subject": "Wellbeing"
+            },
+            {
+                "subject": "Perception"
+            },
+            {
+                "subject": "Social-ecological System"
+            },
+            {
+                "subject": "Impact"
+            },
+            {
+                "subject": "Agriculture"
+            },
+            {
+                "subject": "Governance"
+            }
+        ],
+        "dates": [
+            {
+                "date": "2026-10-23",
+                "dateType": "Accepted"
+            },
+            {
+                "date": "2026-10-23",
+                "dateType": "Issued"
+            },
+            {
+                "date": "2015-02/2015-06",
+                "dateType": "Collected"
+            }
+        ],
+        "language": "en",
+        "relatedIdentifiers": [
+            {
+                "relationType": "IsSupplementTo",
+                "relatedIdentifier": "10.1002/pan3.70197",
+                "relatedIdentifierType": "DOI"
+            }
+        ],
+        "rightsList": [
+            {
+                "rights": "Anonymous"
+            },
+            {
+                "lang": "en-US",
+                "rights": "Creative Commons Attribution 4.0 International",
+                "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+                "schemeUri": "https://spdx.org/licenses/",
+                "rightsIdentifier": "cc-by-4.0",
+                "rightsIdentifierScheme": "SPDX"
+            }
+        ],
+        "geoLocations": [
+            {
+                "geoLocationPlace": "MEX"
+            },
+            {
+                "geoLocationPlace": "Chamela-Cuixmala-Region"
+            }
+        ],
+        "fundingReferences": [],
+        "url": "https://pubdata.leuphana.de/handle/20.500.14123/17176",
+        "schemaVersion": "http://datacite.org/schema/kernel-4",
+        "state": "findable",
+        "created": "2026-10-23T12:15:16.000Z",
+        "registered": "2026-10-23T12:15:35.000Z",
+        "updated": "2026-10-23T13:15:16.000Z"
+    },
+    "doi": "10.48548/pubdata-4551",
+    "license_uri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "license": "Creative Commons Attribution 4.0 International"
+}

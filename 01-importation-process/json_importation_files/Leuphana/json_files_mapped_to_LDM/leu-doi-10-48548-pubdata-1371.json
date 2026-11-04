@@ -1,14 +1,14 @@
 {
-    "repository_name": "Leuphana (The repository of the Leuphana University L\u00fcneburg)",
-    "type": "vdataset",
-    "source_metadata_created": "2024",
+    "repository_name": "PubData (Research data repository of Leuphana University Lüneburg)",
+    "type": "dataset",
+    "source_metadata_created": "",
     "source_metadata_modified": "",
     "owner_org": "leuphana",
     "authors": [
         {
-            "author": "Bo\u00df, Leif",
+            "author": "Boß, Leif",
             "givenName": "Leif",
-            "familyName": "Bo\u00df",
+            "familyName": "Boß",
             "orcid": "0000-0001-9012-0839"
         },
         {
@@ -36,9 +36,9 @@
             "orcid": "0000-0002-2558-9603"
         },
         {
-            "author": "Br\u00fcckner, Hanna Amira",
+            "author": "Brückner, Hanna Amira",
             "givenName": "Hanna Amira",
-            "familyName": "Br\u00fcckner",
+            "familyName": "Brückner",
             "orcid": "0009-0003-4406-7872"
         },
         {
@@ -60,9 +60,9 @@
             "orcid": ""
         },
         {
-            "author": "Sch\u00fcmann, Marlies",
+            "author": "Schümann, Marlies",
             "givenName": "Marlies",
-            "familyName": "Sch\u00fcmann",
+            "familyName": "Schümann",
             "orcid": "0000-0003-3112-3575"
         },
         {
@@ -78,8 +78,8 @@
             "orcid": "0000-0003-4269-009X"
         },
         {
-            "author": "Felfe, J\u00f6rg",
-            "givenName": "J\u00f6rg",
+            "author": "Felfe, Jörg",
+            "givenName": "Jörg",
             "familyName": "Felfe",
             "orcid": "0000-0003-0634-6232"
         },
@@ -98,23 +98,23 @@
     ],
     "author_email": "",
     "doi": "10.48548/pubdata-1371",
-    "doi_date_published": "2024",
+    "doi_date_published": "",
     "doi_publisher": "",
     "doi_status": "True",
     "license_id": "https://creativecommons.org/licenses/by/4.0/legalcode",
     "license_title": "Creative Commons Attribution 4.0 International",
     "name": "leu-doi-10-48548-pubdata-1371",
-    "notes": "The dataset is the result of a cluster-randomized controlled trial as part of the project Care4Care. Following an integrated approach, the research group developed an occupational e-mental health platform, Care4Care, which integrates both work-directed and person-directed interventions for promoting mental health in nurses. They evaluated the effects of the platform compared with those of an extended care-as-usual control condition. 357 nurses and professional carers (intervention: 211, control: 136) from 33 healthcare service facilities have been investigated. The participants received either immediate access to the platform or access to two short subcomponents of the platform plus routine occupational health promotion offerings as well as delayed access to the whole platform after six months. The primary outcome was improvement in the psychosocial safety climate after six months. The secondary outcomes included perceived stress, depressive symptoms, and other strain-related indicators. The results indicate: Bayesian multilevel analyses revealed a meaningful improvement in the psychosocial safety climate in the intervention group compared with the control group (Median = 2.04 [95% CrI: -0.32 to 4.44], Cohen's d = 0.25]. The analysis showed that the intervention was superior with a probability of 95.4%. In addition, analyses of the secondary outcomes revealed a probability of 99.3% for a superior effect of the intervention compared with the control on perceived stress and lower probabilities (83.5% to 91.6%) for effects on cognitive and emotional strain, self-care, and depression. No meaningful effects on presenteeism, absenteeism, reward, effort, vigour or job satisfaction were found. A total of 85 (40%) participants in the intervention group used Care4Care, whereas 37 (27%) participants in the control group used the two subcomponents of the platform.",
+    "notes": "The dataset is the result of a cluster-randomized controlled trial as part of the project care4care. following an integrated approach, the research group developed an occupational e-mental health platform, care4care, which integrates both work-directed and person-directed interventions for promoting mental health in nurses. they evaluated the effects of the platform compared with those of an extended care-as-usual control condition. 357 nurses and professional carers (intervention: 211, control: 136) from 33 healthcare service facilities have been investigated. the participants received either immediate access to the platform or access to two short subcomponents of the platform plus routine occupational health promotion offerings as well as delayed access to the whole platform after six months. the primary outcome was improvement in the psychosocial safety climate after six months. the secondary outcomes included perceived stress, depressive symptoms, and other strain-related indicators. the results indicate: bayesian multilevel analyses revealed a meaningful improvement in the psychosocial safety climate in the intervention group compared with the control group (median = 2.04 [95% cri: -0.32 to 4.44], cohen's d = 0.25]. the analysis showed that the intervention was superior with a probability of 95.4%. in addition, analyses of the secondary outcomes revealed a probability of 99.3% for a superior effect of the intervention compared with the control on perceived stress and lower probabilities (83.5% to 91.6%) for effects on cognitive and emotional strain, self-care, and depression. no meaningful effects on presenteeism, absenteeism, reward, effort, vigour or job satisfaction were found. a total of 85 (40%) participants in the intervention group used care4care, whereas 37 (27%) participants in the control group used the two subcomponents of the platform.",
     "organization": {
         "approval_status": "approved",
-        "description": "The repository of the Leuphana University L\u00fcneburg.",
-        "display_name": "Leuphana (The repository of the Leuphana University L\u00fcneburg)",
+        "description": "PubData is the insti­tutional repo­sitory of Leuphana Uni­versity Lüneburg providing services for the archiving and publishing of results, objects and datasets generated during all research, study and teaching activities in the scientific spectrum of the Leuphana with the aim to share, disseminate and reuse research and teaching objects and resources. This includes literature, research data and contextual materials and other publication formats, called “alternative“ in the PubData context, e.g. audio recordings, web resources like blogs or websites as well as cartographic materials or open educational resources and many more.",
+        "display_name": "PubData (Research data repository of Leuphana University Lüneburg)",
         "image_display_url": "logo-leuphana.png",
         "image_url": "logo-leuphana.png",
         "is_organization": true,
         "name": "leuphana",
         "state": "active",
-        "title": "Leuphana (The repository of the Leuphana University L\u00fcneburg)",
+        "title": "PubData (Research data repository of Leuphana University Lüneburg)",
         "type": "organization"
     },
     "title": "Care4care outcome data 2024",
@@ -152,8 +152,8 @@
             "vocabulary_id": null
         },
         {
-            "display_name": "Gesundheitsfrderung",
-            "name": "Gesundheitsfrderung",
+            "display_name": "Gesundheitsförderung",
+            "name": "Gesundheitsförderung",
             "state": "active",
             "vocabulary_id": null
         },
@@ -304,7 +304,7 @@
     ],
     "publishers": [
         {
-            "publisher": "Medien- und Informationszentrum, Leuphana Universit\u00e4t L\u00fcneburg"
+            "publisher": "Medien- und Informationszentrum, Leuphana Universität Lüneburg"
         }
     ],
     "resource_type": "Dataset"

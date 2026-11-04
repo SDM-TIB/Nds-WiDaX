@@ -1,36 +1,36 @@
 {
-    "repository_name": "Leuphana (The repository of the Leuphana University L\u00fcneburg)",
-    "type": "vdataset",
-    "source_metadata_created": "2023",
+    "repository_name": "PubData (Research data repository of Leuphana University Lüneburg)",
+    "type": "dataset",
+    "source_metadata_created": "",
     "source_metadata_modified": "",
     "owner_org": "leuphana",
     "authors": [
         {
-            "author": "Br\u00fcck, Maria",
+            "author": "Brück, Maria",
             "givenName": "Maria",
-            "familyName": "Br\u00fcck",
+            "familyName": "Brück",
             "orcid": "0000-0001-8656-8972"
         }
     ],
     "author_email": "",
     "doi": "10.48548/pubdata-51",
-    "doi_date_published": "2023",
+    "doi_date_published": "",
     "doi_publisher": "",
     "doi_status": "True",
     "license_id": "https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode",
     "license_title": "Creative Commons Attribution Non Commercial Share Alike 4.0 International",
     "name": "leu-doi-10-48548-pubdata-51",
-    "notes": "Der Datensatz ist das Produkt einer Interviewbefragung mit 316 teilnehmenden Personen. Er enth\u00e4lt Daten mit Informationen und Angaben der Befragten \u00fcber die Rangfolge sowie die ihnen zugeschriebenen Werte von 11 lokal relevanten \u00d6kosystemprodukten (spezifische Produkte, die aus \u00d6kosystemen gewonnen werden) im S\u00fcdwesten \u00c4thiopiens, n\u00e4mlich zu: Rindfleisch, biologische Vielfalt, Rinder, Kaffee, Eukalyptus, Brennholz, Honig, Khat, Mais, Sorghum, Teff. Die Befragten stammten aus acht Kebeles (kleinste Verwaltungseinheiten in \u00c4thiopien) entlang eines sozial-\u00f6kologischen Gradienten und einer Stadt, die sich in drei Woredas (Bezirke) in der Zone Jimma, Region Oromia, \u00c4thiopien (Gera, Gumay und Setema Woreda) befinden. Der Fragebogen bestand aus (1) einem bildbasierten Ranking, um die allgemeine Bedeutung der 11 \u00d6kosystemprodukte zu bewerten, und (2) einer \u00dcbung, um die Werttypen (instrumental, relational, intrinsisch) zu erfassen, die jedem \u00d6kosystemprodukt zugeschrieben werden.",
+    "notes": "The dataset includes data comprising information on rankings of and values ascribed to 11 locally relevant ecosystem products (specific products appropriated from ecosystems) by 316 participants in southwestern ethiopia, i.e. beef, biodiversity, cattle, coffee, eucalyptus, firewood, honey, khat, maize, sorghum, teff. participants originated from eight kebeles (smallest administrative units in ethiopia) along a social-ecological gradient and one town located in three woredas (districts), in jimma zone, oromia region, ethiopia, namely gera, gumay and setema woreda. the questionnaire consisted of (1) a picture-based ranking exercise to assess the general importance of the 11 ecosystem products to participants’ livelihoods, and (2) an exercise (token distribution) to assess the value types (instrumental, relational, intrinsic) ascribed to each ecosystem product.",
     "organization": {
         "approval_status": "approved",
-        "description": "The repository of the Leuphana University L\u00fcneburg.",
-        "display_name": "Leuphana (The repository of the Leuphana University L\u00fcneburg)",
+        "description": "PubData is the insti­tutional repo­sitory of Leuphana Uni­versity Lüneburg providing services for the archiving and publishing of results, objects and datasets generated during all research, study and teaching activities in the scientific spectrum of the Leuphana with the aim to share, disseminate and reuse research and teaching objects and resources. This includes literature, research data and contextual materials and other publication formats, called “alternative“ in the PubData context, e.g. audio recordings, web resources like blogs or websites as well as cartographic materials or open educational resources and many more.",
+        "display_name": "PubData (Research data repository of Leuphana University Lüneburg)",
         "image_display_url": "logo-leuphana.png",
         "image_url": "logo-leuphana.png",
         "is_organization": true,
         "name": "leuphana",
         "state": "active",
-        "title": "Leuphana (The repository of the Leuphana University L\u00fcneburg)",
+        "title": "PubData (Research data repository of Leuphana University Lüneburg)",
         "type": "organization"
     },
     "title": "Ecosystem product rankings and values in gera, gumay, and setema woreda, ethiopia",
@@ -44,14 +44,14 @@
     ],
     "tags": [
         {
-            "display_name": "kosystem",
-            "name": "kosystem",
+            "display_name": "Ökosystem",
+            "name": "Ökosystem",
             "state": "active",
             "vocabulary_id": null
         },
         {
-            "display_name": "thiopien",
-            "name": "thiopien",
+            "display_name": "Äthiopien",
+            "name": "Äthiopien",
             "state": "active",
             "vocabulary_id": null
         },
@@ -68,8 +68,8 @@
             "vocabulary_id": null
         },
         {
-            "display_name": "Kleinbuerliche Strukturen",
-            "name": "Kleinbuerliche Strukturen",
+            "display_name": "Kleinbäuerliche Strukturen",
+            "name": "Kleinbäuerliche Strukturen",
             "state": "active",
             "vocabulary_id": null
         },
@@ -80,8 +80,8 @@
             "vocabulary_id": null
         },
         {
-            "display_name": "Biokonomie",
-            "name": "Biokonomie",
+            "display_name": "Bioökonomie",
+            "name": "Bioökonomie",
             "state": "active",
             "vocabulary_id": null
         },
@@ -130,7 +130,7 @@
     ],
     "publishers": [
         {
-            "publisher": "Medien- und Informationszentrum, Leuphana Universit\u00e4t L\u00fcneburg"
+            "publisher": "Medien- und Informationszentrum, Leuphana Universität Lüneburg"
         }
     ],
     "resource_type": "Dataset"

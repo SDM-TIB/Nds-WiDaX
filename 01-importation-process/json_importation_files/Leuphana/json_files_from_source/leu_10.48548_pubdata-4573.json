@@ -1,0 +1,788 @@
+{
+    "header": {
+        "identifier": "oai:pubdata.leuphana.de:20.500.14123/17200",
+        "datestamp": "2026-10-27T10:15:36Z",
+        "setSpecs": [
+            "com_123456789_3",
+            "col_123456789_4"
+        ]
+    },
+    "dc": {
+        "contributor": [
+            {
+                "value": "Jürkenbeck, Kristin",
+                "qualifier": "author",
+                "authority": "virtual::21891",
+                "confidence": "-1"
+            },
+            {
+                "value": "Elsner, Rebecca",
+                "qualifier": "author",
+                "authority": "virtual::21892",
+                "confidence": "-1"
+            },
+            {
+                "value": "Philipsborn, Peter von",
+                "qualifier": "author",
+                "authority": "virtual::21893",
+                "confidence": "-1"
+            },
+            {
+                "value": "Lemken, Dominic",
+                "qualifier": "author",
+                "authority": "virtual::21894",
+                "confidence": "-1"
+            },
+            {
+                "value": "Schulze, Maureen",
+                "qualifier": "author",
+                "authority": "virtual::21896",
+                "confidence": "-1"
+            }
+        ],
+        "date": [
+            {
+                "value": "2026-10-27T09:20:38Z",
+                "qualifier": "accessioned"
+            },
+            {
+                "value": "2026-10-27",
+                "qualifier": "issued"
+            }
+        ],
+        "identifier": [
+            {
+                "value": "https://hdl.handle.net/20.500.14123/17200",
+                "qualifier": "uri"
+            },
+            {
+                "value": "https://doi.org/10.48548/pubdata-4573",
+                "qualifier": "uri"
+            }
+        ],
+        "title": [
+            {
+                "value": "Interaction effects between food labels related to health and environmental aspects: A scoping review - Supplementary Materials",
+                "lang": "en"
+            }
+        ],
+        "type": [
+            {
+                "value": "Dataset"
+            },
+            {
+                "value": "Instrument"
+            }
+        ]
+    },
+    "local": {
+        "ResourceType": [
+            {
+                "value": "Context Materials / Supporting information",
+                "qualifier": "kindsOfData"
+            },
+            {
+                "value": "Survey Instruments / Measuring Instruments",
+                "qualifier": "kindsOfData"
+            },
+            {
+                "value": "Statistical Evaluations / Tables",
+                "qualifier": "kindsOfData"
+            }
+        ],
+        "Subject": [
+            {
+                "value": "Konsumentscheidungen",
+                "qualifier": "topic"
+            },
+            {
+                "value": "Scoping Review",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Nachhaltigkeitsforschung",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Konsumentenverhalten",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Lebensmittel",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Produkt",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Kennzeichnung",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Ernährung",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Nachhaltigkeit",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Zielkonflikt",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Umweltbewusstsein",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Gesundheit",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Scoping Review",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Sustainability Research",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Consumer Behavior",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Food",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Product",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Label",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Nutrition",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Sustainability",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Trade-off",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Environmental Consciousness",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Health",
+                "qualifier": "keyword",
+                "lang": "en"
+            }
+        ],
+        "Description": [
+            {
+                "value": "These materials were previously published in 2026 under CC-BY 4.0 license, as a supplement to the linked original article.",
+                "qualifier": "note",
+                "lang": "en"
+            }
+        ],
+        "PublishingType": [
+            {
+                "value": "Parallel publication"
+            }
+        ],
+        "CreationContext": [
+            {
+                "value": "Research"
+            }
+        ],
+        "Affiliation": [
+            {
+                "value": "Centre for Sustainability Management (CSM)",
+                "authority": "virtual::21897",
+                "confidence": "-1"
+            },
+            {
+                "value": "Fakultät Nachhaltigkeit",
+                "authority": "virtual::21898",
+                "confidence": "-1"
+            }
+        ],
+        "technical": [
+            {
+                "value": {
+                    "entityType": [
+                        "Person"
+                    ],
+                    "familyName": [
+                        "Jürkenbeck"
+                    ],
+                    "givenName": [
+                        "Kristin"
+                    ],
+                    "orcid": [
+                        "0000-0003-4119-0632"
+                    ],
+                    "gnd": [
+                        "1235719383"
+                    ]
+                },
+                "qualifier": "dc_contributor_author",
+                "authority": "virtual::21891",
+                "confidence": "-1"
+            },
+            {
+                "value": {
+                    "entityType": [
+                        "Person"
+                    ],
+                    "familyName": [
+                        "Elsner"
+                    ],
+                    "givenName": [
+                        "Rebecca"
+                    ]
+                },
+                "qualifier": "dc_contributor_author",
+                "authority": "virtual::21892",
+                "confidence": "-1"
+            },
+            {
+                "value": {
+                    "entityType": [
+                        "Person"
+                    ],
+                    "familyName": [
+                        "Philipsborn"
+                    ],
+                    "givenName": [
+                        "Peter von"
+                    ],
+                    "orcid": [
+                        "0000-0001-7059-6944"
+                    ],
+                    "gnd": [
+                        "122582432X"
+                    ]
+                },
+                "qualifier": "dc_contributor_author",
+                "authority": "virtual::21893",
+                "confidence": "-1"
+            },
+            {
+                "value": {
+                    "entityType": [
+                        "Person"
+                    ],
+                    "familyName": [
+                        "Lemken"
+                    ],
+                    "givenName": [
+                        "Dominic"
+                    ],
+                    "orcid": [
+                        "0000-0001-8290-1838"
+                    ]
+                },
+                "qualifier": "dc_contributor_author",
+                "authority": "virtual::21894",
+                "confidence": "-1"
+            },
+            {
+                "value": {
+                    "entityType": [
+                        "Person"
+                    ],
+                    "familyName": [
+                        "Schulze"
+                    ],
+                    "givenName": [
+                        "Maureen"
+                    ],
+                    "gnd": [
+                        "1237635845"
+                    ]
+                },
+                "qualifier": "dc_contributor_author",
+                "authority": "virtual::21896",
+                "confidence": "-1"
+            }
+        ]
+    },
+    "DataCite": {
+        "Date": [
+            {
+                "value": "2017 - 2024",
+                "qualifier": "Coverage"
+            }
+        ],
+        "Description": [
+            {
+                "value": "These documents are the supplementary materials to the article \"Interaction effects between food labels related to health and environmental aspects: A scoping review\". A scoping review was conducted to systematically map and synthesise the existing literature on consumer responses to the simultaneous presence of health-related and environmental front-of-pack labels on food products. The authors retrieved 7901 studies from the initial search, of which 23 met their inclusion criteria and have been included for analysis. The provided materials include one document that consists of four tables: (1) Preferred Reporting Items for Systematic reviews and Meta-Analyses extension for Scoping Reviews (PRISMA-ScR) Checklist; (2) Eligibility criteria; (3) Search strategy; (4) Data extraction form. The other document is a spreadsheet listing the 23 analysed studies.",
+                "qualifier": "Abstract",
+                "lang": "en"
+            },
+            {
+                "value": "Literature analysis / Systematic review",
+                "qualifier": "Methods"
+            }
+        ],
+        "Language": [
+            {
+                "value": "eng"
+            }
+        ],
+        "PublicationYear": [
+            {
+                "value": "2026"
+            }
+        ],
+        "Publisher": [
+            {
+                "value": "Medien- und Informationszentrum, Leuphana Universität Lüneburg"
+            }
+        ],
+        "RelatedIdentifier": [
+            {
+                "value": {
+                    "freetext": [
+                        "Jürkenbeck, K., Elsner, R., von Phillipsborn, P., Lemken, D., & Schulze, M. (2026). Interaction effects between food labels related to health and environmental aspects: A scoping review. Food Quality and Preference, 144, Article 105967."
+                    ],
+                    "relatedIdentifier": [
+                        "10.1016/j.foodqual.2026.105967"
+                    ],
+                    "relatedIdentifierType": [
+                        "DOI"
+                    ],
+                    "relationType": [
+                        "IsSupplementTo"
+                    ]
+                }
+            }
+        ]
+    },
+    "dspace": {
+        "entity": [
+            {
+                "value": "Publication",
+                "qualifier": "type"
+            }
+        ]
+    },
+    "relation": {
+        "isAuthorOfPublication": [
+            {
+                "value": "75212855-9183-4f0f-a91b-8d4603a42c38",
+                "authority": "virtual::21891",
+                "confidence": "-1"
+            },
+            {
+                "value": "a4063477-b81e-4f93-b15b-635cd0c3d8c7",
+                "authority": "virtual::21892",
+                "confidence": "-1"
+            },
+            {
+                "value": "2aa55834-bc7a-47df-8eb5-b17c5a88281d",
+                "authority": "virtual::21893",
+                "confidence": "-1"
+            },
+            {
+                "value": "325597fd-188b-4979-83b4-47278a7ce3e4",
+                "authority": "virtual::21894",
+                "confidence": "-1"
+            },
+            {
+                "value": "dd85ee22-f68c-448f-bca5-20d69edac492",
+                "authority": "virtual::21896",
+                "confidence": "-1"
+            },
+            {
+                "value": "75212855-9183-4f0f-a91b-8d4603a42c38",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21891",
+                "confidence": "-1"
+            },
+            {
+                "value": "a4063477-b81e-4f93-b15b-635cd0c3d8c7",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21892",
+                "confidence": "-1"
+            },
+            {
+                "value": "2aa55834-bc7a-47df-8eb5-b17c5a88281d",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21893",
+                "confidence": "-1"
+            },
+            {
+                "value": "325597fd-188b-4979-83b4-47278a7ce3e4",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21894",
+                "confidence": "-1"
+            },
+            {
+                "value": "dd85ee22-f68c-448f-bca5-20d69edac492",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21896",
+                "confidence": "-1"
+            }
+        ],
+        "isAffiliationOfPublication": [
+            {
+                "value": "cc3214b6-eafd-4f50-90a2-3573d2cdce3d",
+                "authority": "virtual::21897",
+                "confidence": "-1"
+            },
+            {
+                "value": "ae74fec2-edcd-49d1-8508-f9f42cb46807",
+                "authority": "virtual::21898",
+                "confidence": "-1"
+            },
+            {
+                "value": "cc3214b6-eafd-4f50-90a2-3573d2cdce3d",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21897",
+                "confidence": "-1"
+            },
+            {
+                "value": "ae74fec2-edcd-49d1-8508-f9f42cb46807",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21898",
+                "confidence": "-1"
+            }
+        ],
+        "isPOfIR_IsSupplementedBy_": [
+            {
+                "value": "63f45aec-2f8a-4a46-b299-ea70427497a3",
+                "authority": "virtual::21899",
+                "confidence": "-1"
+            },
+            {
+                "value": "63f45aec-2f8a-4a46-b299-ea70427497a3",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21899",
+                "confidence": "-1"
+            }
+        ]
+    },
+    "others": {
+        "has-open-bitstream-licenses": [
+            {
+                "value": "true"
+            }
+        ],
+        "access-status": [
+            {
+                "value": "open.access"
+            }
+        ]
+    },
+    "doi_metadata": {
+        "doi": "10.48548/pubdata-4573",
+        "title": "Interaction effects between food labels related to health and environmental aspects: A scoping review - Supplementary Materials",
+        "publisher": {
+            "name": "Medien- und Informationszentrum, Leuphana Universität Lüneburg"
+        },
+        "publicationYear": 2026,
+        "resourceType": "Collection",
+        "creators": [
+            {
+                "name": "Jürkenbeck, Kristin",
+                "givenName": "Kristin",
+                "familyName": "Jürkenbeck",
+                "nameIdentifiers": [
+                    {
+                        "schemeUri": "https://orcid.org",
+                        "nameIdentifier": "https://orcid.org/0000-0003-4119-0632",
+                        "nameIdentifierScheme": "ORCID"
+                    },
+                    {
+                        "schemeUri": "https://d-nb.info/gnd/",
+                        "nameIdentifier": "1235719383",
+                        "nameIdentifierScheme": "GND"
+                    }
+                ],
+                "affiliation": []
+            },
+            {
+                "name": "Elsner, Rebecca",
+                "givenName": "Rebecca",
+                "familyName": "Elsner",
+                "affiliation": [],
+                "nameIdentifiers": []
+            },
+            {
+                "name": "Philipsborn, Peter von",
+                "givenName": "Peter von",
+                "familyName": "Philipsborn",
+                "nameIdentifiers": [
+                    {
+                        "schemeUri": "https://orcid.org",
+                        "nameIdentifier": "https://orcid.org/0000-0001-7059-6944",
+                        "nameIdentifierScheme": "ORCID"
+                    },
+                    {
+                        "schemeUri": "https://d-nb.info/gnd/",
+                        "nameIdentifier": "122582432X",
+                        "nameIdentifierScheme": "GND"
+                    }
+                ],
+                "affiliation": []
+            },
+            {
+                "name": "Lemken, Dominic",
+                "givenName": "Dominic",
+                "familyName": "Lemken",
+                "nameIdentifiers": [
+                    {
+                        "schemeUri": "https://orcid.org",
+                        "nameIdentifier": "https://orcid.org/0000-0001-8290-1838",
+                        "nameIdentifierScheme": "ORCID"
+                    }
+                ],
+                "affiliation": []
+            },
+            {
+                "name": "Schulze, Maureen",
+                "givenName": "Maureen",
+                "familyName": "Schulze",
+                "nameIdentifiers": [
+                    {
+                        "schemeUri": "https://d-nb.info/gnd/",
+                        "nameIdentifier": "1237635845",
+                        "nameIdentifierScheme": "GND"
+                    }
+                ],
+                "affiliation": []
+            }
+        ],
+        "contributors": [
+            {
+                "name": "Medien- und Informationszentrum",
+                "nameType": "Organizational",
+                "affiliation": [
+                    {
+                        "name": "Leuphana Universität Lüneburg",
+                        "affiliationIdentifier": "https://ror.org/02w2y2t16",
+                        "affiliationIdentifierScheme": "ROR"
+                    }
+                ],
+                "contributorType": "DataCurator",
+                "nameIdentifiers": []
+            },
+            {
+                "name": "Medien- und Informationszentrum",
+                "nameType": "Organizational",
+                "affiliation": [
+                    {
+                        "name": "Leuphana Universität Lüneburg",
+                        "affiliationIdentifier": "https://ror.org/02w2y2t16",
+                        "affiliationIdentifierScheme": "ROR"
+                    }
+                ],
+                "contributorType": "DataManager",
+                "nameIdentifiers": []
+            },
+            {
+                "name": "Medien- und Informationszentrum",
+                "nameType": "Organizational",
+                "affiliation": [
+                    {
+                        "name": "Leuphana Universität Lüneburg",
+                        "affiliationIdentifier": "https://ror.org/02w2y2t16",
+                        "affiliationIdentifierScheme": "ROR"
+                    }
+                ],
+                "contributorType": "HostingInstitution",
+                "nameIdentifiers": []
+            },
+            {
+                "name": "Technische Informationsbibliothek (TIB) Hannover",
+                "nameType": "Organizational",
+                "affiliation": [
+                    {
+                        "name": "Niedersächsische Ministerium für Wissenschaft und Kultur",
+                        "affiliationIdentifier": "https://ror.org/0116z8r77",
+                        "affiliationIdentifierScheme": "ROR"
+                    }
+                ],
+                "contributorType": "RegistrationAgency",
+                "nameIdentifiers": [
+                    {
+                        "schemeUri": "https://ror.org",
+                        "nameIdentifier": "https://ror.org/04aj4c181",
+                        "nameIdentifierScheme": "ROR"
+                    }
+                ]
+            }
+        ],
+        "descriptions": [
+            {
+                "lang": "en",
+                "description": "These documents are the supplementary materials to the article \"Interaction effects between food labels related to health and environmental aspects: A scoping review\". A scoping review was conducted to systematically map and synthesise the existing literature on consumer responses to the simultaneous presence of health-related and environmental front-of-pack labels on food products. The authors retrieved 7901 studies from the initial search, of which 23 met their inclusion criteria and have been included for analysis. The provided materials include one document that consists of four tables: (1) Preferred Reporting Items for Systematic reviews and Meta-Analyses extension for Scoping Reviews (PRISMA-ScR) Checklist; (2) Eligibility criteria; (3) Search strategy; (4) Data extraction form. The other document is a spreadsheet listing the 23 analysed studies.",
+                "descriptionType": "Abstract"
+            },
+            {
+                "description": "Literature analysis / Systematic review",
+                "descriptionType": "Methods"
+            },
+            {
+                "description": "ESM original name: 1-s2.0-S0950329326001217-mmc1.docx, converted to pdf.",
+                "descriptionType": "TechnicalInfo"
+            },
+            {
+                "description": "ESM original name: 1-s2.0-S0950329326001217-mmc2.xlsx",
+                "descriptionType": "TechnicalInfo"
+            }
+        ],
+        "subjects": [
+            {
+                "subject": "Scoping Review"
+            },
+            {
+                "subject": "Nachhaltigkeitsforschung"
+            },
+            {
+                "subject": "Konsumentenverhalten"
+            },
+            {
+                "subject": "Lebensmittel"
+            },
+            {
+                "subject": "Produkt"
+            },
+            {
+                "subject": "Kennzeichnung"
+            },
+            {
+                "subject": "Ernährung"
+            },
+            {
+                "subject": "Nachhaltigkeit"
+            },
+            {
+                "subject": "Zielkonflikt"
+            },
+            {
+                "subject": "Umweltbewusstsein"
+            },
+            {
+                "subject": "Gesundheit"
+            },
+            {
+                "subject": "Sustainability Research"
+            },
+            {
+                "subject": "Consumer Behavior"
+            },
+            {
+                "subject": "Food"
+            },
+            {
+                "subject": "Product"
+            },
+            {
+                "subject": "Label"
+            },
+            {
+                "subject": "Nutrition"
+            },
+            {
+                "subject": "Sustainability"
+            },
+            {
+                "subject": "Trade-off"
+            },
+            {
+                "subject": "Environmental Consciousness"
+            },
+            {
+                "subject": "Health"
+            }
+        ],
+        "dates": [
+            {
+                "date": "2026-10-27",
+                "dateType": "Accepted"
+            },
+            {
+                "date": "2026-10-27",
+                "dateType": "Issued"
+            },
+            {
+                "date": "2017/2024",
+                "dateType": "Coverage"
+            }
+        ],
+        "language": "en",
+        "relatedIdentifiers": [
+            {
+                "relationType": "IsSupplementTo",
+                "relatedIdentifier": "10.1016/j.foodqual.2026.105967",
+                "relatedIdentifierType": "DOI"
+            }
+        ],
+        "rightsList": [
+            {
+                "rights": "Anonymous"
+            },
+            {
+                "lang": "en-US",
+                "rights": "Creative Commons Attribution 4.0 International",
+                "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+                "schemeUri": "https://spdx.org/licenses/",
+                "rightsIdentifier": "cc-by-4.0",
+                "rightsIdentifierScheme": "SPDX"
+            },
+            {
+                "rights": "Anonymous"
+            },
+            {
+                "lang": "en-US",
+                "rights": "Creative Commons Attribution 4.0 International",
+                "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+                "schemeUri": "https://spdx.org/licenses/",
+                "rightsIdentifier": "cc-by-4.0",
+                "rightsIdentifierScheme": "SPDX"
+            }
+        ],
+        "geoLocations": [],
+        "fundingReferences": [],
+        "url": "https://pubdata.leuphana.de/handle/20.500.14123/17200",
+        "schemaVersion": "http://datacite.org/schema/kernel-4",
+        "state": "findable",
+        "created": "2026-10-27T10:15:34.000Z",
+        "registered": "2026-10-27T10:15:35.000Z",
+        "updated": "2026-10-27T11:15:14.000Z"
+    },
+    "doi": "10.48548/pubdata-4573",
+    "license_uri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "license": "Creative Commons Attribution 4.0 International"
+}

@@ -1,0 +1,699 @@
+{
+    "header": {
+        "identifier": "oai:pubdata.leuphana.de:20.500.14123/17141",
+        "datestamp": "2026-10-22T12:15:34Z",
+        "setSpecs": [
+            "com_123456789_3",
+            "col_123456789_4"
+        ]
+    },
+    "dc": {
+        "contributor": [
+            {
+                "value": "Eising-Mertsch, Leonie",
+                "qualifier": "author",
+                "authority": "virtual::21683",
+                "confidence": "-1"
+            },
+            {
+                "value": "Savaget, Paulo",
+                "qualifier": "author",
+                "authority": "virtual::21684",
+                "confidence": "-1"
+            },
+            {
+                "value": "Zomer, Thayla",
+                "qualifier": "author",
+                "authority": "virtual::21685",
+                "confidence": "-1"
+            },
+            {
+                "value": "Brophy, Aoife",
+                "qualifier": "author",
+                "authority": "virtual::21686",
+                "confidence": "-1"
+            }
+        ],
+        "date": [
+            {
+                "value": "2026-10-22T12:06:31Z",
+                "qualifier": "accessioned"
+            },
+            {
+                "value": "2026-10-22",
+                "qualifier": "issued"
+            }
+        ],
+        "identifier": [
+            {
+                "value": "https://hdl.handle.net/20.500.14123/17141",
+                "qualifier": "uri"
+            },
+            {
+                "value": "https://doi.org/10.48548/pubdata-4539",
+                "qualifier": "uri"
+            }
+        ],
+        "title": [
+            {
+                "value": "Supplementary Material - Frames of systems change in sustainability transformations: Lessons from sociotechnical systems and circular economy case studies",
+                "lang": "en"
+            }
+        ],
+        "type": [
+            {
+                "value": "Dataset"
+            }
+        ]
+    },
+    "local": {
+        "ResourceType": [
+            {
+                "value": "Statistical Evaluations / Tables",
+                "qualifier": "kindsOfData"
+            }
+        ],
+        "Subject": [
+            {
+                "value": "Transformation",
+                "qualifier": "topic"
+            },
+            {
+                "value": "Systematic Review",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Forschungsliteratur",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Transformation",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "System",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Rahmen",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Nachhaltigkeit",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Soziotechnisches System",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Kreislaufwirtschaft",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Übergang",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Systematic Review",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Research Literature",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Transformation",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "System",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Frame",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Sustainability",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Sociotechnical System",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Circular Economy",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Transition",
+                "qualifier": "keyword",
+                "lang": "en"
+            }
+        ],
+        "Description": [
+            {
+                "value": "These documents were previously published in 2024 under CC-BY 4.0 license, as a supplement to the linked original article.",
+                "qualifier": "note",
+                "lang": "en"
+            }
+        ],
+        "PublishingType": [
+            {
+                "value": "Parallel publication"
+            }
+        ],
+        "CreationContext": [
+            {
+                "value": "Research"
+            }
+        ],
+        "Affiliation": [
+            {
+                "value": "Institut für Management und Organisation (IMO)",
+                "authority": "virtual::21687",
+                "confidence": "-1"
+            },
+            {
+                "value": "Fakultät Management und Technologie",
+                "authority": "virtual::21688",
+                "confidence": "-1"
+            }
+        ],
+        "technical": [
+            {
+                "value": {
+                    "entityType": [
+                        "Person"
+                    ],
+                    "familyName": [
+                        "Eising-Mertsch"
+                    ],
+                    "givenName": [
+                        "Leonie"
+                    ],
+                    "orcid": [
+                        "0000-0003-0526-0162"
+                    ]
+                },
+                "qualifier": "dc_contributor_author",
+                "authority": "virtual::21683",
+                "confidence": "-1"
+            },
+            {
+                "value": {
+                    "entityType": [
+                        "Person"
+                    ],
+                    "familyName": [
+                        "Savaget"
+                    ],
+                    "givenName": [
+                        "Paulo"
+                    ],
+                    "orcid": [
+                        "0000-0001-7780-3010"
+                    ]
+                },
+                "qualifier": "dc_contributor_author",
+                "authority": "virtual::21684",
+                "confidence": "-1"
+            },
+            {
+                "value": {
+                    "entityType": [
+                        "Person"
+                    ],
+                    "familyName": [
+                        "Zomer"
+                    ],
+                    "givenName": [
+                        "Thayla"
+                    ],
+                    "orcid": [
+                        "0000-0003-4721-5255"
+                    ],
+                    "gnd": [
+                        "1329270355"
+                    ]
+                },
+                "qualifier": "dc_contributor_author",
+                "authority": "virtual::21685",
+                "confidence": "-1"
+            },
+            {
+                "value": {
+                    "entityType": [
+                        "Person"
+                    ],
+                    "familyName": [
+                        "Brophy"
+                    ],
+                    "givenName": [
+                        "Aoife"
+                    ],
+                    "orcid": [
+                        "0000-0003-2407-2490"
+                    ],
+                    "gnd": [
+                        "1038482984"
+                    ]
+                },
+                "qualifier": "dc_contributor_author",
+                "authority": "virtual::21686",
+                "confidence": "-1"
+            }
+        ]
+    },
+    "DataCite": {
+        "Date": [
+            {
+                "value": "2001 - 2021",
+                "qualifier": "Coverage"
+            }
+        ],
+        "Description": [
+            {
+                "value": "These materials were published as a supplement to the article \"Frames of systems change in sustainability transformations: Lessons from sociotechnical systems and circular economy case studies\" investigating \"systems change\" frames through a meta-synthesis of case studies of two literature strands emphasizing large-scale efforts to steer society toward more sustainable directions: Circular Economy (CE) and Sociotechnical Systems Change for Sustainability (ST). These two bodies of literature were selected as they have grown considerably in the last decade, looking at sustainable change but building on different assumptions. The materials consist of two documents: (1) the listed journals in which the 77 ST articles and 78 CE articles are published, and (2) the listed articles included in the analysis, with the dominant frame assigned. The Scopus database was chosen as the primary source for articles.",
+                "qualifier": "Abstract",
+                "lang": "en"
+            },
+            {
+                "value": "Literature analysis / Systematic review",
+                "qualifier": "Methods"
+            }
+        ],
+        "Language": [
+            {
+                "value": "eng"
+            }
+        ],
+        "PublicationYear": [
+            {
+                "value": "2026"
+            }
+        ],
+        "Publisher": [
+            {
+                "value": "Medien- und Informationszentrum, Leuphana Universität Lüneburg"
+            }
+        ],
+        "RelatedIdentifier": [
+            {
+                "value": {
+                    "freetext": [
+                        "Eising-Mertsch, L., Savaget, P., Zomer, T., & Brophy, A. (2024). Frames of systems change in sustainability transformations: Lessons from sociotechnical systems and circular economy case studies. Journal of Cleaner Production, 479, 143976."
+                    ],
+                    "relatedIdentifier": [
+                        "10.1016/j.jclepro.2024.143976"
+                    ],
+                    "relatedIdentifierType": [
+                        "DOI"
+                    ],
+                    "relationType": [
+                        "IsSupplementTo"
+                    ]
+                }
+            }
+        ]
+    },
+    "dspace": {
+        "entity": [
+            {
+                "value": "Publication",
+                "qualifier": "type"
+            }
+        ]
+    },
+    "relation": {
+        "isAuthorOfPublication": [
+            {
+                "value": "bb4300a1-46d8-4a79-b473-b971f8c51452",
+                "authority": "virtual::21683",
+                "confidence": "-1"
+            },
+            {
+                "value": "576c64f6-775e-4d4a-bcf0-e9a8350cf997",
+                "authority": "virtual::21684",
+                "confidence": "-1"
+            },
+            {
+                "value": "ed255e6e-bfed-4457-8dda-bff677114411",
+                "authority": "virtual::21685",
+                "confidence": "-1"
+            },
+            {
+                "value": "4be5517f-7b93-4ac7-80e2-cf03f0756d35",
+                "authority": "virtual::21686",
+                "confidence": "-1"
+            },
+            {
+                "value": "bb4300a1-46d8-4a79-b473-b971f8c51452",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21683",
+                "confidence": "-1"
+            },
+            {
+                "value": "576c64f6-775e-4d4a-bcf0-e9a8350cf997",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21684",
+                "confidence": "-1"
+            },
+            {
+                "value": "ed255e6e-bfed-4457-8dda-bff677114411",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21685",
+                "confidence": "-1"
+            },
+            {
+                "value": "4be5517f-7b93-4ac7-80e2-cf03f0756d35",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21686",
+                "confidence": "-1"
+            }
+        ],
+        "isAffiliationOfPublication": [
+            {
+                "value": "8395c146-4b00-4112-b5df-eb9d0ccccfb4",
+                "authority": "virtual::21687",
+                "confidence": "-1"
+            },
+            {
+                "value": "297a5384-5714-4e1f-a667-b9d5046f4bda",
+                "authority": "virtual::21688",
+                "confidence": "-1"
+            },
+            {
+                "value": "8395c146-4b00-4112-b5df-eb9d0ccccfb4",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21687",
+                "confidence": "-1"
+            },
+            {
+                "value": "297a5384-5714-4e1f-a667-b9d5046f4bda",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21688",
+                "confidence": "-1"
+            }
+        ],
+        "isPOfIR_IsSupplementedBy_": [
+            {
+                "value": "19469567-da2f-4a55-a152-18098904a997",
+                "authority": "virtual::21689",
+                "confidence": "-1"
+            },
+            {
+                "value": "19469567-da2f-4a55-a152-18098904a997",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21689",
+                "confidence": "-1"
+            }
+        ]
+    },
+    "others": {
+        "has-open-bitstream-licenses": [
+            {
+                "value": "true"
+            }
+        ],
+        "access-status": [
+            {
+                "value": "open.access"
+            }
+        ]
+    },
+    "doi_metadata": {
+        "doi": "10.48548/pubdata-4539",
+        "title": "Supplementary Material - Frames of systems change in sustainability transformations: Lessons from sociotechnical systems and circular economy case studies",
+        "publisher": {
+            "name": "Medien- und Informationszentrum, Leuphana Universität Lüneburg"
+        },
+        "publicationYear": 2026,
+        "resourceType": "Dataset",
+        "creators": [
+            {
+                "name": "Eising-Mertsch, Leonie",
+                "givenName": "Leonie",
+                "familyName": "Eising-Mertsch",
+                "nameIdentifiers": [
+                    {
+                        "schemeUri": "https://orcid.org",
+                        "nameIdentifier": "https://orcid.org/0000-0003-0526-0162",
+                        "nameIdentifierScheme": "ORCID"
+                    }
+                ],
+                "affiliation": []
+            },
+            {
+                "name": "Savaget, Paulo",
+                "givenName": "Paulo",
+                "familyName": "Savaget",
+                "nameIdentifiers": [
+                    {
+                        "schemeUri": "https://orcid.org",
+                        "nameIdentifier": "https://orcid.org/0000-0001-7780-3010",
+                        "nameIdentifierScheme": "ORCID"
+                    }
+                ],
+                "affiliation": []
+            },
+            {
+                "name": "Zomer, Thayla",
+                "givenName": "Thayla",
+                "familyName": "Zomer",
+                "nameIdentifiers": [
+                    {
+                        "schemeUri": "https://orcid.org",
+                        "nameIdentifier": "https://orcid.org/0000-0003-4721-5255",
+                        "nameIdentifierScheme": "ORCID"
+                    },
+                    {
+                        "schemeUri": "https://d-nb.info/gnd/",
+                        "nameIdentifier": "1329270355",
+                        "nameIdentifierScheme": "GND"
+                    }
+                ],
+                "affiliation": []
+            },
+            {
+                "name": "Brophy, Aoife",
+                "givenName": "Aoife",
+                "familyName": "Brophy",
+                "nameIdentifiers": [
+                    {
+                        "schemeUri": "https://orcid.org",
+                        "nameIdentifier": "https://orcid.org/0000-0003-2407-2490",
+                        "nameIdentifierScheme": "ORCID"
+                    },
+                    {
+                        "schemeUri": "https://d-nb.info/gnd/",
+                        "nameIdentifier": "1038482984",
+                        "nameIdentifierScheme": "GND"
+                    }
+                ],
+                "affiliation": []
+            }
+        ],
+        "contributors": [
+            {
+                "name": "Medien- und Informationszentrum",
+                "nameType": "Organizational",
+                "affiliation": [
+                    {
+                        "name": "Leuphana Universität Lüneburg",
+                        "affiliationIdentifier": "https://ror.org/02w2y2t16",
+                        "affiliationIdentifierScheme": "ROR"
+                    }
+                ],
+                "contributorType": "DataCurator",
+                "nameIdentifiers": []
+            },
+            {
+                "name": "Medien- und Informationszentrum",
+                "nameType": "Organizational",
+                "affiliation": [
+                    {
+                        "name": "Leuphana Universität Lüneburg",
+                        "affiliationIdentifier": "https://ror.org/02w2y2t16",
+                        "affiliationIdentifierScheme": "ROR"
+                    }
+                ],
+                "contributorType": "DataManager",
+                "nameIdentifiers": []
+            },
+            {
+                "name": "Medien- und Informationszentrum",
+                "nameType": "Organizational",
+                "affiliation": [
+                    {
+                        "name": "Leuphana Universität Lüneburg",
+                        "affiliationIdentifier": "https://ror.org/02w2y2t16",
+                        "affiliationIdentifierScheme": "ROR"
+                    }
+                ],
+                "contributorType": "HostingInstitution",
+                "nameIdentifiers": []
+            },
+            {
+                "name": "Technische Informationsbibliothek (TIB) Hannover",
+                "nameType": "Organizational",
+                "affiliation": [
+                    {
+                        "name": "Niedersächsische Ministerium für Wissenschaft und Kultur",
+                        "affiliationIdentifier": "https://ror.org/0116z8r77",
+                        "affiliationIdentifierScheme": "ROR"
+                    }
+                ],
+                "contributorType": "RegistrationAgency",
+                "nameIdentifiers": [
+                    {
+                        "schemeUri": "https://ror.org",
+                        "nameIdentifier": "https://ror.org/04aj4c181",
+                        "nameIdentifierScheme": "ROR"
+                    }
+                ]
+            }
+        ],
+        "descriptions": [
+            {
+                "lang": "en",
+                "description": "These materials were published as a supplement to the article \"Frames of systems change in sustainability transformations: Lessons from sociotechnical systems and circular economy case studies\" investigating \"systems change\" frames through a meta-synthesis of case studies of two literature strands emphasizing large-scale efforts to steer society toward more sustainable directions: Circular Economy (CE) and Sociotechnical Systems Change for Sustainability (ST). These two bodies of literature were selected as they have grown considerably in the last decade, looking at sustainable change but building on different assumptions. The materials consist of two documents: (1) the listed journals in which the 77 ST articles and 78 CE articles are published, and (2) the listed articles included in the analysis, with the dominant frame assigned. The Scopus database was chosen as the primary source for articles.",
+                "descriptionType": "Abstract"
+            },
+            {
+                "description": "Literature analysis / Systematic review",
+                "descriptionType": "Methods"
+            },
+            {
+                "description": "ESM original name: 1-s2.0-S0959652624034255-mmc1.docx; converted to pdf",
+                "descriptionType": "TechnicalInfo"
+            },
+            {
+                "description": "ESM original name: 1-s2.0-S0959652624034255-mmc2.docx; converted to pdf",
+                "descriptionType": "TechnicalInfo"
+            }
+        ],
+        "subjects": [
+            {
+                "subject": "Systematic Review"
+            },
+            {
+                "subject": "Forschungsliteratur"
+            },
+            {
+                "subject": "Transformation"
+            },
+            {
+                "subject": "System"
+            },
+            {
+                "subject": "Rahmen"
+            },
+            {
+                "subject": "Nachhaltigkeit"
+            },
+            {
+                "subject": "Soziotechnisches System"
+            },
+            {
+                "subject": "Kreislaufwirtschaft"
+            },
+            {
+                "subject": "Übergang"
+            },
+            {
+                "subject": "Research Literature"
+            },
+            {
+                "subject": "Frame"
+            },
+            {
+                "subject": "Sustainability"
+            },
+            {
+                "subject": "Sociotechnical System"
+            },
+            {
+                "subject": "Circular Economy"
+            },
+            {
+                "subject": "Transition"
+            }
+        ],
+        "dates": [
+            {
+                "date": "2026-10-22",
+                "dateType": "Accepted"
+            },
+            {
+                "date": "2026-10-22",
+                "dateType": "Issued"
+            },
+            {
+                "date": "2001/2021",
+                "dateType": "Coverage"
+            }
+        ],
+        "language": "en",
+        "relatedIdentifiers": [
+            {
+                "relationType": "IsSupplementTo",
+                "relatedIdentifier": "10.1016/j.jclepro.2024.143976",
+                "relatedIdentifierType": "DOI"
+            }
+        ],
+        "rightsList": [
+            {
+                "rights": "Anonymous"
+            },
+            {
+                "lang": "en-US",
+                "rights": "Creative Commons Attribution 4.0 International",
+                "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+                "schemeUri": "https://spdx.org/licenses/",
+                "rightsIdentifier": "cc-by-4.0",
+                "rightsIdentifierScheme": "SPDX"
+            },
+            {
+                "rights": "Anonymous"
+            },
+            {
+                "lang": "en-US",
+                "rights": "Creative Commons Attribution 4.0 International",
+                "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+                "schemeUri": "https://spdx.org/licenses/",
+                "rightsIdentifier": "cc-by-4.0",
+                "rightsIdentifierScheme": "SPDX"
+            }
+        ],
+        "geoLocations": [],
+        "fundingReferences": [],
+        "url": "https://pubdata.leuphana.de/handle/20.500.14123/17141",
+        "schemaVersion": "http://datacite.org/schema/kernel-4",
+        "state": "findable",
+        "created": "2026-10-22T12:15:15.000Z",
+        "registered": "2026-10-22T12:15:34.000Z",
+        "updated": "2026-10-22T13:15:13.000Z"
+    },
+    "doi": "10.48548/pubdata-4539",
+    "license_uri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "license": "Creative Commons Attribution 4.0 International"
+}

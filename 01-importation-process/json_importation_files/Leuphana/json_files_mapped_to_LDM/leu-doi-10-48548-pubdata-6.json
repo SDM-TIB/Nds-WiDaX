@@ -1,14 +1,14 @@
 {
-    "repository_name": "Leuphana (The repository of the Leuphana University L\u00fcneburg)",
-    "type": "vdataset",
-    "source_metadata_created": "2022",
+    "repository_name": "PubData (Research data repository of Leuphana University Lüneburg)",
+    "type": "dataset",
+    "source_metadata_created": "",
     "source_metadata_modified": "",
     "owner_org": "leuphana",
     "authors": [
         {
-            "author": "Br\u00fcck, Maria",
+            "author": "Brück, Maria",
             "givenName": "Maria",
-            "familyName": "Br\u00fcck",
+            "familyName": "Brück",
             "orcid": "0000-0001-8656-8972"
         },
         {
@@ -30,8 +30,8 @@
             "orcid": "0000-0003-3755-785X"
         },
         {
-            "author": "Fischer, J\u00f6rn",
-            "givenName": "J\u00f6rn",
+            "author": "Fischer, Jörn",
+            "givenName": "Jörn",
             "familyName": "Fischer",
             "orcid": "0000-0003-3187-8978"
         },
@@ -44,23 +44,23 @@
     ],
     "author_email": "",
     "doi": "10.48548/pubdata-6",
-    "doi_date_published": "2022",
+    "doi_date_published": "",
     "doi_publisher": "",
     "doi_status": "True",
     "license_id": "https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode",
     "license_title": "Creative Commons Attribution Non Commercial Share Alike 4.0 International",
     "name": "leu-doi-10-48548-pubdata-6",
-    "notes": "Der Datensatz beinhaltet statistische Angaben und aggregierte Daten zur Produktion und zu Warenfl\u00fcssen von \u00d6kosystemdienstleistungen in den drei \u00e4thiopischen Woredas (Distrikten) Gera, Gumay und Setema und den zugeh\u00f6rigen Kebeles (kleinste Verwaltungsbezirke). Die Daten wurden aus diversen Quellen wie offiziellen Statistiken (u.a. Census Data 2007, Woreda Reports aus den Jahren 2019 und 2020) sowie \u00fcber Experteninterviews bezogen, zusammengestellt und mit beigelegtem Code analysiert. Weitere Daten zu den Kebeles (H\u00f6he, Wohlstand, Abgeschiedenheit, Gr\u00f6\u00dfe, Landnutzung nach zw\u00f6lf Kategorien) wurden, u.a. durch Remote Sensing Techniken, berechnet und zusammengetragen.",
+    "notes": "The dataset includes statistical information and aggregated data on ecosystem services production and flows in three ethiopian woredas (districts gera, gumay and setema) and their associated kebeles (smallest administrative units). data were obtained from diverse sources such as official statistics (including census data 2007, woreda reports from 2019 and 2020) and via expert interviews, compiled and analyzed with attached code. additional data on the kebeles (altitude, wealth, remoteness, size, land cover and use by twelve categories) were calculated and compiled, inter alia through remote sensing techniques.",
     "organization": {
         "approval_status": "approved",
-        "description": "The repository of the Leuphana University L\u00fcneburg.",
-        "display_name": "Leuphana (The repository of the Leuphana University L\u00fcneburg)",
+        "description": "PubData is the insti­tutional repo­sitory of Leuphana Uni­versity Lüneburg providing services for the archiving and publishing of results, objects and datasets generated during all research, study and teaching activities in the scientific spectrum of the Leuphana with the aim to share, disseminate and reuse research and teaching objects and resources. This includes literature, research data and contextual materials and other publication formats, called “alternative“ in the PubData context, e.g. audio recordings, web resources like blogs or websites as well as cartographic materials or open educational resources and many more.",
+        "display_name": "PubData (Research data repository of Leuphana University Lüneburg)",
         "image_display_url": "logo-leuphana.png",
         "image_url": "logo-leuphana.png",
         "is_organization": true,
         "name": "leuphana",
         "state": "active",
-        "title": "Leuphana (The repository of the Leuphana University L\u00fcneburg)",
+        "title": "PubData (Research data repository of Leuphana University Lüneburg)",
         "type": "organization"
     },
     "title": "Ecosystem service production and flows in gera, gumay, and setema woreda, ethiopia",
@@ -74,14 +74,14 @@
     ],
     "tags": [
         {
-            "display_name": "kosystem",
-            "name": "kosystem",
+            "display_name": "Ökosystem",
+            "name": "Ökosystem",
             "state": "active",
             "vocabulary_id": null
         },
         {
-            "display_name": "thiopien",
-            "name": "thiopien",
+            "display_name": "Äthiopien",
+            "name": "Äthiopien",
             "state": "active",
             "vocabulary_id": null
         },
@@ -110,8 +110,8 @@
             "vocabulary_id": null
         },
         {
-            "display_name": "Biokonomie",
-            "name": "Biokonomie",
+            "display_name": "Bioökonomie",
+            "name": "Bioökonomie",
             "state": "active",
             "vocabulary_id": null
         },
@@ -154,7 +154,7 @@
     ],
     "publishers": [
         {
-            "publisher": "Medien- und Informationszentrum, Leuphana Universit\u00e4t L\u00fcneburg"
+            "publisher": "Medien- und Informationszentrum, Leuphana Universität Lüneburg"
         }
     ],
     "resource_type": "Dataset"

@@ -1,7 +1,7 @@
 {
-    "repository_name": "Leuphana (The repository of the Leuphana University L\u00fcneburg)",
-    "type": "vdataset",
-    "source_metadata_created": "2025",
+    "repository_name": "PubData (Research data repository of Leuphana University Lüneburg)",
+    "type": "dataset",
+    "source_metadata_created": "",
     "source_metadata_modified": "",
     "owner_org": "leuphana",
     "authors": [
@@ -14,32 +14,32 @@
     ],
     "author_email": "",
     "doi": "10.48548/pubdata-1856",
-    "doi_date_published": "2025",
+    "doi_date_published": "",
     "doi_publisher": "",
     "doi_status": "True",
     "license_id": "https://creativecommons.org/licenses/by/4.0/legalcode",
     "license_title": "Creative Commons Attribution 4.0 International",
     "name": "leu-doi-10-48548-pubdata-1856",
-    "notes": "In four 25 ha study sites in each region the research group conducted vegetation surveys in five randomly selected plots of 5 m x 4 m in four habitat types of habitats: woodlands, semi-open habitats where canopy closure was high, semi-open habitats where canopy closure was low, and open habitats. In each plot the researchers determined all vascular plants and epigaeic bryophytes and estimated their cover (Dierschke, 1994). Nomenclature is based on J\u00e4ger (2011) for vascular plants and Frahm and Frey (2004) for bryophytes.",
+    "notes": "In four 25 ha study sites in each region the research group conducted vegetation surveys in five randomly selected plots of 5 m x 4 m in four habitat types of habitats: woodlands, semi-open habitats where canopy closure was high, semi-open habitats where canopy closure was low, and open habitats. in each plot the researchers determined all vascular plants and epigaeic bryophytes and estimated their cover (dierschke, 1994). nomenclature is based on jäger (2011) for vascular plants and frahm and frey (2004) for bryophytes.",
     "organization": {
         "approval_status": "approved",
-        "description": "The repository of the Leuphana University L\u00fcneburg.",
-        "display_name": "Leuphana (The repository of the Leuphana University L\u00fcneburg)",
+        "description": "PubData is the insti­tutional repo­sitory of Leuphana Uni­versity Lüneburg providing services for the archiving and publishing of results, objects and datasets generated during all research, study and teaching activities in the scientific spectrum of the Leuphana with the aim to share, disseminate and reuse research and teaching objects and resources. This includes literature, research data and contextual materials and other publication formats, called “alternative“ in the PubData context, e.g. audio recordings, web resources like blogs or websites as well as cartographic materials or open educational resources and many more.",
+        "display_name": "PubData (Research data repository of Leuphana University Lüneburg)",
         "image_display_url": "logo-leuphana.png",
         "image_url": "logo-leuphana.png",
         "is_organization": true,
         "name": "leuphana",
         "state": "active",
-        "title": "Leuphana (The repository of the Leuphana University L\u00fcneburg)",
+        "title": "PubData (Research data repository of Leuphana University Lüneburg)",
         "type": "organization"
     },
-    "title": "Supplementary data to \"the role of semi\u2010open habitats as dispersal corridors for plant species of woodlands and open habitats\"",
+    "title": "Supplementary data to \"the role of semi‐open habitats as dispersal corridors for plant species of woodlands and open habitats\"",
     "url": "https://doi.org/10.48548/pubdata-1856",
     "citation": [],
     "publication_year": "2025",
     "subject_areas": [
         {
-            "subject_area_name": "Landschafts\u00f6kologie"
+            "subject_area_name": "Landschaftsökologie"
         }
     ],
     "tags": [
@@ -50,14 +50,14 @@
             "vocabulary_id": null
         },
         {
-            "display_name": "Lneburger Heide",
-            "name": "Lneburger Heide",
+            "display_name": "Lüneburger Heide",
+            "name": "Lüneburger Heide",
             "state": "active",
             "vocabulary_id": null
         },
         {
-            "display_name": "Schwbische Alb",
-            "name": "Schwbische Alb",
+            "display_name": "Schwäbische Alb",
+            "name": "Schwäbische Alb",
             "state": "active",
             "vocabulary_id": null
         },
@@ -98,8 +98,8 @@
             "vocabulary_id": null
         },
         {
-            "display_name": "Gefpflanzen",
-            "name": "Gefpflanzen",
+            "display_name": "Gefäßpflanzen",
+            "name": "Gefäßpflanzen",
             "state": "active",
             "vocabulary_id": null
         },
@@ -116,8 +116,8 @@
             "vocabulary_id": null
         },
         {
-            "display_name": "Lneburg Heath",
-            "name": "Lneburg Heath",
+            "display_name": "Lüneburg Heath",
+            "name": "Lüneburg Heath",
             "state": "active",
             "vocabulary_id": null
         },
@@ -178,7 +178,7 @@
     ],
     "publishers": [
         {
-            "publisher": "Medien- und Informationszentrum, Leuphana Universit\u00e4t L\u00fcneburg"
+            "publisher": "Medien- und Informationszentrum, Leuphana Universität Lüneburg"
         }
     ],
     "resource_type": "Dataset"

@@ -1,7 +1,7 @@
 {
-    "repository_name": "Leuphana (The repository of the Leuphana University L\u00fcneburg)",
-    "type": "vdataset",
-    "source_metadata_created": "2025",
+    "repository_name": "PubData (Research data repository of Leuphana University Lüneburg)",
+    "type": "dataset",
+    "source_metadata_created": "",
     "source_metadata_modified": "",
     "owner_org": "leuphana",
     "authors": [
@@ -68,23 +68,23 @@
     ],
     "author_email": "",
     "doi": "10.48548/pubdata-2456",
-    "doi_date_published": "2025",
+    "doi_date_published": "",
     "doi_publisher": "",
     "doi_status": "True",
     "license_id": "https://creativecommons.org/licenses/by/4.0/legalcode",
     "license_title": "Creative Commons Attribution 4.0 International",
     "name": "leu-doi-10-48548-pubdata-2456",
-    "notes": "The WOWMA dataset compiles contemporary and historical information on all of the world\u2019s tropical and subtropical island jurisdictions for years between 1804 and 2024 to enable analyses of the factors driving tax haven emergence in this geographical and temporal context. The variables so far included are described in the accompanying codebook.",
+    "notes": "The wowma dataset compiles contemporary and historical information on all of the world’s tropical and subtropical island jurisdictions for years between 1804 and 2024 to enable analyses of the factors driving tax haven emergence in this geographical and temporal context. the variables so far included are described in the accompanying codebook.",
     "organization": {
         "approval_status": "approved",
-        "description": "The repository of the Leuphana University L\u00fcneburg.",
-        "display_name": "Leuphana (The repository of the Leuphana University L\u00fcneburg)",
+        "description": "PubData is the insti­tutional repo­sitory of Leuphana Uni­versity Lüneburg providing services for the archiving and publishing of results, objects and datasets generated during all research, study and teaching activities in the scientific spectrum of the Leuphana with the aim to share, disseminate and reuse research and teaching objects and resources. This includes literature, research data and contextual materials and other publication formats, called “alternative“ in the PubData context, e.g. audio recordings, web resources like blogs or websites as well as cartographic materials or open educational resources and many more.",
+        "display_name": "PubData (Research data repository of Leuphana University Lüneburg)",
         "image_display_url": "logo-leuphana.png",
         "image_url": "logo-leuphana.png",
         "is_organization": true,
         "name": "leuphana",
         "state": "active",
-        "title": "Leuphana (The repository of the Leuphana University L\u00fcneburg)",
+        "title": "PubData (Research data repository of Leuphana University Lüneburg)",
         "type": "organization"
     },
     "title": "The wowma dataset on tax haven emergence version 0.2",
@@ -93,7 +93,7 @@
     "publication_year": "2025",
     "subject_areas": [
         {
-            "subject_area_name": "Politische \u00d6konomie"
+            "subject_area_name": "Politische Ökonomie"
         }
     ],
     "tags": [
@@ -104,8 +104,8 @@
             "vocabulary_id": null
         },
         {
-            "display_name": "konomie",
-            "name": "konomie",
+            "display_name": "Ökonomie",
+            "name": "Ökonomie",
             "state": "active",
             "vocabulary_id": null
         },
@@ -182,8 +182,8 @@
             "vocabulary_id": null
         },
         {
-            "display_name": "Politische Stabilitt",
-            "name": "Politische Stabilitt",
+            "display_name": "Politische Stabilität",
+            "name": "Politische Stabilität",
             "state": "active",
             "vocabulary_id": null
         },
@@ -304,7 +304,7 @@
     ],
     "publishers": [
         {
-            "publisher": "Medien- und Informationszentrum, Leuphana Universit\u00e4t L\u00fcneburg"
+            "publisher": "Medien- und Informationszentrum, Leuphana Universität Lüneburg"
         }
     ],
     "resource_type": "Dataset"

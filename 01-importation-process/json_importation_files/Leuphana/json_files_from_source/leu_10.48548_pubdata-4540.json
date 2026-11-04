@@ -1,0 +1,812 @@
+{
+    "header": {
+        "identifier": "oai:pubdata.leuphana.de:20.500.14123/17143",
+        "datestamp": "2026-10-23T04:38:54Z",
+        "setSpecs": [
+            "com_123456789_3",
+            "col_123456789_4"
+        ]
+    },
+    "dc": {
+        "contributor": [
+            {
+                "value": "Schnarr, Lena",
+                "qualifier": "author",
+                "authority": "virtual::21690",
+                "confidence": "-1"
+            },
+            {
+                "value": "Olsson, Oliver",
+                "qualifier": "author",
+                "authority": "virtual::21691",
+                "confidence": "-1"
+            },
+            {
+                "value": "Ohls, Sonia",
+                "qualifier": "author",
+                "authority": "virtual::21692",
+                "confidence": "-1"
+            },
+            {
+                "value": "Webersinn, Jolanda",
+                "qualifier": "author",
+                "authority": "virtual::21693",
+                "confidence": "-1"
+            },
+            {
+                "value": "Mauch, Tim",
+                "qualifier": "author",
+                "authority": "virtual::21694",
+                "confidence": "-1"
+            },
+            {
+                "value": "Kümmerer, Klaus",
+                "qualifier": "author",
+                "authority": "virtual::21695",
+                "confidence": "-1"
+            }
+        ],
+        "date": [
+            {
+                "value": "2026-10-22T13:20:15Z",
+                "qualifier": "accessioned"
+            },
+            {
+                "value": "2026-10-22",
+                "qualifier": "issued"
+            }
+        ],
+        "identifier": [
+            {
+                "value": "https://hdl.handle.net/20.500.14123/17143",
+                "qualifier": "uri"
+            },
+            {
+                "value": "https://doi.org/10.48548/pubdata-4540",
+                "qualifier": "uri"
+            }
+        ],
+        "title": [
+            {
+                "value": "Flavonoids as benign substitutes for more harmful synthetic chemicals - effects of flavonoids and their transformation products on algae: Supplement",
+                "lang": "en"
+            }
+        ],
+        "type": [
+            {
+                "value": "Dataset"
+            }
+        ]
+    },
+    "local": {
+        "ResourceType": [
+            {
+                "value": "Context Materials / Supporting information",
+                "qualifier": "kindsOfData"
+            }
+        ],
+        "Subject": [
+            {
+                "value": "Green Chemistry",
+                "qualifier": "topic"
+            },
+            {
+                "value": "Flavonoide",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Transformationsprodukt",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Algen",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Naturstoff",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Ersatz",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Nachhaltige Chemie",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Grüne Chemie",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Transformation",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Abbau",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Synthetische Chemie",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Flavonoids",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Transformation Product",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Algae",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Natural Product",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Substitute",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Sustainable Chemistry",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Green Chemistry",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Transformation",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Degradation",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Synthetic Chemistry",
+                "qualifier": "keyword",
+                "lang": "en"
+            }
+        ],
+        "Description": [
+            {
+                "value": "This document was previously published in 2024 under CC-BY-NC-ND 4.0 license, as a supplement to the linked original article.",
+                "qualifier": "note",
+                "lang": "en"
+            }
+        ],
+        "PublishingType": [
+            {
+                "value": "Parallel publication"
+            }
+        ],
+        "CreationContext": [
+            {
+                "value": "Research"
+            }
+        ],
+        "Affiliation": [
+            {
+                "value": "Institut für Nachhaltige Chemie (INSC)",
+                "authority": "virtual::21696",
+                "confidence": "-1"
+            },
+            {
+                "value": "Fakultät Nachhaltigkeit",
+                "authority": "virtual::21698",
+                "confidence": "-1"
+            }
+        ],
+        "technical": [
+            {
+                "value": {
+                    "entityType": [
+                        "Person"
+                    ],
+                    "familyName": [
+                        "Schnarr"
+                    ],
+                    "givenName": [
+                        "Lena"
+                    ],
+                    "orcid": [
+                        "0000-0003-3879-7791"
+                    ]
+                },
+                "qualifier": "dc_contributor_author",
+                "authority": "virtual::21690",
+                "confidence": "-1"
+            },
+            {
+                "value": {
+                    "entityType": [
+                        "Person"
+                    ],
+                    "familyName": [
+                        "Olsson"
+                    ],
+                    "givenName": [
+                        "Oliver"
+                    ],
+                    "orcid": [
+                        "0000-0003-0082-1442"
+                    ],
+                    "gnd": [
+                        "140577270"
+                    ]
+                },
+                "qualifier": "dc_contributor_author",
+                "authority": "virtual::21691",
+                "confidence": "-1"
+            },
+            {
+                "value": {
+                    "entityType": [
+                        "Person"
+                    ],
+                    "familyName": [
+                        "Ohls"
+                    ],
+                    "givenName": [
+                        "Sonia"
+                    ],
+                    "orcid": [
+                        "0009-0007-6108-6134"
+                    ]
+                },
+                "qualifier": "dc_contributor_author",
+                "authority": "virtual::21692",
+                "confidence": "-1"
+            },
+            {
+                "value": {
+                    "entityType": [
+                        "Person"
+                    ],
+                    "familyName": [
+                        "Webersinn"
+                    ],
+                    "givenName": [
+                        "Jolanda"
+                    ]
+                },
+                "qualifier": "dc_contributor_author",
+                "authority": "virtual::21693",
+                "confidence": "-1"
+            },
+            {
+                "value": {
+                    "entityType": [
+                        "Person"
+                    ],
+                    "familyName": [
+                        "Mauch"
+                    ],
+                    "givenName": [
+                        "Tim"
+                    ]
+                },
+                "qualifier": "dc_contributor_author",
+                "authority": "virtual::21694",
+                "confidence": "-1"
+            },
+            {
+                "value": {
+                    "entityType": [
+                        "Person"
+                    ],
+                    "familyName": [
+                        "Kümmerer"
+                    ],
+                    "givenName": [
+                        "Klaus"
+                    ],
+                    "orcid": [
+                        "0000-0003-2027-6488"
+                    ],
+                    "gnd": [
+                        "118066382"
+                    ]
+                },
+                "qualifier": "dc_contributor_author",
+                "authority": "virtual::21695",
+                "confidence": "-1"
+            }
+        ]
+    },
+    "DataCite": {
+        "Description": [
+            {
+                "value": "The document provides the supplementary materials to the article \"Flavonoids as benign substitutes for more harmful synthetic chemicals - effects of flavonoids and their transformation products on algae\" aiming for a better understanding of the bioactivity of flavonoids and thus allowing a better evaluation of their potential as benign substitutes. The first part of the document provides information about the materials and methods used, i.e. (i) chemicals, solvents and OECD algae culture medium, (ii) concentration determination with HPLC-UV/vis, and (iii) ESI-MS/MS parameters. The second part shows the results and provides additional information regarding (a) the validation of algae growth inhibition test in 24 well plates, (b) dose-response curves of flavonoids, (c) spectral characterization of flavonoids and incubator light source, (d) the degradation of Myricetin and Dihydromyricetin , (e) HPLC-UV/vis analysis of transformation products, (f) proposed degradation pathways of the 8 degrading flavonoids, (g) dose-response curves of flavonoid-TPs, and (h) acid-base ratios of hydroxybenzoic acids at different pH.",
+                "qualifier": "Abstract",
+                "lang": "en"
+            },
+            {
+                "value": "Experiment (Laboratory)",
+                "qualifier": "Methods"
+            }
+        ],
+        "Date": [
+            {
+                "value": "2019 - 2023",
+                "qualifier": "Created"
+            }
+        ],
+        "Language": [
+            {
+                "value": "eng"
+            }
+        ],
+        "PublicationYear": [
+            {
+                "value": "2026"
+            }
+        ],
+        "Publisher": [
+            {
+                "value": "Medien- und Informationszentrum, Leuphana Universität Lüneburg"
+            }
+        ],
+        "RelatedIdentifier": [
+            {
+                "value": {
+                    "freetext": [
+                        "Schnarr, L., Olsson, O., Ohls, S., Webersinn, J., Mauch, T., & Kümmerer, K. (2024). Flavonoids as benign substitutes for more harmful synthetic chemicals - effects of flavonoids and their transformation products on algae. Sustainable Chemistry and Pharmacy, 38, Artikel 101473"
+                    ],
+                    "relatedIdentifier": [
+                        "10.1016/j.scp.2024.101473"
+                    ],
+                    "relatedIdentifierType": [
+                        "DOI"
+                    ],
+                    "relationType": [
+                        "IsSupplementTo"
+                    ]
+                }
+            }
+        ]
+    },
+    "dspace": {
+        "entity": [
+            {
+                "value": "Publication",
+                "qualifier": "type"
+            }
+        ]
+    },
+    "relation": {
+        "isAuthorOfPublication": [
+            {
+                "value": "9c46b437-5fb4-4fd7-ad2b-ce19e85cd025",
+                "authority": "virtual::21690",
+                "confidence": "-1"
+            },
+            {
+                "value": "46b0cb36-d9b5-429a-930a-9dee62213354",
+                "authority": "virtual::21691",
+                "confidence": "-1"
+            },
+            {
+                "value": "426603a3-d44e-4b72-97a7-485dbc1c1e62",
+                "authority": "virtual::21692",
+                "confidence": "-1"
+            },
+            {
+                "value": "360dccec-06b0-414d-aff1-0be08ef3d01f",
+                "authority": "virtual::21693",
+                "confidence": "-1"
+            },
+            {
+                "value": "b266545e-8660-4ff2-ab0b-405c760d528d",
+                "authority": "virtual::21694",
+                "confidence": "-1"
+            },
+            {
+                "value": "c854d259-c767-477b-8d0e-73096b5f0250",
+                "authority": "virtual::21695",
+                "confidence": "-1"
+            },
+            {
+                "value": "9c46b437-5fb4-4fd7-ad2b-ce19e85cd025",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21690",
+                "confidence": "-1"
+            },
+            {
+                "value": "46b0cb36-d9b5-429a-930a-9dee62213354",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21691",
+                "confidence": "-1"
+            },
+            {
+                "value": "426603a3-d44e-4b72-97a7-485dbc1c1e62",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21692",
+                "confidence": "-1"
+            },
+            {
+                "value": "360dccec-06b0-414d-aff1-0be08ef3d01f",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21693",
+                "confidence": "-1"
+            },
+            {
+                "value": "b266545e-8660-4ff2-ab0b-405c760d528d",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21694",
+                "confidence": "-1"
+            },
+            {
+                "value": "c854d259-c767-477b-8d0e-73096b5f0250",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21695",
+                "confidence": "-1"
+            }
+        ],
+        "isAffiliationOfPublication": [
+            {
+                "value": "9df554d3-9c1e-42bd-97cd-58b4baf51d28",
+                "authority": "virtual::21696",
+                "confidence": "-1"
+            },
+            {
+                "value": "ae74fec2-edcd-49d1-8508-f9f42cb46807",
+                "authority": "virtual::21698",
+                "confidence": "-1"
+            },
+            {
+                "value": "9df554d3-9c1e-42bd-97cd-58b4baf51d28",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21696",
+                "confidence": "-1"
+            },
+            {
+                "value": "ae74fec2-edcd-49d1-8508-f9f42cb46807",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21698",
+                "confidence": "-1"
+            }
+        ],
+        "isPOfIR_Compiles_": [
+            {
+                "value": "c42b5cda-b3a5-4579-9f87-1b5d82601fc6",
+                "authority": "virtual::21703",
+                "confidence": "-1"
+            },
+            {
+                "value": "c42b5cda-b3a5-4579-9f87-1b5d82601fc6",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21703",
+                "confidence": "-1"
+            }
+        ],
+        "isPOfIR_HasPart_": [
+            {
+                "value": "10473f65-3eb9-4c14-a6a4-7a60fafa6971",
+                "authority": "virtual::21770",
+                "confidence": "-1"
+            },
+            {
+                "value": "10473f65-3eb9-4c14-a6a4-7a60fafa6971",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21770",
+                "confidence": "-1"
+            }
+        ],
+        "isPOfIR_IsSupplementedBy_": [
+            {
+                "value": "b08033e2-24fe-4c79-b352-3428e54cb98e",
+                "authority": "virtual::21705",
+                "confidence": "-1"
+            },
+            {
+                "value": "b08033e2-24fe-4c79-b352-3428e54cb98e",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21705",
+                "confidence": "-1"
+            }
+        ]
+    },
+    "others": {
+        "has-open-bitstream-licenses": [
+            {
+                "value": "true"
+            }
+        ],
+        "access-status": [
+            {
+                "value": "open.access"
+            }
+        ]
+    },
+    "doi_metadata": {
+        "doi": "10.48548/pubdata-4540",
+        "title": "Flavonoids as benign substitutes for more harmful synthetic chemicals - effects of flavonoids and their transformation products on algae: Supplement",
+        "publisher": {
+            "name": "Medien- und Informationszentrum, Leuphana Universität Lüneburg"
+        },
+        "publicationYear": 2026,
+        "resourceType": "Dataset",
+        "creators": [
+            {
+                "name": "Schnarr, Lena",
+                "givenName": "Lena",
+                "familyName": "Schnarr",
+                "nameIdentifiers": [
+                    {
+                        "schemeUri": "https://orcid.org",
+                        "nameIdentifier": "https://orcid.org/0000-0003-3879-7791",
+                        "nameIdentifierScheme": "ORCID"
+                    }
+                ],
+                "affiliation": []
+            },
+            {
+                "name": "Olsson, Oliver",
+                "givenName": "Oliver",
+                "familyName": "Olsson",
+                "nameIdentifiers": [
+                    {
+                        "schemeUri": "https://orcid.org",
+                        "nameIdentifier": "https://orcid.org/0000-0003-0082-1442",
+                        "nameIdentifierScheme": "ORCID"
+                    },
+                    {
+                        "schemeUri": "https://d-nb.info/gnd/",
+                        "nameIdentifier": "140577270",
+                        "nameIdentifierScheme": "GND"
+                    }
+                ],
+                "affiliation": []
+            },
+            {
+                "name": "Ohls, Sonia",
+                "givenName": "Sonia",
+                "familyName": "Ohls",
+                "nameIdentifiers": [
+                    {
+                        "schemeUri": "https://orcid.org",
+                        "nameIdentifier": "https://orcid.org/0009-0007-6108-6134",
+                        "nameIdentifierScheme": "ORCID"
+                    }
+                ],
+                "affiliation": []
+            },
+            {
+                "name": "Webersinn, Jolanda",
+                "givenName": "Jolanda",
+                "familyName": "Webersinn",
+                "affiliation": [],
+                "nameIdentifiers": []
+            },
+            {
+                "name": "Mauch, Tim",
+                "givenName": "Tim",
+                "familyName": "Mauch",
+                "affiliation": [],
+                "nameIdentifiers": []
+            },
+            {
+                "name": "Kümmerer, Klaus",
+                "givenName": "Klaus",
+                "familyName": "Kümmerer",
+                "nameIdentifiers": [
+                    {
+                        "schemeUri": "https://orcid.org",
+                        "nameIdentifier": "https://orcid.org/0000-0003-2027-6488",
+                        "nameIdentifierScheme": "ORCID"
+                    },
+                    {
+                        "schemeUri": "https://d-nb.info/gnd/",
+                        "nameIdentifier": "118066382",
+                        "nameIdentifierScheme": "GND"
+                    }
+                ],
+                "affiliation": []
+            }
+        ],
+        "contributors": [
+            {
+                "name": "Medien- und Informationszentrum",
+                "nameType": "Organizational",
+                "affiliation": [
+                    {
+                        "name": "Leuphana Universität Lüneburg",
+                        "affiliationIdentifier": "https://ror.org/02w2y2t16",
+                        "affiliationIdentifierScheme": "ROR"
+                    }
+                ],
+                "contributorType": "DataCurator",
+                "nameIdentifiers": []
+            },
+            {
+                "name": "Medien- und Informationszentrum",
+                "nameType": "Organizational",
+                "affiliation": [
+                    {
+                        "name": "Leuphana Universität Lüneburg",
+                        "affiliationIdentifier": "https://ror.org/02w2y2t16",
+                        "affiliationIdentifierScheme": "ROR"
+                    }
+                ],
+                "contributorType": "DataManager",
+                "nameIdentifiers": []
+            },
+            {
+                "name": "Medien- und Informationszentrum",
+                "nameType": "Organizational",
+                "affiliation": [
+                    {
+                        "name": "Leuphana Universität Lüneburg",
+                        "affiliationIdentifier": "https://ror.org/02w2y2t16",
+                        "affiliationIdentifierScheme": "ROR"
+                    }
+                ],
+                "contributorType": "HostingInstitution",
+                "nameIdentifiers": []
+            },
+            {
+                "name": "Technische Informationsbibliothek (TIB) Hannover",
+                "nameType": "Organizational",
+                "affiliation": [
+                    {
+                        "name": "Niedersächsische Ministerium für Wissenschaft und Kultur",
+                        "affiliationIdentifier": "https://ror.org/0116z8r77",
+                        "affiliationIdentifierScheme": "ROR"
+                    }
+                ],
+                "contributorType": "RegistrationAgency",
+                "nameIdentifiers": [
+                    {
+                        "schemeUri": "https://ror.org",
+                        "nameIdentifier": "https://ror.org/04aj4c181",
+                        "nameIdentifierScheme": "ROR"
+                    }
+                ]
+            }
+        ],
+        "descriptions": [
+            {
+                "lang": "en",
+                "description": "The document provides the supplementary materials to the article \"Flavonoids as benign substitutes for more harmful synthetic chemicals - effects of flavonoids and their transformation products on algae\" aiming for a better understanding of the bioactivity of flavonoids and thus allowing a better evaluation of their potential as benign substitutes. The first part of the document provides information about the materials and methods used, i.e. (i) chemicals, solvents and OECD algae culture medium, (ii) concentration determination with HPLC-UV/vis, and (iii) ESI-MS/MS parameters. The second part shows the results and provides additional information regarding (a) the validation of algae growth inhibition test in 24 well plates, (b) dose-response curves of flavonoids, (c) spectral characterization of flavonoids and incubator light source, (d) the degradation of Myricetin and Dihydromyricetin , (e) HPLC-UV/vis analysis of transformation products, (f) proposed degradation pathways of the 8 degrading flavonoids, (g) dose-response curves of flavonoid-TPs, and (h) acid-base ratios of hydroxybenzoic acids at different pH.",
+                "descriptionType": "Abstract"
+            },
+            {
+                "description": "Experiment (Laboratory)",
+                "descriptionType": "Methods"
+            },
+            {
+                "description": "ESM original name: 1-s2.0-S2352554124000482-mmc1.docx",
+                "descriptionType": "TechnicalInfo"
+            }
+        ],
+        "subjects": [
+            {
+                "subject": "Flavonoide"
+            },
+            {
+                "subject": "Transformationsprodukt"
+            },
+            {
+                "subject": "Algen"
+            },
+            {
+                "subject": "Naturstoff"
+            },
+            {
+                "subject": "Ersatz"
+            },
+            {
+                "subject": "Nachhaltige Chemie"
+            },
+            {
+                "subject": "Grüne Chemie"
+            },
+            {
+                "subject": "Transformation"
+            },
+            {
+                "subject": "Abbau"
+            },
+            {
+                "subject": "Synthetische Chemie"
+            },
+            {
+                "subject": "Flavonoids"
+            },
+            {
+                "subject": "Transformation Product"
+            },
+            {
+                "subject": "Algae"
+            },
+            {
+                "subject": "Natural Product"
+            },
+            {
+                "subject": "Substitute"
+            },
+            {
+                "subject": "Sustainable Chemistry"
+            },
+            {
+                "subject": "Green Chemistry"
+            },
+            {
+                "subject": "Degradation"
+            },
+            {
+                "subject": "Synthetic Chemistry"
+            }
+        ],
+        "dates": [
+            {
+                "date": "2026-10-22",
+                "dateType": "Accepted"
+            },
+            {
+                "date": "2026-10-22",
+                "dateType": "Issued"
+            },
+            {
+                "date": "2019/2023",
+                "dateType": "Created"
+            }
+        ],
+        "language": "en",
+        "relatedIdentifiers": [
+            {
+                "relationType": "IsSupplementTo",
+                "relatedIdentifier": "10.1016/j.scp.2024.101473",
+                "relatedIdentifierType": "DOI"
+            }
+        ],
+        "rightsList": [
+            {
+                "rights": "Anonymous"
+            },
+            {
+                "lang": "en-US",
+                "rights": "Creative Commons Attribution Non Commercial No Derivatives 4.0 International",
+                "rightsUri": "https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode",
+                "schemeUri": "https://spdx.org/licenses/",
+                "rightsIdentifier": "cc-by-nc-nd-4.0",
+                "rightsIdentifierScheme": "SPDX"
+            }
+        ],
+        "geoLocations": [],
+        "fundingReferences": [],
+        "url": "https://pubdata.leuphana.de/handle/20.500.14123/17143",
+        "schemaVersion": "http://datacite.org/schema/kernel-4",
+        "state": "findable",
+        "created": "2026-10-22T14:15:43.000Z",
+        "registered": "2026-10-22T14:15:43.000Z",
+        "updated": "2026-10-23T05:15:14.000Z"
+    },
+    "doi": "10.48548/pubdata-4540",
+    "license_uri": "https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode",
+    "license": "Creative Commons Attribution Non Commercial No Derivatives 4.0 International"
+}

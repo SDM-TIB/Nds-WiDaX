@@ -1,7 +1,7 @@
 {
-    "repository_name": "Leuphana (The repository of the Leuphana University L\u00fcneburg)",
-    "type": "vdataset",
-    "source_metadata_created": "2024",
+    "repository_name": "PubData (Research data repository of Leuphana University Lüneburg)",
+    "type": "dataset",
+    "source_metadata_created": "",
     "source_metadata_modified": "",
     "owner_org": "leuphana",
     "authors": [
@@ -12,34 +12,34 @@
             "orcid": "0000-0002-0007-7433"
         },
         {
-            "author": "Mart\u00edn-L\u00f3pez, Berta",
+            "author": "Martín-López, Berta",
             "givenName": "Berta",
-            "familyName": "Mart\u00edn-L\u00f3pez",
+            "familyName": "Martín-López",
             "orcid": "0000-0003-2622-0135"
         }
     ],
     "author_email": "",
     "doi": "10.48548/pubdata-214",
-    "doi_date_published": "2024",
+    "doi_date_published": "",
     "doi_publisher": "",
     "doi_status": "True",
     "license_id": "https://creativecommons.org/licenses/by-nc/4.0/legalcode",
     "license_title": "Creative Commons Attribution Non Commercial 4.0 International",
     "name": "leu-doi-10-48548-pubdata-214",
-    "notes": "The research group conducted a systematic literature review on peer-reviewed publications dealing with the governance of co-produced nature's contributions to people (NCP) and ecosystem services. The researchers used two search strings. The first search string covered NCP and ecosystem services co-production literature and returned 384 publications. When assessing the abstracts the researchers found that 170 papers potentially included NCP co-production. This narrowed down to 25 publications that explicitly (i.e. stated by authors) or implicitly (i.e. not stated by authors but covered in the paper) referred to NCP co-production when assessing the full-text. The second search string covered ecosystem services governance. This search string resulted in 157 publications covering empirical cases of ecosystem services governance. Of these 21 were found to deal with NCP co-production. The researchers found one duplicate in both searches resulting in 45 publications used within the full text review. The researchers followed a deductive coding scheme to assess the publications. This data set presents the coding set, the publication list and the coding.",
+    "notes": "The research group conducted a systematic literature review on peer-reviewed publications dealing with the governance of co-produced nature's contributions to people (ncp) and ecosystem services. the researchers used two search strings. the first search string covered ncp and ecosystem services co-production literature and returned 384 publications. when assessing the abstracts the researchers found that 170 papers potentially included ncp co-production. this narrowed down to 25 publications that explicitly (i.e. stated by authors) or implicitly (i.e. not stated by authors but covered in the paper) referred to ncp co-production when assessing the full-text. the second search string covered ecosystem services governance. this search string resulted in 157 publications covering empirical cases of ecosystem services governance. of these 21 were found to deal with ncp co-production. the researchers found one duplicate in both searches resulting in 45 publications used within the full text review. the researchers followed a deductive coding scheme to assess the publications. this data set presents the coding set, the publication list and the coding.",
     "organization": {
         "approval_status": "approved",
-        "description": "The repository of the Leuphana University L\u00fcneburg.",
-        "display_name": "Leuphana (The repository of the Leuphana University L\u00fcneburg)",
+        "description": "PubData is the insti­tutional repo­sitory of Leuphana Uni­versity Lüneburg providing services for the archiving and publishing of results, objects and datasets generated during all research, study and teaching activities in the scientific spectrum of the Leuphana with the aim to share, disseminate and reuse research and teaching objects and resources. This includes literature, research data and contextual materials and other publication formats, called “alternative“ in the PubData context, e.g. audio recordings, web resources like blogs or websites as well as cartographic materials or open educational resources and many more.",
+        "display_name": "PubData (Research data repository of Leuphana University Lüneburg)",
         "image_display_url": "logo-leuphana.png",
         "image_url": "logo-leuphana.png",
         "is_organization": true,
         "name": "leuphana",
         "state": "active",
-        "title": "Leuphana (The repository of the Leuphana University L\u00fcneburg)",
+        "title": "PubData (Research data repository of Leuphana University Lüneburg)",
         "type": "organization"
     },
-    "title": "Coding, coding set, and document list: systematic literature review data for the phd thesis \"more than trees\u201d",
+    "title": "Coding, coding set, and document list: systematic literature review data for the phd thesis \"more than trees”",
     "url": "https://doi.org/10.48548/pubdata-214",
     "citation": [],
     "publication_year": "2024",
@@ -62,8 +62,8 @@
             "vocabulary_id": null
         },
         {
-            "display_name": "kosystem",
-            "name": "kosystem",
+            "display_name": "Ökosystem",
+            "name": "Ökosystem",
             "state": "active",
             "vocabulary_id": null
         },
@@ -74,8 +74,8 @@
             "vocabulary_id": null
         },
         {
-            "display_name": "Naturleistungen fr den Menschen NCP",
-            "name": "Naturleistungen fr den Menschen NCP",
+            "display_name": "Naturleistungen für den Menschen NCP",
+            "name": "Naturleistungen für den Menschen NCP",
             "state": "active",
             "vocabulary_id": null
         },
@@ -136,7 +136,7 @@
     ],
     "publishers": [
         {
-            "publisher": "Medien- und Informationszentrum, Leuphana Universit\u00e4t L\u00fcneburg"
+            "publisher": "Medien- und Informationszentrum, Leuphana Universität Lüneburg"
         }
     ],
     "resource_type": "Dataset"

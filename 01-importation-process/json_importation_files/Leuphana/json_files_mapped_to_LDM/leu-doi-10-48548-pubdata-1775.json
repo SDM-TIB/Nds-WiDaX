@@ -1,7 +1,7 @@
 {
-    "repository_name": "Leuphana (The repository of the Leuphana University L\u00fcneburg)",
-    "type": "vdataset",
-    "source_metadata_created": "2025",
+    "repository_name": "PubData (Research data repository of Leuphana University Lüneburg)",
+    "type": "dataset",
+    "source_metadata_created": "",
     "source_metadata_modified": "",
     "owner_org": "leuphana",
     "authors": [
@@ -54,31 +54,31 @@
             "orcid": "0009-0006-2600-1599"
         },
         {
-            "author": "Mart\u00edn-L\u00f3pez, Berta",
+            "author": "Martín-López, Berta",
             "givenName": "Berta",
-            "familyName": "Mart\u00edn-L\u00f3pez",
+            "familyName": "Martín-López",
             "orcid": "0000-0003-2622-0135"
         }
     ],
     "author_email": "",
     "doi": "10.48548/pubdata-1775",
-    "doi_date_published": "2025",
+    "doi_date_published": "",
     "doi_publisher": "",
     "doi_status": "True",
     "license_id": "https://creativecommons.org/licenses/by-nc/4.0/legalcode",
     "license_title": "Creative Commons Attribution Non Commercial 4.0 International",
     "name": "leu-doi-10-48548-pubdata-1775",
-    "notes": "The dataset entails face-to-face surveys conducted in Tanzania, with 364 smallholder farmers residing in 14 villages located on the southern slope of Mount Kilimanjaro. It contains preferences for 25 context-specific nature's contributions to people (NCP) and expressions of values of nature and socio-demographic attributes.",
+    "notes": "The dataset entails face-to-face surveys conducted in tanzania, with 364 smallholder farmers residing in 14 villages located on the southern slope of mount kilimanjaro. it contains preferences for 25 context-specific nature's contributions to people (ncp) and expressions of values of nature and socio-demographic attributes.",
     "organization": {
         "approval_status": "approved",
-        "description": "The repository of the Leuphana University L\u00fcneburg.",
-        "display_name": "Leuphana (The repository of the Leuphana University L\u00fcneburg)",
+        "description": "PubData is the insti­tutional repo­sitory of Leuphana Uni­versity Lüneburg providing services for the archiving and publishing of results, objects and datasets generated during all research, study and teaching activities in the scientific spectrum of the Leuphana with the aim to share, disseminate and reuse research and teaching objects and resources. This includes literature, research data and contextual materials and other publication formats, called “alternative“ in the PubData context, e.g. audio recordings, web resources like blogs or websites as well as cartographic materials or open educational resources and many more.",
+        "display_name": "PubData (Research data repository of Leuphana University Lüneburg)",
         "image_display_url": "logo-leuphana.png",
         "image_url": "logo-leuphana.png",
         "is_organization": true,
         "name": "leuphana",
         "state": "active",
-        "title": "Leuphana (The repository of the Leuphana University L\u00fcneburg)",
+        "title": "PubData (Research data repository of Leuphana University Lüneburg)",
         "type": "organization"
     },
     "title": "Heterogeneity of demands for nature's contributions to people and nature's values by farmers-insights from the kilimanjaro social-ecological system_dataset",
@@ -92,14 +92,14 @@
     ],
     "tags": [
         {
-            "display_name": "Naturleistungen fr den Menschen NCP",
-            "name": "Naturleistungen fr den Menschen NCP",
+            "display_name": "Naturleistungen für den Menschen NCP",
+            "name": "Naturleistungen für den Menschen NCP",
             "state": "active",
             "vocabulary_id": null
         },
         {
-            "display_name": "Sozial-kologisches System",
-            "name": "Sozial-kologisches System",
+            "display_name": "Sozial-ökologisches System",
+            "name": "Sozial-ökologisches System",
             "state": "active",
             "vocabulary_id": null
         },
@@ -110,14 +110,14 @@
             "vocabulary_id": null
         },
         {
-            "display_name": "kosystem",
-            "name": "kosystem",
+            "display_name": "Ökosystem",
+            "name": "Ökosystem",
             "state": "active",
             "vocabulary_id": null
         },
         {
-            "display_name": "Kleinbuerliche Strukturen",
-            "name": "Kleinbuerliche Strukturen",
+            "display_name": "Kleinbäuerliche Strukturen",
+            "name": "Kleinbäuerliche Strukturen",
             "state": "active",
             "vocabulary_id": null
         },
@@ -152,8 +152,8 @@
             "vocabulary_id": null
         },
         {
-            "display_name": "Prferenz",
-            "name": "Prferenz",
+            "display_name": "Präferenz",
+            "name": "Präferenz",
             "state": "active",
             "vocabulary_id": null
         },
@@ -298,7 +298,7 @@
     ],
     "publishers": [
         {
-            "publisher": "Medien- und Informationszentrum, Leuphana Universit\u00e4t L\u00fcneburg"
+            "publisher": "Medien- und Informationszentrum, Leuphana Universität Lüneburg"
         }
     ],
     "resource_type": "Dataset"

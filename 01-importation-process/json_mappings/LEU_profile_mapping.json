@@ -9,7 +9,7 @@
             "transformation_function": {
                 "function": "setConstant",
                 "parameters": {
-                    "value": "Leuphana (The repository of the Leuphana University Lüneburg)"
+                    "value": "PubData (Research data repository of Leuphana University Lüneburg)"
                 }
             }
         },
@@ -24,7 +24,7 @@
             }
         },
         {
-            "source_property": "DataCite.PublicationYear",
+            "source_property": "doi_metadata.registered",
             "ldm_property": "source_metadata_created",
             "transformation_function": {
                 "function": "getLEUpublicationYear",
@@ -74,7 +74,7 @@
             "ldm_property": "doi"
         },
         {
-            "source_property": "DataCite.PublicationYear",
+            "source_property": "doi_metadata.registered",
             "ldm_property": "doi_date_published",
             "transformation_function": {
                 "function": "getLEUpublicationYear",

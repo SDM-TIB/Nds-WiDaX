@@ -1,7 +1,7 @@
 {
     "header": {
         "identifier": "oai:pubdata.leuphana.de:20.500.14123/249",
-        "datestamp": "2026-03-04T13:03:21Z",
+        "datestamp": "2026-10-27T06:44:55Z",
         "setSpecs": [
             "com_123456789_3",
             "col_123456789_4"
@@ -16,7 +16,7 @@
                 "confidence": "-1"
             },
             {
-                "value": "Mart\u00edn-L\u00f3pez, Berta",
+                "value": "Martín-López, Berta",
                 "qualifier": "author",
                 "authority": "virtual::7303",
                 "confidence": "-1"
@@ -98,7 +98,7 @@
                 "lang": "de"
             },
             {
-                "value": "\u00d6kosystem",
+                "value": "Ökosystem",
                 "qualifier": "keyword",
                 "lang": "de"
             },
@@ -108,7 +108,7 @@
                 "lang": "de"
             },
             {
-                "value": "Naturleistungen f\u00fcr den Menschen (NCP)",
+                "value": "Naturleistungen für den Menschen (NCP)",
                 "qualifier": "keyword",
                 "lang": "de"
             },
@@ -176,7 +176,7 @@
                 "confidence": "-1"
             },
             {
-                "value": "Fakult\u00e4t Nachhaltigkeit",
+                "value": "Fakultät Nachhaltigkeit",
                 "authority": "virtual::7331",
                 "confidence": "-1"
             }
@@ -207,7 +207,7 @@
                         "Person"
                     ],
                     "familyName": [
-                        "Mart\u00edn-L\u00f3pez"
+                        "Martín-López"
                     ],
                     "givenName": [
                         "Berta"
@@ -269,7 +269,7 @@
         ],
         "Description": [
             {
-                "value": "To identify relevant actors for the governance of co-produced forest nature's contributions to people (NCP) the researchers conducted a social-network analysis based on 39 semi-structured interviews with foresters and conservation managers. These interviews were conducted across three case study sites in Germany: Schorfheide-Chorin in the Northeast, Hainich-D\u00fcn in the Centre, and Schw\u00e4bische Alb in the Southwest. All three case study sites belong to the large-scale and long-term research platform Biodiversity Exploratories. The researchers employed a predefined coding set to analyse the interviews and grasp the relationships between different actors based on the anthropogenic capitals they used to co-produce forest nature's contributions to people (NCP). To secure the interviewees anonymity this coding cannot be published. Therefore, this data set is limited to this coding set.",
+                "value": "To identify relevant actors for the governance of co-produced forest nature's contributions to people (NCP) the researchers conducted a social-network analysis based on 39 semi-structured interviews with foresters and conservation managers. These interviews were conducted across three case study sites in Germany: Schorfheide-Chorin in the Northeast, Hainich-Dün in the Centre, and Schwäbische Alb in the Southwest. All three case study sites belong to the large-scale and long-term research platform Biodiversity Exploratories. The researchers employed a predefined coding set to analyse the interviews and grasp the relationships between different actors based on the anthropogenic capitals they used to co-produce forest nature's contributions to people (NCP). To secure the interviewees anonymity this coding cannot be published. Therefore, this data set is limited to this coding set.",
                 "qualifier": "Abstract",
                 "lang": "en"
             },
@@ -305,7 +305,7 @@
         ],
         "Publisher": [
             {
-                "value": "Medien- und Informationszentrum, Leuphana Universit\u00e4t L\u00fcneburg",
+                "value": "Medien- und Informationszentrum, Leuphana Universität Lüneburg",
                 "lang": "-"
             }
         ],
@@ -316,7 +316,7 @@
                         "IsSupplementTo"
                     ],
                     "freetext": [
-                        "Isaac, R., Cumming, G. S., Felipe-Lucia, M. R., & Mart\u00edn-L\u00f3pez, B. (2025). The forest beyond the trees: A network perspective on governing co-production of nature\u2019s contributions to people. Ambio, 54(11), 1835-1851."
+                        "Isaac, R., Cumming, G. S., Felipe-Lucia, M. R., & Martín-López, B. (2025). The forest beyond the trees: A network perspective on governing co-production of nature’s contributions to people. Ambio, 54(11), 1835-1851."
                     ],
                     "relatedIdentifier": [
                         "10.1007/s13280-025-02187-9"
@@ -431,9 +431,20 @@
                 "confidence": "-1"
             },
             {
+                "value": "7c93aaf6-d4b7-402a-94fa-5d87d5825f42",
+                "authority": "virtual::21890",
+                "confidence": "-1"
+            },
+            {
                 "value": "7084f45e-c3ba-4b31-9835-117119cda85b",
                 "qualifier": "latestForDiscovery",
                 "authority": "virtual::2507",
+                "confidence": "-1"
+            },
+            {
+                "value": "7c93aaf6-d4b7-402a-94fa-5d87d5825f42",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21890",
                 "confidence": "-1"
             }
         ],
@@ -467,7 +478,7 @@
         "doi": "10.48548/pubdata-217",
         "title": "Coding Set: Social Network Analysis Data for the PhD Thesis \"More than trees\"",
         "publisher": {
-            "name": "Medien- und Informationszentrum, Leuphana Universit\u00e4t L\u00fcneburg"
+            "name": "Medien- und Informationszentrum, Leuphana Universität Lüneburg"
         },
         "publicationYear": 2024,
         "resourceType": "Dataset",
@@ -486,9 +497,9 @@
                 "affiliation": []
             },
             {
-                "name": "Mart\u00edn-L\u00f3pez, Berta",
+                "name": "Martín-López, Berta",
                 "givenName": "Berta",
-                "familyName": "Mart\u00edn-L\u00f3pez",
+                "familyName": "Martín-López",
                 "nameIdentifiers": [
                     {
                         "schemeUri": "https://orcid.org",
@@ -505,7 +516,7 @@
                 "nameType": "Organizational",
                 "affiliation": [
                     {
-                        "name": "Leuphana Universit\u00e4t L\u00fcneburg",
+                        "name": "Leuphana Universität Lüneburg",
                         "affiliationIdentifier": "https://ror.org/02w2y2t16",
                         "affiliationIdentifierScheme": "ROR"
                     }
@@ -518,7 +529,7 @@
                 "nameType": "Organizational",
                 "affiliation": [
                     {
-                        "name": "Leuphana Universit\u00e4t L\u00fcneburg",
+                        "name": "Leuphana Universität Lüneburg",
                         "affiliationIdentifier": "https://ror.org/02w2y2t16",
                         "affiliationIdentifierScheme": "ROR"
                     }
@@ -531,7 +542,7 @@
                 "nameType": "Organizational",
                 "affiliation": [
                     {
-                        "name": "Leuphana Universit\u00e4t L\u00fcneburg",
+                        "name": "Leuphana Universität Lüneburg",
                         "affiliationIdentifier": "https://ror.org/02w2y2t16",
                         "affiliationIdentifierScheme": "ROR"
                     }
@@ -544,7 +555,7 @@
                 "nameType": "Organizational",
                 "affiliation": [
                     {
-                        "name": "Nieders\u00e4chsische Ministerium f\u00fcr Wissenschaft und Kultur",
+                        "name": "Niedersächsische Ministerium für Wissenschaft und Kultur",
                         "affiliationIdentifier": "https://ror.org/0116z8r77",
                         "affiliationIdentifierScheme": "ROR"
                     }
@@ -561,7 +572,8 @@
         ],
         "descriptions": [
             {
-                "description": "To identify relevant actors for the governance of co-produced forest nature's contributions to people (NCP) the researchers conducted a social-network analysis based on 39 semi-structured interviews with foresters and conservation managers. These interviews were conducted across three case study sites in Germany: Schorfheide-Chorin in the Northeast, Hainich-D\u00fcn in the Centre, and Schw\u00e4bische Alb in the Southwest. All three case study sites belong to the large-scale and long-term research platform Biodiversity Exploratories. The researchers employed a predefined coding set to analyse the interviews and grasp the relationships between different actors based on the anthropogenic capitals they used to co-produce forest nature's contributions to people (NCP). To secure the interviewees anonymity this coding cannot be published. Therefore, this data set is limited to this coding set.",
+                "lang": "en",
+                "description": "To identify relevant actors for the governance of co-produced forest nature's contributions to people (NCP) the researchers conducted a social-network analysis based on 39 semi-structured interviews with foresters and conservation managers. These interviews were conducted across three case study sites in Germany: Schorfheide-Chorin in the Northeast, Hainich-Dün in the Centre, and Schwäbische Alb in the Southwest. All three case study sites belong to the large-scale and long-term research platform Biodiversity Exploratories. The researchers employed a predefined coding set to analyse the interviews and grasp the relationships between different actors based on the anthropogenic capitals they used to co-produce forest nature's contributions to people (NCP). To secure the interviewees anonymity this coding cannot be published. Therefore, this data set is limited to this coding set.",
                 "descriptionType": "Abstract"
             },
             {
@@ -581,13 +593,13 @@
                 "subject": "Steuerungsprozesse"
             },
             {
-                "subject": "\u00d6kosystem"
+                "subject": "Ökosystem"
             },
             {
                 "subject": "Dienstleistung"
             },
             {
-                "subject": "Naturleistungen f\u00fcr den Menschen (NCP)"
+                "subject": "Naturleistungen für den Menschen (NCP)"
             },
             {
                 "subject": "Wald"
@@ -681,7 +693,6 @@
         ],
         "fundingReferences": [
             {
-                "schemeUri": "https://ror.org",
                 "awardTitle": "Effects of land management on the Supply and Distribution of ecosystem services (ESuDis)",
                 "funderName": "Deutsche Forschungsgemeinschaft (DFG)",
                 "awardNumber": "65300036",
@@ -694,7 +705,7 @@
         "state": "findable",
         "created": "2024-04-30T05:15:13.000Z",
         "registered": "2024-04-30T05:15:26.000Z",
-        "updated": "2026-03-04T13:15:16.000Z"
+        "updated": "2026-10-27T07:15:14.000Z"
     },
     "doi": "10.48548/pubdata-217",
     "license_uri": "https://creativecommons.org/licenses/by-nc/4.0/legalcode",

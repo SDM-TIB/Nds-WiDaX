@@ -1,7 +1,7 @@
 {
-    "repository_name": "Leuphana (The repository of the Leuphana University L\u00fcneburg)",
-    "type": "vdataset",
-    "source_metadata_created": "2023",
+    "repository_name": "PubData (Research data repository of Leuphana University Lüneburg)",
+    "type": "dataset",
+    "source_metadata_created": "",
     "source_metadata_modified": "",
     "owner_org": "leuphana",
     "authors": [
@@ -12,31 +12,31 @@
             "orcid": "0000-0002-0154-7943"
         },
         {
-            "author": "Wei\u00df, Fabio",
+            "author": "Weiß, Fabio",
             "givenName": "Fabio",
-            "familyName": "Wei\u00df",
+            "familyName": "Weiß",
             "orcid": "0000-0003-1078-1528"
         }
     ],
     "author_email": "",
     "doi": "10.48548/pubdata-23",
-    "doi_date_published": "2023",
+    "doi_date_published": "",
     "doi_publisher": "",
     "doi_status": "True",
     "license_id": "https://creativecommons.org/licenses/by-sa/4.0/legalcode",
     "license_title": "Creative Commons Attribution Share Alike 4.0 International",
     "name": "leu-doi-10-48548-pubdata-23",
-    "notes": "Ground beetles were caught from 1999 to 2022, between the beginning of May and the end of July each year, on 13 forest plots within one forest site (with the extension of approximately 1x1km) close to Eberswalde, Germany (52.820000, 13.790000). Not all plots were sampled each year and the researchers only included data from plots, which were sampled in three years or more. They used pitfall traps consisting of a 400ml glass jars positioned in a piece of PVC pipe, formaldehyde as trapping fluid and metal roofs. There were four pitfall traps at each plot, organised as either square or transect with approximately 20 meters between the traps. The layout of traps (square or transect) remained consistent for each plot throughout all sampled years. During the sampling period the traps were emptied three times, usually after four weeks (28 days), however, the exact sampling length occasionally varied. Prior to data analysis, the researchers excluded all data from traps that had been disturbed by factors such as rain, wild animals or vandalism. Abundances represent the sum of all individuals of species belonging to the Carabidae family that were caught in one pitfall trap during one sampling interval. This is an updated version of the dataset Eberswalde Carabid Abundances 1999-2021 (DOI: 10.48548/pubdata-11). It includes additional data sampled in 2022. Sampling abundances are no longer pooled for all traps per plot but listed for each trap individually.",
+    "notes": "Ground beetles were caught from 1999 to 2022, between the beginning of may and the end of july each year, on 13 forest plots within one forest site (with the extension of approximately 1x1km) close to eberswalde, germany (52.820000, 13.790000). not all plots were sampled each year and the researchers only included data from plots, which were sampled in three years or more. they used pitfall traps consisting of a 400ml glass jars positioned in a piece of pvc pipe, formaldehyde as trapping fluid and metal roofs. there were four pitfall traps at each plot, organised as either square or transect with approximately 20 meters between the traps. the layout of traps (square or transect) remained consistent for each plot throughout all sampled years. during the sampling period the traps were emptied three times, usually after four weeks (28 days), however, the exact sampling length occasionally varied. prior to data analysis, the researchers excluded all data from traps that had been disturbed by factors such as rain, wild animals or vandalism. abundances represent the sum of all individuals of species belonging to the carabidae family that were caught in one pitfall trap during one sampling interval. this is an updated version of the dataset eberswalde carabid abundances 1999-2021 (doi: 10.48548/pubdata-11). it includes additional data sampled in 2022. sampling abundances are no longer pooled for all traps per plot but listed for each trap individually.",
     "organization": {
         "approval_status": "approved",
-        "description": "The repository of the Leuphana University L\u00fcneburg.",
-        "display_name": "Leuphana (The repository of the Leuphana University L\u00fcneburg)",
+        "description": "PubData is the insti­tutional repo­sitory of Leuphana Uni­versity Lüneburg providing services for the archiving and publishing of results, objects and datasets generated during all research, study and teaching activities in the scientific spectrum of the Leuphana with the aim to share, disseminate and reuse research and teaching objects and resources. This includes literature, research data and contextual materials and other publication formats, called “alternative“ in the PubData context, e.g. audio recordings, web resources like blogs or websites as well as cartographic materials or open educational resources and many more.",
+        "display_name": "PubData (Research data repository of Leuphana University Lüneburg)",
         "image_display_url": "logo-leuphana.png",
         "image_url": "logo-leuphana.png",
         "is_organization": true,
         "name": "leuphana",
         "state": "active",
-        "title": "Leuphana (The repository of the Leuphana University L\u00fcneburg)",
+        "title": "PubData (Research data repository of Leuphana University Lüneburg)",
         "type": "organization"
     },
     "title": "Eberswalde carabid abundances 1999-2022",
@@ -45,19 +45,19 @@
     "publication_year": "2023",
     "subject_areas": [
         {
-            "subject_area_name": "Biodiversit\u00e4t"
+            "subject_area_name": "Biodiversität"
         }
     ],
     "tags": [
         {
-            "display_name": "Laufkfer",
-            "name": "Laufkfer",
+            "display_name": "Laufkäfer",
+            "name": "Laufkäfer",
             "state": "active",
             "vocabulary_id": null
         },
         {
-            "display_name": "Kfer",
-            "name": "Kfer",
+            "display_name": "Käfer",
+            "name": "Käfer",
             "state": "active",
             "vocabulary_id": null
         },
@@ -86,14 +86,14 @@
             "vocabulary_id": null
         },
         {
-            "display_name": "Biodiversitt",
-            "name": "Biodiversitt",
+            "display_name": "Biodiversität",
+            "name": "Biodiversität",
             "state": "active",
             "vocabulary_id": null
         },
         {
-            "display_name": "Insektenrckgang",
-            "name": "Insektenrckgang",
+            "display_name": "Insektenrückgang",
+            "name": "Insektenrückgang",
             "state": "active",
             "vocabulary_id": null
         },
@@ -160,7 +160,7 @@
     ],
     "publishers": [
         {
-            "publisher": "Medien- und Informationszentrum, Leuphana Universit\u00e4t L\u00fcneburg"
+            "publisher": "Medien- und Informationszentrum, Leuphana Universität Lüneburg"
         }
     ],
     "resource_type": "Dataset"

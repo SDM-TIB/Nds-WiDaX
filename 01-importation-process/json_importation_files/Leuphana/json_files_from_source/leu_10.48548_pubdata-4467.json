@@ -1,7 +1,7 @@
 {
     "header": {
         "identifier": "oai:pubdata.leuphana.de:20.500.14123/16925",
-        "datestamp": "2026-10-13T09:15:37Z",
+        "datestamp": "2026-10-15T10:48:05Z",
         "setSpecs": [
             "com_123456789_3",
             "col_123456789_4"
@@ -94,7 +94,7 @@
                 "lang": "de"
             },
             {
-                "value": "K\u00f6rperliche Verfassung",
+                "value": "Körperliche Verfassung",
                 "qualifier": "keyword",
                 "lang": "de"
             },
@@ -191,12 +191,12 @@
         ],
         "Affiliation": [
             {
-                "value": "Institut f\u00fcr Management und Psychologie (IMP)",
+                "value": "Institut für Management und Psychologie (IMP)",
                 "authority": "virtual::21272",
                 "confidence": "-1"
             },
             {
-                "value": "Fakult\u00e4t Management und Technologie",
+                "value": "Fakultät Management und Technologie",
                 "authority": "virtual::21273",
                 "confidence": "-1"
             }
@@ -238,7 +238,7 @@
             {
                 "value": "This dataset consists of the data of one of the experiments (Experiment 3) of the Menstrual Cycle Project. The experimental data examine and investigate the influence of the menstrual cycle on the participant's perceived work performance during their working hours, focusing in particular on task performance, contextual performance, and counterproductive behaviors.",
                 "qualifier": "Abstract",
-                "lang": "de"
+                "lang": "en"
             },
             {
                 "value": "Experiment (Field, Intervention)",
@@ -263,7 +263,7 @@
         ],
         "Publisher": [
             {
-                "value": "Medien- und Informationszentrum, Leuphana Universit\u00e4t L\u00fcneburg"
+                "value": "Medien- und Informationszentrum, Leuphana Universität Lüneburg"
             }
         ]
     },
@@ -356,7 +356,7 @@
         "doi": "10.48548/pubdata-4467",
         "title": "Menstrual Cycle Data",
         "publisher": {
-            "name": "Medien- und Informationszentrum, Leuphana Universit\u00e4t L\u00fcneburg"
+            "name": "Medien- und Informationszentrum, Leuphana Universität Lüneburg"
         },
         "publicationYear": 2026,
         "resourceType": "Dataset",
@@ -386,7 +386,7 @@
                 "nameType": "Organizational",
                 "affiliation": [
                     {
-                        "name": "Leuphana Universit\u00e4t L\u00fcneburg",
+                        "name": "Leuphana Universität Lüneburg",
                         "affiliationIdentifier": "https://ror.org/02w2y2t16",
                         "affiliationIdentifierScheme": "ROR"
                     }
@@ -399,7 +399,7 @@
                 "nameType": "Organizational",
                 "affiliation": [
                     {
-                        "name": "Leuphana Universit\u00e4t L\u00fcneburg",
+                        "name": "Leuphana Universität Lüneburg",
                         "affiliationIdentifier": "https://ror.org/02w2y2t16",
                         "affiliationIdentifierScheme": "ROR"
                     }
@@ -412,7 +412,7 @@
                 "nameType": "Organizational",
                 "affiliation": [
                     {
-                        "name": "Leuphana Universit\u00e4t L\u00fcneburg",
+                        "name": "Leuphana Universität Lüneburg",
                         "affiliationIdentifier": "https://ror.org/02w2y2t16",
                         "affiliationIdentifierScheme": "ROR"
                     }
@@ -425,7 +425,7 @@
                 "nameType": "Organizational",
                 "affiliation": [
                     {
-                        "name": "Nieders\u00e4chsische Ministerium f\u00fcr Wissenschaft und Kultur",
+                        "name": "Niedersächsische Ministerium für Wissenschaft und Kultur",
                         "affiliationIdentifier": "https://ror.org/0116z8r77",
                         "affiliationIdentifierScheme": "ROR"
                     }
@@ -454,7 +454,7 @@
         ],
         "descriptions": [
             {
-                "lang": "de",
+                "lang": "en",
                 "description": "This dataset consists of the data of one of the experiments (Experiment 3) of the Menstrual Cycle Project. The experimental data examine and investigate the influence of the menstrual cycle on the participant's perceived work performance during their working hours, focusing in particular on task performance, contextual performance, and counterproductive behaviors.",
                 "descriptionType": "Abstract"
             },
@@ -478,7 +478,7 @@
                 "subject": "Arbeitsleistung"
             },
             {
-                "subject": "K\u00f6rperliche Verfassung"
+                "subject": "Körperliche Verfassung"
             },
             {
                 "subject": "Psychosoziale Faktoren"
@@ -566,7 +566,7 @@
         "state": "findable",
         "created": "2026-10-13T09:15:36.000Z",
         "registered": "2026-10-13T09:15:37.000Z",
-        "updated": "2026-10-13T10:15:13.000Z"
+        "updated": "2026-10-15T11:15:14.000Z"
     },
     "doi": "10.48548/pubdata-4467",
     "license_uri": "https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode",
