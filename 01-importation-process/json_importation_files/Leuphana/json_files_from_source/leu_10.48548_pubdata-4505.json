@@ -1,0 +1,722 @@
+{
+    "header": {
+        "identifier": "oai:pubdata.leuphana.de:20.500.14123/17059",
+        "datestamp": "2026-10-20T08:31:53Z",
+        "setSpecs": [
+            "com_123456789_3",
+            "col_123456789_4"
+        ]
+    },
+    "dc": {
+        "contributor": [
+            {
+                "value": "Karaca, Dilek",
+                "qualifier": "author",
+                "authority": "virtual::21530",
+                "confidence": "-1"
+            },
+            {
+                "value": "Namdar, Bahadır",
+                "qualifier": "author",
+                "authority": "virtual::21531",
+                "confidence": "-1"
+            },
+            {
+                "value": "Güler Nalbantoğlu, Fulden",
+                "qualifier": "author",
+                "authority": "virtual::21532",
+                "confidence": "-1"
+            },
+            {
+                "value": "Tümer, Begümay",
+                "qualifier": "author",
+                "authority": "virtual::21533",
+                "confidence": "-1"
+            },
+            {
+                "value": "Aydin, Burak",
+                "qualifier": "author",
+                "authority": "virtual::21534",
+                "confidence": "-1"
+            }
+        ],
+        "date": [
+            {
+                "value": "2026-10-20T07:40:32Z",
+                "qualifier": "accessioned"
+            },
+            {
+                "value": "2026-10-20",
+                "qualifier": "issued"
+            }
+        ],
+        "identifier": [
+            {
+                "value": "https://hdl.handle.net/20.500.14123/17059",
+                "qualifier": "uri"
+            },
+            {
+                "value": "https://doi.org/10.48548/pubdata-4505",
+                "qualifier": "uri"
+            }
+        ],
+        "title": [
+            {
+                "value": "Supplementary Material: A Reliability Generalization Meta-Analysis of the Science Motivation Questionnaire II",
+                "lang": "en"
+            }
+        ],
+        "type": [
+            {
+                "value": "Dataset"
+            }
+        ]
+    },
+    "local": {
+        "ResourceType": [
+            {
+                "value": "Context Materials / Supporting information",
+                "qualifier": "kindsOfData"
+            },
+            {
+                "value": "Statistical Evaluations / Tables",
+                "qualifier": "kindsOfData"
+            }
+        ],
+        "Subject": [
+            {
+                "value": "Psychometrie",
+                "qualifier": "topic"
+            },
+            {
+                "value": "Psychometrie",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Metaanalyse",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Reliabilität",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Fragebogen",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Naturwissenschaftsunterricht",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Motivation",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Naturwissenschaften",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Empirische Forschung",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Psychometrics",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Meta-analysis",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Reliability",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Questionnnaire",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Science Education",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Motivation",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Science",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Empirical Research",
+                "qualifier": "keyword",
+                "lang": "en"
+            }
+        ],
+        "Description": [
+            {
+                "value": "These materials were previously published as a supplement to the linked original article, under CC-BY 4.0 license.",
+                "qualifier": "note",
+                "lang": "en"
+            },
+            {
+                "value": "Metaanalyse",
+                "qualifier": "methodsOther"
+            }
+        ],
+        "PublishingType": [
+            {
+                "value": "Parallel publication"
+            }
+        ],
+        "CreationContext": [
+            {
+                "value": "Research"
+            }
+        ],
+        "Affiliation": [
+            {
+                "value": "Fakultät Bildung",
+                "authority": "virtual::21535",
+                "confidence": "-1"
+            }
+        ],
+        "technical": [
+            {
+                "value": {
+                    "entityType": [
+                        "Person"
+                    ],
+                    "familyName": [
+                        "Karaca"
+                    ],
+                    "givenName": [
+                        "Dilek"
+                    ],
+                    "orcid": [
+                        "0000-0001-8004-4211"
+                    ]
+                },
+                "qualifier": "dc_contributor_author",
+                "authority": "virtual::21530",
+                "confidence": "-1"
+            },
+            {
+                "value": {
+                    "entityType": [
+                        "Person"
+                    ],
+                    "familyName": [
+                        "Namdar"
+                    ],
+                    "givenName": [
+                        "Bahadır"
+                    ],
+                    "orcid": [
+                        "0000-0002-5076-6034"
+                    ]
+                },
+                "qualifier": "dc_contributor_author",
+                "authority": "virtual::21531",
+                "confidence": "-1"
+            },
+            {
+                "value": {
+                    "entityType": [
+                        "Person"
+                    ],
+                    "familyName": [
+                        "Güler Nalbantoğlu"
+                    ],
+                    "givenName": [
+                        "Fulden"
+                    ],
+                    "orcid": [
+                        "0000-0002-1233-6666"
+                    ]
+                },
+                "qualifier": "dc_contributor_author",
+                "authority": "virtual::21532",
+                "confidence": "-1"
+            },
+            {
+                "value": {
+                    "entityType": [
+                        "Person"
+                    ],
+                    "familyName": [
+                        "Tümer"
+                    ],
+                    "givenName": [
+                        "Begümay"
+                    ],
+                    "orcid": [
+                        "0000-0003-4708-2034"
+                    ]
+                },
+                "qualifier": "dc_contributor_author",
+                "authority": "virtual::21533",
+                "confidence": "-1"
+            },
+            {
+                "value": {
+                    "entityType": [
+                        "Person"
+                    ],
+                    "familyName": [
+                        "Aydin"
+                    ],
+                    "givenName": [
+                        "Burak"
+                    ],
+                    "orcid": [
+                        "0000-0003-4462-1784"
+                    ]
+                },
+                "qualifier": "dc_contributor_author",
+                "authority": "virtual::21534",
+                "confidence": "-1"
+            }
+        ]
+    },
+    "DataCite": {
+        "Date": [
+            {
+                "value": "2011 - 2024",
+                "qualifier": "Coverage"
+            },
+            {
+                "value": "2024",
+                "qualifier": "Collected"
+            }
+        ],
+        "Description": [
+            {
+                "value": "The published materials are supplement to the paper \"A Reliability Generalization Meta-Analysis of the Science Motivation Questionnaire II\". The supplementary materials contain (1) information about the coding procedure, the study characteristics included in the total and subscales of the scale, coefficient alpha distribution for SMQ-II subscale, descriptive information of included and excluded studies, the applied REGEMA Checklist (Reliability Generalization Meta Analysis), the R code, and (2) the table of the analysed studies. Articles were obtained for the study sample by querying the Web of Science, ERIC, Scopus, and ProQuest databases with the search terms Science Motivation Questionnaire II and SMQ II. The search was limited to articles published in or after 2011, when the SMQ-II scale was first used. Searching for SMQ-II from 2011–2024 yielded a total of 259 studies, 76 of which were duplicate publications. Of the 183 studies included in the full-text review, 78 studies were excluded from the analysis because they did not meet the criteria. The meta-analysis was conducted with 49 studies: 40 articles (81.63%) and 9 theses (18.37%). The studies were conducted in over 20 countries, including the USA (the majority at 36.73%), Germany, Indonesia, Brazil, China, Greece, and Turkey. 36 studies applied the SMQ-II scale in English (73.47%), while 13 studies applied it in eleven different languages (26.53%), including Portuguese, Greek, German, Chinese, Spanish, Russian, and Turkish. While 44.90% of the studies involved university students, 55.10% of the sample consisted of students at lower educational levels. The studies obtained data from 21,046 people in total.",
+                "qualifier": "Abstract",
+                "lang": "en"
+            },
+            {
+                "value": "Content coding",
+                "qualifier": "Methods"
+            }
+        ],
+        "Language": [
+            {
+                "value": "eng"
+            }
+        ],
+        "PublicationYear": [
+            {
+                "value": "2026"
+            }
+        ],
+        "Publisher": [
+            {
+                "value": "Medien- und Informationszentrum, Leuphana Universität Lüneburg"
+            }
+        ],
+        "RelatedIdentifier": [
+            {
+                "value": {
+                    "freetext": [
+                        "Karaca, D., Namdar, B., Nalbantoğlu, F. G., Tümer, B., & Aydin, B. (2026). A Reliability Generalization Meta-Analysis of the Science Motivation Questionnaire II. International Journal of Science and Mathematics Education, 24(2), Artikel 16."
+                    ],
+                    "relatedIdentifier": [
+                        "10.1007/s10763-025-10637-9"
+                    ],
+                    "relatedIdentifierType": [
+                        "DOI"
+                    ],
+                    "relationType": [
+                        "IsSupplementTo"
+                    ]
+                }
+            }
+        ]
+    },
+    "dspace": {
+        "entity": [
+            {
+                "value": "Publication",
+                "qualifier": "type"
+            }
+        ]
+    },
+    "relation": {
+        "isAuthorOfPublication": [
+            {
+                "value": "840bfc8d-63de-46de-bde9-6a3f83714ead",
+                "authority": "virtual::21530",
+                "confidence": "-1"
+            },
+            {
+                "value": "57ee2b6b-7e80-45ae-81a7-2f6a3960bc37",
+                "authority": "virtual::21531",
+                "confidence": "-1"
+            },
+            {
+                "value": "39a3d12d-9054-45bb-a46f-8e313032f29c",
+                "authority": "virtual::21532",
+                "confidence": "-1"
+            },
+            {
+                "value": "7ee8f900-56f8-46a4-91a0-9d14ceaafc6c",
+                "authority": "virtual::21533",
+                "confidence": "-1"
+            },
+            {
+                "value": "29e86009-58e5-4a27-aae8-91356f98fe92",
+                "authority": "virtual::21534",
+                "confidence": "-1"
+            },
+            {
+                "value": "840bfc8d-63de-46de-bde9-6a3f83714ead",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21530",
+                "confidence": "-1"
+            },
+            {
+                "value": "57ee2b6b-7e80-45ae-81a7-2f6a3960bc37",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21531",
+                "confidence": "-1"
+            },
+            {
+                "value": "39a3d12d-9054-45bb-a46f-8e313032f29c",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21532",
+                "confidence": "-1"
+            },
+            {
+                "value": "7ee8f900-56f8-46a4-91a0-9d14ceaafc6c",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21533",
+                "confidence": "-1"
+            },
+            {
+                "value": "29e86009-58e5-4a27-aae8-91356f98fe92",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21534",
+                "confidence": "-1"
+            }
+        ],
+        "isAffiliationOfPublication": [
+            {
+                "value": "393478e9-b4d8-46bd-b83c-c2b8fb037972",
+                "authority": "virtual::21535",
+                "confidence": "-1"
+            },
+            {
+                "value": "393478e9-b4d8-46bd-b83c-c2b8fb037972",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21535",
+                "confidence": "-1"
+            }
+        ],
+        "isPOfIR_IsSupplementedBy_": [
+            {
+                "value": "2d0b3baf-5348-4c37-b3ae-e0aebe76306d",
+                "authority": "virtual::21540",
+                "confidence": "-1"
+            },
+            {
+                "value": "2d0b3baf-5348-4c37-b3ae-e0aebe76306d",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21540",
+                "confidence": "-1"
+            }
+        ]
+    },
+    "others": {
+        "has-open-bitstream-licenses": [
+            {
+                "value": "true"
+            }
+        ],
+        "access-status": [
+            {
+                "value": "open.access"
+            }
+        ]
+    },
+    "doi_metadata": {
+        "doi": "10.48548/pubdata-4505",
+        "title": "Supplementary Material: A Reliability Generalization Meta-Analysis of the Science Motivation Questionnaire II",
+        "publisher": {
+            "name": "Medien- und Informationszentrum, Leuphana Universität Lüneburg"
+        },
+        "publicationYear": 2026,
+        "resourceType": "Dataset",
+        "creators": [
+            {
+                "name": "Karaca, Dilek",
+                "givenName": "Dilek",
+                "familyName": "Karaca",
+                "nameIdentifiers": [
+                    {
+                        "schemeUri": "https://orcid.org",
+                        "nameIdentifier": "https://orcid.org/0000-0001-8004-4211",
+                        "nameIdentifierScheme": "ORCID"
+                    }
+                ],
+                "affiliation": []
+            },
+            {
+                "name": "Namdar, Bahadır",
+                "givenName": "Bahadır",
+                "familyName": "Namdar",
+                "nameIdentifiers": [
+                    {
+                        "schemeUri": "https://orcid.org",
+                        "nameIdentifier": "https://orcid.org/0000-0002-5076-6034",
+                        "nameIdentifierScheme": "ORCID"
+                    }
+                ],
+                "affiliation": []
+            },
+            {
+                "name": "Güler Nalbantoğlu, Fulden",
+                "givenName": "Fulden",
+                "familyName": "Güler Nalbantoğlu",
+                "nameIdentifiers": [
+                    {
+                        "schemeUri": "https://orcid.org",
+                        "nameIdentifier": "https://orcid.org/0000-0002-1233-6666",
+                        "nameIdentifierScheme": "ORCID"
+                    }
+                ],
+                "affiliation": []
+            },
+            {
+                "name": "Tümer, Begümay",
+                "givenName": "Begümay",
+                "familyName": "Tümer",
+                "nameIdentifiers": [
+                    {
+                        "schemeUri": "https://orcid.org",
+                        "nameIdentifier": "https://orcid.org/0000-0003-4708-2034",
+                        "nameIdentifierScheme": "ORCID"
+                    }
+                ],
+                "affiliation": []
+            },
+            {
+                "name": "Aydin, Burak",
+                "givenName": "Burak",
+                "familyName": "Aydin",
+                "nameIdentifiers": [
+                    {
+                        "schemeUri": "https://orcid.org",
+                        "nameIdentifier": "https://orcid.org/0000-0003-4462-1784",
+                        "nameIdentifierScheme": "ORCID"
+                    }
+                ],
+                "affiliation": []
+            }
+        ],
+        "contributors": [
+            {
+                "name": "Medien- und Informationszentrum",
+                "nameType": "Organizational",
+                "affiliation": [
+                    {
+                        "name": "Leuphana Universität Lüneburg",
+                        "affiliationIdentifier": "https://ror.org/02w2y2t16",
+                        "affiliationIdentifierScheme": "ROR"
+                    }
+                ],
+                "contributorType": "DataCurator",
+                "nameIdentifiers": []
+            },
+            {
+                "name": "Medien- und Informationszentrum",
+                "nameType": "Organizational",
+                "affiliation": [
+                    {
+                        "name": "Leuphana Universität Lüneburg",
+                        "affiliationIdentifier": "https://ror.org/02w2y2t16",
+                        "affiliationIdentifierScheme": "ROR"
+                    }
+                ],
+                "contributorType": "DataManager",
+                "nameIdentifiers": []
+            },
+            {
+                "name": "Medien- und Informationszentrum",
+                "nameType": "Organizational",
+                "affiliation": [
+                    {
+                        "name": "Leuphana Universität Lüneburg",
+                        "affiliationIdentifier": "https://ror.org/02w2y2t16",
+                        "affiliationIdentifierScheme": "ROR"
+                    }
+                ],
+                "contributorType": "HostingInstitution",
+                "nameIdentifiers": []
+            },
+            {
+                "name": "Technische Informationsbibliothek (TIB) Hannover",
+                "nameType": "Organizational",
+                "affiliation": [
+                    {
+                        "name": "Niedersächsische Ministerium für Wissenschaft und Kultur",
+                        "affiliationIdentifier": "https://ror.org/0116z8r77",
+                        "affiliationIdentifierScheme": "ROR"
+                    }
+                ],
+                "contributorType": "RegistrationAgency",
+                "nameIdentifiers": [
+                    {
+                        "schemeUri": "https://ror.org",
+                        "nameIdentifier": "https://ror.org/04aj4c181",
+                        "nameIdentifierScheme": "ROR"
+                    }
+                ]
+            }
+        ],
+        "descriptions": [
+            {
+                "lang": "en",
+                "description": "The published materials are supplement to the paper \"A Reliability Generalization Meta-Analysis of the Science Motivation Questionnaire II\". The supplementary materials contain (1) information about the coding procedure, the study characteristics included in the total and subscales of the scale, coefficient alpha distribution for SMQ-II subscale, descriptive information of included and excluded studies, the applied REGEMA Checklist (Reliability Generalization Meta Analysis), the R code, and (2) the table of the analysed studies. Articles were obtained for the study sample by querying the Web of Science, ERIC, Scopus, and ProQuest databases with the search terms Science Motivation Questionnaire II and SMQ II. The search was limited to articles published in or after 2011, when the SMQ-II scale was first used. Searching for SMQ-II from 2011–2024 yielded a total of 259 studies, 76 of which were duplicate publications. Of the 183 studies included in the full-text review, 78 studies were excluded from the analysis because they did not meet the criteria. The meta-analysis was conducted with 49 studies: 40 articles (81.63%) and 9 theses (18.37%). The studies were conducted in over 20 countries, including the USA (the majority at 36.73%), Germany, Indonesia, Brazil, China, Greece, and Turkey. 36 studies applied the SMQ-II scale in English (73.47%), while 13 studies applied it in eleven different languages (26.53%), including Portuguese, Greek, German, Chinese, Spanish, Russian, and Turkish. While 44.90% of the studies involved university students, 55.10% of the sample consisted of students at lower educational levels. The studies obtained data from 21,046 people in total.",
+                "descriptionType": "Abstract"
+            },
+            {
+                "description": "Content coding",
+                "descriptionType": "Methods"
+            },
+            {
+                "description": "ESM original name: 10763_2025_10637_MOESM1_ESM.docx",
+                "descriptionType": "TechnicalInfo"
+            },
+            {
+                "description": "ESM original name: 10763_2025_10637_MOESM2_ESM.xlsx",
+                "descriptionType": "TechnicalInfo"
+            }
+        ],
+        "subjects": [
+            {
+                "subject": "Psychometrie"
+            },
+            {
+                "subject": "Metaanalyse"
+            },
+            {
+                "subject": "Reliabilität"
+            },
+            {
+                "subject": "Fragebogen"
+            },
+            {
+                "subject": "Naturwissenschaftsunterricht"
+            },
+            {
+                "subject": "Motivation"
+            },
+            {
+                "subject": "Naturwissenschaften"
+            },
+            {
+                "subject": "Empirische Forschung"
+            },
+            {
+                "subject": "Psychometrics"
+            },
+            {
+                "subject": "Meta-analysis"
+            },
+            {
+                "subject": "Reliability"
+            },
+            {
+                "subject": "Questionnnaire"
+            },
+            {
+                "subject": "Science Education"
+            },
+            {
+                "subject": "Science"
+            },
+            {
+                "subject": "Empirical Research"
+            }
+        ],
+        "dates": [
+            {
+                "date": "2026-10-20",
+                "dateType": "Accepted"
+            },
+            {
+                "date": "2026-10-20",
+                "dateType": "Issued"
+            },
+            {
+                "date": "2011/2024",
+                "dateType": "Coverage"
+            },
+            {
+                "date": "2024/2024",
+                "dateType": "Collected"
+            }
+        ],
+        "language": "en",
+        "relatedIdentifiers": [
+            {
+                "relationType": "IsSupplementTo",
+                "relatedIdentifier": "10.1007/s10763-025-10637-9",
+                "relatedIdentifierType": "DOI"
+            }
+        ],
+        "rightsList": [
+            {
+                "rights": "Anonymous"
+            },
+            {
+                "lang": "en-US",
+                "rights": "Creative Commons Attribution 4.0 International",
+                "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+                "schemeUri": "https://spdx.org/licenses/",
+                "rightsIdentifier": "cc-by-4.0",
+                "rightsIdentifierScheme": "SPDX"
+            },
+            {
+                "rights": "Anonymous"
+            },
+            {
+                "lang": "en-US",
+                "rights": "Creative Commons Attribution 4.0 International",
+                "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+                "schemeUri": "https://spdx.org/licenses/",
+                "rightsIdentifier": "cc-by-4.0",
+                "rightsIdentifierScheme": "SPDX"
+            }
+        ],
+        "geoLocations": [],
+        "fundingReferences": [],
+        "url": "https://pubdata.leuphana.de/handle/20.500.14123/17059",
+        "schemaVersion": "http://datacite.org/schema/kernel-4",
+        "state": "findable",
+        "created": "2026-10-20T08:15:16.000Z",
+        "registered": "2026-10-20T08:15:44.000Z",
+        "updated": "2026-10-20T09:15:18.000Z"
+    },
+    "doi": "10.48548/pubdata-4505",
+    "license_uri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "license": "Creative Commons Attribution 4.0 International"
+}

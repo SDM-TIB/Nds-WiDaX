@@ -1,0 +1,608 @@
+{
+    "header": {
+        "identifier": "oai:pubdata.leuphana.de:20.500.14123/16871",
+        "datestamp": "2026-10-15T11:15:36Z",
+        "setSpecs": [
+            "com_123456789_3",
+            "col_123456789_4"
+        ]
+    },
+    "dc": {
+        "contributor": [
+            {
+                "value": "Ebeloe, Celine",
+                "qualifier": "author",
+                "authority": "virtual::21421",
+                "confidence": "-1"
+            },
+            {
+                "value": "Wehrden, Henrik von",
+                "qualifier": "author",
+                "authority": "virtual::21422",
+                "confidence": "-1"
+            },
+            {
+                "value": "Rieckmann, Marco",
+                "qualifier": "author",
+                "authority": "virtual::21423",
+                "confidence": "-1"
+            }
+        ],
+        "date": [
+            {
+                "value": "2026-10-15T10:47:36Z",
+                "qualifier": "accessioned"
+            },
+            {
+                "value": "2026-10-15",
+                "qualifier": "issued"
+            }
+        ],
+        "identifier": [
+            {
+                "value": "https://hdl.handle.net/20.500.14123/16871",
+                "qualifier": "uri"
+            },
+            {
+                "value": "https://doi.org/10.48548/pubdata-4439",
+                "qualifier": "uri"
+            }
+        ],
+        "title": [
+            {
+                "value": "Reference list of reviewed papers for the article \"Addressing Eco-Anxiety: A Scoping Review of Coping Strategies, Supportive Practices, and Interventions\"",
+                "lang": "en"
+            }
+        ],
+        "type": [
+            {
+                "value": "Dataset"
+            }
+        ]
+    },
+    "local": {
+        "ResourceType": [
+            {
+                "value": "Bibliography",
+                "qualifier": "kindsOfData"
+            }
+        ],
+        "DataCollector": [
+            {
+                "value": "Ebeloe, Celine",
+                "authority": "virtual::21433",
+                "confidence": "-1"
+            }
+        ],
+        "RightsHolder": [
+            {
+                "value": "Ebeloe, Celine",
+                "authority": "virtual::21435",
+                "confidence": "-1"
+            }
+        ],
+        "Subject": [
+            {
+                "value": "Emotionen",
+                "qualifier": "topic"
+            },
+            {
+                "value": "Systematic Review",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Forschungsliteratur",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Angst",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Klimawandel",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Klima",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Emotion",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Bewältigungsstrategie",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Umweltbewusstsein",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Systematic Review",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Research Literature",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Anxiety",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Climate Change",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Climate",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Emotion",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Coping Strategy",
+                "qualifier": "keyword",
+                "lang": "en"
+            }
+        ],
+        "PublishingType": [
+            {
+                "value": "First publication"
+            }
+        ],
+        "CreationContext": [
+            {
+                "value": "Research"
+            }
+        ],
+        "Affiliation": [
+            {
+                "value": "Methodenzentrum",
+                "authority": "virtual::21436",
+                "confidence": "-1"
+            }
+        ],
+        "technical": [
+            {
+                "value": {
+                    "entityType": [
+                        "Person"
+                    ],
+                    "familyName": [
+                        "Ebeloe"
+                    ],
+                    "givenName": [
+                        "Celine"
+                    ]
+                },
+                "qualifier": "dc_contributor_author",
+                "authority": "virtual::21421",
+                "confidence": "-1"
+            },
+            {
+                "value": {
+                    "entityType": [
+                        "Person"
+                    ],
+                    "familyName": [
+                        "Wehrden"
+                    ],
+                    "givenName": [
+                        "Henrik von"
+                    ],
+                    "orcid": [
+                        "0000-0003-2087-5552"
+                    ],
+                    "gnd": [
+                        "142263834"
+                    ]
+                },
+                "qualifier": "dc_contributor_author",
+                "authority": "virtual::21422",
+                "confidence": "-1"
+            },
+            {
+                "value": {
+                    "entityType": [
+                        "Person"
+                    ],
+                    "familyName": [
+                        "Rieckmann"
+                    ],
+                    "givenName": [
+                        "Marco"
+                    ],
+                    "orcid": [
+                        "0000-0002-1212-7346"
+                    ],
+                    "gnd": [
+                        "130225207"
+                    ]
+                },
+                "qualifier": "dc_contributor_author",
+                "authority": "virtual::21423",
+                "confidence": "-1"
+            }
+        ]
+    },
+    "DataCite": {
+        "Date": [
+            {
+                "value": "1993 - 2025",
+                "qualifier": "Coverage"
+            },
+            {
+                "value": "2025-09 -",
+                "qualifier": "Collected"
+            }
+        ],
+        "Description": [
+            {
+                "value": "This scoping review explores eco-anxiety and existing coping mechanisms as well as supportive practices and tested interventions. The authors conducted the review in September 2025 via Scopus and included 476 papers. Eco-anxiety, often described as chronic fear of environmental doom, encompasses a range of emotions related to climate change and broader environmental issues. While eco-anxiety can motivate change, it can also negatively impact well-being.",
+                "qualifier": "Abstract",
+                "lang": "en"
+            },
+            {
+                "value": "Literature analysis / Systematic review",
+                "qualifier": "Methods"
+            }
+        ],
+        "Language": [
+            {
+                "value": "eng"
+            }
+        ],
+        "PublicationYear": [
+            {
+                "value": "2026"
+            }
+        ],
+        "Publisher": [
+            {
+                "value": "Medien- und Informationszentrum, Leuphana Universität Lüneburg"
+            }
+        ]
+    },
+    "dspace": {
+        "entity": [
+            {
+                "value": "Publication",
+                "qualifier": "type"
+            }
+        ]
+    },
+    "relation": {
+        "isAuthorOfPublication": [
+            {
+                "value": "85db22ff-a3a4-461d-a82e-79937ae24de5",
+                "authority": "virtual::21421",
+                "confidence": "-1"
+            },
+            {
+                "value": "b58cd055-322f-47fe-9c04-396d4f8c0173",
+                "authority": "virtual::21422",
+                "confidence": "-1"
+            },
+            {
+                "value": "b0b211dd-9cac-4e4b-997a-9f75dc8eabc8",
+                "authority": "virtual::21423",
+                "confidence": "-1"
+            },
+            {
+                "value": "85db22ff-a3a4-461d-a82e-79937ae24de5",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21421",
+                "confidence": "-1"
+            },
+            {
+                "value": "b58cd055-322f-47fe-9c04-396d4f8c0173",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21422",
+                "confidence": "-1"
+            },
+            {
+                "value": "b0b211dd-9cac-4e4b-997a-9f75dc8eabc8",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21423",
+                "confidence": "-1"
+            }
+        ],
+        "isRightsHolderOfPublication": [
+            {
+                "value": "85db22ff-a3a4-461d-a82e-79937ae24de5",
+                "authority": "virtual::21435",
+                "confidence": "-1"
+            },
+            {
+                "value": "85db22ff-a3a4-461d-a82e-79937ae24de5"
+            },
+            {
+                "value": "85db22ff-a3a4-461d-a82e-79937ae24de5",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21435",
+                "confidence": "-1"
+            }
+        ],
+        "isAffiliationOfPublication": [
+            {
+                "value": "64d0c73e-bb42-4098-a4c8-f01f348eb273",
+                "authority": "virtual::21436",
+                "confidence": "-1"
+            },
+            {
+                "value": "64d0c73e-bb42-4098-a4c8-f01f348eb273",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21436",
+                "confidence": "-1"
+            }
+        ],
+        "isDataCollectorOfPublication": [
+            {
+                "value": "85db22ff-a3a4-461d-a82e-79937ae24de5",
+                "authority": "virtual::21433",
+                "confidence": "-1"
+            },
+            {
+                "value": "85db22ff-a3a4-461d-a82e-79937ae24de5",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21433",
+                "confidence": "-1"
+            }
+        ]
+    },
+    "others": {
+        "has-open-bitstream-licenses": [
+            {
+                "value": "true"
+            }
+        ],
+        "access-status": [
+            {
+                "value": "open.access"
+            }
+        ]
+    },
+    "doi_metadata": {
+        "doi": "10.48548/pubdata-4439",
+        "title": "Reference list of reviewed papers for the article \"Addressing Eco-Anxiety: A Scoping Review of Coping Strategies, Supportive Practices, and Interventions\"",
+        "publisher": {
+            "name": "Medien- und Informationszentrum, Leuphana Universität Lüneburg"
+        },
+        "publicationYear": 2026,
+        "resourceType": "Dataset",
+        "creators": [
+            {
+                "name": "Ebeloe, Celine",
+                "givenName": "Celine",
+                "familyName": "Ebeloe",
+                "affiliation": [],
+                "nameIdentifiers": []
+            },
+            {
+                "name": "Wehrden, Henrik von",
+                "givenName": "Henrik von",
+                "familyName": "Wehrden",
+                "nameIdentifiers": [
+                    {
+                        "schemeUri": "https://orcid.org",
+                        "nameIdentifier": "https://orcid.org/0000-0003-2087-5552",
+                        "nameIdentifierScheme": "ORCID"
+                    },
+                    {
+                        "schemeUri": "https://d-nb.info/gnd/",
+                        "nameIdentifier": "142263834",
+                        "nameIdentifierScheme": "GND"
+                    }
+                ],
+                "affiliation": []
+            },
+            {
+                "name": "Rieckmann, Marco",
+                "givenName": "Marco",
+                "familyName": "Rieckmann",
+                "nameIdentifiers": [
+                    {
+                        "schemeUri": "https://orcid.org",
+                        "nameIdentifier": "https://orcid.org/0000-0002-1212-7346",
+                        "nameIdentifierScheme": "ORCID"
+                    },
+                    {
+                        "schemeUri": "https://d-nb.info/gnd/",
+                        "nameIdentifier": "130225207",
+                        "nameIdentifierScheme": "GND"
+                    }
+                ],
+                "affiliation": []
+            }
+        ],
+        "contributors": [
+            {
+                "name": "Medien- und Informationszentrum",
+                "nameType": "Organizational",
+                "affiliation": [
+                    {
+                        "name": "Leuphana Universität Lüneburg",
+                        "affiliationIdentifier": "https://ror.org/02w2y2t16",
+                        "affiliationIdentifierScheme": "ROR"
+                    }
+                ],
+                "contributorType": "DataCurator",
+                "nameIdentifiers": []
+            },
+            {
+                "name": "Medien- und Informationszentrum",
+                "nameType": "Organizational",
+                "affiliation": [
+                    {
+                        "name": "Leuphana Universität Lüneburg",
+                        "affiliationIdentifier": "https://ror.org/02w2y2t16",
+                        "affiliationIdentifierScheme": "ROR"
+                    }
+                ],
+                "contributorType": "DataManager",
+                "nameIdentifiers": []
+            },
+            {
+                "name": "Medien- und Informationszentrum",
+                "nameType": "Organizational",
+                "affiliation": [
+                    {
+                        "name": "Leuphana Universität Lüneburg",
+                        "affiliationIdentifier": "https://ror.org/02w2y2t16",
+                        "affiliationIdentifierScheme": "ROR"
+                    }
+                ],
+                "contributorType": "HostingInstitution",
+                "nameIdentifiers": []
+            },
+            {
+                "name": "Technische Informationsbibliothek (TIB) Hannover",
+                "nameType": "Organizational",
+                "affiliation": [
+                    {
+                        "name": "Niedersächsische Ministerium für Wissenschaft und Kultur",
+                        "affiliationIdentifier": "https://ror.org/0116z8r77",
+                        "affiliationIdentifierScheme": "ROR"
+                    }
+                ],
+                "contributorType": "RegistrationAgency",
+                "nameIdentifiers": [
+                    {
+                        "schemeUri": "https://ror.org",
+                        "nameIdentifier": "https://ror.org/04aj4c181",
+                        "nameIdentifierScheme": "ROR"
+                    }
+                ]
+            },
+            {
+                "name": "Ebeloe, Celine",
+                "contributorType": "DataCollector",
+                "affiliation": [],
+                "nameIdentifiers": []
+            },
+            {
+                "name": "Ebeloe, Celine",
+                "contributorType": "RightsHolder",
+                "affiliation": [],
+                "nameIdentifiers": []
+            }
+        ],
+        "descriptions": [
+            {
+                "lang": "en",
+                "description": "This scoping review explores eco-anxiety and existing coping mechanisms as well as supportive practices and tested interventions. The authors conducted the review in September 2025 via Scopus and included 476 papers. Eco-anxiety, often described as chronic fear of environmental doom, encompasses a range of emotions related to climate change and broader environmental issues. While eco-anxiety can motivate change, it can also negatively impact well-being.",
+                "descriptionType": "Abstract"
+            },
+            {
+                "description": "Literature analysis / Systematic review",
+                "descriptionType": "Methods"
+            },
+            {
+                "description": "The attached document offers the full list of references that were used for the purpose of a scoping review.",
+                "descriptionType": "TechnicalInfo"
+            }
+        ],
+        "subjects": [
+            {
+                "subject": "Systematic Review"
+            },
+            {
+                "subject": "Forschungsliteratur"
+            },
+            {
+                "subject": "Angst"
+            },
+            {
+                "subject": "Klimawandel"
+            },
+            {
+                "subject": "Klima"
+            },
+            {
+                "subject": "Emotion"
+            },
+            {
+                "subject": "Bewältigungsstrategie"
+            },
+            {
+                "subject": "Umweltbewusstsein"
+            },
+            {
+                "subject": "Research Literature"
+            },
+            {
+                "subject": "Anxiety"
+            },
+            {
+                "subject": "Climate Change"
+            },
+            {
+                "subject": "Climate"
+            },
+            {
+                "subject": "Coping Strategy"
+            }
+        ],
+        "dates": [
+            {
+                "date": "2026-10-15",
+                "dateType": "Accepted"
+            },
+            {
+                "date": "2026-10-15",
+                "dateType": "Issued"
+            },
+            {
+                "date": "1993/2025",
+                "dateType": "Coverage"
+            },
+            {
+                "date": "2025-09/2025-09",
+                "dateType": "Collected"
+            }
+        ],
+        "language": "en",
+        "relatedIdentifiers": [],
+        "rightsList": [
+            {
+                "rights": "Anonymous"
+            },
+            {
+                "lang": "en-US",
+                "rights": "Creative Commons Attribution Non Commercial 4.0 International",
+                "rightsUri": "https://creativecommons.org/licenses/by-nc/4.0/legalcode",
+                "schemeUri": "https://spdx.org/licenses/",
+                "rightsIdentifier": "cc-by-nc-4.0",
+                "rightsIdentifierScheme": "SPDX"
+            }
+        ],
+        "geoLocations": [],
+        "fundingReferences": [],
+        "url": "https://pubdata.leuphana.de/handle/20.500.14123/16871",
+        "schemaVersion": "http://datacite.org/schema/kernel-4",
+        "state": "findable",
+        "created": "2026-10-15T11:15:34.000Z",
+        "registered": "2026-10-15T11:15:35.000Z",
+        "updated": "2026-10-15T12:15:13.000Z"
+    },
+    "doi": "10.48548/pubdata-4439",
+    "license_uri": "https://creativecommons.org/licenses/by-nc/4.0/legalcode",
+    "license": "Creative Commons Attribution Non Commercial 4.0 International"
+}

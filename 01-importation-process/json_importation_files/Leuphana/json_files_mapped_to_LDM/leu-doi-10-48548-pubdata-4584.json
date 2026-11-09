@@ -1,0 +1,209 @@
+{
+    "repository_name": "PubData (Research data repository of Leuphana University Lüneburg)",
+    "type": "dataset",
+    "source_metadata_created": "",
+    "source_metadata_modified": "",
+    "owner_org": "leuphana",
+    "authors": [
+        {
+            "author": "Warneke, Konstantin",
+            "givenName": "Konstantin",
+            "familyName": "Warneke",
+            "orcid": "0000-0003-4964-2867"
+        },
+        {
+            "author": "Siegel, Stanislav Dimitri",
+            "givenName": "Stanislav Dimitri",
+            "familyName": "Siegel",
+            "orcid": "0009-0008-0906-9203"
+        },
+        {
+            "author": "Afonso, José",
+            "givenName": "José",
+            "familyName": "Afonso",
+            "orcid": "0000-0002-2038-393X"
+        },
+        {
+            "author": "Herbsleb, Marco",
+            "givenName": "Marco",
+            "familyName": "Herbsleb",
+            "orcid": "0009-0009-4376-8582"
+        },
+        {
+            "author": "Wallot, Sebastian",
+            "givenName": "Sebastian",
+            "familyName": "Wallot",
+            "orcid": "0000-0002-3626-3940"
+        }
+    ],
+    "author_email": "",
+    "doi": "10.48548/pubdata-4584",
+    "doi_date_published": "",
+    "doi_publisher": "",
+    "doi_status": "True",
+    "license_id": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "license_title": "Creative Commons Attribution 4.0 International",
+    "name": "leu-doi-10-48548-pubdata-4584",
+    "notes": "The document is supplement to the article \"how much habituation is enough? an r application for ad hoc content-related limits of acceptance in behavioral research\" introducing a software package that allows predefining acceptable measurement limits (limits of acceptance) in behavioral research to evaluate the sufficiency of task habituation to gauge individual error sources. the package implements a comprehensive test–retest evaluation in order to improve transparency of data quality reporting in psychological and cognitive research. the provided material consists of simulated data to illustrate the different scenarios of the bland-altman analysis provided in the manuscript, and the reliability metrics for the different scenarios calculated on the data.",
+    "organization": {
+        "approval_status": "approved",
+        "description": "PubData is the insti­tutional repo­sitory of Leuphana Uni­versity Lüneburg providing services for the archiving and publishing of results, objects and datasets generated during all research, study and teaching activities in the scientific spectrum of the Leuphana with the aim to share, disseminate and reuse research and teaching objects and resources. This includes literature, research data and contextual materials and other publication formats, called “alternative“ in the PubData context, e.g. audio recordings, web resources like blogs or websites as well as cartographic materials or open educational resources and many more.",
+        "display_name": "PubData (Research data repository of Leuphana University Lüneburg)",
+        "image_display_url": "logo-leuphana.png",
+        "image_url": "logo-leuphana.png",
+        "is_organization": true,
+        "name": "leuphana",
+        "state": "active",
+        "title": "PubData (Research data repository of Leuphana University Lüneburg)",
+        "type": "organization"
+    },
+    "title": "How much habituation is enough? an r application for ad hoc content-related limits of acceptance in behavioral research - supplementary material",
+    "url": "https://doi.org/10.48548/pubdata-4584",
+    "citation": [],
+    "publication_year": "2026",
+    "subject_areas": [
+        {
+            "subject_area_name": "Evaluationsforschung"
+        }
+    ],
+    "tags": [
+        {
+            "display_name": "Messung",
+            "name": "Messung",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Messinstrument",
+            "name": "Messinstrument",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Messverfahren",
+            "name": "Messverfahren",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Test",
+            "name": "Test",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Evaluation",
+            "name": "Evaluation",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Reliabilität",
+            "name": "Reliabilität",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Habituation",
+            "name": "Habituation",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Datenqualität",
+            "name": "Datenqualität",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Empirische Forschung",
+            "name": "Empirische Forschung",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Psychologische Forschung",
+            "name": "Psychologische Forschung",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Kognitive Forschung",
+            "name": "Kognitive Forschung",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Measurement",
+            "name": "Measurement",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Measurement Tool",
+            "name": "Measurement Tool",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Measurement Method",
+            "name": "Measurement Method",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Test",
+            "name": "Test",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Evaluation",
+            "name": "Evaluation",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Reliability",
+            "name": "Reliability",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Habituation",
+            "name": "Habituation",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Data Quality",
+            "name": "Data Quality",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Empirical Research",
+            "name": "Empirical Research",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Psychological Research",
+            "name": "Psychological Research",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Cognitive Research",
+            "name": "Cognitive Research",
+            "state": "active",
+            "vocabulary_id": null
+        }
+    ],
+    "publishers": [
+        {
+            "publisher": "Medien- und Informationszentrum, Leuphana Universität Lüneburg"
+        }
+    ],
+    "resource_type": "Dataset"
+}

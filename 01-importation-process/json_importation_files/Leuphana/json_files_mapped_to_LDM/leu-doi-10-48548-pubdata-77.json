@@ -1,0 +1,191 @@
+{
+    "repository_name": "PubData (Research data repository of Leuphana University Lüneburg)",
+    "type": "dataset",
+    "source_metadata_created": "",
+    "source_metadata_modified": "",
+    "owner_org": "leuphana",
+    "authors": [
+        {
+            "author": "Olsson, Oliver",
+            "givenName": "Oliver",
+            "familyName": "Olsson",
+            "orcid": "0000-0003-0082-1442"
+        },
+        {
+            "author": "Logunova, Evgenia",
+            "givenName": "Evgenia",
+            "familyName": "Logunova",
+            "orcid": ""
+        },
+        {
+            "author": "Suk, Morten",
+            "givenName": "Morten",
+            "familyName": "Suk",
+            "orcid": ""
+        },
+        {
+            "author": "Kümmerer, Klaus",
+            "givenName": "Klaus",
+            "familyName": "Kümmerer",
+            "orcid": "0000-0003-2027-6488"
+        }
+    ],
+    "author_email": "",
+    "doi": "10.48548/pubdata-77",
+    "doi_date_published": "",
+    "doi_publisher": "",
+    "doi_status": "True",
+    "license_id": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "license_title": "Creative Commons Attribution 4.0 International",
+    "name": "leu-doi-10-48548-pubdata-77",
+    "notes": "Closed bottle test (cbt) is a simple test to evaluate the ready biodegradability of an organic compound in the environment. it was performed according to the oecd test guidelines (oecd, 1992) using a low bacterial density (2 drops stp effluent/l), low nutrient content, and at room temperature (20 ± 1 °c) in the dark. the test system consisted of four different series, each series run in parallel. the readily biodegradable sodium acetate and the test substance used in the test were adjusted to a concentration corresponding to 5 mg l−1 theoretical oxygen demand without nitrification (thodnh3). all test bottles were inoculated with an aliquot from the effluent of the municipal sewage treatment plant (stp) in agl lüneburg, germany (144,000 inhabitant equivalents). throughout the test, the biochemical oxygen demand (bod) was monitored by measuring the dissolved oxygen concentration. a test compound is classified as “readily biodegradable” if biodegradation, expressed as a percentage of oxygen consumed in the test bottle, exceeds 60% within a period of 10 days after the oxygen consumption reached 10% thod. toxicity was assessed by comparing oxygen consumption, as measured in the toxicity controls, with the predicted level calculated based on the oxygen consumption in the quality control and in the test bottles, respectively. toxicity controls allow for the recognition of false negative results caused by the toxicity of the test compound against the degrading bacteria. --- validity criteria (all must be fulfilled): (1) the difference of the double determination on day 28 must not be more than 20%. (2) the toxicity control must not be less than 25% degraded on day 14. (3) the oxygen consumption of the blank must be less than 1.5 mg/l on day 28. (4) the oxygen concentration of the test preparations must not be less than 0.5 mg/l. (5) the quality control must be 60% degraded on day 14. --- the data set includes for each tested substance: the smilescode, the biodegradation rate in % of the two test runs, the mean value of these two test results as a basis for the classification easily biodegradable, yes (1) or no (0).",
+    "organization": {
+        "approval_status": "approved",
+        "description": "PubData is the insti­tutional repo­sitory of Leuphana Uni­versity Lüneburg providing services for the archiving and publishing of results, objects and datasets generated during all research, study and teaching activities in the scientific spectrum of the Leuphana with the aim to share, disseminate and reuse research and teaching objects and resources. This includes literature, research data and contextual materials and other publication formats, called “alternative“ in the PubData context, e.g. audio recordings, web resources like blogs or websites as well as cartographic materials or open educational resources and many more.",
+        "display_name": "PubData (Research data repository of Leuphana University Lüneburg)",
+        "image_display_url": "logo-leuphana.png",
+        "image_url": "logo-leuphana.png",
+        "is_organization": true,
+        "name": "leuphana",
+        "state": "active",
+        "title": "PubData (Research data repository of Leuphana University Lüneburg)",
+        "type": "organization"
+    },
+    "title": "Experimental data on ready biodegradability, oecd 301d (closed bottle test), 2023, v1",
+    "url": "https://doi.org/10.48548/pubdata-77",
+    "citation": [],
+    "publication_year": "2024",
+    "subject_areas": [
+        {
+            "subject_area_name": "Green Chemistry"
+        }
+    ],
+    "tags": [
+        {
+            "display_name": "Biologische Abbaubarkeit",
+            "name": "Biologische Abbaubarkeit",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Experiment",
+            "name": "Experiment",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Test",
+            "name": "Test",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Nachhaltige Chemie",
+            "name": "Nachhaltige Chemie",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Klärwasser",
+            "name": "Klärwasser",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Abwasser",
+            "name": "Abwasser",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Grüne Chemie",
+            "name": "Grüne Chemie",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Messung",
+            "name": "Messung",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Sauerstoffgehalt",
+            "name": "Sauerstoffgehalt",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Giftigkeit",
+            "name": "Giftigkeit",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Biodegradability",
+            "name": "Biodegradability",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Experiment",
+            "name": "Experiment",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Test",
+            "name": "Test",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Sustainable Chemistry",
+            "name": "Sustainable Chemistry",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Sewage Water",
+            "name": "Sewage Water",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Effluent",
+            "name": "Effluent",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Green Chemistry",
+            "name": "Green Chemistry",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Assessment",
+            "name": "Assessment",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Oxygen Concentration",
+            "name": "Oxygen Concentration",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Toxicity",
+            "name": "Toxicity",
+            "state": "active",
+            "vocabulary_id": null
+        }
+    ],
+    "publishers": [
+        {
+            "publisher": "Medien- und Informationszentrum, Leuphana Universität Lüneburg"
+        }
+    ],
+    "resource_type": "Dataset"
+}

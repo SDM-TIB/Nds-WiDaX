@@ -1,0 +1,644 @@
+{
+    "header": {
+        "identifier": "oai:pubdata.leuphana.de:20.500.14123/17158",
+        "datestamp": "2026-10-23T05:15:35Z",
+        "setSpecs": [
+            "com_123456789_3",
+            "col_123456789_4"
+        ]
+    },
+    "dc": {
+        "contributor": [
+            {
+                "value": "Schnarr, Lena",
+                "qualifier": "author",
+                "authority": "virtual::21763",
+                "confidence": "-1"
+            },
+            {
+                "value": "Olsson, Oliver",
+                "qualifier": "author",
+                "authority": "virtual::21764",
+                "confidence": "-1"
+            },
+            {
+                "value": "Kümmerer, Klaus",
+                "qualifier": "author",
+                "authority": "virtual::21765",
+                "confidence": "-1"
+            }
+        ],
+        "date": [
+            {
+                "value": "2026-10-23T04:32:41Z",
+                "qualifier": "accessioned"
+            },
+            {
+                "value": "2026-10-23",
+                "qualifier": "issued"
+            }
+        ],
+        "identifier": [
+            {
+                "value": "https://hdl.handle.net/20.500.14123/17158",
+                "qualifier": "uri"
+            },
+            {
+                "value": "https://doi.org/10.48548/pubdata-4542",
+                "qualifier": "uri"
+            }
+        ],
+        "title": [
+            {
+                "value": "Biodegradation of flavonoids – Influences of structural features: Supplementary Information",
+                "lang": "en"
+            }
+        ],
+        "type": [
+            {
+                "value": "Dataset"
+            }
+        ]
+    },
+    "local": {
+        "ResourceType": [
+            {
+                "value": "Context Materials / Supporting information",
+                "qualifier": "kindsOfData"
+            }
+        ],
+        "Subject": [
+            {
+                "value": "Green Chemistry",
+                "qualifier": "topic"
+            },
+            {
+                "value": "Abbau",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Flavonoide",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Biologische Abbaubarkeit",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Transformation",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Ersatz",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Naturstoff",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Transformationsprodukt",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Nachhaltige Chemie",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Grüne Chemie",
+                "qualifier": "keyword",
+                "lang": "de"
+            },
+            {
+                "value": "Degradation",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Flavonoids",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Biodegradability",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Transformation",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Substitute",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Natural Procuct",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Transformation Product",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Sustainable Chemistry",
+                "qualifier": "keyword",
+                "lang": "en"
+            },
+            {
+                "value": "Green Chemistry",
+                "qualifier": "keyword",
+                "lang": "en"
+            }
+        ],
+        "Description": [
+            {
+                "value": "This document was previously published in 2024 under CC-BY-NC-ND 4.0 license, as a supplement to the linked original article.",
+                "qualifier": "note",
+                "lang": "en"
+            }
+        ],
+        "PublishingType": [
+            {
+                "value": "Parallel publication"
+            }
+        ],
+        "CreationContext": [
+            {
+                "value": "Research"
+            }
+        ],
+        "Affiliation": [
+            {
+                "value": "Institut für Nachhaltige Chemie (INSC)",
+                "authority": "virtual::21766",
+                "confidence": "-1"
+            },
+            {
+                "value": "Fakultät Nachhaltigkeit",
+                "authority": "virtual::21767",
+                "confidence": "-1"
+            }
+        ],
+        "technical": [
+            {
+                "value": {
+                    "entityType": [
+                        "Person"
+                    ],
+                    "familyName": [
+                        "Schnarr"
+                    ],
+                    "givenName": [
+                        "Lena"
+                    ],
+                    "orcid": [
+                        "0000-0003-3879-7791"
+                    ]
+                },
+                "qualifier": "dc_contributor_author",
+                "authority": "virtual::21763",
+                "confidence": "-1"
+            },
+            {
+                "value": {
+                    "entityType": [
+                        "Person"
+                    ],
+                    "familyName": [
+                        "Olsson"
+                    ],
+                    "givenName": [
+                        "Oliver"
+                    ],
+                    "orcid": [
+                        "0000-0003-0082-1442"
+                    ],
+                    "gnd": [
+                        "140577270"
+                    ]
+                },
+                "qualifier": "dc_contributor_author",
+                "authority": "virtual::21764",
+                "confidence": "-1"
+            },
+            {
+                "value": {
+                    "entityType": [
+                        "Person"
+                    ],
+                    "familyName": [
+                        "Kümmerer"
+                    ],
+                    "givenName": [
+                        "Klaus"
+                    ],
+                    "orcid": [
+                        "0000-0003-2027-6488"
+                    ],
+                    "gnd": [
+                        "118066382"
+                    ]
+                },
+                "qualifier": "dc_contributor_author",
+                "authority": "virtual::21765",
+                "confidence": "-1"
+            }
+        ]
+    },
+    "DataCite": {
+        "Description": [
+            {
+                "value": "This document is the supplement to the article \"Biodegradation of flavonoids – Influences of structural features\". The study intended to gain a better understanding of the biodegradability of flavonoids and the influence of structural features. Firstly, the ultimate biodegradation of 19 flavonoids was investigated with the Closed Bottle Test (CBT) according to the OECD guideline 301 D. Secondly, primary degradation of 4 selected flavonoids was compared at conditions representing biodegradation, abiotic degradation, and mixed substrates by monitoring the flavonoids' concentrations with HPLC-UV/vis. The supplementary materials provide tables and figures to the article, i.e. (a) an overview of the different flavonoid groups, (b) an overview of used chemicals and solvents, (c) wavelength used for quantification and limits of quantification (LOQ) and detection (LOD) for flavonoids selected for a more detailed analysis, (d) CBT results of the 19 selected flavonoids, and (e) the course of concentration in the individual replicates of the 4 flavonoids eriodictyol, hesperetin, luteolin, and diosmetin in the biodegradation, abiotic and mixed substrate samples.",
+                "qualifier": "Abstract",
+                "lang": "en"
+            },
+            {
+                "value": "Experiment (Laboratory)",
+                "qualifier": "Methods"
+            }
+        ],
+        "Language": [
+            {
+                "value": "eng"
+            }
+        ],
+        "PublicationYear": [
+            {
+                "value": "2026"
+            }
+        ],
+        "Publisher": [
+            {
+                "value": "Medien- und Informationszentrum, Leuphana Universität Lüneburg"
+            }
+        ],
+        "RelatedIdentifier": [
+            {
+                "value": {
+                    "freetext": [
+                        "Schnarr, L., Olsson, O., & Kümmerer, K. (2024). Biodegradation of flavonoids – Influences of structural features. Chemosphere, 359, Article 142234"
+                    ],
+                    "relatedIdentifier": [
+                        "10.1016/j.chemosphere.2024.142234"
+                    ],
+                    "relatedIdentifierType": [
+                        "DOI"
+                    ],
+                    "relationType": [
+                        "IsSupplementTo"
+                    ]
+                }
+            }
+        ]
+    },
+    "dspace": {
+        "entity": [
+            {
+                "value": "Publication",
+                "qualifier": "type"
+            }
+        ]
+    },
+    "relation": {
+        "isAuthorOfPublication": [
+            {
+                "value": "9c46b437-5fb4-4fd7-ad2b-ce19e85cd025",
+                "authority": "virtual::21763",
+                "confidence": "-1"
+            },
+            {
+                "value": "46b0cb36-d9b5-429a-930a-9dee62213354",
+                "authority": "virtual::21764",
+                "confidence": "-1"
+            },
+            {
+                "value": "c854d259-c767-477b-8d0e-73096b5f0250",
+                "authority": "virtual::21765",
+                "confidence": "-1"
+            },
+            {
+                "value": "9c46b437-5fb4-4fd7-ad2b-ce19e85cd025",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21763",
+                "confidence": "-1"
+            },
+            {
+                "value": "46b0cb36-d9b5-429a-930a-9dee62213354",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21764",
+                "confidence": "-1"
+            },
+            {
+                "value": "c854d259-c767-477b-8d0e-73096b5f0250",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21765",
+                "confidence": "-1"
+            }
+        ],
+        "isAffiliationOfPublication": [
+            {
+                "value": "9df554d3-9c1e-42bd-97cd-58b4baf51d28",
+                "authority": "virtual::21766",
+                "confidence": "-1"
+            },
+            {
+                "value": "ae74fec2-edcd-49d1-8508-f9f42cb46807",
+                "authority": "virtual::21767",
+                "confidence": "-1"
+            },
+            {
+                "value": "9df554d3-9c1e-42bd-97cd-58b4baf51d28",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21766",
+                "confidence": "-1"
+            },
+            {
+                "value": "ae74fec2-edcd-49d1-8508-f9f42cb46807",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21767",
+                "confidence": "-1"
+            }
+        ],
+        "isPOfIR_HasPart_": [
+            {
+                "value": "10473f65-3eb9-4c14-a6a4-7a60fafa6971",
+                "authority": "virtual::21771",
+                "confidence": "-1"
+            },
+            {
+                "value": "10473f65-3eb9-4c14-a6a4-7a60fafa6971",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21771",
+                "confidence": "-1"
+            }
+        ],
+        "isPOfIR_IsSupplementedBy_": [
+            {
+                "value": "daec7e07-e3fe-4f3a-9c6a-0dd63b66afd9",
+                "authority": "virtual::21768",
+                "confidence": "-1"
+            },
+            {
+                "value": "daec7e07-e3fe-4f3a-9c6a-0dd63b66afd9",
+                "qualifier": "latestForDiscovery",
+                "authority": "virtual::21768",
+                "confidence": "-1"
+            }
+        ]
+    },
+    "others": {
+        "has-open-bitstream-licenses": [
+            {
+                "value": "true"
+            }
+        ],
+        "access-status": [
+            {
+                "value": "open.access"
+            }
+        ]
+    },
+    "doi_metadata": {
+        "doi": "10.48548/pubdata-4542",
+        "title": "Biodegradation of flavonoids – Influences of structural features: Supplementary Information",
+        "publisher": {
+            "name": "Medien- und Informationszentrum, Leuphana Universität Lüneburg"
+        },
+        "publicationYear": 2026,
+        "resourceType": "Dataset",
+        "creators": [
+            {
+                "name": "Schnarr, Lena",
+                "givenName": "Lena",
+                "familyName": "Schnarr",
+                "nameIdentifiers": [
+                    {
+                        "schemeUri": "https://orcid.org",
+                        "nameIdentifier": "https://orcid.org/0000-0003-3879-7791",
+                        "nameIdentifierScheme": "ORCID"
+                    }
+                ],
+                "affiliation": []
+            },
+            {
+                "name": "Olsson, Oliver",
+                "givenName": "Oliver",
+                "familyName": "Olsson",
+                "nameIdentifiers": [
+                    {
+                        "schemeUri": "https://orcid.org",
+                        "nameIdentifier": "https://orcid.org/0000-0003-0082-1442",
+                        "nameIdentifierScheme": "ORCID"
+                    },
+                    {
+                        "schemeUri": "https://d-nb.info/gnd/",
+                        "nameIdentifier": "140577270",
+                        "nameIdentifierScheme": "GND"
+                    }
+                ],
+                "affiliation": []
+            },
+            {
+                "name": "Kümmerer, Klaus",
+                "givenName": "Klaus",
+                "familyName": "Kümmerer",
+                "nameIdentifiers": [
+                    {
+                        "schemeUri": "https://orcid.org",
+                        "nameIdentifier": "https://orcid.org/0000-0003-2027-6488",
+                        "nameIdentifierScheme": "ORCID"
+                    },
+                    {
+                        "schemeUri": "https://d-nb.info/gnd/",
+                        "nameIdentifier": "118066382",
+                        "nameIdentifierScheme": "GND"
+                    }
+                ],
+                "affiliation": []
+            }
+        ],
+        "contributors": [
+            {
+                "name": "Medien- und Informationszentrum",
+                "nameType": "Organizational",
+                "affiliation": [
+                    {
+                        "name": "Leuphana Universität Lüneburg",
+                        "affiliationIdentifier": "https://ror.org/02w2y2t16",
+                        "affiliationIdentifierScheme": "ROR"
+                    }
+                ],
+                "contributorType": "DataCurator",
+                "nameIdentifiers": []
+            },
+            {
+                "name": "Medien- und Informationszentrum",
+                "nameType": "Organizational",
+                "affiliation": [
+                    {
+                        "name": "Leuphana Universität Lüneburg",
+                        "affiliationIdentifier": "https://ror.org/02w2y2t16",
+                        "affiliationIdentifierScheme": "ROR"
+                    }
+                ],
+                "contributorType": "DataManager",
+                "nameIdentifiers": []
+            },
+            {
+                "name": "Medien- und Informationszentrum",
+                "nameType": "Organizational",
+                "affiliation": [
+                    {
+                        "name": "Leuphana Universität Lüneburg",
+                        "affiliationIdentifier": "https://ror.org/02w2y2t16",
+                        "affiliationIdentifierScheme": "ROR"
+                    }
+                ],
+                "contributorType": "HostingInstitution",
+                "nameIdentifiers": []
+            },
+            {
+                "name": "Technische Informationsbibliothek (TIB) Hannover",
+                "nameType": "Organizational",
+                "affiliation": [
+                    {
+                        "name": "Niedersächsische Ministerium für Wissenschaft und Kultur",
+                        "affiliationIdentifier": "https://ror.org/0116z8r77",
+                        "affiliationIdentifierScheme": "ROR"
+                    }
+                ],
+                "contributorType": "RegistrationAgency",
+                "nameIdentifiers": [
+                    {
+                        "schemeUri": "https://ror.org",
+                        "nameIdentifier": "https://ror.org/04aj4c181",
+                        "nameIdentifierScheme": "ROR"
+                    }
+                ]
+            }
+        ],
+        "descriptions": [
+            {
+                "lang": "en",
+                "description": "This document is the supplement to the article \"Biodegradation of flavonoids – Influences of structural features\". The study intended to gain a better understanding of the biodegradability of flavonoids and the influence of structural features. Firstly, the ultimate biodegradation of 19 flavonoids was investigated with the Closed Bottle Test (CBT) according to the OECD guideline 301 D. Secondly, primary degradation of 4 selected flavonoids was compared at conditions representing biodegradation, abiotic degradation, and mixed substrates by monitoring the flavonoids' concentrations with HPLC-UV/vis. The supplementary materials provide tables and figures to the article, i.e. (a) an overview of the different flavonoid groups, (b) an overview of used chemicals and solvents, (c) wavelength used for quantification and limits of quantification (LOQ) and detection (LOD) for flavonoids selected for a more detailed analysis, (d) CBT results of the 19 selected flavonoids, and (e) the course of concentration in the individual replicates of the 4 flavonoids eriodictyol, hesperetin, luteolin, and diosmetin in the biodegradation, abiotic and mixed substrate samples.",
+                "descriptionType": "Abstract"
+            },
+            {
+                "description": "Experiment (Laboratory)",
+                "descriptionType": "Methods"
+            },
+            {
+                "description": "ESM original name: 1-s2.0-S0045653524011275-mmc1.docx, converted to pdf",
+                "descriptionType": "TechnicalInfo"
+            }
+        ],
+        "subjects": [
+            {
+                "subject": "Abbau"
+            },
+            {
+                "subject": "Flavonoide"
+            },
+            {
+                "subject": "Biologische Abbaubarkeit"
+            },
+            {
+                "subject": "Transformation"
+            },
+            {
+                "subject": "Ersatz"
+            },
+            {
+                "subject": "Naturstoff"
+            },
+            {
+                "subject": "Transformationsprodukt"
+            },
+            {
+                "subject": "Nachhaltige Chemie"
+            },
+            {
+                "subject": "Grüne Chemie"
+            },
+            {
+                "subject": "Degradation"
+            },
+            {
+                "subject": "Flavonoids"
+            },
+            {
+                "subject": "Biodegradability"
+            },
+            {
+                "subject": "Substitute"
+            },
+            {
+                "subject": "Natural Procuct"
+            },
+            {
+                "subject": "Transformation Product"
+            },
+            {
+                "subject": "Sustainable Chemistry"
+            },
+            {
+                "subject": "Green Chemistry"
+            }
+        ],
+        "dates": [
+            {
+                "date": "2026-10-23",
+                "dateType": "Accepted"
+            },
+            {
+                "date": "2026-10-23",
+                "dateType": "Issued"
+            }
+        ],
+        "language": "en",
+        "relatedIdentifiers": [
+            {
+                "relationType": "IsSupplementTo",
+                "relatedIdentifier": "10.1016/j.chemosphere.2024.142234",
+                "relatedIdentifierType": "DOI"
+            }
+        ],
+        "rightsList": [
+            {
+                "rights": "Anonymous"
+            },
+            {
+                "lang": "en-US",
+                "rights": "Creative Commons Attribution Non Commercial No Derivatives 4.0 International",
+                "rightsUri": "https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode",
+                "schemeUri": "https://spdx.org/licenses/",
+                "rightsIdentifier": "cc-by-nc-nd-4.0",
+                "rightsIdentifierScheme": "SPDX"
+            }
+        ],
+        "geoLocations": [],
+        "fundingReferences": [],
+        "url": "https://pubdata.leuphana.de/handle/20.500.14123/17158",
+        "schemaVersion": "http://datacite.org/schema/kernel-4",
+        "state": "findable",
+        "created": "2026-10-23T05:15:15.000Z",
+        "registered": "2026-10-23T05:15:34.000Z",
+        "updated": "2026-10-23T06:15:16.000Z"
+    },
+    "doi": "10.48548/pubdata-4542",
+    "license_uri": "https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode",
+    "license": "Creative Commons Attribution Non Commercial No Derivatives 4.0 International"
+}

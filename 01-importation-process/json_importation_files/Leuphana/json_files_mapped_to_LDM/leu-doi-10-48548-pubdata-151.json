@@ -1,0 +1,161 @@
+{
+    "repository_name": "PubData (Research data repository of Leuphana University Lüneburg)",
+    "type": "dataset",
+    "source_metadata_created": "",
+    "source_metadata_modified": "",
+    "owner_org": "leuphana",
+    "authors": [
+        {
+            "author": "Amsel, Ann-Kathrin",
+            "givenName": "Ann-Kathrin",
+            "familyName": "Amsel",
+            "orcid": "0000-0003-1097-4063"
+        },
+        {
+            "author": "Olsson, Oliver",
+            "givenName": "Oliver",
+            "familyName": "Olsson",
+            "orcid": "0000-0003-0082-1442"
+        },
+        {
+            "author": "Kümmerer, Klaus",
+            "givenName": "Klaus",
+            "familyName": "Kümmerer",
+            "orcid": "0000-0003-2027-6488"
+        }
+    ],
+    "author_email": "",
+    "doi": "10.48548/pubdata-151",
+    "doi_date_published": "",
+    "doi_publisher": "",
+    "doi_status": "True",
+    "license_id": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "license_title": "Creative Commons Attribution 4.0 International",
+    "name": "leu-doi-10-48548-pubdata-151",
+    "notes": "The data set contains biodegradability data according to oecd 301d  (closed bottle test) for ionic liquids. two data sources were used to compile oecd 301d data: (a) data from the leuphana institute of sustainable chemistry (insc) in-house biodegradation experiments and (b) literature data. the literature data and the insc in-house data was combined. two data sets were compiled: set il contains just ionic liquids and set ilni contains ionic liquids and non-ionic compounds. duplicates were combined to one ionic liquid by calculating the mean biodegradation rate. negative biodegradation rates were zeroed. in case several tests per substance were conducted, the mean value was calculated. the biodegradability data was classified in red: 0–19%, amber: 20–59%, green: ≥60%.",
+    "organization": {
+        "approval_status": "approved",
+        "description": "PubData is the insti­tutional repo­sitory of Leuphana Uni­versity Lüneburg providing services for the archiving and publishing of results, objects and datasets generated during all research, study and teaching activities in the scientific spectrum of the Leuphana with the aim to share, disseminate and reuse research and teaching objects and resources. This includes literature, research data and contextual materials and other publication formats, called “alternative“ in the PubData context, e.g. audio recordings, web resources like blogs or websites as well as cartographic materials or open educational resources and many more.",
+        "display_name": "PubData (Research data repository of Leuphana University Lüneburg)",
+        "image_display_url": "logo-leuphana.png",
+        "image_url": "logo-leuphana.png",
+        "is_organization": true,
+        "name": "leuphana",
+        "state": "active",
+        "title": "PubData (Research data repository of Leuphana University Lüneburg)",
+        "type": "organization"
+    },
+    "title": "Ready biodegradability data of ionic liquids, oecd 301d (closed bottle test), 2024, v1",
+    "url": "https://doi.org/10.48548/pubdata-151",
+    "citation": [],
+    "publication_year": "2024",
+    "subject_areas": [
+        {
+            "subject_area_name": "Green Chemistry"
+        }
+    ],
+    "tags": [
+        {
+            "display_name": "Biologische Abbaubarkeit",
+            "name": "Biologische Abbaubarkeit",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Experiment",
+            "name": "Experiment",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Test",
+            "name": "Test",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Nachhaltige Chemie",
+            "name": "Nachhaltige Chemie",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Ionische Flüssigkeiten",
+            "name": "Ionische Flüssigkeiten",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Salze",
+            "name": "Salze",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Grüne Chemie",
+            "name": "Grüne Chemie",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Messung",
+            "name": "Messung",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Biodegradability",
+            "name": "Biodegradability",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Experiment",
+            "name": "Experiment",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Test",
+            "name": "Test",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Sustainable Chemistry",
+            "name": "Sustainable Chemistry",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Ionic Liquids",
+            "name": "Ionic Liquids",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Salts",
+            "name": "Salts",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Green Chemistry",
+            "name": "Green Chemistry",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Assessment",
+            "name": "Assessment",
+            "state": "active",
+            "vocabulary_id": null
+        }
+    ],
+    "publishers": [
+        {
+            "publisher": "Medien- und Informationszentrum, Leuphana Universität Lüneburg"
+        }
+    ],
+    "resource_type": "Dataset"
+}
