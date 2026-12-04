@@ -6,11 +6,23 @@ First, we symlink the output from the importation process into the RDFizer input
 
 
 ```
-cd process-validation/KG-creation-process/rdfizer_input/
+cd process-validation/02-KG-creation-process/rdfizer_input/
 ln -s ../../01-importation-process/preprocessed-datasets/GOE.json GOE.json
 ln -s ../../01-importation-process/preprocessed-datasets/LEO.json LEO.json
+ln -s ../../01-importation-process/preprocessed-datasets/LEU.json LEU.json
 ln -s ../../01-importation-process/preprocessed-datasets/LUH.json LUH.json
 ln -s ../../01-importation-process/preprocessed-datasets/OSN.json OSN.json
+```
+
+Next, we create for each JSON file a corresponding `<repository>_mapping.ttl` file, including the mappings from source to target metadata schema. To do so, we copy and adapt from `../../../02-kg-creation-process/RDFizer_mappings/mapping.ttl` to obtain:
+
+```
+ls *.ttl
+GOE_mapping.ttl
+LEO_mapping.ttl
+LEU_mapping.ttl
+LUH_mapping.ttl  
+OSN_mapping.ttl
 ```
 
 ## 2. Running SDM-RDFizer
@@ -32,6 +44,7 @@ All output files – the knowledge graph triples – are stored in the [rdfizer_
 rdfizer_triples/
 ├ GOE.nt
 ├ LEO.nt
+├ LEU.nt
 ├ LUH.nt
 └ OSN.nt
 ```

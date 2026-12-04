@@ -11,19 +11,21 @@ class KG_creation:
 		Parameters:
 		----------
 		repo : str
-			The repository name (e.g., "GOE", "LEO", "LUH", "OSN").
+			The repository name (e.g., "GOE", "LEO", "LEU", "LUH", "OSN").
 		outfile : str
 			The path to the output file where the preprocessed data will be saved.
 		"""
-		self.kg_domain = "http://localhost:5002"
+		self.kg_domain = "http://ndswidax11.test.service.tib.eu/"
 		if repo == "GOE":
-			self.input_folder = "Mapping_files/json_importation_files/Goettingen/json_files_mapped_to_LDM/" # jsons mapped to LDM
+			self.input_folder = "01-importation-process/json_importation_files/Goettingen/json_files_mapped_to_LDM/" # jsons mapped to LDM
 		elif repo == "LEO":
-			self.input_folder = "Mapping_files/json_importation_files/Leopard/json_files_mapped_to_LDM/"
+			self.input_folder = "01-importation-process/json_importation_files/Leopard/json_files_mapped_to_LDM/"
+		elif repo == "LEU":
+			self.input_folder = "01-importation-process/json_importation_files/Leuphana/json_files_mapped_to_LDM/"
 		elif repo == "LUH":
-			self.input_folder = "Mapping_files/json_importation_files/LUH/json_files_mapped_to_LDM/"
+			self.input_folder = "01-importation-process/json_importation_files/LUH/json_files_mapped_to_LDM/"
 		elif repo == "OSN":
-			self.input_folder = "Mapping_files/json_importation_files/OsnaData/json_files_mapped_to_LDM/"
+			self.input_folder = "01-importation-process/json_importation_files/OsnaData/json_files_mapped_to_LDM/"
 		self.output_file = outfile
 
 	@staticmethod
@@ -97,7 +99,7 @@ class KG_creation:
 
 if __name__ == "__main__":
 	if len(sys.argv) == 1:
-		exit("Need at least one argument:\tWhich repo to parse dataset files from (GOE, LEO, LUH, OSN)?\nOptional second argument:\tOutput file path (default: process-validation/01-importation-process/preprocessed-datasets/<repo>.json)")
+		exit("Need at least one argument:\tWhich repo to parse dataset files from (GOE, LEO, LEU, LUH, OSN)?\nOptional second argument:\tOutput file path (default: process-validation/01-importation-process/preprocessed-datasets/<repo>.json)")
 	elif len(sys.argv) == 2:
 		repo = sys.argv[1]
 		outfile=f"process-validation/01-importation-process/preprocessed-datasets/{repo}.json"
