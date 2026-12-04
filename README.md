@@ -93,4 +93,9 @@ Developed by [Mauricio Brunet](https://github.com/Rmbruno11) and [Jasmin Frangen
 🌐 [Website](https://service.tib.eu/ldm_ndswidax/ldmservice/) *(coming soon)*  
 ✍️ [GitHub issues](https://github.com/SDM-TIB/Nds-WiDaX-mappings/issues)
 
+## Funding
+
+The project **Nds-WiDaX: Semantically Enriched Knowledge Graph for Linking Research Data Repositories in Lower Saxony** is funded by the programme **zukunft.niedersachsen**, funding line Lower Saxony State Initiative for Research Data Management (FDM-NDS), under the umbrella of Hochschule.digital Niedersachsen. Granting authority: Lower Saxony Ministry of Science and Culture (MWK).
+
+
 **We welcome feedback, requests and bug reports!**
