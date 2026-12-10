@@ -2,7 +2,7 @@
 
 Independent interoperability-issue reports for each of the 5 organizations in the Nds-WiDaX LDM knowledge graph, assessed within each organization.
 
-Note that "Organization" is here the LDM term for "research data repository" whose metadata are included in WiDaX.
+Note that "Organization" is here the LDM term for "research data repository" whose metadata are included in WiDaX (GRO.data from Göttingen University, Leibniz University Hannover, LeoPARD TU Braunschweig, osnaData from Osnabrück University, PubData from Leuphana University Lüneburg).
 
 **SPARQL Endpoint:** `http://ndswidax11.test.service.tib.eu:8890/sparql`
 

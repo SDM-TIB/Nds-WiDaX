@@ -1,4 +1,4 @@
-# Interoperability issues in the Leuphana KG (Nds-WiDaX)
+# Interoperability issues in the Leuphana KG
 
 **SPARQL Endpoint:** `http://ndswidax11.test.service.tib.eu:8890/sparql`
 
