@@ -1,3 +1,4 @@
+services:
 ldm_kg:
     container_name: ldm_kg
     image: kemele/virtuoso:7-stable
@@ -24,6 +25,6 @@ ldm_kg:
       - "traefik.http.middlewares.ldmkg-redirect-to-sparql.redirectregex.replacement=$${1}/ldmkg/sparql"
       - "traefik.http.middlewares.ldmkg-redirect-to-sparql.redirectregex.permanent=true"
 
-networks:
-  ldmnetwork:
-    external: true
+#networks:
+#  ldmnetwork:
+#    external: true
