@@ -1,0 +1,100 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/ZDGKYA",
+  "doi_date_published": "2022",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "b214f1b1-1c81-49fd-818f-3a598a9e2c74",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/licenses/by/4.0",
+  "license_title": "http://creativecommons.org/licenses/by/4.0",
+  "metadata_created": "2026-08-19T09:05:39.878549",
+  "metadata_modified": "2026-08-19T09:05:39.878557",
+  "name": "goe-doi-10-25625-zdgkya",
+  "notes": "Replication data for the publication D. S. Rasheeda, A. M. Stanta Daría, B. Schröder, E. Mátyus, J. Behler, High-dimensional neural network potentials for accurate vibrational frequencies: The formic acid dimer benchmark, Phys. Chem. Chem. Phys., 2022. The data set contains the following: - new calculated ab initio points (fc-CCSD(T)-F12a/haTZ) used for training of FAD-HDNNP Filename: new_abinitio_points.dat.gz - FAD-HDNNP input files for the RuNNer program Filename: FAD-HDNNP_RuNNer_input.tar.gz - parameters of the QFF (equilibrium geometry, normal coordinates and force constants) based on FAD-HDNNP Filename: FAD-HDNNP_QFF.tar.gz - data points for numerical differentiation that determine the reference ab initio QFF (fc-CCSD(T)-F12a/haTZ) Filename: Ref_abinitio_QFF_points.dat.gz - parameters of the reference ab initio QFF (equilibrium geometry, normal coordinates and force constants) Filename: Ref_abinitio_QFF.tar.gz",
+  "num_resources": 0,
+  "num_tags": 1,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2022",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2022",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Replication data for: high-dimensional neural network potentials for accurate vibrational frequencies: the formic acid dimer benchmark",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/ZDGKYA",
+  "authors": [
+    {
+      "author": "Rasheeda, Dilshana Shanavas",
+      "familyName": "Rasheeda",
+      "givenName": "Dilshana Shanavas",
+      "orcid": ""
+    },
+    {
+      "author": "Santa Daría, Alberto Martín",
+      "familyName": "Santa Daría",
+      "givenName": "Alberto Martín",
+      "orcid": ""
+    },
+    {
+      "author": "Schröder, Benjamin",
+      "familyName": "Schröder",
+      "givenName": "Benjamin",
+      "orcid": ""
+    },
+    {
+      "author": "Mátyus, Edit",
+      "familyName": "Mátyus",
+      "givenName": "Edit",
+      "orcid": ""
+    },
+    {
+      "author": "Behler, Jörg",
+      "familyName": "Behler",
+      "givenName": "Jörg",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Chemistry"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Chemistry",
+      "id": "4b0af288-a727-469d-b9f1-1f54c5ccc30e",
+      "name": "Chemistry",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

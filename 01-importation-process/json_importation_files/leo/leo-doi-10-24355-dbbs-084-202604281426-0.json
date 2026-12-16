@@ -1,0 +1,119 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202604281426-0",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "da758dcb-2ad9-49fa-8b28-a34a510df467",
+  "isopen": false,
+  "license_id": "MIT-License",
+  "license_title": "MIT-License",
+  "metadata_created": "2026-11-04T12:35:40.495764",
+  "metadata_modified": "2026-11-04T12:35:40.495770",
+  "name": "leo-doi-10-24355-dbbs-084-202604281426-0",
+  "notes": "Urban green roofs have potential for local urban climate change mitigation, as they have been demonstrated to uptake CO2 from the atmosphere. However, most roofs are too small to qualify for area-integrating direct surface-atmosphere exchange measurements using the eddy covariance technique (EC), resulting in sparse data on net CO2 sequestration capacities. Small scale methods such as leaf chamber or automated surface chambers (AC) may provide a monitoring alternative for smaller roofs. To assess whether alternative methods can produce representative data on the CO2 sequestration capacity of an extensive green roof, simultaneous measurements at the scale of leaf, plants, and roof were conducted. The software provided includes the comparison of eddy covariance, automated chamber, and leaf chamber data with the respective code to replicate the images of the research article \"Representativity of CO2 exchange on extensive green roofs: scaling from leaf to plant, and plant to roof scale\".",
+  "num_resources": 0,
+  "num_tags": 7,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Software - software",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Analysis of simultaneous green roof co2 flux data measured with eddy covariance, automated chambers, and leaf chambers",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202604281426-0",
+  "authors": [
+    {
+      "author": "Gelhaus, Johanna",
+      "familyName": "Gelhaus",
+      "givenName": "Johanna",
+      "orcid": "0009-0002-3233-3881"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00079972?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "551 Geology, hydrology & meteorology"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "551 Geologie",
+      "id": "0475753b-0908-4d43-a1c9-8db05f76dbde",
+      "name": "551 Geologie",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Automated chambers",
+      "id": "d0858700-5a84-4a80-bd11-8c318d154355",
+      "name": "Automated chambers",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Eddy covariance",
+      "id": "3ee0c7dd-66a0-49f7-a079-340dbb1c460e",
+      "name": "Eddy covariance",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Green roof",
+      "id": "0daa3559-d7c8-47ed-852f-be75b66a0c80",
+      "name": "Green roof",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Hydrologie",
+      "id": "d297260d-7442-4c6d-9ce8-918ce8b32104",
+      "name": "Hydrologie",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Meteorologie",
+      "id": "42fa9642-80fc-449f-b2bc-e25db925e223",
+      "name": "Meteorologie",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Net ecosystem exchange",
+      "id": "b72050b0-c5d7-4c7a-b377-a493dc6c27ef",
+      "name": "Net ecosystem exchange",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

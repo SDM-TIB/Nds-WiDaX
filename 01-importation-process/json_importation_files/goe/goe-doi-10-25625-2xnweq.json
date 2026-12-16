@@ -1,0 +1,90 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/2XNWEQ",
+  "doi_date_published": "2025",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "28c1bd97-3bd9-42b5-ac36-63d67edd7daf",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:05:29.949664",
+  "metadata_modified": "2026-08-19T09:05:29.949670",
+  "name": "goe-doi-10-25625-2xnweq",
+  "notes": "The notebook KMC_random_walk_publish.nb generates a trajectory of a random walker on a fluctuating lattice. The trajectory itself is NOT saved, but the mean squared displacement msd(t) has been recorded in the data_for_fig4.nb notebook, which generates fig 4 of the paper.",
+  "num_resources": 0,
+  "num_tags": 3,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2025",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2025",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Replication data for: makarov & sollich, accepted in pnas on 4 dec 2025",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/2XNWEQ",
+  "authors": [
+    {
+      "author": "Makarov, Dmitrii",
+      "familyName": "Makarov",
+      "givenName": "Dmitrii",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Physics"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Diffusion",
+      "id": "a24d1d8b-de63-47ac-afb9-5c0cde25105d",
+      "name": "Diffusion",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Disordered environment",
+      "id": "204c4342-6146-4f34-ae32-68d65112f666",
+      "name": "Disordered environment",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Physics",
+      "id": "afd53c77-80de-4b48-8db9-2eb5c09495e8",
+      "name": "Physics",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

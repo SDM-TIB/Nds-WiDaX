@@ -1,0 +1,146 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/HJUEGM",
+  "doi_date_published": "2025",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "f328a8d5-67a3-4a16-b37a-c82187837d59",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/licenses/by/4.0",
+  "license_title": "http://creativecommons.org/licenses/by/4.0",
+  "metadata_created": "2026-07-21T12:38:38.984345",
+  "metadata_modified": "2026-08-19T09:01:02.183936",
+  "name": "goe-doi-10-25625-hjuegm",
+  "notes": "Berufsfeldstudie mit 22 qualitativen, leitfadengestützten Interviews. Im Mittelpunkt stehen die alltäglichen Aufgaben und Kompetenzen, die Berufstätige im Feld Eventmanagement benötigen. Die Daten geben Einblick in die subjektiven Sichtweisen der Akteure. Unterschiedliche Typen von Organisationen wurden berücksichtigt. Die Daten haben einen regionalen Bezug zum norddeutschen Raum. Occupational field study with 22 qualitative, guideline-based interviews. The focus is on the everyday tasks and competences required by professionals in the field of event management. The data provides an insight into the subjective views of those involved. Different types of organisations were taken into account. The data has a regional reference to northern Germany.",
+  "num_resources": 0,
+  "num_tags": 9,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GRO.data (Göttingen University)",
+    "type": "organization",
+    "description": "As one of Germany’s oldest and most research-intensive universities, the **[University of Göttingen](https://uni-goettingen.de/)** is a major center for scientific excellence across natural sciences, mathematics, medicine, and the humanities. With a long-standing tradition of innovation and discovery, the university hosts numerous nationally and internationally funded research projects. It actively supports data stewardship, open science, and the long-term preservation of research data in compliance with FAIR principles.\r\n\r\n**[Göttingen Research Online Data (GRO.data)](https://data.goettingen-research-online.de/dataverse/gro)** is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the [Göttingen eResearch Alliance](https://www.eresearch.uni-goettingen.de/), a joint group of [SUB](https://www.sub.uni-goettingen.de/) and [GWDG](https://www.gwdg.de/).",
+    "image_url": "2026-11-04-125521.168375goettingen-logo.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2025",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "source_metadata_created": "2025",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Berufsfeld eventmanagement – interviewdaten",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/HJUEGM",
+  "authors": [
+    {
+      "author": "Brinkmann, Dieter",
+      "familyName": "Brinkmann",
+      "givenName": "Dieter",
+      "orcid": ""
+    },
+    {
+      "author": "Freericks, Renate",
+      "familyName": "Freericks",
+      "givenName": "Renate",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.26092/elib/3590",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": "Dirigenten der Erlebnisgesellschaft Berufsfeld Eventmanagement: Rahmenbedingungen, Kompetenzen und Perspektiven Freericks, Renate et al. (2024) Institut für Freizeitwissenschaft und Kulturarbeit e.V."
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Social Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Berufsfeld Freizeit",
+      "id": "4d16237e-93a9-4889-a0cc-c2007966e6e5",
+      "name": "Berufsfeld Freizeit",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Berufsfeld Kultur",
+      "id": "730c4cdc-bbae-4585-aa3c-0ce0d507f67f",
+      "name": "Berufsfeld Kultur",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Event management",
+      "id": "3000beb8-55c3-4472-af24-cf7c738c6086",
+      "name": "Event management",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Eventmanagement",
+      "id": "901c80e7-b3b3-4769-86de-6c85674b89b1",
+      "name": "Eventmanagement",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Freizeitforschung",
+      "id": "c9b80511-6922-4c4c-a29d-163db388d76f",
+      "name": "Freizeitforschung",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Kulturmanagement",
+      "id": "d0838a77-89c9-46cd-a695-68bbb63d4fc2",
+      "name": "Kulturmanagement",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Leisure research",
+      "id": "9c6ba11d-e50c-4453-b69b-3fc077fafc6e",
+      "name": "Leisure research",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Occupational field leisure",
+      "id": "6f995f4f-5125-4c0e-9ab3-9e50cdabc309",
+      "name": "Occupational field leisure",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Social Sciences",
+      "id": "80ab7d13-2d93-4ca8-aa1d-e954596d63da",
+      "name": "Social Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": [],
+  "services_used_list": ""
+}

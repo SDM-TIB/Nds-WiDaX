@@ -1,0 +1,104 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/95WCN8",
+  "doi_date_published": "2022",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "76e3ea43-2534-48bf-b79a-163597adf19c",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:03:22.170729",
+  "metadata_modified": "2026-08-19T09:03:22.170735",
+  "name": "goe-doi-10-25625-95wcn8",
+  "notes": "This dataset contains population densities and observed group sizes of primate species in Lake Manyara National Park, Tanzania. The first and second datasheets contain point estimates (\"Density\") and associated 95% confidence intervals (\"lower\"; \"upper\") of Manyara monkeys and vervet monkey. Densities were estimated for each season (LR=Long rains; Dry = Dry season; SR= Short rains) in the years 2011 to 2019. The group size datasheet contains data on the observed group sizes of each target species during the seasonal surveys.",
+  "num_resources": 0,
+  "num_tags": 5,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2022",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2022",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Replication data for: population dynamics of manyara monkey cercopithecus mitis manyaraensis and vervet monkey chlorocebus pygerythrus in lake manyara national park, tanzania",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/95WCN8",
+  "authors": [
+    {
+      "author": "Kiffner, Christian",
+      "familyName": "Kiffner",
+      "givenName": "Christian",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Earth and Environmental Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Earth and Environmental Sciences",
+      "id": "04cbafce-78ee-40e6-9129-38ff6c9068df",
+      "name": "Earth and Environmental Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "distance sampling",
+      "id": "d936944a-be97-4299-96cc-be7e978e1f03",
+      "name": "distance sampling",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "population dynamics",
+      "id": "f370c395-2506-4f37-8a6a-d0c096300000",
+      "name": "population dynamics",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "primates",
+      "id": "e38ae64e-868a-4d30-9a25-b2f92526d0a4",
+      "name": "primates",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "time series",
+      "id": "7062ed2d-c3da-4e53-b794-ed1ffd23747f",
+      "name": "time series",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

@@ -1,0 +1,139 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202610291049-0",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "8714e117-8b27-4992-8950-e0ebdc93a049",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:35:36.665217",
+  "metadata_modified": "2026-11-04T12:35:36.665223",
+  "name": "leo-doi-10-24355-dbbs-084-202610291049-0",
+  "notes": "This dataset supports inventory and distribution planning for precast concrete supply chains. It contains MATLAB code for inventory optimisation using Particle Swarm Optimisation and distribution optimisation using a Genetic Algorithm, project demand inputs, archived results, workbooks and supporting figures. Input tables describe nine projects comprising 3,699 components. The package includes 62 archived sampled distribution evaluations and a separately identified transcription of the published 216-cell feasibility envelope. CSV exports and documentation describe model variables, demand-timing conventions, default settings and limitations affecting reuse and historical reproducibility. Archived results and published summaries are kept distinct. No new optimisation runs were generated during dataset preparation.",
+  "num_resources": 0,
+  "num_tags": 9,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Dataset supporting “inventory and distribution planning in precast supply chains: a modular decision-support framework with feasibility-envelope mapping”",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202610291049-0",
+  "authors": [
+    {
+      "author": "Baghdadi, Abtin",
+      "familyName": "Baghdadi",
+      "givenName": "Abtin",
+      "orcid": "0000-0003-1259-6174"
+    },
+    {
+      "author": "Kloft, Harald",
+      "familyName": "Kloft",
+      "givenName": "Harald",
+      "orcid": "0000-0003-4891-869X"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00080376?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "624 Civil engineering"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "624 Bauingenieurwesen",
+      "id": "705bac9e-dbe2-4579-9feb-7a819551b254",
+      "name": "624 Bauingenieurwesen",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Distribution planning",
+      "id": "3d91aa6c-eb8a-4cab-895e-25ffd448738f",
+      "name": "Distribution planning",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Feasibility-envelope mapping",
+      "id": "a189a6c0-5481-4543-a74b-6c534fd5cb9d",
+      "name": "Feasibility-envelope mapping",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Ingenieurbauten",
+      "id": "f919e6bc-7139-4283-9831-3356aafaf109",
+      "name": "Ingenieurbauten",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Inventory buffering",
+      "id": "1bdef250-2758-420e-b363-b7507d142453",
+      "name": "Inventory buffering",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "PSO",
+      "id": "4e420bf6-4691-4b0b-a42c-5fdaba669e08",
+      "name": "PSO",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Precast concrete manufacturing",
+      "id": "fa63ffc4-e169-4f8c-852f-2643b156da8b",
+      "name": "Precast concrete manufacturing",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Shortage penalty",
+      "id": "d0a76902-2918-45f5-a9d5-63de69328360",
+      "name": "Shortage penalty",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Supply chain",
+      "id": "f77dd586-f5c7-47e7-82da-862f1e8b120a",
+      "name": "Supply chain",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

@@ -1,0 +1,124 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202111111424-0",
+  "doi_date_published": "2021",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "2bda3755-57b0-4d22-9a7f-476acde0d794",
+  "isopen": false,
+  "license_id": "GNU-GPLv3-(GNU-General-Public-License-3)",
+  "license_title": "GNU-GPLv3-(GNU-General-Public-License-3)",
+  "metadata_created": "2026-11-04T12:36:15.395249",
+  "metadata_modified": "2026-11-04T12:36:15.395257",
+  "name": "leo-doi-10-24355-dbbs-084-202111111424-0",
+  "notes": "Here we present two lattice Boltzmann method models of lockexchange dilute gravity currents, in which the largest turbulent length scales are directly resolved. The simulations are accelerated by exporting computations to a graphics processing unit and are validated against experiments and high-resolution simulations for Reynolds numbers up to 30,000. The lattice Boltzmann method models achieve equivalent accuracy to conventional large eddy simulation models in the prediction of key flow properties. A conservative analysis of computational performance relative to conventional methods, indicatesthat the presented framework reducessimulation times by two orders of magnitude. Therefore, it can be used as a foundation for the development of depth-resolving models that capture more of the complexity of environmental gravity currents.The LBM models are implemented into the GPU version of the software VirtualFluids.",
+  "num_resources": 0,
+  "num_tags": 6,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2021",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2021",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Parallel lattice boltzmann method models of dilute gravity currents: virtual fluids docker image",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202111111424-0",
+  "authors": [
+    {
+      "author": "Adekanye, D.",
+      "familyName": "Adekanye",
+      "givenName": "D.",
+      "orcid": "0000-0003-3090-9883"
+    },
+    {
+      "author": "Geier, M.",
+      "familyName": "Geier",
+      "givenName": "M.",
+      "orcid": "0000-0002-8367-9412"
+    },
+    {
+      "author": "Schönherr, M.",
+      "familyName": "Schönherr",
+      "givenName": "M.",
+      "orcid": "0000-0002-4774-1776"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00069921?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "620 Engineering"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "620 Ingenieurwissenschaften",
+      "id": "5aa4b1b8-153b-48b6-b91e-3d94716b65fb",
+      "name": "620 Ingenieurwissenschaften",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Docker Image",
+      "id": "b8ad9de2-32ac-4249-a4fe-332dcc02088c",
+      "name": "Docker Image",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "GPU",
+      "id": "0586a43e-7ca8-449d-812a-28d7275ef0a4",
+      "name": "GPU",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "HPC",
+      "id": "2e3600fa-fc5b-424f-9a06-8f06d92873b1",
+      "name": "HPC",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Lattice Boltzmann",
+      "id": "aabe0ff2-aefb-4821-94f0-5b4e6c8b906b",
+      "name": "Lattice Boltzmann",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "VirtualFluids",
+      "id": "b4ccbb8e-f77b-4c2a-b04e-94aa9a2ba22f",
+      "name": "VirtualFluids",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

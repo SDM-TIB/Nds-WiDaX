@@ -1,0 +1,208 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/YC3UQU",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "4283855d-3e1c-4d4d-9346-140a4397e21c",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/licenses/by-nc/4.0",
+  "license_title": "http://creativecommons.org/licenses/by-nc/4.0",
+  "metadata_created": "2026-08-19T09:06:06.820311",
+  "metadata_modified": "2026-08-19T09:06:06.820317",
+  "name": "goe-doi-10-25625-yc3uqu",
+  "notes": "Non-human primates are our closest living relatives, and analyzing their behavior is central to research in cognition, evolution, and conservation. Computer vision could greatly aid this research, but existing methods often rely on human-centric pretrained models and focus on single datasets, which limits generalization. We address this limitation by shifting from a model-centric to a data-centric approach and introduce PriVi, a large-scale primate-centric video pretraining dataset. PriVi contains 424 hours of curated video, combining 174 hours from behavioral research across 11 settings with 250 hours of diverse web-sourced footage, assembled through a scalable data curation pipeline. We find that primate-centric pretraining substantially improves performance, data efficiency and generalization, making it a promising approach for low-label applications. Dataset, code, and models are available at https://privi.eckerlab.org. **Note:** This release only contains preprocessed video snippets so far. Raw videos and clip embeddings will be released shortly. For early access, contact [felix.mueller@cs.uni-goettingen.de](mailto:felix.mueller@cs.uni-goettingen.de).",
+  "num_resources": 0,
+  "num_tags": 1,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Data for \"privi: towards a general-purpose video model for primate behavior in the wild\"",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/YC3UQU",
+  "authors": [
+    {
+      "author": "Müller, Felix B.",
+      "familyName": "Müller",
+      "givenName": "Felix B.",
+      "orcid": ""
+    },
+    {
+      "author": "Meier, Jan F.",
+      "familyName": "Meier",
+      "givenName": "Jan F.",
+      "orcid": ""
+    },
+    {
+      "author": "Lueddecke, Timo",
+      "familyName": "Lueddecke",
+      "givenName": "Timo",
+      "orcid": ""
+    },
+    {
+      "author": "Vogg, Richard",
+      "familyName": "Vogg",
+      "givenName": "Richard",
+      "orcid": ""
+    },
+    {
+      "author": "Freixanet, Roger L.",
+      "familyName": "Freixanet",
+      "givenName": "Roger L.",
+      "orcid": ""
+    },
+    {
+      "author": "Hassler, Valentin",
+      "familyName": "Hassler",
+      "givenName": "Valentin",
+      "orcid": ""
+    },
+    {
+      "author": "Bosshard, Tiffany",
+      "familyName": "Bosshard",
+      "givenName": "Tiffany",
+      "orcid": ""
+    },
+    {
+      "author": "Karakoc, Elif",
+      "familyName": "Karakoc",
+      "givenName": "Elif",
+      "orcid": ""
+    },
+    {
+      "author": "O'Hearn, William J.",
+      "familyName": "O'Hearn",
+      "givenName": "William J.",
+      "orcid": ""
+    },
+    {
+      "author": "Pereira, Sofia M.",
+      "familyName": "Pereira",
+      "givenName": "Sofia M.",
+      "orcid": ""
+    },
+    {
+      "author": "Sehner, Sandro",
+      "familyName": "Sehner",
+      "givenName": "Sandro",
+      "orcid": ""
+    },
+    {
+      "author": "Wierucka, Kaja",
+      "familyName": "Wierucka",
+      "givenName": "Kaja",
+      "orcid": ""
+    },
+    {
+      "author": "Burkart, Judith",
+      "familyName": "Burkart",
+      "givenName": "Judith",
+      "orcid": ""
+    },
+    {
+      "author": "Fichtel, Claudia",
+      "familyName": "Fichtel",
+      "givenName": "Claudia",
+      "orcid": ""
+    },
+    {
+      "author": "Fischer, Julia",
+      "familyName": "Fischer",
+      "givenName": "Julia",
+      "orcid": ""
+    },
+    {
+      "author": "Gail, Alexander",
+      "familyName": "Gail",
+      "givenName": "Alexander",
+      "orcid": ""
+    },
+    {
+      "author": "Hobaiter, Catherine",
+      "familyName": "Hobaiter",
+      "givenName": "Catherine",
+      "orcid": ""
+    },
+    {
+      "author": "Ostner, Julia",
+      "familyName": "Ostner",
+      "givenName": "Julia",
+      "orcid": ""
+    },
+    {
+      "author": "Samuni, Liran",
+      "familyName": "Samuni",
+      "givenName": "Liran",
+      "orcid": ""
+    },
+    {
+      "author": "Schuelke, Oliver",
+      "familyName": "Schuelke",
+      "givenName": "Oliver",
+      "orcid": ""
+    },
+    {
+      "author": "Shahidi, Neda",
+      "familyName": "Shahidi",
+      "givenName": "Neda",
+      "orcid": ""
+    },
+    {
+      "author": "Wessling, Erin G.",
+      "familyName": "Wessling",
+      "givenName": "Erin G.",
+      "orcid": ""
+    },
+    {
+      "author": "Ecker, Alexander S.",
+      "familyName": "Ecker",
+      "givenName": "Alexander S.",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Computer and Information Science"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Computer and Information Science",
+      "id": "d580482c-dc93-4ec2-bc93-d3ce8966a984",
+      "name": "Computer and Information Science",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

@@ -1,0 +1,195 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/FNR4EX",
+  "doi_date_published": "2023",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "9a575e66-6241-4596-97fd-5389b206b40f",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/licenses/by/4.0",
+  "license_title": "http://creativecommons.org/licenses/by/4.0",
+  "metadata_created": "2026-08-19T09:05:23.991719",
+  "metadata_modified": "2026-08-19T09:05:23.991725",
+  "name": "goe-doi-10-25625-fnr4ex",
+  "notes": "Expression profiles of connexin 43, EMMPRIN, E-cadherin, and vimentin quantified by immunohistochemistry during the metastatic process of OSCC.",
+  "num_resources": 0,
+  "num_tags": 12,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2023",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2023",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Combined biomarker system predicts prognosis in patients with metastatic oral squamous cell carcinoma",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/FNR4EX",
+  "authors": [
+    {
+      "author": "Brockmeyer, Phillipp",
+      "familyName": "Brockmeyer",
+      "givenName": "Phillipp",
+      "orcid": ""
+    },
+    {
+      "author": "Rahat, Michal Amit",
+      "familyName": "Rahat",
+      "givenName": "Michal Amit",
+      "orcid": ""
+    },
+    {
+      "author": "Schliephake, Henning",
+      "familyName": "Schliephake",
+      "givenName": "Henning",
+      "orcid": ""
+    },
+    {
+      "author": "Fischer, Andreas",
+      "familyName": "Fischer",
+      "givenName": "Andreas",
+      "orcid": ""
+    },
+    {
+      "author": "Bremmer, Felix",
+      "familyName": "Bremmer",
+      "givenName": "Felix",
+      "orcid": ""
+    },
+    {
+      "author": "Leha, Andreas",
+      "familyName": "Leha",
+      "givenName": "Andreas",
+      "orcid": ""
+    },
+    {
+      "author": "Fischer, Lucas",
+      "familyName": "Fischer",
+      "givenName": "Lucas",
+      "orcid": ""
+    },
+    {
+      "author": "Khromov, Tatjana",
+      "familyName": "Khromov",
+      "givenName": "Tatjana",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Medicine, Health and Life Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "E-cadherin",
+      "id": "32c4666a-6a43-46a6-b6b0-6a7a84c304af",
+      "name": "E-cadherin",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "EMMPRIN",
+      "id": "464fa8d5-4783-4edf-a0c7-6beb31762a63",
+      "name": "EMMPRIN",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Health and Life Sciences",
+      "id": "ce910145-7c67-457e-8ea9-19de404c9eae",
+      "name": "Health and Life Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Medicine",
+      "id": "6ddf2cb3-ea3c-41ba-9d26-2fb4479fbc7c",
+      "name": "Medicine",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "connexin 43",
+      "id": "5f9a4049-1592-4cb8-b2ec-d65d51132f07",
+      "name": "connexin 43",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "disease free survival",
+      "id": "d3fc486e-945c-477a-9215-0848956c0bbc",
+      "name": "disease free survival",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "epithelial-to-mesenchymal transition",
+      "id": "1b0a3e8e-1b2e-4cca-b4dc-9406526d89e1",
+      "name": "epithelial-to-mesenchymal transition",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "metastasis",
+      "id": "d6b9eede-453a-45a0-9bb7-bcf5676785ea",
+      "name": "metastasis",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "oral squamous cell carcinoma",
+      "id": "eb61c1e2-9624-4a5d-9cbd-fa2f0d674692",
+      "name": "oral squamous cell carcinoma",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "overall survival",
+      "id": "a0bc7940-f8f4-4bff-bcbc-d4b495e6c896",
+      "name": "overall survival",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "prognosis",
+      "id": "178f1844-be75-4507-b72c-90baf9d983e6",
+      "name": "prognosis",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "vimentin",
+      "id": "c99a174d-b37d-4906-a76f-89421240ea2f",
+      "name": "vimentin",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

@@ -1,0 +1,234 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.48548/pubdata-53",
+  "doi_date_published": "",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "7116e179-4433-42af-8a22-7674760191a0",
+  "isopen": false,
+  "license_id": "https://creativecommons.org/licenses/by/4.0/legalcode",
+  "license_title": "https://creativecommons.org/licenses/by/4.0/legalcode",
+  "metadata_created": "2026-11-04T12:37:29.067722",
+  "metadata_modified": "2026-11-04T12:37:29.067729",
+  "name": "leu-doi-10-48548-pubdata-53",
+  "notes": "The data contains household surveys of woody-plant use in three districts of jimma zone of oromia region of ethiopia, surveyed from 180 households. it also contains woody-plant survey at 71 sites in farmland and 107 sites in forest that shows the abundance of individual stems of trees and shrubs used for different purposes by the local community. besides, it contains environmental and human disturbance variables used to predict the availability of woody-plant based ecosystem services in the entire landscape.",
+  "num_resources": 0,
+  "num_tags": 22,
+  "organization": {
+    "id": "3de71f52-f8ab-4cfa-b9f8-3f72f46f77a2",
+    "name": "leuphana",
+    "title": "PubData (Research data repository of Leuphana University Lüneburg)",
+    "type": "organization",
+    "description": "PubData is the insti­tutional repo­sitory of Leuphana Uni­versity Lüneburg providing services for the archiving and publishing of results, objects and datasets generated during all research, study and teaching activities in the scientific spectrum of the Leuphana with the aim to share, disseminate and reuse research and teaching objects and resources. This includes literature, research data and contextual materials and other publication formats, called “alternative“ in the PubData context, e.g. audio recordings, web resources like blogs or websites as well as cartographic materials or open educational resources and many more.",
+    "image_url": "logo-leuphana.png",
+    "created": "2026-11-04T12:37:10.574380",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "3de71f52-f8ab-4cfa-b9f8-3f72f46f77a2",
+  "private": false,
+  "publication_year": "2024",
+  "repository_name": "PubData (Research data repository of Leuphana University Lüneburg)",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Woody-plant based ecosystem services based on household survey: data from southwestern ethiopia",
+  "type": "dataset",
+  "url": "https://doi.org/10.48548/pubdata-53",
+  "authors": [
+    {
+      "author": "Duguma, Dula Wakassa",
+      "familyName": "Duguma",
+      "givenName": "Dula Wakassa",
+      "orcid": "0000-0003-4581-8351"
+    },
+    {
+      "author": "Shumi, Girma",
+      "familyName": "Shumi",
+      "givenName": "Girma",
+      "orcid": "0000-0001-7386-6815"
+    },
+    {
+      "author": "Fischer, Jörn",
+      "familyName": "Fischer",
+      "givenName": "Jörn",
+      "orcid": "0000-0003-3187-8978"
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "Medien- und Informationszentrum, Leuphana Universität Lüneburg"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "Ökosystemdienstleistungen"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Abundance",
+      "id": "eab95f78-0096-4637-8b2c-97a37b1d5b69",
+      "name": "Abundance",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Ackerland",
+      "id": "f9565375-a923-4085-a345-e546cb97b337",
+      "name": "Ackerland",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Afromontane Rainforest",
+      "id": "345b8518-9240-463e-9005-4daf6b5a040d",
+      "name": "Afromontane Rainforest",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Afromontaner Regenwald",
+      "id": "08a012d4-2770-431d-836b-24d49caf172b",
+      "name": "Afromontaner Regenwald",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Bioeconomy",
+      "id": "b35bc6ca-e5c7-4331-b903-5188d7200fd7",
+      "name": "Bioeconomy",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Bioökonomie",
+      "id": "9c3aa19c-5544-4a7e-b8d5-dd71560ec423",
+      "name": "Bioökonomie",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Dienstleistung",
+      "id": "3cb5fd53-b851-494c-adf1-def6cff66275",
+      "name": "Dienstleistung",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Ecosystem",
+      "id": "db6fd7e6-bea4-4251-92d1-71ba34749000",
+      "name": "Ecosystem",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Ethiopia",
+      "id": "39d14e03-2e88-4c32-8b09-30279e1d2bdc",
+      "name": "Ethiopia",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Farmland",
+      "id": "cf7006df-00d4-45c2-94b9-49849fc46704",
+      "name": "Farmland",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Forest",
+      "id": "25692c0c-b980-4c31-8793-911fdb527a3b",
+      "name": "Forest",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Holzgewächse",
+      "id": "f45953ee-9d56-4224-b742-717096d6d2c0",
+      "name": "Holzgewächse",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Land Use",
+      "id": "3916bc17-92c2-43e4-9696-0ab15f1052af",
+      "name": "Land Use",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Landnutzung",
+      "id": "7baae82d-f363-45fd-bfb5-042924e7ead5",
+      "name": "Landnutzung",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Service Provision",
+      "id": "41672759-b8cc-4871-a797-74a5b3a00988",
+      "name": "Service Provision",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Vorkommen",
+      "id": "ceea8b7d-21a4-46b3-80b8-b4a8a544587e",
+      "name": "Vorkommen",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Wald",
+      "id": "d4b6bce6-b39b-46ce-93dc-57e1b0c5e369",
+      "name": "Wald",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Waldfläche",
+      "id": "f7c76240-86b0-4330-b282-aeaf107d4830",
+      "name": "Waldfläche",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Woodland",
+      "id": "e5a80b95-b95d-4f9c-8968-1c33c3398624",
+      "name": "Woodland",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Woody Plants",
+      "id": "311cd9e5-4b8f-41c3-bebe-eae6b80ad43b",
+      "name": "Woody Plants",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Äthiopien",
+      "id": "db7fd64a-ea47-4748-a250-00a80ec9de35",
+      "name": "Äthiopien",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Ökosystem",
+      "id": "62c16d23-9fbb-4cf4-ab7e-301d07cd4bf4",
+      "name": "Ökosystem",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

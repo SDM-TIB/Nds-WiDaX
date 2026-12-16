@@ -1,0 +1,97 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202605182052-0",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "9bb9659a-2fc7-4157-92fb-1888ade1ddbd",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:35:40.025818",
+  "metadata_modified": "2026-11-04T12:35:40.025825",
+  "name": "leo-doi-10-24355-dbbs-084-202605182052-0",
+  "notes": "Dieses Daten- und Codearchiv zur Dissertation \"Leistungsfähigkeit und Gerätequalifizierung von Nahinfrarot- und Raman-Mikrospektrometern\" enthält spektroskopische Datensätze sowie den zugehörigen Python-Code, die im Rahmen der Dissertation erhoben und ausgewertet wurden. Die spektroskopischen Daten wurden zur Untersuchung der Leistungsfähigkeit und der Gerätequalifizierung von vier NIR- und zwei Raman-Mikrospektrometern mit chemometrischen Methoden erhoben. Die Daten umfassen Messungen an Proben der Pflanzenfamilie Equisetum sowie an verschiedenen Steroid-Proben. Die spektroskopischen Daten bilden die Grundlage für mehrere analytische Fragestellungen, darunter die Klassifikation von Equisetum-Proben hinsichtlich Art und Erntezeitpunkt, die Untersuchung der Reproduzierbarkeit der Spektrometerleistung über einen längeren Zeitraum sowie der Leistungsvergleich der eingesetzten NIR- und Raman-Spektrometer anhand von Steroid-Proben. Zur Auswertung der Daten wurden Verfahren der multivariaten Datenanalyse und Chemometrie eingesetzt. Der Python-Code umfasst die wesentlichen Schritte der Datenvorverarbeitung, Modellierung und Validierung.",
+  "num_resources": 0,
+  "num_tags": 3,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Archiv zur dissertation leistungsfähigkeit und gerätequalifizierung von nahinfrarot- und raman-mikrospektrometern",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202605182052-0",
+  "authors": [
+    {
+      "author": "Beier, Katharina",
+      "familyName": "Beier",
+      "givenName": "",
+      "orcid": "0009-0009-3814-3182"
+    },
+    {
+      "author": "Beier, Katharina",
+      "familyName": "Beier",
+      "givenName": "",
+      "orcid": "0009-0009-3814-3182"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00080001?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "543 Analytical chemistry"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "543 Analytische Chemie",
+      "id": "778eafc4-1aca-4f7b-82bd-3370bf37916f",
+      "name": "543 Analytische Chemie",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "NIR-Spektroskopie",
+      "id": "ea8d88a5-1a3e-405f-9561-d8bbb8af64a5",
+      "name": "NIR-Spektroskopie",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Raman-Spektroskopie",
+      "id": "85c1f13f-d302-4b5e-8ffa-a844288855fb",
+      "name": "Raman-Spektroskopie",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

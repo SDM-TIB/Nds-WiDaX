@@ -1,0 +1,164 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202308161057-0",
+  "doi_date_published": "2024",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "08f6f977-e940-456e-8039-494f3ad18393",
+  "isopen": false,
+  "license_id": "CC-BY-NC-4.0",
+  "license_title": "CC-BY-NC-4.0",
+  "metadata_created": "2026-11-04T12:36:09.107843",
+  "metadata_modified": "2026-11-04T12:36:09.107853",
+  "name": "leo-doi-10-24355-dbbs-084-202308161057-0",
+  "notes": "This dataset details the data addressed and analyzed in Keimer et al., titled \"From seasonal field study to surrogate modeling: Investigating the biomechanical dynamics of Elymus sp. in salt marshes\". This study conducted monthly field campaigns focusing on Elymus spp. and its biomechanical properties from December 2021 to December 2022 on the German Barrier island Spiekeroog. A total of 1390 specimen were investigated to determine their growth length, and 418 specimen were investigated mechanically with three-point bending tests to determine their biomechanical properties. The data publication contains all relevant data needed to reproduce the field campaign results and their statistical analysis.",
+  "num_resources": 0,
+  "num_tags": 5,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2024",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2024",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "From seasonal field study to surrogate modeling: investigating the biomechanical dynamics of elymus sp. in salt marshes",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202308161057-0",
+  "authors": [
+    {
+      "author": "Keimer, Kara",
+      "familyName": "Keimer",
+      "givenName": "Kara",
+      "orcid": "0000-0001-6064-5773"
+    },
+    {
+      "author": "Kind, Felix",
+      "familyName": "Kind",
+      "givenName": "Felix",
+      "orcid": ""
+    },
+    {
+      "author": "Prüter, Inga",
+      "familyName": "Prüter",
+      "givenName": "Inga",
+      "orcid": ""
+    },
+    {
+      "author": "Kosmalla, Viktoria",
+      "familyName": "Kosmalla",
+      "givenName": "Viktoria",
+      "orcid": "0000-0002-9738-7058"
+    },
+    {
+      "author": "Lojek, Oliver",
+      "familyName": "Lojek",
+      "givenName": "Oliver",
+      "orcid": "0000-0003-1135-0105"
+    },
+    {
+      "author": "Schürenkamp, David",
+      "familyName": "Schürenkamp",
+      "givenName": "David",
+      "orcid": "0000-0002-9822-586X"
+    },
+    {
+      "author": "Prinz, Markus",
+      "familyName": "Prinz",
+      "givenName": "Markus",
+      "orcid": ""
+    },
+    {
+      "author": "Niewerth, Stephan",
+      "familyName": "Niewerth",
+      "givenName": "Stephan",
+      "orcid": ""
+    },
+    {
+      "author": "Aberle, Jochen",
+      "familyName": "Aberle",
+      "givenName": "Jochen",
+      "orcid": "0000-0002-5435-2832"
+    },
+    {
+      "author": "Goseberg, Nils",
+      "familyName": "Goseberg",
+      "givenName": "Nils",
+      "orcid": "0000-0002-1550-3001"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00073865?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    },
+    {
+      "identifier": "https://doi.org/10.1002/lom3.10616",
+      "identifier_type": "DOI",
+      "relation_type": "IsReferencedBy"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "571 Physiology & related subjects"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "571 Physiologie und verwandte Themen",
+      "id": "8a610806-2166-479f-8472-fc49f0ca06a8",
+      "name": "571 Physiologie und verwandte Themen",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Elymus",
+      "id": "8c3a074d-ac25-4b73-8d4b-f4b047762342",
+      "name": "Elymus",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "biomechanical properties",
+      "id": "d9dbc3db-40ca-49ac-a569-3a76034aa528",
+      "name": "biomechanical properties",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "ecosystem services",
+      "id": "a1a19b63-0e17-4178-9ebe-3afb353ab78f",
+      "name": "ecosystem services",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "salt marsh",
+      "id": "fff20386-1f76-43b9-8c2c-fb5fbd6afc88",
+      "name": "salt marsh",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

@@ -1,0 +1,122 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/Z8XBGB",
+  "doi_date_published": "2025",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "141ddb6f-74b6-4c77-9be2-9321ffc91ec5",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:02:52.345859",
+  "metadata_modified": "2026-08-19T09:02:52.345866",
+  "name": "goe-doi-10-25625-z8xbgb",
+  "notes": "data linked to our accepted paper in Forest Ecology and Management titled: \"Interactive effects of tree diversity, tree identity and management on generalist predator taxonomic and functional diversity\". Data includes raw data (spider IDs and abundances from different traps/periods), and processed data, including spider traits used to calculate functional diversity and plot-level data used for analysis with linear models. Each of these files are in seperate excel files with a metadata sheet. Spider data was collected with the use of pitfall traps from March 22 to September 6, 2022 at the BIOTREE-SPECIES biodiversity-ecosystem functioning experiment near Kaltenborn in Thuringia, Germany. The tree species pool includes European beech, Norway spruce, sessile oak, and Douglas fir planted in plots with a species richness of 1-4. Additionally, at each plot half of the area was left unmanaged and half was managed by removing 30% of the basal area and leaving the deadwood in the plot.",
+  "num_resources": 0,
+  "num_tags": 5,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2025",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2025",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Interactive effects of tree diversity, tree identity and management on generalist predator taxonomic and functional diversity",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/Z8XBGB",
+  "authors": [
+    {
+      "author": "Matevski, Dragan",
+      "familyName": "Matevski",
+      "givenName": "Dragan",
+      "orcid": ""
+    },
+    {
+      "author": "Piko, Imola Julia",
+      "familyName": "Piko",
+      "givenName": "Imola Julia",
+      "orcid": ""
+    },
+    {
+      "author": "Schuldt, Andreas",
+      "familyName": "Schuldt",
+      "givenName": "Andreas",
+      "orcid": ""
+    },
+    {
+      "author": "Dönges, Clemens",
+      "familyName": "Dönges",
+      "givenName": "Clemens",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Earth and Environmental Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "BIOTREE experimen",
+      "id": "d86ff236-28e3-430b-9d2d-2eb44fd1eeca",
+      "name": "BIOTREE experimen",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Earth and Environmental Sciences",
+      "id": "04cbafce-78ee-40e6-9129-38ff6c9068df",
+      "name": "Earth and Environmental Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Mixed-species forestry",
+      "id": "181c355f-715c-43a0-9d83-2807e56bc1f2",
+      "name": "Mixed-species forestry",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Non-native Douglas fir",
+      "id": "cef925f0-6184-4289-bf38-c679e670f2cc",
+      "name": "Non-native Douglas fir",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "spiders",
+      "id": "797f7b61-884a-4b7e-9cec-f48681c84337",
+      "name": "spiders",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

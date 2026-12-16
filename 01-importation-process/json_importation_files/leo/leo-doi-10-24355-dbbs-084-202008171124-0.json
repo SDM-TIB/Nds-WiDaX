@@ -1,0 +1,152 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202008171124-0",
+  "doi_date_published": "2020",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "5326db18-8276-4266-9871-e982e8c28d68",
+  "isopen": false,
+  "license_id": "",
+  "license_title": "",
+  "metadata_created": "2026-11-04T12:36:17.618601",
+  "metadata_modified": "2026-11-04T12:36:17.618610",
+  "name": "leo-doi-10-24355-dbbs-084-202008171124-0",
+  "notes": "Knowledge about the annual and seasonal variation of green roof carbon uptake due to variation in ambient meteorological conditions and water availability remains scarce. That is why we studied the annual variation of net ecosystem exchange (NEE, i.e. the difference between ecosystem respiration (Reco) and gross primary production (GPP), i.e. CO2 assimilation) for the observation period from September 2014 until August 2019 by eddy-covariance measurements on a green roof at the Berlin Brandenburg airport (BER). A year was defined from September until August of the following year. We found a mean annual uptake of -141.1 and an average uncertainty of ±15.5 g C m-2 y-1. In each annual balance of the NEE the roof had higher carbon uptake than emissions despite dry conditions. Main drivers for the NEE variation are the difference in the number of dry days per year and soil moisture. C uptake might be constrained due to higher number of dry periods in future climate. This dataset provides the presented data in the research article \"Extensive Urban Green Roof Shows Consistent Annual Net Uptake of Carbon as Documented by 5 Years of Eddy‐Covariance Flux Measurements\". Halfhour and daily data are available.",
+  "num_resources": 0,
+  "num_tags": 10,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2020",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2020",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Ber green roof eddy-covariance data",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202008171124-0",
+  "authors": [
+    {
+      "author": "Konopka, Jan",
+      "familyName": "Konopka",
+      "givenName": "Jan",
+      "orcid": "0000-0001-6711-6380"
+    },
+    {
+      "author": "Heusinger, Jannik",
+      "familyName": "Heusinger",
+      "givenName": "Jannik",
+      "orcid": ""
+    },
+    {
+      "author": "Weber, Stephan",
+      "familyName": "Weber",
+      "givenName": "Stephan",
+      "orcid": ""
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00068948?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "550 Earth sciences & geology"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "550 Geowissenschaften",
+      "id": "69cc3d7a-e56a-4cb1-a3a3-ba8e95bebd7c",
+      "name": "550 Geowissenschaften",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Carbon dioxide",
+      "id": "d6119a71-c723-4a6a-9446-85723f405b0d",
+      "name": "Carbon dioxide",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Drought",
+      "id": "6c6a4905-7603-4620-9280-9c937eb91674",
+      "name": "Drought",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Eddy-Covariance technique",
+      "id": "d52ca19b-480b-4a13-b632-95a8be377b49",
+      "name": "Eddy-Covariance technique",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Evapotranspiration",
+      "id": "4f12e3d9-f0f4-4840-865c-d3fabf7cf238",
+      "name": "Evapotranspiration",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Green roof",
+      "id": "0daa3559-d7c8-47ed-852f-be75b66a0c80",
+      "name": "Green roof",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Long-term measurement",
+      "id": "13854dda-d802-43b6-9d96-2ced3293b6b0",
+      "name": "Long-term measurement",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Net ecosystem exchange",
+      "id": "b72050b0-c5d7-4c7a-b377-a493dc6c27ef",
+      "name": "Net ecosystem exchange",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Sedum",
+      "id": "f0e9d2c3-866d-460d-80ca-c82ddea0be5a",
+      "name": "Sedum",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Urban climate",
+      "id": "f168a309-2a6a-4cf2-b1e0-bb9c18c71759",
+      "name": "Urban climate",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

@@ -1,0 +1,158 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/QBQAOT",
+  "doi_date_published": "2024",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "80bf13b4-e8ea-40c8-bb7e-440e726be79f",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:01:24.562992",
+  "metadata_modified": "2026-08-19T09:01:24.563001",
+  "name": "goe-doi-10-25625-qbqaot",
+  "notes": "We provide the raw impedance spectra of as-grown LiNbO3, LiNb0.5Ta0.5O3 and LiTaO3 samples, measured in air at 600°C. These spectra were recorded using an impedance/gain-phase analyzer (Solartron 1260, Ametek Scientific Instruments, Hampshire, UK) at Clausthal University of Technology. The spectra are provided in the form of Cole-Cole-Diagrams. For details please refer to the article: “ U. Yakhnevych, C. Kofahl, S. Hurskyy, S. Ganschow, Y. Suhak, H. Schmidt, H. Fritze, Charge Transport and Acoustic Loss in Lithium Niobate-Lithium Tantalate Solid Solutions at Temperatures up to 900°C, Solid State Ionics 392 (2023) 116147, https://doi.org/10.1016/j.ssi.2023.116147”.",
+  "num_resources": 0,
+  "num_tags": 7,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2024",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2024",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Impedance spectra of li(nb,ta)o3 solid solutions, recorded at 600 °c in air",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/QBQAOT",
+  "authors": [
+    {
+      "author": "Yakhnevych, Uliana",
+      "familyName": "Yakhnevych",
+      "givenName": "Uliana",
+      "orcid": ""
+    },
+    {
+      "author": "Kofahl, Claudia",
+      "familyName": "Kofahl",
+      "givenName": "Claudia",
+      "orcid": ""
+    },
+    {
+      "author": "Hurskyy, Stepan",
+      "familyName": "Hurskyy",
+      "givenName": "Stepan",
+      "orcid": ""
+    },
+    {
+      "author": "Ganschow, Steffen",
+      "familyName": "Ganschow",
+      "givenName": "Steffen",
+      "orcid": ""
+    },
+    {
+      "author": "Suhak, Yuriy",
+      "familyName": "Suhak",
+      "givenName": "Yuriy",
+      "orcid": ""
+    },
+    {
+      "author": "Schmidt, Harald",
+      "familyName": "Schmidt",
+      "givenName": "Harald",
+      "orcid": ""
+    },
+    {
+      "author": "Fritze, Holger",
+      "familyName": "Fritze",
+      "givenName": "Holger",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Chemistry"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Physics"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Chemistry",
+      "id": "4b0af288-a727-469d-b9f1-1f54c5ccc30e",
+      "name": "Chemistry",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Lithium niobatelithium tantalate solid solutions",
+      "id": "f40b65dc-7cd8-4bbb-aa1a-0c61f43a9719",
+      "name": "Lithium niobatelithium tantalate solid solutions",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Physics",
+      "id": "afd53c77-80de-4b48-8db9-2eb5c09495e8",
+      "name": "Physics",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "acoustic loss",
+      "id": "86940387-f883-4f80-8f94-89852182c46c",
+      "name": "acoustic loss",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "electrical conductivity",
+      "id": "a36166cd-bd02-4e7c-8daa-b950ebe7d638",
+      "name": "electrical conductivity",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "high-temperature",
+      "id": "08931b41-ae1e-47ad-ba04-0864c4d377de",
+      "name": "high-temperature",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "piezoelectric",
+      "id": "6a410f3d-ea3e-4816-a530-4e85f0be4535",
+      "name": "piezoelectric",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

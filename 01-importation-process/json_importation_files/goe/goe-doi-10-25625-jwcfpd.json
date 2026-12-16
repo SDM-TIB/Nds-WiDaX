@@ -1,0 +1,149 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/JWCFPD",
+  "doi_date_published": "2021",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "12161136-5cf7-4ded-b84e-3a45d871e8c9",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:05:30.914687",
+  "metadata_modified": "2026-08-19T09:05:30.914694",
+  "name": "goe-doi-10-25625-jwcfpd",
+  "notes": "Dataset containing species richness and abundance of bumblebees, flowering plants, land use, environmenta background data, as well as metadata and accession URLs for sequenced pollen samples. For details please see the original publication.",
+  "num_resources": 0,
+  "num_tags": 4,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2021",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2021",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Replication data for: \"effects of three flower field types on bumblebees and their pollen diets\"",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/JWCFPD",
+  "authors": [
+    {
+      "author": "Piko, Julia",
+      "familyName": "Piko",
+      "givenName": "Julia",
+      "orcid": ""
+    },
+    {
+      "author": "Keller, Alexander",
+      "familyName": "Keller",
+      "givenName": "Alexander",
+      "orcid": ""
+    },
+    {
+      "author": "Geppert, Costanza",
+      "familyName": "Geppert",
+      "givenName": "Costanza",
+      "orcid": ""
+    },
+    {
+      "author": "Batáry, Péter",
+      "familyName": "Batáry",
+      "givenName": "Péter",
+      "orcid": ""
+    },
+    {
+      "author": "Tscharntke, Teja",
+      "familyName": "Tscharntke",
+      "givenName": "Teja",
+      "orcid": ""
+    },
+    {
+      "author": "Westphal, Catrin",
+      "familyName": "Westphal",
+      "givenName": "Catrin",
+      "orcid": ""
+    },
+    {
+      "author": "Hass, Annika L.",
+      "familyName": "Hass",
+      "givenName": "Annika L.",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.1016/j.baae.2021.02.005",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": "Julia Piko, Alexander Keller, Costanza Geppert, Péter Batáry, Teja Tscharntke, Catrin Westphal, Annika L. Hass, Effects of three flower field types on bumblebees and their pollen diets (in press)."
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Agricultural Sciences"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Earth and Environmental Sciences"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Medicine, Health and Life Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Agricultural Sciences",
+      "id": "59bd2991-1433-4205-8489-ab50dc6b5af5",
+      "name": "Agricultural Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Earth and Environmental Sciences",
+      "id": "04cbafce-78ee-40e6-9129-38ff6c9068df",
+      "name": "Earth and Environmental Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Health and Life Sciences",
+      "id": "ce910145-7c67-457e-8ea9-19de404c9eae",
+      "name": "Health and Life Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Medicine",
+      "id": "6ddf2cb3-ea3c-41ba-9d26-2fb4479fbc7c",
+      "name": "Medicine",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

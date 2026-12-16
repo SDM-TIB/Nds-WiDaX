@@ -1,0 +1,142 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202605071224-0",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "ac77a72e-c47e-4ad5-896b-2ce1dffd7686",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:35:40.167835",
+  "metadata_modified": "2026-11-04T12:35:40.167841",
+  "name": "leo-doi-10-24355-dbbs-084-202605071224-0",
+  "notes": "Due to technical issues, it is currently not possible to access the data. These data accompany the validation of the DeepRIS (Deep-learning Regression-based Identification and tracking of debriS) framework for automated debris detection and tracking in extreme flow conditions. The dataset originates from 91 medium-scale dam-break experiments conducted to investigate debris transport under varying hydrodynamic conditions, initial configurations, and material properties, including up to 240 debris elements per test. The experiments were performed to capture complex debris interactions, including entrainment, transport, clustering, and impact processes relevant to tsunami- and flash flood-like scenarios. Image sequences, ground-truth annotations, and processed trajectory data were generated using a hybrid YOLO–DeepSORT approach. These data support reproducibility of the associated study and provide a benchmark for the development and validation of multi-object tracking algorithms and optical monitoring techniques in hydraulic and coastal engineering. Please refer to the accompanying README file for detailed information on data structure, processing workflows, and usage guidelines. For further information, please contact t.hammer@tu-braunschweig.de.",
+  "num_resources": 0,
+  "num_tags": 6,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Data for the publication: a deep learning-based algorithm for spatiotemporal monitoring of debris in dam-break waves",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202605071224-0",
+  "authors": [
+    {
+      "author": "Tim C. Hammer",
+      "familyName": "Hammer",
+      "givenName": "Tim",
+      "orcid": "0000-0002-0910-6923"
+    },
+    {
+      "author": "Pontus Genz",
+      "familyName": "Genz",
+      "givenName": "Pontus",
+      "orcid": "0009-0001-0330-3520"
+    },
+    {
+      "author": "Krautwald, Clemens",
+      "familyName": "Krautwald",
+      "givenName": "Clemens",
+      "orcid": "0000-0001-8928-1352"
+    },
+    {
+      "author": "Laura-Sophie Wölm",
+      "familyName": "Wölm",
+      "givenName": "Laura-Sophie",
+      "orcid": ""
+    },
+    {
+      "author": "Aileen Brendel",
+      "familyName": "Brendel",
+      "givenName": "Aileen",
+      "orcid": "0009-0007-9956-4111"
+    },
+    {
+      "author": "Goseberg, Nils",
+      "familyName": "Goseberg",
+      "givenName": "Nils",
+      "orcid": "0000-0002-1550-3001"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00079989?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "627 Hydraulic engineering"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "627 Wasserbau",
+      "id": "a70445fd-ba9c-4d2c-a073-5c244b9cd1d8",
+      "name": "627 Wasserbau",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Detection",
+      "id": "7d35abd1-d0c5-4886-9375-5a2858fe4ae8",
+      "name": "Detection",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Flash floods",
+      "id": "53dcbf39-9398-4ec3-9882-dc4a57212998",
+      "name": "Flash floods",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Multi object tracking",
+      "id": "e0081c97-3505-4b3c-9f9c-1b7c4744d45b",
+      "name": "Multi object tracking",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Tracking",
+      "id": "dd093ea0-69b1-44ed-975d-e7dba237556c",
+      "name": "Tracking",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Tsunami",
+      "id": "25ef3907-7c61-4272-94b9-c84aba5c27b5",
+      "name": "Tsunami",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

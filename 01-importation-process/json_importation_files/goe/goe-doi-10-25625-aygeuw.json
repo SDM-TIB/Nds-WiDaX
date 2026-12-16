@@ -1,0 +1,104 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/AYGEUW",
+  "doi_date_published": "2024",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "f21d4afb-53a6-4963-85d3-daf0b61d808a",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:05:19.658617",
+  "metadata_modified": "2026-08-19T09:05:19.658625",
+  "name": "goe-doi-10-25625-aygeuw",
+  "notes": "Quality assessment in library cataloguing is essential for maintaining data accuracy, integrity, and improving usability of the existing or new data. Despite the importance of the UNIMARC format, as per the knowledge of the author of the thesis, no tools exist that comprehensively support the quality assessment of records available in it. This thesis aims to extend the QA Catalogue - a tool originally developed for MARC21 and PICA formats - to support UNIMARC, attempting to first and foremost utilize different design principles to emphasize the readability and maintainability of the code. Several changes were made to allow for a cleaner and more successful integration of the UNIMARC-related stages of the assessment processes. These adjustments primarily focused on reducing code complexity and separating concerns, which were crucial given the potential issues that could arise from integrating UNIMARC changes into the existing codebase without prior modifications. The adaptations also introduced a new machine-readable UNIMARC schema representation - parsed, adjusted, and stored in JSON format in accordance with the Avram specification. Furthermore, the tool was extended to process UNIMARC records - to assess their validity, completeness, and other quality dimensions, and save the results in the same manner as previously implemented for MARC21 and PICA. These analysis processes were implemented for UNIMARC based primarily on existing approaches for MARC21 and PICA, with occasional references to the limited and scarce literature on UNIMARC. Validation of this adaptation included comparative analysis with the MARC21 format and manual evaluation of the produced results.",
+  "num_resources": 0,
+  "num_tags": 5,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2024",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2024",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Adapting the qa catalogue quality assessment tool for unimarc library catalogue record analysis",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/AYGEUW",
+  "authors": [
+    {
+      "author": "Gegić, Haris",
+      "familyName": "Gegić",
+      "givenName": "Haris",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Computer and Information Science"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Computer and Information Science",
+      "id": "d580482c-dc93-4ec2-bc93-d3ce8966a984",
+      "name": "Computer and Information Science",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "UNIMARC",
+      "id": "daedc617-f58f-451b-9a9d-10010e12b532",
+      "name": "UNIMARC",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "library catalogue",
+      "id": "647238fe-452a-4d37-a1b6-dda9ebda38f7",
+      "name": "library catalogue",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "metadata quality",
+      "id": "b0d3b51c-10ad-4dfc-978c-8c5f8c85e4a7",
+      "name": "metadata quality",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "quality assesment",
+      "id": "9a28c8be-36d0-4c59-9170-a1e5bf6691f8",
+      "name": "quality assesment",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

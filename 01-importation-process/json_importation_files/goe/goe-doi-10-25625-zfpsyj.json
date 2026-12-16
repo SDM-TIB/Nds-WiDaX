@@ -1,0 +1,87 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/ZFPSYJ",
+  "doi_date_published": "2021",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "16d9ce45-d060-44dc-a5ba-43c3a456bbbe",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:01:10.608706",
+  "metadata_modified": "2026-08-19T09:01:10.608712",
+  "name": "goe-doi-10-25625-zfpsyj",
+  "notes": "Digital Terrain Models (DTMs), Slope, Aspect, Topographic Position Index (TPI), curvature in profile and plan direction and their average, and flow accumulation derived from airborne LiDAR data acquired over the PTPN 6 estate, Batanghari regency, Harapan rainforest protected area, and Sarolangun regency, in Jambi, Sumatra, Indonesia. Slope, aspect, curvatures, flow accumulation and TPI were calculated following a two-step approach where first the DTM was resampled to 10 m pixel size and then the metrics were calculated and further aggregated to 50 m (see also Jucker et al. 2018 https://doi.org/10.1111/gcb.14415). Original pixel size of DTM: 1m. Geographic Coordinate System: EPSG 32748.",
+  "num_resources": 0,
+  "num_tags": 2,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2021",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2021",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Digital terrain models & elevation metrics",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/ZFPSYJ",
+  "authors": [
+    {
+      "author": "Schlund, Michael",
+      "familyName": "Schlund",
+      "givenName": "Michael",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Agricultural Sciences"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Earth and Environmental Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Agricultural Sciences",
+      "id": "59bd2991-1433-4205-8489-ab50dc6b5af5",
+      "name": "Agricultural Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Earth and Environmental Sciences",
+      "id": "04cbafce-78ee-40e6-9129-38ff6c9068df",
+      "name": "Earth and Environmental Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

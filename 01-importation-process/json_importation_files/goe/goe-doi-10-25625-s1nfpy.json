@@ -1,0 +1,120 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/S1NFPY",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "4dbba889-ec78-44a4-958d-d4480a83dbfc",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+  "license_title": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+  "metadata_created": "2026-08-19T09:02:58.316900",
+  "metadata_modified": "2026-08-19T09:02:58.316906",
+  "name": "goe-doi-10-25625-s1nfpy",
+  "notes": "The dataset comprises structured behavioral, psychophysiological, and computational modeling data collected to investigate how motivational relevance is acquired for symbolic stimuli through incentive learning and how visual features contribute to associative learning dynamics. It includes trial-level measures of participants’ response times, accuracy, and choice behaviors obtained during associative learning tasks where previously neutral symbolic visual stimuli were paired with varying monetary or motivational incentives. Concurrent psychophysiological recordings include time-resolved pupil dilation responses and event-related brain potentials (ERPs) that index sensory and cognitive processing at multiple temporal stages of stimulus evaluation. The dataset also contains quantified visual feature descriptors for all stimuli (e.g., luminance, contrast, spatial frequency), condition labels identifying learning phases and incentive strengths, and parameters from computational models fitted to individual learning trajectories. Metadata encompass participant identifiers and demographics (e.g., age, gender), experimental session details (e.g., trial timing, block structure, counterbalancing variables), equipment specifications (eye-tracking and EEG systems, sampling rates), preprocessing pipelines, and versioned analysis code with environment dependencies.",
+  "num_resources": 0,
+  "num_tags": 3,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Relevance acquisition through motivational incentives: modeling the time-course of associative learning and the role of visual features",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/S1NFPY",
+  "authors": [
+    {
+      "author": "Grassi, Francesco",
+      "familyName": "Grassi",
+      "givenName": "Francesco",
+      "orcid": ""
+    },
+    {
+      "author": "Kulke, Louisa",
+      "familyName": "Kulke",
+      "givenName": "Louisa",
+      "orcid": ""
+    },
+    {
+      "author": "Lepauvre, Alex",
+      "familyName": "Lepauvre",
+      "givenName": "Alex",
+      "orcid": ""
+    },
+    {
+      "author": "Schacht, Anne",
+      "familyName": "Schacht",
+      "givenName": "Anne",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.1162/imag_a_00162",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": "Grassi, Francesco, Louisa Kulke, Alex Lepauvre, and Anne Schacht. \"Relevance Acquisition through Motivational Incentives: Modeling the time-course of associative learning and the role of visual features.\" ​Imaging Neuroscience 2 (2024): 1-20. ​https://doi.org/10.1162/imag_a_00162."
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Medicine, Health and Life Sciences"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Social Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Health and Life Sciences",
+      "id": "ce910145-7c67-457e-8ea9-19de404c9eae",
+      "name": "Health and Life Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Medicine",
+      "id": "6ddf2cb3-ea3c-41ba-9d26-2fb4479fbc7c",
+      "name": "Medicine",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Social Sciences",
+      "id": "80ab7d13-2d93-4ca8-aa1d-e954596d63da",
+      "name": "Social Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

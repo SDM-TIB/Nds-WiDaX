@@ -1,0 +1,177 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202410280821-0",
+  "doi_date_published": "2025",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "f412f97e-da66-4fb8-a144-fa2b580fb3be",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:35:49.508287",
+  "metadata_modified": "2026-11-04T12:35:49.508297",
+  "name": "leo-doi-10-24355-dbbs-084-202410280821-0",
+  "notes": "This dataset contains Supporting Information and Movie files that are associated with the research article 'StretchView – A Multi-Axial Cell-Stretching Device for Long-Term Automated Videomicroscopy of Living Cells' published in the year 2025 in Advanced Science (available under https://doi.org/10.1002/advs.202408853). Abstract of the research article: Incorporating mechanical stretching of cells in tissue culture is crucial for mimicking (patho)-physiological conditions and understanding the mechanobiological responses of cells, which can have significant implications in areas like tissue engineering and regenerative medicine. Despite the growing interest, most available cell-stretching devices are not compatible with automated live-cell imaging, indispensable for characterizing alterations in the dynamics of various important cellular processes. In this work, StretchView is presented, a multi-axial cell-stretching platform compatible with automated, time-resolved live-cell imaging. Using StretchView, long-term image acquisition of cells in the relaxed and stretched states was shown for the first time (experimental time span of 12 h at a time resolution of 50 s) without the need for human intervention. Homogeneous and stable strain fields were demonstrated for 18 hours of cyclic stretching, highlighting the platform’s versatility and robustness. As proof-of-principle, the effect of stretching on cell kinematics and spatiotemporal localization of the cell-cell adhesion protein E-cadherin was examined for MDCK cells in monolayer. First evidence of a monotonic increase in junctional E-cadherin localization upon exposure to stretch was presented using live-cell imaging data acquired during cyclic stretching, suggestive of an increase in barrier integrity of the monolayer. These findings highlight the potential of StretchView in providing insights into cell mechanobiology and beyond.",
+  "num_resources": 0,
+  "num_tags": 12,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2025",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2025",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Stretchview - supporting information",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202410280821-0",
+  "authors": [
+    {
+      "author": "Jaworski, David",
+      "familyName": "Jaworski",
+      "givenName": "David",
+      "orcid": "0000-0001-9108-7655"
+    },
+    {
+      "author": "Hundsdorfer, Lara",
+      "familyName": "Hundsdorfer",
+      "givenName": "Lara",
+      "orcid": ""
+    },
+    {
+      "author": "Bastounis, Effie",
+      "familyName": "Bastounis",
+      "givenName": "Effie",
+      "orcid": ""
+    },
+    {
+      "author": "Constantinou, Iordania",
+      "familyName": "Constantinou",
+      "givenName": "Iordania",
+      "orcid": ""
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00078109?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    },
+    {
+      "identifier": "10.1002/advs.202408853",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "620 Engineering"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "620 Ingenieurwissenschaften",
+      "id": "5aa4b1b8-153b-48b6-b91e-3d94716b65fb",
+      "name": "620 Ingenieurwissenschaften",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "biomechanics",
+      "id": "444dce5c-a9ea-482b-befd-e2f76a205ee2",
+      "name": "biomechanics",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "cell mechanics",
+      "id": "783a29e3-cbb5-42d2-a3a8-b9447a8e2133",
+      "name": "cell mechanics",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "cell strain",
+      "id": "ed4f723c-9bec-410f-ba00-e062a0b3452c",
+      "name": "cell strain",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "cell-stretching device",
+      "id": "51b20e6f-ce8a-4750-a1a7-f95c84afba4a",
+      "name": "cell-stretching device",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "digital image correlaton",
+      "id": "431ba3aa-56cd-4281-be23-79da1390fea8",
+      "name": "digital image correlaton",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "elastomer",
+      "id": "18343e43-9c7a-4e75-862a-8d865e80b9e8",
+      "name": "elastomer",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "epithelial monolayer",
+      "id": "2ccf9fae-9dde-444f-9c31-5c3fafc3f6b3",
+      "name": "epithelial monolayer",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "live-cell imaging",
+      "id": "2b4ec039-9bd1-43aa-8d69-0aaf811d805a",
+      "name": "live-cell imaging",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "mechanobiology",
+      "id": "a262aa95-51e9-4066-aec3-dbc220d7e2de",
+      "name": "mechanobiology",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "time-lapse imaging",
+      "id": "ec7d9c0d-709d-4c5a-8791-de500cb3f7e9",
+      "name": "time-lapse imaging",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "video microscopy",
+      "id": "fd64e31b-0a9e-4170-b23a-17e78761ac43",
+      "name": "video microscopy",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

@@ -1,0 +1,124 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202201251240-0",
+  "doi_date_published": "2022",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "75c335fd-35ba-4705-a117-c77a8c17a959",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:36:14.858814",
+  "metadata_modified": "2026-11-04T12:36:14.858823",
+  "name": "leo-doi-10-24355-dbbs-084-202201251240-0",
+  "notes": "We applied numerical simulations to identify the effective hydraulic properties of stony soils (SHP), i.e. the water retention curve (WRC) and hydraulic conductivity curve (HCC). The Hydrus 2D/3D software was used to create virtual stony soils in 3D and simulate water flow for different volumetric fractions of rock fragments (RFs). Stony soils with different values of RFs (11, 19.8, 28.5 and 37 %) were created by placing impermeable spheres as RFs in a sandy loam soil. Time series of local pressure heads in various depths, mean water contents, and fluxes across the upper boundary were generated in a virtual evaporation experiment. Additionally, a multi-step unit gradient simulation was applied to determine effective values of hydraulic conductivity near saturation up to pF=2. The virtual evaporation and multi-step unit gradient experiments to generate the data from 3D stony soil geometries are presented for the stony soils with different volumetric RFs. The nametags of the files include the number of embedded spheres (15, 27, 39, and 51) to create the corresponding volumetric RFs (11, 19.8, 28.5 and 37 %) and the type of virtual experiment: evap (Evaporation) or unit (multi-step unit gradient).",
+  "num_resources": 0,
+  "num_tags": 6,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2022",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2022",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Evaporation and multi-step unit gradient virtual experiments for 3d geometries of stony soils with different volumes of rock fragments",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202201251240-0",
+  "authors": [
+    {
+      "author": "Naseri, Mahyar",
+      "familyName": "Naseri",
+      "givenName": "Mahyar",
+      "orcid": "0000-0002-4247-2394"
+    },
+    {
+      "author": "Iden, Sascha C.",
+      "familyName": "Iden",
+      "givenName": "Sascha",
+      "orcid": "0000-0001-8292-9048"
+    },
+    {
+      "author": "Durner, Wolfgang",
+      "familyName": "Durner",
+      "givenName": "Wolfgang",
+      "orcid": "0000-0002-9543-1318"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00070134?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "500 Science"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "3D simulation",
+      "id": "9a4e9dd8-1824-4a0b-8ad9-7c7b3794bbfd",
+      "name": "3D simulation",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "500 Naturwissenschaften",
+      "id": "55d9030d-199b-4729-9087-2fc8b366a9e0",
+      "name": "500 Naturwissenschaften",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "HYDRUS",
+      "id": "5167fb9f-3e34-43a3-9c4d-b9b8520635aa",
+      "name": "HYDRUS",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "evaporation experiment",
+      "id": "54c3cf2b-9483-451d-bdee-e23200fcde89",
+      "name": "evaporation experiment",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "soil hydraulic properties",
+      "id": "a1def500-e15e-4d1e-9441-f95373e1f201",
+      "name": "soil hydraulic properties",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "stony soils",
+      "id": "b953fa0c-3a81-443f-aa98-c523fe3222f0",
+      "name": "stony soils",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

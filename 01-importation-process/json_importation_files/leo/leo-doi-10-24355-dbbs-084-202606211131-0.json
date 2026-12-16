@@ -1,0 +1,141 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202606211131-0",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "d5a3257a-318a-4789-836a-ba5b1526d697",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:35:39.285244",
+  "metadata_modified": "2026-11-04T12:35:39.285249",
+  "name": "leo-doi-10-24355-dbbs-084-202606211131-0",
+  "notes": "This dataset contains supplementary documentation for the publication: Hack, N., Xiao, Y., Jantzen, C., Tesche, J., Mawas, K., Gerke, M., D'Acunto, P., 2024, August. Design and Fabrication of Structures with Graphic Statics and Augmented Reality. In Proceedings of IASS Annual Symposia, IASS 2024 Zurich Symposium: Computational Methods – Next Generation Parametric Design, pp. 1–9. Cham: International Association for Shell and Spatial Structures (IASS). The dataset includes CAD files from the design process as well as photographic documentation.",
+  "num_resources": 0,
+  "num_tags": 5,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Dataset on the publication: design and fabrication of structures with graphic statics and augmented reality",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202606211131-0",
+  "authors": [
+    {
+      "author": "Hack, Norman",
+      "familyName": "Hack",
+      "givenName": "Norman",
+      "orcid": "https://orcid.org/0000-0002-5261-6726"
+    },
+    {
+      "author": "Xiao, Yinan",
+      "familyName": "Xiao",
+      "givenName": "Yinan",
+      "orcid": "https://orcid.org/0009-0008-4606-5201"
+    },
+    {
+      "author": "Jantzen, Carsten",
+      "familyName": "Jantzen",
+      "givenName": "Carsten",
+      "orcid": "https://orcid.org/0000-0001-7197-6893"
+    },
+    {
+      "author": "Tesche, Julian",
+      "familyName": "Tesche",
+      "givenName": "Julian",
+      "orcid": "https://orcid.org/0009-0003-8368-1023"
+    },
+    {
+      "author": "Mawas, Karam",
+      "familyName": "Mawas",
+      "givenName": "Karam",
+      "orcid": "https://orcid.org/0000-0002-8608-7578"
+    },
+    {
+      "author": "Gerke, Markus",
+      "familyName": "Gerke",
+      "givenName": "Markus",
+      "orcid": "https://orcid.org/0000-0002-2221-6182"
+    },
+    {
+      "author": "D'Acunto, Pierluigi",
+      "familyName": "D'Acunto",
+      "givenName": "Pierluigi",
+      "orcid": "https://orcid.org/0000-0003-4005-2596"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00080089?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "624 Civil engineering"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "3D-Druck",
+      "id": "85a0c70f-d0c4-4938-a5cb-43b070c43064",
+      "name": "3D-Druck",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "624 Bauingenieurwesen",
+      "id": "705bac9e-dbe2-4579-9feb-7a819551b254",
+      "name": "624 Bauingenieurwesen",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Digital Design",
+      "id": "62f90663-3510-48b0-b60e-2378339dc91a",
+      "name": "Digital Design",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Erweiterte Realitt Informatik",
+      "id": "35305e19-010f-43f0-b4f2-757dd90cdacb",
+      "name": "Erweiterte Realitt Informatik",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Ingenieurbauten",
+      "id": "f919e6bc-7139-4283-9831-3356aafaf109",
+      "name": "Ingenieurbauten",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

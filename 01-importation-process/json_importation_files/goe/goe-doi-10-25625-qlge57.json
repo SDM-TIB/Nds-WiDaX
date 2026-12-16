@@ -1,0 +1,156 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/QLGE57",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "68f6be4a-2435-4733-9439-7d240d9d8b23",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+  "license_title": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+  "metadata_created": "2026-08-19T09:05:52.278874",
+  "metadata_modified": "2026-08-19T09:05:52.278880",
+  "name": "goe-doi-10-25625-qlge57",
+  "notes": "This data set contains the following replication data files for an economic online experiment about \"Confidence, Overconfidence, and Exposure in Financial Market Decisions\" which was conducted by Ostfalia Laboratory for Experimental Economic Research (OLEW) from January 30th to February 1st, 2026: 1) otree programming files (.zip [file structure can best be seen in the tree view]); 2) the results and analysis data files (.csv, .RData); 3) a data dictionary explaining the variables in the results data file (PDF, .xlsx); 4) screenshots of the experimental web pages (PDF); 5) a spreadsheet containing the actually correct forecasts ex post (.csv); 6) a spreadsheet containing the hourly stock prices in the week after the experiment (.csv).",
+  "num_resources": 0,
+  "num_tags": 9,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Replication data for an economic online experiment about \"confidence, overconfidence, and exposure in financial market decisions\"",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/QLGE57",
+  "authors": [
+    {
+      "author": "Filiz, Ibrahim",
+      "familyName": "Filiz",
+      "givenName": "Ibrahim",
+      "orcid": ""
+    },
+    {
+      "author": "Kirchhoff, Florian",
+      "familyName": "Kirchhoff",
+      "givenName": "Florian",
+      "orcid": ""
+    },
+    {
+      "author": "Nahmer, Thomas",
+      "familyName": "Nahmer",
+      "givenName": "Thomas",
+      "orcid": ""
+    },
+    {
+      "author": "Spiwoks, Markus",
+      "familyName": "Spiwoks",
+      "givenName": "Markus",
+      "orcid": ""
+    },
+    {
+      "author": "von Holten, Peter",
+      "familyName": "von Holten",
+      "givenName": "Peter",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Business and Management"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Business and Management",
+      "id": "dc8f55d1-fb63-4bb7-91dc-e15fa85a3da6",
+      "name": "Business and Management",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "behavioral economics",
+      "id": "0929d310-503e-40f6-a49d-42a830d77070",
+      "name": "behavioral economics",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "confidence",
+      "id": "584911fa-cda6-46a4-9ca5-b45c27062c1c",
+      "name": "confidence",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "economic experiments",
+      "id": "e3a2a123-7df4-4bfe-aeea-ee83be93bb1a",
+      "name": "economic experiments",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "financial market decisions",
+      "id": "1096d768-6421-4256-b9bc-cd9442049bac",
+      "name": "financial market decisions",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "gender differences",
+      "id": "c6f29c32-8155-4513-a223-ef106e05b2e0",
+      "name": "gender differences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "overconfidence",
+      "id": "5e6ccc78-519d-49d9-a1d2-14cecdd1b116",
+      "name": "overconfidence",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "portfolio choice",
+      "id": "95899072-6d31-4a0a-aac7-f38ab2fa5d14",
+      "name": "portfolio choice",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "stock market forecasting",
+      "id": "f71ec9d1-21ad-4ee1-af89-932023f7b25c",
+      "name": "stock market forecasting",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

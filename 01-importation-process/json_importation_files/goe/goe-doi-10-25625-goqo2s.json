@@ -1,0 +1,121 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/GOQO2S",
+  "doi_date_published": "2024",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "0131d425-6d74-49c0-9e94-8a3caa6480ff",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/licenses/by/4.0",
+  "license_title": "http://creativecommons.org/licenses/by/4.0",
+  "metadata_created": "2026-08-19T09:05:19.952216",
+  "metadata_modified": "2026-08-19T09:05:19.952221",
+  "name": "goe-doi-10-25625-goqo2s",
+  "notes": "The UMG actively participates in diverse interdisciplinary research consortia, which generate heterogeneous biomedical datasets with immense potential. However, effectively managing and sharing these data across institutions and disciplines remains a challenge. Since 2012, our group develops custom-made research data management frameworks for biomedical consortia involved in both basic and translational research. Our approach involves the re-use, adaptation and development of suitable data-sharing tools to implement a bottom-up FAIRification (Findable, Accessible, Interoperable, Reproducible) process. In addition to the curation of published data, we focus on early and comprehensive data sharing within consortia because we believe this offers a double benefit: (1) It fosters synergistic effects, leading to more rapid scientific progress and (2) it familiarizes researchers with data sharing advantages and facilitates standardization from the outset, reducing barriers for future public data release. As this approach depends significantly on the collaboration of individual researchers and Principal Investigators, we integrate them in an agile and iterative process, from initial planning to implementation. We also provide targeted training and consulting on various topics relevant to the data lifecycle, equipping researchers with the knowledge and skills to actively contribute to the FAIRification of their data. Eventually, we actively promote networking opportunities for data management personnel in diverse settings, as exemplified by this very poster.",
+  "num_resources": 0,
+  "num_tags": 2,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2024",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2024",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Poster: research data management framework for biomedical consortia at university medical center göttingen (umg)",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/GOQO2S",
+  "authors": [
+    {
+      "author": "Kusch, Harald",
+      "familyName": "Kusch",
+      "givenName": "Harald",
+      "orcid": ""
+    },
+    {
+      "author": "Sabine A. Smolorz",
+      "familyName": "A. Smolorz",
+      "givenName": "Sabine",
+      "orcid": ""
+    },
+    {
+      "author": "Robert Kossen",
+      "familyName": "Kossen",
+      "givenName": "Robert",
+      "orcid": ""
+    },
+    {
+      "author": "Christian Henke",
+      "familyName": "Henke",
+      "givenName": "Christian",
+      "orcid": ""
+    },
+    {
+      "author": "Ulrich Sax",
+      "familyName": "Sax",
+      "givenName": "Ulrich",
+      "orcid": ""
+    },
+    {
+      "author": "Sara Y. Nußbeck",
+      "familyName": "Y. Nußbeck",
+      "givenName": "Sara",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://zenodo.org/uploads/10679427",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": ""
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Medicine, Health and Life Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Health and Life Sciences",
+      "id": "ce910145-7c67-457e-8ea9-19de404c9eae",
+      "name": "Health and Life Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Medicine",
+      "id": "6ddf2cb3-ea3c-41ba-9d26-2fb4479fbc7c",
+      "name": "Medicine",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

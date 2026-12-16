@@ -1,0 +1,192 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/EKTPZZ",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "92cf04b2-f34a-426b-a6ab-deb02355f4bb",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/licenses/by/4.0",
+  "license_title": "http://creativecommons.org/licenses/by/4.0",
+  "metadata_created": "2026-08-19T09:05:51.745400",
+  "metadata_modified": "2026-08-19T09:05:51.745408",
+  "name": "goe-doi-10-25625-ektpzz",
+  "notes": "Data Repository to create the datasets of \"The role of non-equilibrium populations in dark exciton formation\". For usage see 'readme.md'. Contents This Repository includes: - momipy version 0.6.0 - processed datasets - main evaluation to recreate main figures 1-4 and method figures 1-3 The authors do not take any responsibility of the correctness of the provided code and data. Use at your own risk. Last tested: 2026-03-26 using python version 3.11 using momipy version 0.6.0",
+  "num_resources": 0,
+  "num_tags": 1,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Replication data for: the role of non-equilibrium populations in dark exciton formation",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/EKTPZZ",
+  "authors": [
+    {
+      "author": "Werner, Paul",
+      "familyName": "Werner",
+      "givenName": "Paul",
+      "orcid": ""
+    },
+    {
+      "author": "Bennecke, Wiebke",
+      "familyName": "Bennecke",
+      "givenName": "Wiebke",
+      "orcid": ""
+    },
+    {
+      "author": "Bange, Jan Philipp",
+      "familyName": "Bange",
+      "givenName": "Jan Philipp",
+      "orcid": ""
+    },
+    {
+      "author": "Meneghini, Giuseppe",
+      "familyName": "Meneghini",
+      "givenName": "Giuseppe",
+      "orcid": ""
+    },
+    {
+      "author": "Schmitt, David",
+      "familyName": "Schmitt",
+      "givenName": "David",
+      "orcid": ""
+    },
+    {
+      "author": "Merboldt, Marco",
+      "familyName": "Merboldt",
+      "givenName": "Marco",
+      "orcid": ""
+    },
+    {
+      "author": "Seiler, Anna M.",
+      "familyName": "Seiler",
+      "givenName": "Anna M.",
+      "orcid": ""
+    },
+    {
+      "author": "AlMutairi, AbdulAziz",
+      "familyName": "AlMutairi",
+      "givenName": "AbdulAziz",
+      "orcid": ""
+    },
+    {
+      "author": "Watanabe, Kenji",
+      "familyName": "Watanabe",
+      "givenName": "Kenji",
+      "orcid": ""
+    },
+    {
+      "author": "Taniguchi, Takashi",
+      "familyName": "Taniguchi",
+      "givenName": "Takashi",
+      "orcid": ""
+    },
+    {
+      "author": "Jansen, G. S. Matthijs",
+      "familyName": "Jansen",
+      "givenName": "G. S. Matthijs",
+      "orcid": ""
+    },
+    {
+      "author": "Liu, Junde",
+      "familyName": "Liu",
+      "givenName": "Junde",
+      "orcid": ""
+    },
+    {
+      "author": "Steil, Daniel",
+      "familyName": "Steil",
+      "givenName": "Daniel",
+      "orcid": ""
+    },
+    {
+      "author": "Hofmann, Stephan",
+      "familyName": "Hofmann",
+      "givenName": "Stephan",
+      "orcid": ""
+    },
+    {
+      "author": "Weitz, R. Thomas",
+      "familyName": "Weitz",
+      "givenName": "R. Thomas",
+      "orcid": ""
+    },
+    {
+      "author": "Malic, Ermin",
+      "familyName": "Malic",
+      "givenName": "Ermin",
+      "orcid": ""
+    },
+    {
+      "author": "Mathias, Stefan",
+      "familyName": "Mathias",
+      "givenName": "Stefan",
+      "orcid": ""
+    },
+    {
+      "author": "Reutzel, Marcel",
+      "familyName": "Reutzel",
+      "givenName": "Marcel",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://arxiv.org/abs/2505.06074",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": ""
+    },
+    {
+      "identifier": "https://doi.org/10.1103/w29j-z48v",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": ""
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Physics"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Physics",
+      "id": "afd53c77-80de-4b48-8db9-2eb5c09495e8",
+      "name": "Physics",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

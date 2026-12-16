@@ -1,0 +1,134 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/YVCV2Y",
+  "doi_date_published": "2023",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "c9c0c838-95d1-4605-9316-ac9edf627d42",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/licenses/by-nc/4.0",
+  "license_title": "http://creativecommons.org/licenses/by-nc/4.0",
+  "metadata_created": "2026-07-21T11:37:25.532309",
+  "metadata_modified": "2026-08-19T08:59:07.125972",
+  "name": "goe-doi-10-25625-yvcv2y",
+  "notes": "This repository contains the relevant simulation data (Comsol Multiphysics and DuMux) for the manuscript in Transport in Porous Media (TIPM).",
+  "num_resources": 0,
+  "num_tags": 5,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GRO.data (Göttingen University)",
+    "type": "organization",
+    "description": "As one of Germany’s oldest and most research-intensive universities, the **[University of Göttingen](https://uni-goettingen.de/)** is a major center for scientific excellence across natural sciences, mathematics, medicine, and the humanities. With a long-standing tradition of innovation and discovery, the university hosts numerous nationally and internationally funded research projects. It actively supports data stewardship, open science, and the long-term preservation of research data in compliance with FAIR principles.\r\n\r\n**[Göttingen Research Online Data (GRO.data)](https://data.goettingen-research-online.de/dataverse/gro)** is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the [Göttingen eResearch Alliance](https://www.eresearch.uni-goettingen.de/), a joint group of [SUB](https://www.sub.uni-goettingen.de/) and [GWDG](https://www.gwdg.de/).",
+    "image_url": "2026-11-04-125521.168375goettingen-logo.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2023",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "source_metadata_created": "2023",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Replication data for: empirical and numerical modelling of gas-gas diffusion for binary hydrogen-methane systems at underground gas storage conditions",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/YVCV2Y",
+  "authors": [
+    {
+      "author": "Hogeweg, Sebastian",
+      "familyName": "Hogeweg",
+      "givenName": "Sebastian",
+      "orcid": ""
+    },
+    {
+      "author": "Michelsen, Julia",
+      "familyName": "Michelsen",
+      "givenName": "Julia",
+      "orcid": ""
+    },
+    {
+      "author": "Hagemann, Birger",
+      "familyName": "Hagemann",
+      "givenName": "Birger",
+      "orcid": ""
+    },
+    {
+      "author": "Ganzer, Leonhard",
+      "familyName": "Ganzer",
+      "givenName": "Leonhard",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.1007/s11242-023-02039-8",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": ""
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Earth and Environmental Sciences"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Engineering"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Earth and Environmental Sciences",
+      "id": "04cbafce-78ee-40e6-9129-38ff6c9068df",
+      "name": "Earth and Environmental Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Engineering",
+      "id": "af5dd902-e834-43c9-a886-14de57bbdf27",
+      "name": "Engineering",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Gas Mixing in Porous Media",
+      "id": "658032b0-1817-44f3-ae1b-f7cfbd2b8f67",
+      "name": "Gas Mixing in Porous Media",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Molecular Diffusion",
+      "id": "7e14cc9e-29f5-429e-be72-c018f87f60db",
+      "name": "Molecular Diffusion",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Underground Hydrogen Storage",
+      "id": "51f05dee-3536-4353-b73b-277bd855da1f",
+      "name": "Underground Hydrogen Storage",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": [],
+  "services_used_list": ""
+}

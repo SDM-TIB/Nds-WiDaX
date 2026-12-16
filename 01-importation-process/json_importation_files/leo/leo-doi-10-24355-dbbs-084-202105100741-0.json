@@ -1,0 +1,124 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202105100741-0",
+  "doi_date_published": "2021",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "634cc719-47cd-45e1-b5ba-30a01225ec46",
+  "isopen": false,
+  "license_id": "CC-BY-NC-4.0",
+  "license_title": "CC-BY-NC-4.0",
+  "metadata_created": "2026-11-04T12:36:16.758961",
+  "metadata_modified": "2026-11-04T12:36:16.758968",
+  "name": "leo-doi-10-24355-dbbs-084-202105100741-0",
+  "notes": "This collection contains a system dynamics model of the air transport system (ATS), developed to assess the impact of different policies on the adoption rate of fully electric aircraft until the year 2050. The model consists of the interaction between three major segments, namely air travel demand, airline industry and aircraft manufacturers. The provided files can be executed using the software Vensim. Furthermore, a data set as an excel file, containing a collection of initial values, parameters, exogenous variables and variables used to calibrate the ATS model is given.",
+  "num_resources": 0,
+  "num_tags": 6,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2021",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2021",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "A system dynamics model of the air transport system",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202105100741-0",
+  "authors": [
+    {
+      "author": "Talwar, Chetan",
+      "familyName": "Talwar",
+      "givenName": "Chetan",
+      "orcid": ""
+    },
+    {
+      "author": "Joormann, Imke",
+      "familyName": "Joormann",
+      "givenName": "Imke",
+      "orcid": ""
+    },
+    {
+      "author": "Ginster, Raphael",
+      "familyName": "Ginster",
+      "givenName": "Raphael",
+      "orcid": ""
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00069516?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "629.1 "
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "629.1 Luft- und Raumfahrttechnik",
+      "id": "9bffe978-b0fd-4988-95fe-ccdc79479a67",
+      "name": "629.1 Luft- und Raumfahrttechnik",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Air transport system",
+      "id": "fb18ffe2-0673-407e-83fe-6176a0a3d746",
+      "name": "Air transport system",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Electric aircraft",
+      "id": "2661cf61-2762-4ecb-8ac9-cb3046e42a5f",
+      "name": "Electric aircraft",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Flightpath 2050",
+      "id": "72800f93-75e9-482f-813c-07acd7b50e47",
+      "name": "Flightpath 2050",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Short haul flight",
+      "id": "8fbf18ef-b0b6-4c76-9eb1-e31e5c00bb4f",
+      "name": "Short haul flight",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "System dynamics",
+      "id": "f52bb657-7a26-4cc6-bfa7-fdb555580a99",
+      "name": "System dynamics",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

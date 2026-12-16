@@ -1,0 +1,127 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/NWX23T",
+  "doi_date_published": "2021",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "c8cbf76a-9e0b-4f9b-91a3-fc08efbe0b6d",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:03:13.386864",
+  "metadata_modified": "2026-08-19T09:03:13.386869",
+  "name": "goe-doi-10-25625-nwx23t",
+  "notes": "LiDAR-derived metrics (including both vegetation and topography) extracted for the 99 plots within the LiDAR data boundaries.",
+  "num_resources": 0,
+  "num_tags": 4,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2021",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2021",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Als metrics for landscape assessment (la) plots within lidar boundaries",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/NWX23T",
+  "authors": [
+    {
+      "author": "Camarretta, Nicolo",
+      "familyName": "Camarretta",
+      "givenName": "Nicolo",
+      "orcid": ""
+    },
+    {
+      "author": "Knohl, Alexander",
+      "familyName": "Knohl",
+      "givenName": "Alexander",
+      "orcid": ""
+    },
+    {
+      "author": "Erasmi, Stefan",
+      "familyName": "Erasmi",
+      "givenName": "Stefan",
+      "orcid": ""
+    },
+    {
+      "author": "Schlund, Michael",
+      "familyName": "Schlund",
+      "givenName": "Michael",
+      "orcid": ""
+    },
+    {
+      "author": "Seidel, Dominik",
+      "familyName": "Seidel",
+      "givenName": "Dominik",
+      "orcid": ""
+    },
+    {
+      "author": "Ehbrecht, Martin",
+      "familyName": "Ehbrecht",
+      "givenName": "Martin",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Earth and Environmental Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "ALS",
+      "id": "ab92cf9d-bf0a-48be-9eef-0ce814e237e8",
+      "name": "ALS",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "DEM",
+      "id": "a9698141-1812-4eb3-aefd-2eeed6a057f1",
+      "name": "DEM",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Earth and Environmental Sciences",
+      "id": "04cbafce-78ee-40e6-9129-38ff6c9068df",
+      "name": "Earth and Environmental Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "LiDAR",
+      "id": "033ec03c-b36e-4062-9fab-8f3d1e67b570",
+      "name": "LiDAR",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

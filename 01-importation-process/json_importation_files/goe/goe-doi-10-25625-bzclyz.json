@@ -1,0 +1,108 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/BZCLYZ",
+  "doi_date_published": "2024",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "a2923fb6-b527-4ce6-9661-f3d64a65d708",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+  "license_title": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+  "metadata_created": "2026-08-19T09:01:12.009760",
+  "metadata_modified": "2026-08-19T09:01:12.009768",
+  "name": "goe-doi-10-25625-bzclyz",
+  "notes": "The present repository contains the source code of the numerical model for microbial growth and transport in two-phase porous media systems developed in the project \"Macro-scale modeling concepts for bacterial growth and transport in advective two-phase porous media systems\" (DFG Project number 433108788). The repository consists of two mathematical models (“dumux/porousmediumflow/2pncbiostructured“ and „dumux/porousmediumflow/2pncbio“). In the 2pncbiostructured model the present microbes are separated into two microbial structures. The first structure includes all mobile microorganisms which are suspended in the water phase. Mobile microorganisms emerge by growth from mobile and immobile microorganisms. A growth limiting function is used as a multiplier to the double Monod equation. They are transported with the flow of water and can be immobilized by adhering to solid surfaces. The second structure includes all immobile microorganisms which are attached to solid surfaces. Immobile microorganisms only arise by immobilization/attachment of mobile microorganisms. A re-mobilization is not considered as this was not observed during the experiments. The function of attachment is defined to be irreversible. In addition, the model includes the transport of chemical components. For this, the flow of both phases, the diffusive transport, and the reaction kinetics are taken into account. The microbial reaction rate is proportional to the sum of microbes in both structures and to the rate of microbial growth. In addition, a maintenance consumption is considered. The model is accompanied by a test case (“appl/mmstudy”). The test case simulates a laboratory experiment in which a H2​-CO2​-gas mixture is injected into a micromodel. In the 2pncbio model both microbial structures are merged and microbes are assumed to be immobile. This model is also accompanied by a test case (“appl/umr3d”). This test case at field scale simulates the injection of a H2​-CO2​-gas mixture into a simplified geological structure.",
+  "num_resources": 0,
+  "num_tags": 5,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2024",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2024",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Dumux code for structured microbial transport",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/BZCLYZ",
+  "authors": [
+    {
+      "author": "Hagemann, Birger",
+      "familyName": "Hagemann",
+      "givenName": "Birger",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Earth and Environmental Sciences"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Engineering"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Earth and Environmental Sciences",
+      "id": "04cbafce-78ee-40e6-9129-38ff6c9068df",
+      "name": "Earth and Environmental Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Engineering",
+      "id": "af5dd902-e834-43c9-a886-14de57bbdf27",
+      "name": "Engineering",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Microfluidics",
+      "id": "39ad2c6d-b5b8-4820-bdd2-18ad38e22990",
+      "name": "Microfluidics",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Underground Hydrogen Storage",
+      "id": "51f05dee-3536-4353-b73b-277bd855da1f",
+      "name": "Underground Hydrogen Storage",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Underground Methanation Reactor",
+      "id": "01676771-a1c4-406a-848a-91b4b50ad58f",
+      "name": "Underground Methanation Reactor",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

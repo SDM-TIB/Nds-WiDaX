@@ -1,0 +1,141 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/BVGMII",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "04727ad6-8d14-4e7c-8517-8d646f51b091",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:02:52.166906",
+  "metadata_modified": "2026-08-19T09:02:52.166916",
+  "name": "goe-doi-10-25625-bvgmii",
+  "notes": "We provide the experimental fit files, obtained with Pickett’s SPFIT/SPCAT (32-bit version) programs with Kisiel’s graphical interface AABS. PIFORM (version 31.XII.2016) was used for reformatting the fit output file. In all cases the Watson S reduction of the Hamiltonian in the Ir representation was employed. In case of iodobenzene, the data taken from O. Dorosh, E. Białkowska-Jaworska, Z. Kisiel and L. Pszczółkowski, J. Mol. Spectrosc., 2007, 246, 228–232 DOI: 10.1016/j.jms.2007.09.010 was refitted, as the original fit uses the Watson A reduction in the Ir representation. Additionally, QDIAG version 1a.I.1998 outputs are provided. The nomenclature follows Fig. 1 of the main publication which is also attached (nomenclature.pdf). All files provided are in an ASCII format.",
+  "num_resources": 0,
+  "num_tags": 6,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Experimental pickett fits of the fluoroiodobenzenes",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/BVGMII",
+  "authors": [
+    {
+      "author": "Hasselhorn, Jannes N.",
+      "familyName": "Hasselhorn",
+      "givenName": "Jannes N.",
+      "orcid": ""
+    },
+    {
+      "author": "Hartwig, Beppo",
+      "familyName": "Hartwig",
+      "givenName": "Beppo",
+      "orcid": ""
+    },
+    {
+      "author": "Obenchain, Daniel A.",
+      "familyName": "Obenchain",
+      "givenName": "Daniel A.",
+      "orcid": ""
+    },
+    {
+      "author": "Köster, Jan F.",
+      "familyName": "Köster",
+      "givenName": "Jan F.",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.1039/D6CP00032K",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": ""
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Chemistry"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Physics"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Chemistry",
+      "id": "4b0af288-a727-469d-b9f1-1f54c5ccc30e",
+      "name": "Chemistry",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Iodine",
+      "id": "0a463d4e-571f-4df9-8271-71c76fcde253",
+      "name": "Iodine",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Microwave spectroscopy",
+      "id": "6d45ef46-1d3c-4955-9a90-edbfece678bd",
+      "name": "Microwave spectroscopy",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Nuclear Quadrupole Coupling",
+      "id": "1ffd111b-b4b7-4aa6-a864-96e49bfdc97c",
+      "name": "Nuclear Quadrupole Coupling",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Physics",
+      "id": "afd53c77-80de-4b48-8db9-2eb5c09495e8",
+      "name": "Physics",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Rotational spectroscopy",
+      "id": "c1577eb8-3715-4503-be47-bcbad77d6258",
+      "name": "Rotational spectroscopy",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

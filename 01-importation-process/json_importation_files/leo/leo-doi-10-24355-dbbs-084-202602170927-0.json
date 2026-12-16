@@ -1,0 +1,155 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202602170927-0",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "02daee94-16f9-4e3c-bec0-929d0e6b5bad",
+  "isopen": false,
+  "license_id": "CC-BY-SA-4.0",
+  "license_title": "CC-BY-SA-4.0",
+  "metadata_created": "2026-11-04T12:35:40.787357",
+  "metadata_modified": "2026-11-04T12:35:40.787364",
+  "name": "leo-doi-10-24355-dbbs-084-202602170927-0",
+  "notes": "Der Datensatz besteht aus zehn PDF-Dokumenten mit Transkripten von Interviews. Diese wurden im Juli 2025 in München-Freiham mit Bewohner*innen durchgeführt. Inhaltlich geht es um die spezifischen, mit der räumlichen Ausprägung von Wohn- und Arbeitsumfeld in Verbindung stehenden Herausforderungen, und individuellen Bewältigungsstrategien im Hinblick auf die Vereinbarkeit von Erwerbs- und Sorgearbeit. In dieser Interviewrunde stehen die alltäglichen Geographien von Familien und insbesondere der erwerbstätigen Erwachsenen zur Vereinbarkeit von Erwerbs- und Sorgearbeit in suburbanen Quartieren im Fokus.",
+  "num_resources": 0,
+  "num_tags": 10,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Leitfadeninterviews mit bewohner*innen suburbaner quartiere zur (gendergerechten) vereinbarkeit von erwerbs- und sorgearbeit",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202602170927-0",
+  "authors": [
+    {
+      "author": "Mente, Sarah",
+      "familyName": "Mente",
+      "givenName": "Sarah",
+      "orcid": "0009-0005-6606-0297"
+    },
+    {
+      "author": "Niesen, Johanna",
+      "familyName": "Niesen",
+      "givenName": "Johanna",
+      "orcid": "0009-0000-8571-2397"
+    },
+    {
+      "author": "Bertram, Henriette",
+      "familyName": "Bertram",
+      "givenName": "Henriette",
+      "orcid": "0000-0002-0690-8445"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00079760?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "301 Sociology & anthropology"
+    },
+    {
+      "subject_area_name": "307 Communities"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "301 Soziologie",
+      "id": "149570ca-2aad-4159-8a18-ed5791a6a565",
+      "name": "301 Soziologie",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "307 Soziale Lebensformen",
+      "id": "da827425-3bff-4814-97d5-0b6f9e0fb1a7",
+      "name": "307 Soziale Lebensformen",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Arbeit",
+      "id": "be871ec9-973a-4930-acee-ef15bc4a6ef5",
+      "name": "Arbeit",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Bewltigung",
+      "id": "e860fdce-693f-4114-b749-7d403d005660",
+      "name": "Bewltigung",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Care-Arbeit",
+      "id": "16a7e868-b727-4093-af1f-b3205840be0f",
+      "name": "Care-Arbeit",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Geschlechterforschung",
+      "id": "5a38bb46-a50a-4457-8efb-a50170fb5875",
+      "name": "Geschlechterforschung",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Leitfadeninterview",
+      "id": "d29ae376-ccf7-4861-9595-71069a55359d",
+      "name": "Leitfadeninterview",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Qualitative Sozialforschung",
+      "id": "2e086efb-1e7f-4ae8-a380-f665a6919592",
+      "name": "Qualitative Sozialforschung",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Sozialanthropologie",
+      "id": "1ae8c44a-547e-42c2-9f5a-d62bea5ee19f",
+      "name": "Sozialanthropologie",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Suburbaner Raum",
+      "id": "f9a1922f-6cee-41c7-a3a6-578290592f06",
+      "name": "Suburbaner Raum",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

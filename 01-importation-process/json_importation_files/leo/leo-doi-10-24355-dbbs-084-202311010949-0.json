@@ -1,0 +1,133 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202311010949-0",
+  "doi_date_published": "2023",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "7efaa769-81e0-478c-9688-0c72fb729937",
+  "isopen": false,
+  "license_id": "CC-BY-SA-4.0",
+  "license_title": "CC-BY-SA-4.0",
+  "metadata_created": "2026-11-04T12:36:08.108119",
+  "metadata_modified": "2026-11-04T12:36:08.108127",
+  "name": "leo-doi-10-24355-dbbs-084-202311010949-0",
+  "notes": "This dataset details the data collected by Keimer et al. on Spiekeroog. The investigated species is Spartina anglica, which is dominating the low marsh. Each month, geometrical and mechanical properties were measured and determined using three-point bending tests. Further information can be found in Keimer et al. (2023) on the proposed phenological states. In total, 1746 specimen were measured and 702 specimen were investigated mechanically.",
+  "num_resources": 0,
+  "num_tags": 4,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2023",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2023",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Field measurements of geometrical and mechanical properties of spartina anglica on spiekeroog, germany, from december 2021 to december 2022",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202311010949-0",
+  "authors": [
+    {
+      "author": "Keimer, Kara",
+      "familyName": "Keimer",
+      "givenName": "Kara",
+      "orcid": "0000-0001-6064-5773"
+    },
+    {
+      "author": "Kosmalla, Viktoria",
+      "familyName": "Kosmalla",
+      "givenName": "Viktoria",
+      "orcid": "0000-0002-9738-7058"
+    },
+    {
+      "author": "Prüter, Inga",
+      "familyName": "Prüter",
+      "givenName": "Inga",
+      "orcid": ""
+    },
+    {
+      "author": "Lojek, Oliver",
+      "familyName": "Lojek",
+      "givenName": "Oliver",
+      "orcid": "0000-0003-1135-0105"
+    },
+    {
+      "author": "Schürenkamp, David",
+      "familyName": "Schürenkamp",
+      "givenName": "David",
+      "orcid": "0000-0002-9822-586X"
+    },
+    {
+      "author": "Goseberg, Nils",
+      "familyName": "Goseberg",
+      "givenName": "Nils",
+      "orcid": "0000-0002-1550-3001"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00074785?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    },
+    {
+      "identifier": "10.3389/fmars.2023.1095200",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "575 Specific parts of & systems in plants"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "575 Teile und physiologische Systeme von Pflanzen",
+      "id": "41581689-6cc3-45df-96ef-b1e01a096101",
+      "name": "575 Teile und physiologische Systeme von Pflanzen",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Spartina anglica",
+      "id": "79d614aa-99bc-46ed-b290-d07e1c0f52dc",
+      "name": "Spartina anglica",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "biomechanical properties",
+      "id": "d9dbc3db-40ca-49ac-a569-3a76034aa528",
+      "name": "biomechanical properties",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "salt marsh",
+      "id": "fff20386-1f76-43b9-8c2c-fb5fbd6afc88",
+      "name": "salt marsh",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

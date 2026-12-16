@@ -1,0 +1,76 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/1WMWNM",
+  "doi_date_published": "2021",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "fc86486d-278b-46e7-af73-d8c0fe53ecd4",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-07-21T11:40:32.599156",
+  "metadata_modified": "2026-08-19T08:59:08.000987",
+  "name": "goe-doi-10-25625-1wmwnm",
+  "notes": "Supplemental data for the Master's thesis \"Ab-initio Molecular Dynamics of the Solvation of Manganese Ions\". Files are named after the corresponding simulation in the thesis. Filetypes .radial: radial distribution functions and coordination number; atom types are indicated by the file name (Mn: manganese, O: oxygen, H: hydrogen) .angle: angular probability distribution; atom types are indicated by the file name (Mn: manganese, O: oxygen, H: hydrogen) .hbonds_c: average number of hydrogen bonds per molecule; some files only count hydrogen bonds for a selected number of oxygen atoms indicated by NAMES in the file's header .xyz: final atomic configurations in the unit cell .mp4: videos illustrating dynamics processes For more detailed information please consult the thesis or the paw_structure Python package mentioned therein.",
+  "num_resources": 0,
+  "num_tags": 1,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GRO.data (Göttingen University)",
+    "type": "organization",
+    "description": "As one of Germany’s oldest and most research-intensive universities, the **[University of Göttingen](https://uni-goettingen.de/)** is a major center for scientific excellence across natural sciences, mathematics, medicine, and the humanities. With a long-standing tradition of innovation and discovery, the university hosts numerous nationally and internationally funded research projects. It actively supports data stewardship, open science, and the long-term preservation of research data in compliance with FAIR principles.\r\n\r\n**[Göttingen Research Online Data (GRO.data)](https://data.goettingen-research-online.de/dataverse/gro)** is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the [Göttingen eResearch Alliance](https://www.eresearch.uni-goettingen.de/), a joint group of [SUB](https://www.sub.uni-goettingen.de/) and [GWDG](https://www.gwdg.de/).",
+    "image_url": "2026-11-04-125521.168375goettingen-logo.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2021",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "source_metadata_created": "2021",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Supplemental data to: \"ab-initio molecular dynamics of the solvation of manganese ions\"",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/1WMWNM",
+  "authors": [
+    {
+      "author": "Rump, Lukas",
+      "familyName": "Rump",
+      "givenName": "Lukas",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Physics"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Physics",
+      "id": "afd53c77-80de-4b48-8db9-2eb5c09495e8",
+      "name": "Physics",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": [],
+  "services_used_list": ""
+}

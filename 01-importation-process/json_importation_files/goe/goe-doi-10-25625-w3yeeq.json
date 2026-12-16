@@ -1,0 +1,116 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/W3YEEQ",
+  "doi_date_published": "2020",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "01013652-979b-40f5-bfa7-58869cfd78b5",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:03:05.708956",
+  "metadata_modified": "2026-08-19T09:03:05.708960",
+  "name": "goe-doi-10-25625-w3yeeq",
+  "notes": "This model was developed by GFBio to give a general idea on which main elements should be included in a data management plan (DMP) for projects with biodiversity, ecological and environmental data, and what level of detail could be applied to certain aspects (e.g. information on data formats, storage and archival strategies, adherence to a certain data policy, data sharing considerations).",
+  "num_resources": 0,
+  "num_tags": 5,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2020",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2020",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Gfbio model data management plan (dmp)",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/W3YEEQ",
+  "authors": [
+    {
+      "author": "Mau, Franziska",
+      "familyName": "Mau",
+      "givenName": "Franziska",
+      "orcid": ""
+    },
+    {
+      "author": "Timmermann, Britta",
+      "familyName": "Timmermann",
+      "givenName": "Britta",
+      "orcid": ""
+    },
+    {
+      "author": "Astor, Tina",
+      "familyName": "Astor",
+      "givenName": "Tina",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Other"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "DMP",
+      "id": "d3e439e7-7897-404f-bbec-93b49f296b94",
+      "name": "DMP",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "FAIR data",
+      "id": "5af011ca-c856-484d-ad60-84efc7b05cc6",
+      "name": "FAIR data",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Other",
+      "id": "1487ef23-a81d-4326-9631-c08408aec4ad",
+      "name": "Other",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "RDM",
+      "id": "89bdea7f-fdef-47c1-a419-705c9a0288ec",
+      "name": "RDM",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "data management",
+      "id": "2a7ce589-66ee-4462-95be-da7f2ac2dcac",
+      "name": "data management",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

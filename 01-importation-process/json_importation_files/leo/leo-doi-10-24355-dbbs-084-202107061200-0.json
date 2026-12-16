@@ -1,0 +1,98 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202107061200-0",
+  "doi_date_published": "2021",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "6ab06b89-a4a5-4d57-9818-5685c4a1a752",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:36:16.608283",
+  "metadata_modified": "2026-11-04T12:36:16.608290",
+  "name": "leo-doi-10-24355-dbbs-084-202107061200-0",
+  "notes": "This data is 100% artificial (no real patients involved). This dataset was generated to explore the application of simple machine learning to learn knowledge about how simple statistical measures about a dataset (e.g. mean value for variable, value counts etc.) can indicate data quality issues. The generated dummy data, outcome data and MM-results are available in the folder \"dummy data, outcome data, MM-results\". The numbers of triggered DQ-issue rules are available in folder \"triggered issue rules\". The MM-results used for machine learning can be found in file \"MM-results_export_for_machine_learningresult_exports.csv\".",
+  "num_resources": 0,
+  "num_tags": 4,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2021",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2021",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Supplementary data for a study on a data driven learning approach for the assessment of data quality",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202107061200-0",
+  "authors": [
+    {
+      "author": "Tute, Erik",
+      "familyName": "Tute",
+      "givenName": "Erik",
+      "orcid": "0000-0002-9176-3913"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00069626?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "610 Medicine & health"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "610 Medizin und Gesundheit",
+      "id": "e9c45c84-d9ef-4a0c-b73a-aaaf52491e1e",
+      "name": "610 Medizin und Gesundheit",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "data driven learning approach",
+      "id": "e7f85030-990b-4b5b-94c1-cd5cc33da554",
+      "name": "data driven learning approach",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "data qualitiy assessment",
+      "id": "722db25a-7a1f-44cc-83b8-d3e254fe3254",
+      "name": "data qualitiy assessment",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "dummy data",
+      "id": "38887afe-7a37-4f8b-9225-19498643a742",
+      "name": "dummy data",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

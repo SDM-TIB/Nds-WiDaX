@@ -1,0 +1,109 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/KXUO3G",
+  "doi_date_published": "2024",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "7baa003a-02ac-4c81-a1c0-245a1c8e735d",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:05:51.456622",
+  "metadata_modified": "2026-08-19T09:05:51.456629",
+  "name": "goe-doi-10-25625-kxuo3g",
+  "notes": "Data and Code used in the Publication \"Accessing activity and viscoelastic properties of artificial and living systems from passive measurement\"",
+  "num_resources": 0,
+  "num_tags": 4,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2024",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2024",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Accessing activity and viscoelastic properties of artificial and living systems from passive measurement",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/KXUO3G",
+  "authors": [
+    {
+      "author": "Münker, Till Moritz",
+      "familyName": "Münker",
+      "givenName": "Till Moritz",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.1101/2022.05.15.491928",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": "Accessing activity and viscoelastic properties of artificial and living systems from passive measurement"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Medicine, Health and Life Sciences"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Physics"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Health and Life Sciences",
+      "id": "ce910145-7c67-457e-8ea9-19de404c9eae",
+      "name": "Health and Life Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "MBR",
+      "id": "b7cec42a-209c-436f-b04f-fb372035a3e0",
+      "name": "MBR",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Medicine",
+      "id": "6ddf2cb3-ea3c-41ba-9d26-2fb4479fbc7c",
+      "name": "Medicine",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Physics",
+      "id": "afd53c77-80de-4b48-8db9-2eb5c09495e8",
+      "name": "Physics",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

@@ -105,6 +105,7 @@ Overview of the Nds-WiDaX-specific metadata schema, based on the template from [
 
 | Folder | Description |
 |--------|-------------|
-| `json_importation_files/<repository name>/json_files_from_source` | Source and transformed JSON metadata files per repository coming directly from the REST APIs or converted to JSON in case of OAI-PMH APIs (XML format) |
-| `json_importation_files/<repository name>/json_files_mapped_to_LDM` | Transformed JSON metadata files per repository adapted to the LDM-WiDaX metadata schema |
+| `backup_old_json_importation_files/<repository name>/json_files_from_source` | Decprecated input files: Source and transformed JSON metadata files per repository coming directly from the REST APIs or converted to JSON in case of OAI-PMH APIs (XML format) |
+| `backup_old_json_importation_files/<repository name>/json_files_mapped_to_LDM` | Decprecated input files: Transformed JSON metadata files per repository adapted to the LDM-WiDaX metadata schema |
+| `json_importation_files/<repository name>/` | Transformed JSON metadata files per repository adapted to the LDM-WiDaX metadata schema |
 | `json_mappings/` | Mapping files using the declarative mapping language for each repository |

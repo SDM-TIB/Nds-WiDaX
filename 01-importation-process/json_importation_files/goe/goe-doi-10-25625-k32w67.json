@@ -1,0 +1,102 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/K32W67",
+  "doi_date_published": "2023",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "52dca04b-29c1-4c4a-b9dc-fdaada7288bc",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/licenses/by-nc/4.0",
+  "license_title": "http://creativecommons.org/licenses/by-nc/4.0",
+  "metadata_created": "2026-08-19T08:56:59.982792",
+  "metadata_modified": "2026-08-19T08:56:59.982802",
+  "name": "goe-doi-10-25625-k32w67",
+  "notes": "LiDAR-derived metrics extracted for the 43 plots within the LiDAR data boundaries. (2022-11-21 - 2022-11-23). Please don't use the data for a quantitative change analysis between 2020 and 2022. If you want to do a quantitative change analysis, please contact the points of contact.",
+  "num_resources": 0,
+  "num_tags": 3,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2023",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2023",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Als metrics for landscape assessment (la) plots within lidar boundaries 2022",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/K32W67",
+  "authors": [
+    {
+      "author": "Schlund, Michael",
+      "familyName": "Schlund",
+      "givenName": "Michael",
+      "orcid": ""
+    },
+    {
+      "author": "Erasmi, Stefan",
+      "familyName": "Erasmi",
+      "givenName": "Stefan",
+      "orcid": ""
+    },
+    {
+      "author": "Knohl, Alexander",
+      "familyName": "Knohl",
+      "givenName": "Alexander",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Earth and Environmental Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "ALS Airborne Laser Scanning",
+      "id": "f7e039dd-0aae-4997-a930-20205a996add",
+      "name": "ALS Airborne Laser Scanning",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Earth and Environmental Sciences",
+      "id": "04cbafce-78ee-40e6-9129-38ff6c9068df",
+      "name": "Earth and Environmental Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "LiDAR Light Detection and Ranging",
+      "id": "186b47de-0e1e-4fec-aab0-e25ed3854216",
+      "name": "LiDAR Light Detection and Ranging",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

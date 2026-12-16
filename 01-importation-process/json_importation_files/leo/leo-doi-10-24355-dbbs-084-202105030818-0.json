@@ -1,0 +1,137 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202105030818-0",
+  "doi_date_published": "2021",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "dcee287a-df3c-4109-9174-0415a3d0e59d",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:36:17.099790",
+  "metadata_modified": "2026-11-04T12:36:17.099801",
+  "name": "leo-doi-10-24355-dbbs-084-202105030818-0",
+  "notes": "Evaporation experiments are frequently used to identify the hydraulic properties of soils by inverse simulations with the Richards equation or simplified calculation methods. Laboratory evaporation experiments were simulated with a coupled water, vapor and heat flow model which solves the surface energy balance. The simulated data were used in inverse simulations with the Richards equation to analyze the identifiability of soil hydraulic properties. The dataset contains the results of the forward simulations with the coupled water-vapor-heat model for different soil hydraulic properties and the results of inverse simulations which illustrate the applicability of the Richards equation.",
+  "num_resources": 0,
+  "num_tags": 7,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2021",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2021",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Capillary, film, and vapor flow in bare soil evaporation: identifiability analysis",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202105030818-0",
+  "authors": [
+    {
+      "author": "Iden, Sascha",
+      "familyName": "Iden",
+      "givenName": "Sascha",
+      "orcid": "0000-0001-8292-9048"
+    },
+    {
+      "author": "Blöcher, Johanna",
+      "familyName": "Blöcher",
+      "givenName": "Johanna",
+      "orcid": "0000-0002-8796-2151"
+    },
+    {
+      "author": "Diamantopoulos, Efstathios",
+      "familyName": "Diamantopoulos",
+      "givenName": "Efstathios",
+      "orcid": "0000-0001-7870-0291"
+    },
+    {
+      "author": "Durner, Wolfgang",
+      "familyName": "Durner",
+      "givenName": "Wolfgang",
+      "orcid": "0000-0002-9543-1318"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00069499?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "500 Science"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "500 Naturwissenschaften",
+      "id": "55d9030d-199b-4729-9087-2fc8b366a9e0",
+      "name": "500 Naturwissenschaften",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "bare soil",
+      "id": "7654a3ed-1541-4687-b80a-5dade6d45902",
+      "name": "bare soil",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "evaporation",
+      "id": "660008e8-b320-4354-8cfd-9bf7ff9a5731",
+      "name": "evaporation",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "hydraulic conductivity",
+      "id": "4d5bf812-b09c-4911-8248-35a9af872f57",
+      "name": "hydraulic conductivity",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "soil water",
+      "id": "fb70d5e8-cced-4575-a1e1-8e1c080ae369",
+      "name": "soil water",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "surface energy balance",
+      "id": "c0e867ae-8892-4079-a7e2-920af6b9c4a1",
+      "name": "surface energy balance",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "water retention curve",
+      "id": "ee66b654-581b-48cf-a254-ca664dfcdf4a",
+      "name": "water retention curve",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

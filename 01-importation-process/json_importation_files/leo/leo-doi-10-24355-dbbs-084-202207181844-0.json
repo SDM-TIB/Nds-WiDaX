@@ -1,0 +1,129 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202207181844-0",
+  "doi_date_published": "2022",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "bf5c7791-3b20-444d-ac93-4d812a1e51fc",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:36:12.888422",
+  "metadata_modified": "2026-11-04T12:36:12.888430",
+  "name": "leo-doi-10-24355-dbbs-084-202207181844-0",
+  "notes": "The German Local Population Database (GPOP) includes historical population figures for all administrative units of Germany. The GPOP database includes total population in 1871, 1910, 1939, 1946, 1961, 1987, 1996, 2011, and 2019 for the universe of all German municipalities, counties, and states at consistent contemporary boundaries (31 December 2019). The database was hand-collected and assembled from more than 50 sources. The data reflect 150 years of regional development and disparities in Germany.",
+  "num_resources": 0,
+  "num_tags": 8,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2022",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2022",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "German local population database (gpop) (version 1.0)",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202207181844-0",
+  "authors": [
+    {
+      "author": "Roesel, Felix",
+      "familyName": "Roesel",
+      "givenName": "Felix",
+      "orcid": "0000-0003-3260-0572"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00071017?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "314 General statistics of Europe"
+    },
+    {
+      "subject_area_name": "943 "
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "314 Allgemeine Statistiken ber Europa",
+      "id": "729e3555-7069-45c5-8175-f2feed4b9b17",
+      "name": "314 Allgemeine Statistiken ber Europa",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "943 Geschichte Mitteleuropas",
+      "id": "40e788dc-6e7f-4e17-8e59-f63f036d3a04",
+      "name": "943 Geschichte Mitteleuropas",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Bevlkerung",
+      "id": "7cce5db7-4d0f-413c-a7d9-6c6b092d734c",
+      "name": "Bevlkerung",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Bevlkerungsstatistik",
+      "id": "50fbbc50-ff00-4861-b530-11d27a34cbe8",
+      "name": "Bevlkerungsstatistik",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Deutschlands",
+      "id": "dfa9cce7-86f9-4666-85e9-f15f71ad4414",
+      "name": "Deutschlands",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Einwohner",
+      "id": "063a3cfc-989f-4658-be97-f92597e2134f",
+      "name": "Einwohner",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Einwohnerzahl",
+      "id": "9d73a318-a420-4ea0-a223-2b56bb5159d9",
+      "name": "Einwohnerzahl",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Volkszhlung",
+      "id": "9d8c90df-6515-4a05-ab49-7eb900f9b411",
+      "name": "Volkszhlung",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

@@ -1,0 +1,139 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202201261118-0",
+  "doi_date_published": "2022",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "90d8a1d4-be0e-4d1a-94e1-e6af083aef05",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:36:14.686237",
+  "metadata_modified": "2026-11-04T12:36:14.686244",
+  "name": "leo-doi-10-24355-dbbs-084-202201261118-0",
+  "notes": "MicroLED arrays with the capability of switching each pixel separately with high frequency can serve as structured micro-illumination light engines for applications in sensing, optogenetics, microscopy and many others. We describe a scalable chip process chain for the fabrication of passive-matrix microLED arrays, which were integrated with PCB-based driving electronics. The arrays were produced by deep-etching of conventional planar LED structures on sapphire, followed by filling and planarization steps. The pixel resolution lies in the range of 254 to 2540 pixels-per-inch (ppi), the arrays consist of 32 x 32 pixels. Optical output powers up to 50 µW per pixel were measured. In comparison to CMOS-based approaches, the presented technology is a simplified strategy to produce microLED arrays with high pixel counts.",
+  "num_resources": 0,
+  "num_tags": 9,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2022",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2022",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Processing and characterization of monolithic passive-matrix gan-based microled arrays with pixel sizes from 5 to 50 µm",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202201261118-0",
+  "authors": [
+    {
+      "author": "Bornemann, Steffen",
+      "familyName": "Bornemann",
+      "givenName": "Steffen",
+      "orcid": "0000-0002-7520-6615"
+    },
+    {
+      "author": "Wolter, Stefan",
+      "familyName": "Wolter",
+      "givenName": "Stefan",
+      "orcid": "0000-0002-3087-3502"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00070150?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "621.3 "
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "621.3 Elekto-",
+      "id": "5ecf9aea-a09c-496f-87cc-83e7ad38cf66",
+      "name": "621.3 Elekto-",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Beleuchtung",
+      "id": "d33fa5c7-a3df-439b-a645-4d18eef8b886",
+      "name": "Beleuchtung",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Elektronik",
+      "id": "ce630379-d73e-4c53-99dd-36bc0664582c",
+      "name": "Elektronik",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "III-V semiconductor materials",
+      "id": "ce0a44a2-bdaf-4e53-81b9-1a14d971a80f",
+      "name": "III-V semiconductor materials",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Inorganic lightemitting diodes",
+      "id": "b33f4a04-c2e1-44d8-9827-5fa29cafec77",
+      "name": "Inorganic lightemitting diodes",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Kommunikations- und Computertechnik",
+      "id": "aae5ffc7-a245-4901-847a-c0ad84f60646",
+      "name": "Kommunikations- und Computertechnik",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Micro-light emitting diode array",
+      "id": "b7417016-b21d-49d8-aa27-22c26fcce921",
+      "name": "Micro-light emitting diode array",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "magnetische",
+      "id": "1af09e72-a74d-4425-a2d8-98637beb7721",
+      "name": "magnetische",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "optische",
+      "id": "77e0f48c-661c-48c1-88dc-9d3dc5ad9640",
+      "name": "optische",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

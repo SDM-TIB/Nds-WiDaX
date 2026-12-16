@@ -1,0 +1,125 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202109291537-0",
+  "doi_date_published": "2021",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "ca7b0f7b-f226-418d-b6fc-7e56cac64251",
+  "isopen": false,
+  "license_id": "CC-BY-NC-4.0",
+  "license_title": "CC-BY-NC-4.0",
+  "metadata_created": "2026-11-04T12:36:15.905958",
+  "metadata_modified": "2026-11-04T12:36:15.905968",
+  "name": "leo-doi-10-24355-dbbs-084-202109291537-0",
+  "notes": "GC-MS analysis of plasma samples that were collected in the framework of a nutritional intervention study supervised by Unilever R&D Vlaardingen, NL (www.clinicaltrials.gov: NCT02662738). Archived data include metabolite concentrations and labeling data of subjects 01, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12 and interventions GLC and WP, which were used for follow-up data analysis.",
+  "num_resources": 0,
+  "num_tags": 7,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2021",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2021",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Wheatfluxstudy",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202109291537-0",
+  "authors": [
+    {
+      "author": "Hiller, Karsten",
+      "familyName": "Hiller",
+      "givenName": "Karsten",
+      "orcid": "0000-0001-9322-5820"
+    },
+    {
+      "author": "Schlicker, Lisa",
+      "familyName": "Schlicker",
+      "givenName": "Lisa",
+      "orcid": "0000-0002-8350-2289"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00069805?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "570 Life sciences; biology"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "570 Biowissenschaften",
+      "id": "905739e5-1d0b-434c-8144-4bcb41870122",
+      "name": "570 Biowissenschaften",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Biologie",
+      "id": "265840f0-32e4-4f5b-82cb-bd4bc5ac1d8e",
+      "name": "Biologie",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Stable isotope labeling",
+      "id": "1322af68-0241-42ea-8121-8dfbd1cb232e",
+      "name": "Stable isotope labeling",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "glucose",
+      "id": "157bb00a-d27c-4e85-9e25-b63b2c949ee9",
+      "name": "glucose",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "metabolite concentrations",
+      "id": "21486e35-9108-45ab-a3c9-001b2ca9289b",
+      "name": "metabolite concentrations",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "postprandial",
+      "id": "8bfd9e02-da6d-470e-85ab-d4121f1a4581",
+      "name": "postprandial",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "wheat porridge",
+      "id": "a522d88d-59f6-46ce-a520-320e56336913",
+      "name": "wheat porridge",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

@@ -1,0 +1,104 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/O9IRPY",
+  "doi_date_published": "2023",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "660a880c-8fd4-4563-a25e-3646b2a2688a",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:01:18.798859",
+  "metadata_modified": "2026-08-19T09:01:18.798867",
+  "name": "goe-doi-10-25625-o9irpy",
+  "notes": "Graph database has developed rapidly and plays an important role in research nowadays. It helps scientists in various ways, e.g., finding related works, exploring works in a research area, or gaining knowledge from connections between different nodes. There are already some graph databases for research available on the Internet. However, they do not meet the needs of Digital Humanities (DH) scientists, who mainly work with historical data. Therefore, we create a graph database specifically for DH scientists. This database is part of MINE, a service that facilitates data acquisition and big data analysis.",
+  "num_resources": 0,
+  "num_tags": 5,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2023",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2023",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Building a graph database for digital humanities scientists",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/O9IRPY",
+  "authors": [
+    {
+      "author": "Doan, Triet",
+      "familyName": "Doan",
+      "givenName": "Triet",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Computer and Information Science"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Computer and Information Science",
+      "id": "d580482c-dc93-4ec2-bc93-d3ce8966a984",
+      "name": "Computer and Information Science",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "digital humanities",
+      "id": "3950144c-ccb6-4e2a-bb05-b7021f5ec2d5",
+      "name": "digital humanities",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "knowledge graph",
+      "id": "55347abc-778a-49c6-bc5b-fdaa95aac205",
+      "name": "knowledge graph",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "search engine",
+      "id": "6130feb8-04da-4c06-8f60-a41520b20981",
+      "name": "search engine",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "text analysis",
+      "id": "8b8fd0e9-3e78-4267-98aa-3c940050f1e1",
+      "name": "text analysis",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

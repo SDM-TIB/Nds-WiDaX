@@ -1,0 +1,115 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.26249/FK2/5OOKN8",
+  "doi_date_published": "2022",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "1fd8b885-9413-4c4b-adcd-40d9be9a50c7",
+  "isopen": false,
+  "license_id": "CC0",
+  "license_title": "CC0",
+  "metadata_created": "2026-11-04T11:33:43.570659",
+  "metadata_modified": "2026-11-04T11:33:43.570669",
+  "name": "osn-doi-10-26249-fk2-5ookn8",
+  "notes": "The data in this set stems from online studies in which students generated hierarchical goals systems (HGS) in two \nonline studies, and compared four types of visualizations for HGS. The technical setup consisted of a Django web application, publicly available under MIT license at \nGitHub: https://github.com/fweber/GoalTrees",
+  "num_resources": 0,
+  "num_tags": 3,
+  "organization": {
+    "id": "b37e15bb-c685-427a-81d7-0def68b039f8",
+    "name": "osnadata",
+    "title": "osnaData (The Research Data Repository of the Osnabrück University)",
+    "type": "organization",
+    "description": "The Research Data Repository of the Osnabrück University.",
+    "image_url": "logo-osnaData.png",
+    "created": "2026-11-04T11:33:41.097753",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "b37e15bb-c685-427a-81d7-0def68b039f8",
+  "private": false,
+  "publication_year": "2022",
+  "repository_name": "osnaData (The Research Data Repository of the Osnabrück University)",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2022",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Hierarchical goal system diagram comparison",
+  "type": "dataset",
+  "url": "https://doi.org/10.26249/FK2/5OOKN8",
+  "authors": [
+    {
+      "author": "Weber, Felix",
+      "familyName": "Weber",
+      "givenName": "Felix",
+      "orcid": "0000-0002-7012-3378"
+    },
+    {
+      "author": "Thelen, Tobias",
+      "familyName": "Thelen",
+      "givenName": "Tobias",
+      "orcid": "0000-0002-3337-6093"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Arts and Humanities"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Computer and Information Science"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Hierarchical Goal Systems"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Data Visualization"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Digital Study Assistant"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "150 - Psychology"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "370 - Education"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Data Visualization",
+      "id": "634957be-fd20-4ce8-a6de-577e10da012d",
+      "name": "Data Visualization",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Digital Study Assistant",
+      "id": "df8d9706-1bfd-4064-a6e7-682429e67797",
+      "name": "Digital Study Assistant",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Hierarchical Goal Systems",
+      "id": "4fe30143-2d3b-43b5-b689-58c1b0975a94",
+      "name": "Hierarchical Goal Systems",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

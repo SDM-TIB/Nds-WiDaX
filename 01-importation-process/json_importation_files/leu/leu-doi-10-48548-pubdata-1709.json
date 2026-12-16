@@ -1,0 +1,196 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.48548/pubdata-1709",
+  "doi_date_published": "",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "759b74f7-f932-4fee-b4b4-62bd1c9ce0a8",
+  "isopen": false,
+  "license_id": "https://creativecommons.org/licenses/by/4.0/legalcode",
+  "license_title": "https://creativecommons.org/licenses/by/4.0/legalcode",
+  "metadata_created": "2026-11-04T12:37:28.728637",
+  "metadata_modified": "2026-11-04T12:37:28.728644",
+  "name": "leu-doi-10-48548-pubdata-1709",
+  "notes": "The dataset entails 152 articles identified as relevant through a systematic literature search. it contains information about their meta-information, biogeographical data, valuation (methodological approach), value types and objects.",
+  "num_resources": 0,
+  "num_tags": 14,
+  "organization": {
+    "id": "3de71f52-f8ab-4cfa-b9f8-3f72f46f77a2",
+    "name": "leuphana",
+    "title": "PubData (Research data repository of Leuphana University Lüneburg)",
+    "type": "organization",
+    "description": "PubData is the insti­tutional repo­sitory of Leuphana Uni­versity Lüneburg providing services for the archiving and publishing of results, objects and datasets generated during all research, study and teaching activities in the scientific spectrum of the Leuphana with the aim to share, disseminate and reuse research and teaching objects and resources. This includes literature, research data and contextual materials and other publication formats, called “alternative“ in the PubData context, e.g. audio recordings, web resources like blogs or websites as well as cartographic materials or open educational resources and many more.",
+    "image_url": "logo-leuphana.png",
+    "created": "2026-11-04T12:37:10.574380",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "3de71f52-f8ab-4cfa-b9f8-3f72f46f77a2",
+  "private": false,
+  "publication_year": "2023",
+  "repository_name": "PubData (Research data repository of Leuphana University Lüneburg)",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Tourists' valuation of nature in protected areas: a systematic review_dataset",
+  "type": "dataset",
+  "url": "https://doi.org/10.48548/pubdata-1709",
+  "authors": [
+    {
+      "author": "Gross, Milena",
+      "familyName": "Gross",
+      "givenName": "Milena",
+      "orcid": "0000-0003-3148-627X"
+    },
+    {
+      "author": "Pearson, Jasmine",
+      "familyName": "Pearson",
+      "givenName": "Jasmine",
+      "orcid": "0000-0001-6341-1382"
+    },
+    {
+      "author": "Arbieu, Ugo",
+      "familyName": "Arbieu",
+      "givenName": "Ugo",
+      "orcid": "0000-0002-0655-8756"
+    },
+    {
+      "author": "Riechers, Maraja",
+      "familyName": "Riechers",
+      "givenName": "Maraja",
+      "orcid": "0000-0003-3916-8102"
+    },
+    {
+      "author": "Thomsen, Simon",
+      "familyName": "Thomsen",
+      "givenName": "Simon",
+      "orcid": "0000-0003-1575-9629"
+    },
+    {
+      "author": "Martín-López, Berta",
+      "familyName": "Martín-López",
+      "givenName": "Berta",
+      "orcid": "0000-0003-2622-0135"
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "Medien- und Informationszentrum, Leuphana Universität Lüneburg"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "Mensch-Natur-Beziehung"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Bewertung",
+      "id": "aef35724-072b-4180-9339-68e73a6f3dba",
+      "name": "Bewertung",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Forschungsliteratur",
+      "id": "7d72051e-9525-473c-8763-3381e141bbb0",
+      "name": "Forschungsliteratur",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Monetary Values",
+      "id": "66bb0f45-9fd3-4bb4-bc74-de6cf2306360",
+      "name": "Monetary Values",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Monetäre Werte",
+      "id": "604c507c-690f-466f-8ceb-dbbe2074b58c",
+      "name": "Monetäre Werte",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Naturschutzgebiet",
+      "id": "3bf9255b-2f1a-4005-a2e5-a2c87469c642",
+      "name": "Naturschutzgebiet",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Protected Area",
+      "id": "393f226f-6003-479b-9fe1-e965b69863ed",
+      "name": "Protected Area",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Research Literature",
+      "id": "7e5b0a83-1580-4347-bf1c-0fd5e9f8ef34",
+      "name": "Research Literature",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Socio-cultural Values",
+      "id": "0e50496f-31f5-48cd-8569-4a6cb4826a8d",
+      "name": "Socio-cultural Values",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Soziokulturelle Werte",
+      "id": "e5f46ae9-38ce-4628-824f-5efd1dd53f98",
+      "name": "Soziokulturelle Werte",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Stakeholder",
+      "id": "1080e6c0-8b65-4d3d-978e-e054d5c1779e",
+      "name": "Stakeholder",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Systematic Review",
+      "id": "5f4fb052-42c9-4112-86e7-b2e69a85d7ab",
+      "name": "Systematic Review",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Tourism",
+      "id": "ea14fc16-8591-4821-93fa-4e4c1c27b407",
+      "name": "Tourism",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Tourismus",
+      "id": "de6c1c32-878f-4505-8974-30673f564e6f",
+      "name": "Tourismus",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Valuation",
+      "id": "a5cd59df-69ee-4f87-bd80-0d553ec8316d",
+      "name": "Valuation",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

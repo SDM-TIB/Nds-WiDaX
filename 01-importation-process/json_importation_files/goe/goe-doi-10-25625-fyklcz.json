@@ -1,0 +1,125 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/FYKLCZ",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "79c4811e-1281-4ad2-8bba-c9f2234907fe",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:06:06.568856",
+  "metadata_modified": "2026-08-19T09:06:06.568862",
+  "name": "goe-doi-10-25625-fyklcz",
+  "notes": "Daten und R-Analysecode eines Akzeptabilitätsurteils-Experiments zur (Un-)Trennbarkeit von durch-Verben. Das 2×2-Design (Verbform: trennbar/untrennbar × Kontext: konkret/abstrakt) wurde mit drei Materialtypen (Experimentalitems = Pseudowörter, Benchmarkitems = reale durch-Verben, Füllitems) und 27 deutschen Muttersprachler:innen durchgeführt. Das Repositorium enthält die anonymisierten Rohdaten sowie den vollständigen Analysecode (clmm, R-Paket ordinal).",
+  "num_resources": 0,
+  "num_tags": 8,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Replication data for: räumliche und abstrakte konzepte bei der (un-)trennbarkeit von durch-verben: eine kognitiv-semantische studie auf der basis eines pseudowortexperiments",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/FYKLCZ",
+  "authors": [
+    {
+      "author": "Chen, Jia",
+      "familyName": "Chen",
+      "givenName": "Jia",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Arts and Humanities"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Akzeptabilitsurteil",
+      "id": "13c95b68-3d62-402c-a326-887ad38e3847",
+      "name": "Akzeptabilitsurteil",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Arts and Humanities",
+      "id": "54652921-523d-413f-b627-e3bd0306da33",
+      "name": "Arts and Humanities",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Deutsch",
+      "id": "619b5db1-e5fd-44fc-9f10-4d14183ab5e8",
+      "name": "Deutsch",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Partikelverben",
+      "id": "2a5e4246-7fab-4577-8068-b8cd1c340a65",
+      "name": "Partikelverben",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Pseudowrter",
+      "id": "ee3a8176-56f6-495c-ad48-917c40b6fda4",
+      "name": "Pseudowrter",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Trennbarkeit",
+      "id": "a5d5f45a-6071-43b8-ae51-20046658abbc",
+      "name": "Trennbarkeit",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "durch-Verben",
+      "id": "4910837a-0ee5-42a2-baaf-a9348d6e7624",
+      "name": "durch-Verben",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "kognitive Semantik",
+      "id": "d55b1637-8dbc-40a7-af60-98ac8283effe",
+      "name": "kognitive Semantik",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

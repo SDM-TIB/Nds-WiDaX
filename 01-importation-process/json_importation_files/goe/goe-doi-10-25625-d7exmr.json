@@ -1,0 +1,120 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/D7EXMR",
+  "doi_date_published": "2023",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "42976509-6661-46f3-96fd-359ff6792a54",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:05:16.076141",
+  "metadata_modified": "2026-08-19T09:05:16.076151",
+  "name": "goe-doi-10-25625-d7exmr",
+  "notes": "Supporting data for \"Tree islands enhance biodiversity and functioning in palm oil landscapes\" (Zemp et al., 2023). This data summarizes phytometer chili data collected in the the Ecological and Socio-economic Functions of Tropical Lowland Rainforest Transformation Systems (EFForTS) Biodiversity Enrichment Experiment (BEE). The raw data that was processed to form this data is available at Li et al. (2021), referenced within the metadata. Fruit-flower ratio was calculated by dividing the total number of fruits harvested in each plot at the end of the experiment by the total number of flowers observed over a monitoring period prior to harvest. For more information, see the associated references.",
+  "num_resources": 0,
+  "num_tags": 3,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2023",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2023",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Chili pepper fruit-flower ratio, summarized to plots (efforts-bee)",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/D7EXMR",
+  "authors": [
+    {
+      "author": "Li, Kevin",
+      "familyName": "Li",
+      "givenName": "Kevin",
+      "orcid": ""
+    },
+    {
+      "author": "Nurdiansyah, Fuad",
+      "familyName": "Nurdiansyah",
+      "givenName": "Fuad",
+      "orcid": ""
+    },
+    {
+      "author": "Grass, Ingo",
+      "familyName": "Grass",
+      "givenName": "Ingo",
+      "orcid": ""
+    },
+    {
+      "author": "Tscharntke, Teja",
+      "familyName": "Tscharntke",
+      "givenName": "Teja",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.25625/EZCIK3",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": "Li, K., F. Nurdiansyah, I. Grass, T. Tscharntke. 2021. \"Enrichment plots phytometer plants\", https://doi.org/10.25625/EZCIK3, GRO.data, V3"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Agricultural Sciences"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Earth and Environmental Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Agricultural Sciences",
+      "id": "59bd2991-1433-4205-8489-ab50dc6b5af5",
+      "name": "Agricultural Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Earth and Environmental Sciences",
+      "id": "04cbafce-78ee-40e6-9129-38ff6c9068df",
+      "name": "Earth and Environmental Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "pollination",
+      "id": "d4e0409b-f17d-40ba-9408-fb986bbe98ed",
+      "name": "pollination",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

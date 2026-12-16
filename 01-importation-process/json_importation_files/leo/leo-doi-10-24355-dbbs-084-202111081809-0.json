@@ -1,0 +1,122 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202111081809-0",
+  "doi_date_published": "2021",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "9bd45cfe-8f6b-477a-9d5c-63ce2e5fb1bb",
+  "isopen": false,
+  "license_id": "CC-BY-NC-4.0",
+  "license_title": "CC-BY-NC-4.0",
+  "metadata_created": "2026-11-04T12:36:15.551209",
+  "metadata_modified": "2026-11-04T12:36:15.551216",
+  "name": "leo-doi-10-24355-dbbs-084-202111081809-0",
+  "notes": "The publication contains the dataset which is a supplemental material for the paper \"A discrete choice model for solving conflict situations between pedestrians and vehicles in shared space\" (arXiv preprint arXiv:1709.09412). Positions of traffic participants relevant to the study: pedestrians, cyclists and motorized vehicles, are included which can be used derive movement trajectories with corresponding speeds and accelerations. Original study is about shared space interactions, however the dataset can be used to study general interactions of traffic participants in heterogeneous environment.",
+  "num_resources": 0,
+  "num_tags": 4,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2021",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2021",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Dataset used for discrete choice modeling of conflicts in shared spaces",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202111081809-0",
+  "authors": [
+    {
+      "author": "Pascucci, Federico",
+      "familyName": "Pascucci",
+      "givenName": "Federico",
+      "orcid": ""
+    },
+    {
+      "author": "Rinke, Nils",
+      "familyName": "Rinke",
+      "givenName": "Nils",
+      "orcid": ""
+    },
+    {
+      "author": "Timmermann, Chris",
+      "familyName": "Timmermann",
+      "givenName": "Chris",
+      "orcid": ""
+    },
+    {
+      "author": "Berkhahn, Volker",
+      "familyName": "Berkhahn",
+      "givenName": "Volker",
+      "orcid": ""
+    },
+    {
+      "author": "Friedrich, Bernhard",
+      "familyName": "Friedrich",
+      "givenName": "Bernhard",
+      "orcid": "0000-0003-4290-3614"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00069907?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "629.04 "
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "629.04 Verkehrstechnik",
+      "id": "de116fdd-e625-4cdf-bd63-4d4e040d2bf2",
+      "name": "629.04 Verkehrstechnik",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "decision models",
+      "id": "f1d8aea1-402f-44b3-99d8-ceb1f5b99267",
+      "name": "decision models",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "pedestrian trajectories",
+      "id": "fe997ce0-e676-4b6b-97ab-17a5bbc08e42",
+      "name": "pedestrian trajectories",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "shared space",
+      "id": "e1bf15b4-8c20-48f5-8cc9-4ab1039d79e5",
+      "name": "shared space",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

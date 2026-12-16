@@ -1,0 +1,100 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/0RNNXC",
+  "doi_date_published": "2025",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "1b30ed11-f8fd-4302-89bd-a02f2a35e14c",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:05:43.166966",
+  "metadata_modified": "2026-08-19T09:05:43.166974",
+  "name": "goe-doi-10-25625-0rnnxc",
+  "notes": "Data and code that support findings of the article \"Regularization for time-dependent inverse problems: Geometry of Lebesgue-Bochner spaces and algorithms\" (https://arxiv.org/abs/2506.11291) Getting started You can find the required packages in 'requirementsDIP.txt' or use the conda environment 'DIP.yaml'. Tikhonov regularization in Banach spaces The codes for the dual method (Tikhonov regularization in Banach spaces) can be found in the directory ```Tikhonov```. The files '_rec_Tikhonov_dynamic/static' construct the phantoms, data and reconstructions. The files '_error_plot_Tikhonov_dynamic/static' construct the figures using the data in 'results'. Temporal variational regularization The codes for temporal variational regularization can be found in the directory 'TemporalVariationalRegularization'. As before the files starting with '_Reconstruct...' construct phantoms, data and reconstructions for the time or intensity preserving phantom or the emoji data. The files starting with '_error_plot...' produce the figures using the data in 'results'. For the emoji data, we first need to do preprocessing in matlab to start with the original data from https://fips.fi/open-datasets/x-ray-tomographic-datasets/tomographic-x-ray-data-of-a-time-dependent-emoji-phantom/ . This is done by 'DataToParallel.m'.",
+  "num_resources": 0,
+  "num_tags": 1,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2025",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2025",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Code and data for: regularization for time-dependent inverse problems: geometry of lebesgue-bochner spaces and algorithms",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/0RNNXC",
+  "authors": [
+    {
+      "author": "Sarnighausen, Gesa",
+      "familyName": "Sarnighausen",
+      "givenName": "Gesa",
+      "orcid": ""
+    },
+    {
+      "author": "Hohage, Thorsten",
+      "familyName": "Hohage",
+      "givenName": "Thorsten",
+      "orcid": ""
+    },
+    {
+      "author": "Burger, Martin",
+      "familyName": "Burger",
+      "givenName": "Martin",
+      "orcid": ""
+    },
+    {
+      "author": "Hauptmann, Andreas",
+      "familyName": "Hauptmann",
+      "givenName": "Andreas",
+      "orcid": ""
+    },
+    {
+      "author": "Wald, Anne",
+      "familyName": "Wald",
+      "givenName": "Anne",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Mathematical Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Mathematical Sciences",
+      "id": "ffa85625-cd90-4086-b70a-1f9d954f9ad4",
+      "name": "Mathematical Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

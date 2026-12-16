@@ -1,0 +1,136 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/TWSFRU",
+  "doi_date_published": "2020",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "8f942909-a130-440a-a3b4-0b7e4851214b",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:03:02.891870",
+  "metadata_modified": "2026-08-19T09:03:02.891879",
+  "name": "goe-doi-10-25625-twsfru",
+  "notes": "The dataset includes monthly and annual soil CO2, N2O and CH4 fluxes, and their soil controlling factors measured at two forests that had undergone conventional selective logging and reduced-impact logging in Cameroon. Each logging system had four replicate plots and each plot included the disturbed strata (road, logging deck, skidding trail, and felling gap) and an undisturbed reference area. Measurements were conducted monthly over one year. Annual fluxes are estimated based on trapezoidal rule between measured fluxes and sampling day intervals, assuming constant flux rates per day.",
+  "num_resources": 0,
+  "num_tags": 7,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2020",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2020",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Dataset on the impact of conventional selective and reduced-impact logging on soil greenhouse gas fluxes in a congo basin rainforest",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/TWSFRU",
+  "authors": [
+    {
+      "author": "Tchiofo Lontsi, Rodine",
+      "familyName": "Tchiofo Lontsi",
+      "givenName": "Rodine",
+      "orcid": ""
+    },
+    {
+      "author": "Corre, Marife D.",
+      "familyName": "Corre",
+      "givenName": "Marife D.",
+      "orcid": ""
+    },
+    {
+      "author": "Iddris, Najeeb A.",
+      "familyName": "Iddris",
+      "givenName": "Najeeb A.",
+      "orcid": ""
+    },
+    {
+      "author": "Veldkamp, Edzo",
+      "familyName": "Veldkamp",
+      "givenName": "Edzo",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Earth and Environmental Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Earth and Environmental Sciences",
+      "id": "04cbafce-78ee-40e6-9129-38ff6c9068df",
+      "name": "Earth and Environmental Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Ferralsols",
+      "id": "2a61eb91-585f-487c-bd24-d9b7a3ab8044",
+      "name": "Ferralsols",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Selective logging",
+      "id": "41d7bc12-76cb-42ba-8132-e88beed96af9",
+      "name": "Selective logging",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Soil CH4 fluxes",
+      "id": "309a1fee-f6d9-47de-95cc-e4926bfff0bf",
+      "name": "Soil CH4 fluxes",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Soil CO2 emissions",
+      "id": "5598dcea-7ee8-4358-ab5c-dd721359b44e",
+      "name": "Soil CO2 emissions",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Soil N2O emissions",
+      "id": "3eb1fe72-c223-4d6b-a712-15abde52d1fe",
+      "name": "Soil N2O emissions",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Tropical forest.",
+      "id": "43945abe-8c55-48eb-93c9-5071bb438197",
+      "name": "Tropical forest.",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

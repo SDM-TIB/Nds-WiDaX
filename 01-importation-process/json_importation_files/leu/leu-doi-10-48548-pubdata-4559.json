@@ -1,0 +1,214 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.48548/pubdata-4559",
+  "doi_date_published": "",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "540cf475-859b-4b6e-9b4c-297375b060f4",
+  "isopen": false,
+  "license_id": "https://creativecommons.org/licenses/by/4.0/legalcode",
+  "license_title": "https://creativecommons.org/licenses/by/4.0/legalcode",
+  "metadata_created": "2026-11-04T12:37:31.142386",
+  "metadata_modified": "2026-11-04T12:37:31.142392",
+  "name": "leu-doi-10-48548-pubdata-4559",
+  "notes": "This dataset focuses on people's estimates of the likelihood of three extreme weather events in germany: a spring drought in 2025, a heavy rainfall event in 2024, and a heatwave in 2025. participants were randomly allocated to one of the three events. participants estimated the likelihood that these events would have had in the climate before human-caused climate change, would have in the present climate, and might have in a future climate. participants provided their likelihood estimates as a numeric estimate (\"x in 100 years\") and on a verbal scale (very unlikely - very likely). they rated their confidence in these numeric estimates and verbal scale assessments. they could also provide an open text answer explaining their strategy for the numeric estimates. whether they first provided the numeric estimates or verbal scale assessments was randomized. the dataset also includes information on participant's age, gender, education, federal state, political orientation, climate change knowledge, climate change beliefs, numeracy and whether they experienced the respective event. the data was collected in february and march 2026 in germany and includes adults (age: 18+). the data was quota-sampled regarding age, gender, education and federal state. the questionnaire and the codebook are included.",
+  "num_resources": 0,
+  "num_tags": 20,
+  "organization": {
+    "id": "3de71f52-f8ab-4cfa-b9f8-3f72f46f77a2",
+    "name": "leuphana",
+    "title": "PubData (Research data repository of Leuphana University Lüneburg)",
+    "type": "organization",
+    "description": "PubData is the insti­tutional repo­sitory of Leuphana Uni­versity Lüneburg providing services for the archiving and publishing of results, objects and datasets generated during all research, study and teaching activities in the scientific spectrum of the Leuphana with the aim to share, disseminate and reuse research and teaching objects and resources. This includes literature, research data and contextual materials and other publication formats, called “alternative“ in the PubData context, e.g. audio recordings, web resources like blogs or websites as well as cartographic materials or open educational resources and many more.",
+    "image_url": "logo-leuphana.png",
+    "created": "2026-11-04T12:37:10.574380",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "3de71f52-f8ab-4cfa-b9f8-3f72f46f77a2",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "PubData (Research data repository of Leuphana University Lüneburg)",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "People's estimates of the likelihood of extreme weather events in germany",
+  "type": "dataset",
+  "url": "https://doi.org/10.48548/pubdata-4559",
+  "authors": [
+    {
+      "author": "Ulrich, Jonathan",
+      "familyName": "Ulrich",
+      "givenName": "Jonathan",
+      "orcid": "0009-0002-1221-2329"
+    },
+    {
+      "author": "Kause, Astrid",
+      "familyName": "Kause",
+      "givenName": "Astrid",
+      "orcid": "0000-0002-0121-2406"
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "Medien- und Informationszentrum, Leuphana Universität Lüneburg"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "Nachhaltigkeitspsychologie"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Auswirkung",
+      "id": "9a002a09-9fc6-4e12-872a-10add143af6b",
+      "name": "Auswirkung",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Causality",
+      "id": "5ac60aa7-7b26-4e9f-b143-e139862e9585",
+      "name": "Causality",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Climate Change",
+      "id": "a771ecef-cc3f-40d7-9b2b-1f6d7af689de",
+      "name": "Climate Change",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Drought",
+      "id": "6c6a4905-7603-4620-9280-9c937eb91674",
+      "name": "Drought",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Dürre",
+      "id": "c3d18ddd-ee33-44d3-94c8-2b2b3646243f",
+      "name": "Dürre",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Extreme Weather Event",
+      "id": "2891fd9e-43c4-483c-a2b4-7c3bd8256ac1",
+      "name": "Extreme Weather Event",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Extremwetterereignis",
+      "id": "e19edf49-e0dd-4183-9e72-45a39ce1340b",
+      "name": "Extremwetterereignis",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Heatwave",
+      "id": "b81f6f26-c514-43cc-b14b-8d81188d3468",
+      "name": "Heatwave",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Heavy Rainfall",
+      "id": "94327164-17c1-4419-a4cb-ae4c8b2dd677",
+      "name": "Heavy Rainfall",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Hitzewelle",
+      "id": "01609160-fa1c-4268-a4fd-629eabea73fa",
+      "name": "Hitzewelle",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Impact",
+      "id": "7cbd2984-f914-4d4c-8b81-7c2bcd9fc00e",
+      "name": "Impact",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Kausalität",
+      "id": "7be7a810-0093-466c-b2ef-c4e88724e6fd",
+      "name": "Kausalität",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Klimawandel",
+      "id": "86dc4b0d-06ba-4ad3-b362-e04f9ead6a58",
+      "name": "Klimawandel",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Likelihood",
+      "id": "83b11f33-9d23-402e-b401-c04ed30655ed",
+      "name": "Likelihood",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Perception",
+      "id": "11d469e5-5857-4e4b-9cc3-4294cd39f37a",
+      "name": "Perception",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Risiko",
+      "id": "aa712330-9569-42c5-a0a3-d2eb6036e3dd",
+      "name": "Risiko",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Risk",
+      "id": "c5f50c3b-ba85-4bec-8cd9-3fd566e47f30",
+      "name": "Risk",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Starkregen",
+      "id": "20076439-9d7f-4b72-8287-4ce962374709",
+      "name": "Starkregen",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Wahrnehmung",
+      "id": "b2d50b0f-f297-40e1-9014-752bded7bff7",
+      "name": "Wahrnehmung",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Wahrscheinlichkeit",
+      "id": "92aeef4c-32ee-4191-a569-cd9a1b1d55ba",
+      "name": "Wahrscheinlichkeit",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

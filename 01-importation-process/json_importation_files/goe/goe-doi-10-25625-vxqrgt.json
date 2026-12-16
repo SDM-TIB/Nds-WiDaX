@@ -1,0 +1,101 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/VXQRGT",
+  "doi_date_published": "2024",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "159a847f-1d87-49b5-9694-c90d48c5d7a4",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/licenses/by-nc-nd/4.0",
+  "license_title": "http://creativecommons.org/licenses/by-nc-nd/4.0",
+  "metadata_created": "2026-08-19T09:05:17.439410",
+  "metadata_modified": "2026-08-19T09:05:17.439416",
+  "name": "goe-doi-10-25625-vxqrgt",
+  "notes": "Vorhersageergebnisdaten aus der DASI-Studie. Bei Patienten aus Bereitschaftsdienstpraxen wurde App-basiert Anamnesedaten erhoben. Mit Hilfe von Machine Learning-Verfahren wurden daraus Vorhersagen über deren Weiterbehandlung berechnet.",
+  "num_resources": 0,
+  "num_tags": 2,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2024",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2024",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Dasi - vorhersage von weiterbehandlungen von patienten aus bereitschaftsdienstpraxen durch die nutzung von app-basierten anamnesedaten mit hilfe von machine learning-verfahren",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/VXQRGT",
+  "authors": [
+    {
+      "author": "Antweiler, Kai Lars",
+      "familyName": "Antweiler",
+      "givenName": "Kai Lars",
+      "orcid": ""
+    },
+    {
+      "author": "Noack, Eva Maria",
+      "familyName": "Noack",
+      "givenName": "Eva Maria",
+      "orcid": ""
+    },
+    {
+      "author": "Schröder, Dominik",
+      "familyName": "Schröder",
+      "givenName": "Dominik",
+      "orcid": ""
+    },
+    {
+      "author": "Roddewig, Lea",
+      "familyName": "Roddewig",
+      "givenName": "Lea",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Medicine, Health and Life Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Health and Life Sciences",
+      "id": "ce910145-7c67-457e-8ea9-19de404c9eae",
+      "name": "Health and Life Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Medicine",
+      "id": "6ddf2cb3-ea3c-41ba-9d26-2fb4479fbc7c",
+      "name": "Medicine",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

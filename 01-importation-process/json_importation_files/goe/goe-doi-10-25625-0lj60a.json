@@ -1,0 +1,123 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/0LJ60A",
+  "doi_date_published": "2019",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "8362e39f-145d-4ed5-9aa5-01df225f9441",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:03:01.938531",
+  "metadata_modified": "2026-08-19T09:03:01.938538",
+  "name": "goe-doi-10-25625-0lj60a",
+  "notes": "Master Thesis - A Graph Database for Persistent Identifiers",
+  "num_resources": 0,
+  "num_tags": 6,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2019",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2019",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "A graph database for persistent identifiers",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/0LJ60A",
+  "authors": [
+    {
+      "author": "Doan, Triet",
+      "familyName": "Doan",
+      "givenName": "Triet",
+      "orcid": ""
+    },
+    {
+      "author": "Bingert, Sven",
+      "familyName": "Bingert",
+      "givenName": "Sven",
+      "orcid": ""
+    },
+    {
+      "author": "Yahyapour, Ramin",
+      "familyName": "Yahyapour",
+      "givenName": "Ramin",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Computer and Information Science"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Computer and Information Science",
+      "id": "d580482c-dc93-4ec2-bc93-d3ce8966a984",
+      "name": "Computer and Information Science",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "elasticsearch",
+      "id": "c6574f88-4dc5-4efa-8fb5-4131de56f0aa",
+      "name": "elasticsearch",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "graph database",
+      "id": "f84c9758-c139-472b-96ce-62771ac4101b",
+      "name": "graph database",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "handle",
+      "id": "996ac2ac-6194-401a-9020-10d3493f7a7b",
+      "name": "handle",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "neo4j",
+      "id": "6a921de9-e4c2-4a2b-bff6-9e278e8b0463",
+      "name": "neo4j",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "persistent identifier",
+      "id": "3ae07ba5-9472-4e39-a79e-d79fd4044d27",
+      "name": "persistent identifier",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

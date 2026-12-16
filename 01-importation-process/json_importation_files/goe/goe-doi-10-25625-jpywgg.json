@@ -1,0 +1,146 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/JPYWGG",
+  "doi_date_published": "2023",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "73dd9417-9c41-49fa-b29a-8b9e26358c37",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:05:21.215459",
+  "metadata_modified": "2026-08-19T09:05:21.215464",
+  "name": "goe-doi-10-25625-jpywgg",
+  "notes": "Data set on the Ex-ante spatial risk of COVID-19 in Indonesia. A product of the publication: Seufert, J. D., A. Python, C. Weisser, E. Cisneros, K. Kis-Katos, and T. Kneib (2022): Mapping ex-ante spatial risks of COVID-19 in Indonesia using a Bayesian geostatistical model on airport network data. Journal of the Royal Statistical Society Series A (Statistics in Society), 185: 2121–2155.",
+  "num_resources": 0,
+  "num_tags": 5,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2023",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2023",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Ex ante risks of covid-19 in indonesia",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/JPYWGG",
+  "authors": [
+    {
+      "author": "Seufert, Jacqueline D.",
+      "familyName": "Seufert",
+      "givenName": "Jacqueline D.",
+      "orcid": ""
+    },
+    {
+      "author": "Python, Andre",
+      "familyName": "Python",
+      "givenName": "Andre",
+      "orcid": ""
+    },
+    {
+      "author": "Weisser, Christoph",
+      "familyName": "Weisser",
+      "givenName": "Christoph",
+      "orcid": ""
+    },
+    {
+      "author": "Cisneros, Elías",
+      "familyName": "Cisneros",
+      "givenName": "Elías",
+      "orcid": ""
+    },
+    {
+      "author": "Kis-Katos, Krisztina",
+      "familyName": "Kis-Katos",
+      "givenName": "Krisztina",
+      "orcid": ""
+    },
+    {
+      "author": "Kneib, Thomas",
+      "familyName": "Kneib",
+      "givenName": "Thomas",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.1111/rssa.12866",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": "Seufert, J. D., A. Python, C. Weisser, E. Cisneros, K. Kis-Katos, and T. Kneib (2022): Mapping ex-ante spatial risks of COVID-19 in Indonesia using a Bayesian geostatistical model on airport network data. Journal of the Royal Statistical Society Series A (Statistics in Society), 185: 2121–2155."
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Earth and Environmental Sciences"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Social Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Covid-19",
+      "id": "82b1d1ac-1917-4b0c-a7e8-f2b43b1a22e0",
+      "name": "Covid-19",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Earth and Environmental Sciences",
+      "id": "04cbafce-78ee-40e6-9129-38ff6c9068df",
+      "name": "Earth and Environmental Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Social Sciences",
+      "id": "80ab7d13-2d93-4ca8-aa1d-e954596d63da",
+      "name": "Social Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "risk",
+      "id": "f88d48fe-217a-4710-8914-e06b1c41a751",
+      "name": "risk",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "spatial modelling",
+      "id": "1ec18b3a-fd54-4971-b5c6-95e5e8a17a8d",
+      "name": "spatial modelling",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

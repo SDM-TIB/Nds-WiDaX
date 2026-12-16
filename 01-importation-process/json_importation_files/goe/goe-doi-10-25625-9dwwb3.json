@@ -1,0 +1,129 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/9DWWB3",
+  "doi_date_published": "2023",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "b83ca58e-eac6-43fd-89b5-811985eb6d8b",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+  "license_title": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+  "metadata_created": "2026-08-19T09:05:31.182718",
+  "metadata_modified": "2026-08-19T09:05:31.182725",
+  "name": "goe-doi-10-25625-9dwwb3",
+  "notes": "Given are plot-area based data on vegetation structure, and estimates of biomass and productivity in its components and also sums.",
+  "num_resources": 0,
+  "num_tags": 6,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2023",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2023",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "B04_phase1_aboveground + belowground biomass and productivity",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/9DWWB3",
+  "authors": [
+    {
+      "author": "Martyna Kotowska",
+      "familyName": "Kotowska",
+      "givenName": "Martyna",
+      "orcid": ""
+    },
+    {
+      "author": "Triaditati",
+      "familyName": "",
+      "givenName": "",
+      "orcid": ""
+    },
+    {
+      "author": "Dietrich Hertel",
+      "familyName": "Hertel",
+      "givenName": "Dietrich",
+      "orcid": ""
+    },
+    {
+      "author": "Christoph Leuschner",
+      "familyName": "Leuschner",
+      "givenName": "Christoph",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Earth and Environmental Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Biomass",
+      "id": "f05925a3-ffab-46c1-bf1a-cbb8a374d0c8",
+      "name": "Biomass",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Canopy cover",
+      "id": "ab06eead-b153-47fe-9b40-5baf8f9c18f1",
+      "name": "Canopy cover",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Carbon stock",
+      "id": "a7e1e868-a208-454c-9db5-180e9c5b34f7",
+      "name": "Carbon stock",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Earth and Environmental Sciences",
+      "id": "04cbafce-78ee-40e6-9129-38ff6c9068df",
+      "name": "Earth and Environmental Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Litterfall",
+      "id": "629ea487-34c2-4973-9a2e-66d63c5d8fda",
+      "name": "Litterfall",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Net primary productivity",
+      "id": "bbca3d9f-de60-4a4f-8181-5c6968d7d532",
+      "name": "Net primary productivity",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

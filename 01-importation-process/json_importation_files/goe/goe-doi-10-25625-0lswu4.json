@@ -1,0 +1,108 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/0LSWU4",
+  "doi_date_published": "2024",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "d45a3210-2906-495b-90a3-80df93fcd3a3",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:06:01.066452",
+  "metadata_modified": "2026-08-19T09:06:01.066460",
+  "name": "goe-doi-10-25625-0lswu4",
+  "notes": "This dataset contains files for executing GruPol database as well testing files. Folders: 1) GruPol - running database 2) test1 - contains a PDB file for running GruPol (atom labels must follow CHARMM force field) 3) test2 - contains a PolaBer output file for running CrysPol. The given CIF file provides the necessary information concerning crystal symmetry for testing. 4) proteins_validation_coordinates - provides the coordinates of the molecules used to benchmark GruPol. (2024-09-01) – IMPORTANT UPDATE (2025–07–01): A new version of GruPol is available at: https://github.com/raphafe96/Thesis-VisPol. We have kept the old version here for compatibility with the paper; however, we encourage users to check out the new version, which includes documentation and a user guide.",
+  "num_resources": 0,
+  "num_tags": 3,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2024",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2024",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Supplementary data for manuscript: \"unveiling grupol: predicting electric and electrostatic properties of macromolecules via building block approach\"",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/0LSWU4",
+  "authors": [
+    {
+      "author": "Krawczuk, Anna",
+      "familyName": "Krawczuk",
+      "givenName": "Anna",
+      "orcid": ""
+    },
+    {
+      "author": "Raphael F. Ligorio",
+      "familyName": "F. Ligorio",
+      "givenName": "Raphael",
+      "orcid": ""
+    },
+    {
+      "author": "Paul Grosskopf",
+      "familyName": "Grosskopf",
+      "givenName": "Paul",
+      "orcid": ""
+    },
+    {
+      "author": "Leonardo H. R. Do Santos",
+      "familyName": "R. Do Santos",
+      "givenName": "Leonardo Do",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Chemistry"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Chemistry",
+      "id": "4b0af288-a727-469d-b9f1-1f54c5ccc30e",
+      "name": "Chemistry",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "GruPol",
+      "id": "5cd91176-a1e7-42e5-a10a-32bbf97d639b",
+      "name": "GruPol",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "polarizability",
+      "id": "b85568d6-28d2-4430-b686-5793cc1e99d3",
+      "name": "polarizability",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

@@ -1,0 +1,165 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202510271126-0",
+  "doi_date_published": "2025",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "47334fa7-4e9a-42fc-87f2-e9f0de8d47fe",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:35:42.837147",
+  "metadata_modified": "2026-11-04T12:35:42.837153",
+  "name": "leo-doi-10-24355-dbbs-084-202510271126-0",
+  "notes": "The dataset comprises detailed documentation for 27 3D-printed concrete specimens, including high-resolution images of the front and side views, specimen scans, and vertical surface profile analyses. Each profile graph includes statistical values such as deviation and variance to quantify geometric deviations from the intended shape. The data was collected to evaluate the effect of varying process parameters (e.g., air and concrete flow rates, traverse speed, nozzle to stand distance) on dimensional accuracy and surface quality. This multimodal dataset provides the foundation for correlating input parameters with deviations in height, width, and resulting surface profile, supporting a deeper understanding of the material–process interaction in Shotcrete 3D Printing.",
+  "num_resources": 0,
+  "num_tags": 7,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2025",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2025",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Data on process guidelines and geometric capabilities for robust shotcrete 3d printing",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202510271126-0",
+  "authors": [
+    {
+      "author": "Dörrie, Robin",
+      "familyName": "Dörrie",
+      "givenName": "Robin",
+      "orcid": "0000-0001-8473-7218"
+    },
+    {
+      "author": "Lachmayer, Lukas",
+      "familyName": "Lachmayer",
+      "givenName": "Lukas",
+      "orcid": "0000-0001-8070-8989"
+    },
+    {
+      "author": "Baghdadi, Abtin",
+      "familyName": "Baghdadi",
+      "givenName": "Abtin",
+      "orcid": "0000-0003-1259-6174"
+    },
+    {
+      "author": "David, Martin",
+      "familyName": "David",
+      "givenName": "Martin",
+      "orcid": "0000-0001-5386-4855"
+    },
+    {
+      "author": "Dröder, Klaus",
+      "familyName": "Dröder",
+      "givenName": "Klaus",
+      "orcid": "0000-0002-6424-4384"
+    },
+    {
+      "author": "Raatz, Annika",
+      "familyName": "Raatz",
+      "givenName": "Annika",
+      "orcid": "0000-0002-1697-1907"
+    },
+    {
+      "author": "Kloft, Harald",
+      "familyName": "Kloft",
+      "givenName": "Harald",
+      "orcid": "0000-0003-4891-869X"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00079372?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    },
+    {
+      "identifier": "10.24355/dbbs.084-202507171145-0",
+      "identifier_type": "DOI",
+      "relation_type": "IsNewVersionOf"
+    },
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00078979",
+      "identifier_type": "URL",
+      "relation_type": "IsNewVersionOf"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "686 "
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "3D-Druck",
+      "id": "85a0c70f-d0c4-4938-a5cb-43b070c43064",
+      "name": "3D-Druck",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "686 Drucken und verwandte Ttigkeiten",
+      "id": "4402b412-103f-494d-9e04-9bc538e91e89",
+      "name": "686 Drucken und verwandte Ttigkeiten",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Digital Design",
+      "id": "62f90663-3510-48b0-b60e-2378339dc91a",
+      "name": "Digital Design",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Rapid Prototyping Fertigung",
+      "id": "16b8472b-5eca-4555-b393-ae513ac16c21",
+      "name": "Rapid Prototyping Fertigung",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Shotcrete 3D Printing",
+      "id": "1f151ac9-aa43-440f-93af-c3c3b8388bed",
+      "name": "Shotcrete 3D Printing",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "material-process interaction",
+      "id": "63b8147f-d649-42e7-a97b-f7abcfd97d0f",
+      "name": "material-process interaction",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "multimodal dataset",
+      "id": "9bd2ac07-8d72-4a01-8702-5e1e88e0c8d1",
+      "name": "multimodal dataset",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

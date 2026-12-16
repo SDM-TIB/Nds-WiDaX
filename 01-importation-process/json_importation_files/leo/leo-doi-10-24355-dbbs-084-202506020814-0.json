@@ -1,0 +1,128 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202506020814-0",
+  "doi_date_published": "2025",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "d2f7ae94-bf12-412d-a2cd-f66df8027bcc",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:35:46.296097",
+  "metadata_modified": "2026-11-04T12:35:46.296106",
+  "name": "leo-doi-10-24355-dbbs-084-202506020814-0",
+  "notes": "We conducted evaporation experiments on 5 cm tall packed soil columns of two soil types (sand and silt loam). The surface water content of each soil column was assessed by repeatedly recording spectra in the visible, near infrared, and shortwave infrared domain using an ASD Fieldspec® Pro spectrometer (350–2500 nm). To infer soil water content from the spectra, samples with defined water contents were independently analyzed with the ASD and a polynomial was fitted to the data. This dataset comprises all spectral data of the study and the water contents derived from numerical simulations with the Richards equation using the HYDRUS-1D code. All details are given in the corresponding open access publication, which can be accessed via the link provided.",
+  "num_resources": 0,
+  "num_tags": 5,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2025",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2025",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Tracking soil moisture dynamics with vis-nir spectroscopy during laboratory bare-soil evaporation - research data",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202506020814-0",
+  "authors": [
+    {
+      "author": "Kühn, Serra L.",
+      "familyName": "Kühn",
+      "givenName": "Serra",
+      "orcid": "0009-0001-1338-7449"
+    },
+    {
+      "author": "Iden, Sascha C.",
+      "familyName": "Iden",
+      "givenName": "Herr",
+      "orcid": "0000-0001-8292-9048"
+    },
+    {
+      "author": "Friederike Kästner",
+      "familyName": "Kästner",
+      "givenName": "Friederike",
+      "orcid": ""
+    },
+    {
+      "author": "Sut-Lohmann, Magdalena",
+      "familyName": "Sut-Lohmann",
+      "givenName": "Magdalena",
+      "orcid": "0000-0002-2556-6815"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00078761?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/j.geoderma.2025.117368",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "550 Earth sciences & geology"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "550 Geowissenschaften",
+      "id": "69cc3d7a-e56a-4cb1-a3a3-ba8e95bebd7c",
+      "name": "550 Geowissenschaften",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Evaporation method",
+      "id": "0085ce3e-9da8-4e41-a059-5b8a85c80b41",
+      "name": "Evaporation method",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Soil hydraulic properties",
+      "id": "632631fb-4277-4444-8dce-83911f67ab87",
+      "name": "Soil hydraulic properties",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Spectrometry",
+      "id": "acb8d534-bf51-4c16-b539-15fbc648d7e8",
+      "name": "Spectrometry",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Water content",
+      "id": "6450a9d7-5e1a-4240-ad7b-decc7144171f",
+      "name": "Water content",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

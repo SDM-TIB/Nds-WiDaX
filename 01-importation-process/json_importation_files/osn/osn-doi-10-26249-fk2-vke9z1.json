@@ -1,0 +1,74 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.26249/FK2/VKE9Z1",
+  "doi_date_published": "2025",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "32c34fd8-fb40-4599-a84f-042760971eac",
+  "isopen": false,
+  "license_id": "CC0",
+  "license_title": "CC0",
+  "metadata_created": "2026-11-04T11:33:52.726817",
+  "metadata_modified": "2026-11-04T11:33:52.726824",
+  "name": "osn-doi-10-26249-fk2-vke9z1",
+  "notes": "This dataset is provided to replicate the correlation results from \n\nM. Reitzner: Excess Mortality in Austria during the COVID-19 Pandemic\n\nThe impact of the COVID-19 pandemic on the mortality in Austria is investigated. Excess mortality for Austria and all Austrian federal states in the years 2020 to 2023 is computed. The results are discussed against some COVID-19 specific quantities, yielding correlations of excess mortality with COVID-19 infections, COVID-19 deaths and vaccination rates.",
+  "num_resources": 0,
+  "num_tags": 0,
+  "organization": {
+    "id": "b37e15bb-c685-427a-81d7-0def68b039f8",
+    "name": "osnadata",
+    "title": "osnaData (The Research Data Repository of the Osnabrück University)",
+    "type": "organization",
+    "description": "The Research Data Repository of the Osnabrück University.",
+    "image_url": "logo-osnaData.png",
+    "created": "2026-11-04T11:33:41.097753",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "b37e15bb-c685-427a-81d7-0def68b039f8",
+  "private": false,
+  "publication_year": "2025",
+  "repository_name": "osnaData (The Research Data Repository of the Osnabrück University)",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2025",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Replikationsdaten für: excess mortality in austria during the covid-19 pandemic",
+  "type": "dataset",
+  "url": "https://doi.org/10.26249/FK2/VKE9Z1",
+  "authors": [
+    {
+      "author": "Reitzner, Matthias",
+      "familyName": "Reitzner",
+      "givenName": "Matthias",
+      "orcid": "0000-0002-7922-6429"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.17713/ajs.v54i4.2032",
+      "identifier_type": "DOI",
+      "relation_type": "IsCitedBy"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Mathematical Sciences"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "510 - Mathematics"
+    }
+  ],
+  "resources": [],
+  "tags": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

@@ -1,0 +1,83 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/Y2NPUO",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "ea6bf3e6-6ff8-4394-8aa4-627a23e4d586",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:05:59.092581",
+  "metadata_modified": "2026-08-19T09:05:59.092586",
+  "name": "goe-doi-10-25625-y2npuo",
+  "notes": "FoResLab SP:5 Status: FINAL Type: Processed data (outlier removal filter applied) Expected completion: Expected update interval: (maybe once more) Short description: Summer scans -Leaf-on- of all 25 forest lab sites- Point cloud data. Using a mobile laser scanner Geoslam Horizon by Geoslam Ltd., Nottingham, UK. We scanned each plot, starting in the center of the plot and consecutively walking in circles of increasing radius around the center until the whole area was scanned. The area was then clipped to match with the drone coverage of the sites, filtered -standard filters for outliers Final metric table of box-dimension, canopy cover, effective number of layers, foliage height diversity and vertical evenness are available as extra dataset but rely on this data after terrain normalization and spatial subsampling to 1cm.",
+  "num_resources": 0,
+  "num_tags": 2,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Mobile laser scanning point clouds",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/Y2NPUO",
+  "authors": [
+    {
+      "author": "Seidel, Dominik",
+      "familyName": "Seidel",
+      "givenName": "Dominik",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Earth and Environmental Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Earth and Environmental Sciences",
+      "id": "04cbafce-78ee-40e6-9129-38ff6c9068df",
+      "name": "Earth and Environmental Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Mobile laser scanning",
+      "id": "55b61aff-bab9-461a-8dd2-2042e666a720",
+      "name": "Mobile laser scanning",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

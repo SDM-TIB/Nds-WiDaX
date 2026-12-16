@@ -1,0 +1,76 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/IVAWJM",
+  "doi_date_published": "2021",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "ccd972bd-cda0-42f3-bb65-09e02aa4cd9f",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T08:56:56.821591",
+  "metadata_modified": "2026-08-19T08:56:56.821598",
+  "name": "goe-doi-10-25625-ivawjm",
+  "notes": "Bachelor’s thesis document \"On a Discontinuous Galerkin discretization for a degenerate diffusion equation\" written by Tim van Beeck (examiner and co-examiner: Christoph Lehrenfeld and Gert Lube) (2021-12-03) and replication data for the numerical experiments. Instructions for the replication data: The file DegDif_data.tar.gz provides the code and the data that can be used the replicate the numerical experiments. To run the code, you need a current version of NGSolve (which will require at least python 3.8) and matplotlib to generate the plots. Executing ConvergenceStudies.py will solve the problem and write the errors into data/SquareGeometry/ConstantDensity, while MakePlots.py will read data from data/CircleGeometry/NonConstantDensity. To replicate the respective other experiment, some slight adjustments have to be made (the files purposely use different experiments to showcase the necessary adjustments). Finally, the file CondNumbers.py calculates the condition numbers for different penalization parameters and writes the results to data/SquareGeometry/ConditionNumbers.",
+  "num_resources": 0,
+  "num_tags": 1,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2021",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2021",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "On a discontinuous galerkin discretization for a degenerate diffusion equation",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/IVAWJM",
+  "authors": [
+    {
+      "author": "van Beeck, Tim",
+      "familyName": "van Beeck",
+      "givenName": "Tim",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Mathematical Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Mathematical Sciences",
+      "id": "ffa85625-cd90-4086-b70a-1f9d954f9ad4",
+      "name": "Mathematical Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

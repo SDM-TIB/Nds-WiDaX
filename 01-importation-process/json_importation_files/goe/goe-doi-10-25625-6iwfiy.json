@@ -1,0 +1,110 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/6IWFIY",
+  "doi_date_published": "2024",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "0be97986-a46e-4929-8961-b7ef0d40beba",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/licenses/by/4.0",
+  "license_title": "http://creativecommons.org/licenses/by/4.0",
+  "metadata_created": "2026-08-19T09:06:09.832132",
+  "metadata_modified": "2026-08-19T09:06:09.832137",
+  "name": "goe-doi-10-25625-6iwfiy",
+  "notes": "Hainich - Long-term Observation Site (DE-Hai) 51.079213 N, 10.452168 E Canopy and phenology photos taken with camera on tower looking towards canopy top to the North Timestamp in file name is localtime (UTC+1, without daylight saving time) Instrumentation: 04.2000 - 07.2011, Kodak DC290, photo taken at least once per day 07.2011 - 06.2020, Canon Powershot A700, photo taken at least once per day 08.2020 - today , NetCamSC 5MP, photo taken every 30 minutes",
+  "num_resources": 0,
+  "num_tags": 5,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2024",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2024",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Hainich tower camera - canopy and phenology photos",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/6IWFIY",
+  "authors": [
+    {
+      "author": "Dept. Bioclimatology",
+      "familyName": "",
+      "givenName": "",
+      "orcid": ""
+    },
+    {
+      "author": "Knohl, Alexander",
+      "familyName": "Knohl",
+      "givenName": "Alexander",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Earth and Environmental Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Earth and Environmental Sciences",
+      "id": "04cbafce-78ee-40e6-9129-38ff6c9068df",
+      "name": "Earth and Environmental Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "canopy photos",
+      "id": "fc92ecf5-c3ac-4f47-b8cf-116a822aa172",
+      "name": "canopy photos",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "leaf out and leaf fall",
+      "id": "109e8a18-113b-4dc8-b25f-cda300edefe2",
+      "name": "leaf out and leaf fall",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "phenology",
+      "id": "84518e7b-b1da-45fc-a00b-b209825ea7f3",
+      "name": "phenology",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "start and end of season",
+      "id": "cba39ec4-3329-484f-b3d8-f86540577ff4",
+      "name": "start and end of season",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

@@ -1,0 +1,119 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202512171616-0",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "458dba8e-96cb-40c4-afe5-518d24714ebf",
+  "isopen": false,
+  "license_id": "CC-BY-NC-SA-4.0",
+  "license_title": "CC-BY-NC-SA-4.0",
+  "metadata_created": "2026-11-04T12:35:41.842965",
+  "metadata_modified": "2026-11-04T12:35:41.842971",
+  "name": "leo-doi-10-24355-dbbs-084-202512171616-0",
+  "notes": "Der Datensatz enthält die Pläne und das Raumbuch der Versuchsanlage des Instituts für baulichen Luftschutz an der ehemaligen TH Braunschweig, sowie einen Katalog der im Querumer Forst befindlichen Modellbunker. Die bauhistorische Untersuchung und Einordnung der baulichen Anlage erfolgte auf Grundlage dieser Dokumentation; sie ist als Masterthesis am Institut für Baugeschichte an der TU Braunschweig im WiSe 23/24 entstanden.",
+  "num_resources": 0,
+  "num_tags": 7,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Die versuchsanlage des instituts für baulichen luftschutz - anhang",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202512171616-0",
+  "authors": [
+    {
+      "author": "Altrogge, Linnea",
+      "familyName": "Altrogge",
+      "givenName": "Linnea",
+      "orcid": "0009-0009-3201-1824"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00079559?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "624 Civil engineering"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "624 Bauingenieurwesen",
+      "id": "705bac9e-dbe2-4579-9feb-7a819551b254",
+      "name": "624 Bauingenieurwesen",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Ingenieurbauten",
+      "id": "f919e6bc-7139-4283-9831-3356aafaf109",
+      "name": "Ingenieurbauten",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Katalog",
+      "id": "24f3f580-1385-40f1-be56-b97cfe1a4696",
+      "name": "Katalog",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Luftschutz",
+      "id": "5c26b7c7-aa23-4e86-a771-3b9e374ccb88",
+      "name": "Luftschutz",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Modellbunker",
+      "id": "a01010b1-b8d4-4515-8fc3-f2f7d86c5214",
+      "name": "Modellbunker",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Raumbuch",
+      "id": "3e31a707-ba22-4327-84ba-20075f4f8fa3",
+      "name": "Raumbuch",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Versuchsanlage",
+      "id": "0081131b-1a49-4d0e-a576-afe7b0f87ab3",
+      "name": "Versuchsanlage",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

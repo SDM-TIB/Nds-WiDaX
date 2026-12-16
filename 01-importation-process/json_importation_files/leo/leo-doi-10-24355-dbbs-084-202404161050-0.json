@@ -1,0 +1,123 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202404161050-0",
+  "doi_date_published": "2024",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "3bc8279b-591b-4866-a9eb-4018ec37c56f",
+  "isopen": false,
+  "license_id": "CC-BY-NC-4.0",
+  "license_title": "CC-BY-NC-4.0",
+  "metadata_created": "2026-11-04T12:35:51.516068",
+  "metadata_modified": "2026-11-04T12:35:51.516077",
+  "name": "leo-doi-10-24355-dbbs-084-202404161050-0",
+  "notes": "The dataset includes the collected field data concerning the elevation-mediated pioneer plant species composition in salt marshes. The data were addressed and analysed in the paper “Biotic interactions and site characteristics mediate species-specific elevational niches in salt marsh foremost zones”. The species data (occurence: presence/absence; composition: cover in %) were collected in 2022 in the NW salt marshes on the back-barrier island Spiekeroog, Germany to test if species have different elevational niches, which are shaped by local abiotic conditions and interspecific interactions. Salt marsh species occurrences and covers were measured along 65 seaward-landward transects at two study sites differing in successional age. Elevations were extracted from a digital terrain model.. This data publication contains the original data set containing all relevant data that are needed to reproduce the results and figures of the named publication.",
+  "num_resources": 0,
+  "num_tags": 5,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2024",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2024",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Elevational ranges of pioneer marsh species on the back-barrier island spiekeroog, germany",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202404161050-0",
+  "authors": [
+    {
+      "author": "Steinigeweg, Charlotte S.",
+      "familyName": "Steinigeweg",
+      "givenName": "Charlotte",
+      "orcid": "0000-0002-5946-725X"
+    },
+    {
+      "author": "Siebeneicher, Ole",
+      "familyName": "Siebeneicher",
+      "givenName": "Ole",
+      "orcid": ""
+    },
+    {
+      "author": "Schröder, Boris",
+      "familyName": "Schröder-Esselbach",
+      "givenName": "Boris",
+      "orcid": "0000-0002-8577-7980"
+    },
+    {
+      "author": "Löbel, Swantje",
+      "familyName": "Löbel",
+      "givenName": "Swantje",
+      "orcid": "0000-0001-9975-263X"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00077058?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "577 Ecology"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "577 kologie",
+      "id": "d1bcb64e-a0ad-41b8-9981-6e9e3ced9801",
+      "name": "577 kologie",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Pioneer species",
+      "id": "230fcf64-32d7-4642-9b7a-279c75a0fb68",
+      "name": "Pioneer species",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Pionierpflanzen",
+      "id": "8bbc0c1a-d809-4b72-af01-66a1edc7e878",
+      "name": "Pionierpflanzen",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Salt marsh",
+      "id": "58d50853-85d9-4606-bce8-0814b39c7179",
+      "name": "Salt marsh",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Salzwiese",
+      "id": "3fe96d37-f5d0-4254-88fa-29eafc84d2ae",
+      "name": "Salzwiese",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

@@ -1,0 +1,127 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/TYUGLF",
+  "doi_date_published": "2020",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "4a7d6e57-4430-4b88-bf83-4f924ffa5695",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:02:52.915881",
+  "metadata_modified": "2026-08-19T09:02:52.915887",
+  "name": "goe-doi-10-25625-tyuglf",
+  "notes": "This dataset contains polarity word lists that have been specifically induced for dictionary-based sentiment analysis of the communication of financial analysts. For details on the preparation of the polarity word lists, please refer to the publication listed below.",
+  "num_resources": 0,
+  "num_tags": 6,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2020",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2020",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Polarity word lists for financial analyst communication",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/TYUGLF",
+  "authors": [
+    {
+      "author": "Palmer, Matthias",
+      "familyName": "Palmer",
+      "givenName": "Matthias",
+      "orcid": ""
+    },
+    {
+      "author": "Roeder, Jan",
+      "familyName": "Roeder",
+      "givenName": "Jan",
+      "orcid": ""
+    },
+    {
+      "author": "Muntermann, Jan",
+      "familyName": "Muntermann",
+      "givenName": "Jan",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Business and Management"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Computer and Information Science"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Analyst Reports",
+      "id": "8df73119-50fb-482a-a361-adbb76fd6892",
+      "name": "Analyst Reports",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Business and Management",
+      "id": "dc8f55d1-fb63-4bb7-91dc-e15fa85a3da6",
+      "name": "Business and Management",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Computer and Information Science",
+      "id": "d580482c-dc93-4ec2-bc93-d3ce8966a984",
+      "name": "Computer and Information Science",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Dictionary Induction",
+      "id": "ffae9126-7b97-4084-a9c7-c90f879b06aa",
+      "name": "Dictionary Induction",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Financial Analysts",
+      "id": "fe7014e1-87e4-4fd7-b8ae-05369835e091",
+      "name": "Financial Analysts",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Sentiment Analysis",
+      "id": "35ba2e78-0149-4c25-a3cb-5422b4b2ac30",
+      "name": "Sentiment Analysis",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

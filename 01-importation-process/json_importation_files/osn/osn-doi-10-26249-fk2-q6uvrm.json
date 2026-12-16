@@ -1,0 +1,132 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.26249/FK2/Q6UVRM",
+  "doi_date_published": "2022",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "1de38b20-83ee-4d53-8227-16c848413286",
+  "isopen": false,
+  "license_id": "CC0",
+  "license_title": "CC0",
+  "metadata_created": "2026-11-04T11:33:50.648838",
+  "metadata_modified": "2026-11-04T11:33:50.648846",
+  "name": "osn-doi-10-26249-fk2-q6uvrm",
+  "notes": "We collected these data from user interaction with version 3.0 of the SIDDATA study assistant software. Students from three German universities used the software, and the dataset contains data from all three universities, only from those students who explicitly agreed to donate their data. Data aggregation occurred over the course of 5 months, from December 2021 to May 2022. The dataset consists of one .csv file with 21.890 rows representing one activity. The semantics and the context of data acquisition are described in detail in a related publication. https://doi.org/10.5220/0011038800003182",
+  "num_resources": 0,
+  "num_tags": 3,
+  "organization": {
+    "id": "b37e15bb-c685-427a-81d7-0def68b039f8",
+    "name": "osnadata",
+    "title": "osnaData (The Research Data Repository of the Osnabrück University)",
+    "type": "organization",
+    "description": "The Research Data Repository of the Osnabrück University.",
+    "image_url": "logo-osnaData.png",
+    "created": "2026-11-04T11:33:41.097753",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "b37e15bb-c685-427a-81d7-0def68b039f8",
+  "private": false,
+  "publication_year": "2022",
+  "repository_name": "osnaData (The Research Data Repository of the Osnabrück University)",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2022",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Siddata study assistant dataset from prototpye 3.0",
+  "type": "dataset",
+  "url": "https://doi.org/10.26249/FK2/Q6UVRM",
+  "authors": [
+    {
+      "author": "Weber, Felix",
+      "familyName": "Weber",
+      "givenName": "Felix",
+      "orcid": "0000-0002-7012-3378"
+    },
+    {
+      "author": "Dettmer, Niklas",
+      "familyName": "Dettmer",
+      "givenName": "Niklas",
+      "orcid": "0000-0001-9944-1671"
+    },
+    {
+      "author": "Schrumpf, Johannes",
+      "familyName": "Schrumpf",
+      "givenName": "Johannes",
+      "orcid": "0000-0002-0068-273X"
+    },
+    {
+      "author": "Schurz, Katharina",
+      "familyName": "Schurz",
+      "givenName": "Katharina",
+      "orcid": "0000-0003-3804-1134"
+    },
+    {
+      "author": "Thelen, Tobias",
+      "familyName": "Thelen",
+      "givenName": "Tobias",
+      "orcid": "0000-0002-3337-6093"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5220/0011038800003182",
+      "identifier_type": "DOI",
+      "relation_type": "IsCitedBy"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Computer and Information Science"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Digital Study Assistants"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Arttifical Intelligence"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Higher Education"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "370 - Education"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Arttifical Intelligence",
+      "id": "7c69d8a4-23f7-4806-b024-6f794e0bba6d",
+      "name": "Arttifical Intelligence",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Digital Study Assistants",
+      "id": "e846ee73-b4be-4e7d-abb1-2c1e2748b37c",
+      "name": "Digital Study Assistants",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Higher Education",
+      "id": "beb45749-5646-465d-8fa6-afcaeebb08d7",
+      "name": "Higher Education",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

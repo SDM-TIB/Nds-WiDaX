@@ -1,0 +1,116 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202510230852-0",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "f7981c4a-8232-4d09-ada5-71bba2d470a6",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:35:43.184263",
+  "metadata_modified": "2026-11-04T12:35:43.184268",
+  "name": "leo-doi-10-24355-dbbs-084-202510230852-0",
+  "notes": "Background/Objectives: Volatile organic compounds (VOCs) are emerging as non-invasive biomarkers of metabolic and disease-related processes, yet their reliable detection from complex biological matrices such as urine remains analytically challenging. This study aimed to establish a robust, non-targeted headspace solid-phase microextraction gas chromatography–mass spectrometry (HS–SPME GC–MS) workflow optimized for very small-volume urinary samples. Methods: We systematically evaluated the effects of pH adjustment and NaCl addition on VOC extraction efficiency using a 75 µm CAR/PDMS fiber and a sample volume of only 0.75 mL. Method performance was further assessed using concentration-dependent experiments with representative VOC standards and by application to real human urine samples analyzed in technical triplicates. Results: Acidification to pH 3 markedly improved extraction performance, increasing both total signal intensity and the number of detectable VOCs, whereas alkaline conditions and additional NaCl produced only minor effects. Representative VOC standards showed compound-specific linear dynamic ranges with minimal carry-over within the relevant analytical range. Application to real urine samples confirmed high analytical reproducibility, with triplicates clustering tightly in principal component analysis and most metabolites exhibiting relative standard deviations below 25 %. Conclusions: The optimized HS–SPME GC–MS method enables comprehensive, non-targeted urinary VOC profiling from limited sample volumes. This workflow provides a robust analytical foundation for exploratory volatilomics studies under sample-limited conditions and supports subsequent targeted method refinement once specific compounds or chemical classes have been prioritized.\r\nHintergrund/Zielsetzung: Flüchtige organische Verbindungen (VOCs) gewinnen zunehmend an Bedeutung als nicht-invasive Biomarker für metabolische und krankheitsassoziierte Prozesse. Ihre zuverlässige Detektion aus komplexen biologischen Matrizes wie Urin ist jedoch analytisch anspruchsvoll. Ziel dieser Studie war es, einen robusten, nicht-zielgerichteten Headspace-Solid-Phase-Mikroextraktion-Gaschromatographie–Massenspektrometrie-(HS–SPME-GC–MS)-Workflow zu etablieren, der für sehr kleine Urinvolumina optimiert ist. Methoden: Der Einfluss von pH-Wert-Einstellung und NaCl-Zugabe auf die VOC-Extraktionseffizienz wurde systematisch untersucht, unter Verwendung einer 75-µm-CAR/PDMS-Faser und eines Probenvolumens von nur 0,75 mL. Die Methodenleistung wurde weiter durch konzentrationsabhängige Experimente mit repräsentativen VOC-Standards sowie durch die Anwendung auf reale menschliche Urinproben, die in technischen Triplikaten analysiert wurden, bewertet. Ergebnisse: Eine Ansäuerung auf pH 3 verbesserte die Extraktionsleistung deutlich und erhöhte sowohl die Gesamtintensität der Signale als auch die Anzahl der detektierbaren VOCs, während alkalische Bedingungen und zusätzliche NaCl-Zugabe nur geringe Effekte zeigten. Repräsentative VOC-Standards wiesen substanzspezifische lineare dynamische Bereiche mit minimalem Carry-over im relevanten analytischen Bereich auf. Die Anwendung auf reale Urinproben bestätigte eine hohe analytische Reproduzierbarkeit, wobei die Triplikate in der Hauptkomponentenanalyse eng beieinander lagen und die meisten Metabolite relative Standardabweichungen unter 25 % zeigten. Schlussfolgerungen: Die optimierte HS–SPME-GC–MS-Methode ermöglicht ein umfassendes, nicht-zielgerichtetes VOC-Profiling im Urin aus begrenzten Probenvolumina. Dieser Workflow stellt eine robuste analytische Grundlage für explorative Volatilomik-Studien unter probensparenden Bedingungen dar und unterstützt die anschließende gezielte Methodenverfeinerung, sobald spezifische Verbindungen oder Stoffklassen priorisiert wurden.",
+  "num_resources": 0,
+  "num_tags": 5,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Headspace spme gc–ms analysis of urinary volatile organic compounds (vocs) for classification under sample-limited conditions",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202510230852-0",
+  "authors": [
+    {
+      "author": "Woyciechowski, Lea",
+      "familyName": "Woyciechowski",
+      "givenName": "Lea",
+      "orcid": "0009-0005-8779-8039"
+    },
+    {
+      "author": "Karsten Hiller",
+      "familyName": "Hiller",
+      "givenName": "Karsten",
+      "orcid": "0000-0001-9322-5820"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00079365?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    },
+    {
+      "identifier": "10.3390/metabo16010057",
+      "identifier_type": "DOI",
+      "relation_type": "IsReferencedBy"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "572 Biochemistry"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "572 Biochemie",
+      "id": "8b54a09e-ee29-48ee-9310-f1f5228897c6",
+      "name": "572 Biochemie",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Chromatographie",
+      "id": "d5e3aebd-c7b5-40e6-b5bb-34c4a00a975f",
+      "name": "Chromatographie",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "GCMS data",
+      "id": "44fb2868-bd82-41b5-b03d-e8d86fc4c4cc",
+      "name": "GCMS data",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Urinary Volatile Organic Compounds",
+      "id": "bcba24fb-7249-4e0f-8686-a70237a50924",
+      "name": "Urinary Volatile Organic Compounds",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "chromatography",
+      "id": "d58b2686-c4bc-4374-bc17-07e1a621249a",
+      "name": "chromatography",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

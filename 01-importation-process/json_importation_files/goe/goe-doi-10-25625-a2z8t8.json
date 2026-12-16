@@ -1,0 +1,157 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/A2Z8T8",
+  "doi_date_published": "2025",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "c7564d6b-5822-453a-a926-c232287b70d4",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/licenses/by/4.0",
+  "license_title": "http://creativecommons.org/licenses/by/4.0",
+  "metadata_created": "2026-08-19T09:05:49.146855",
+  "metadata_modified": "2026-08-19T09:05:49.146861",
+  "name": "goe-doi-10-25625-a2z8t8",
+  "notes": "Dataset corresponding to the project SIGNAL (Sustainable intensification of agriculture through agroforestry), subproject TP1.2, entitled \"CO2, H2O and energy exchange\". Christian Markwitz collected and processed the data corresponding to the 1st phase, 2016-2018. Justus van Ramshorst collected and processed the data corresponding to the 2nd phase, 2019-2021. José Ángel Callejas-Rodelas collected and processed the data corresponding to the 3rd phase, 2022-2024. Lukas Siebicke and Alexander Knohl wrote the project proposals and contributed to data analysis and harmonization. Project funded by the German Ministry of Education and Research (BMBF), project BonaRes, module A (first phase: SIGNAL 031A562A, second phase: SIGNAL 031B0510A, third phase: SIGNAL 031B1063A).",
+  "num_resources": 0,
+  "num_tags": 6,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2025",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2025",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Multiyear eddy covariance and meteorological dataset from agroforestry and open cropland or grassland in northern germany",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/A2Z8T8",
+  "authors": [
+    {
+      "author": "Callejas-Rodelas, José Ángel",
+      "familyName": "Callejas-Rodelas",
+      "givenName": "José Ángel",
+      "orcid": ""
+    },
+    {
+      "author": "van Ramshorst, Justus",
+      "familyName": "van Ramshorst",
+      "givenName": "Justus",
+      "orcid": ""
+    },
+    {
+      "author": "Knohl, Alexander",
+      "familyName": "Knohl",
+      "givenName": "Alexander",
+      "orcid": ""
+    },
+    {
+      "author": "Siebicke, Lukas",
+      "familyName": "Siebicke",
+      "givenName": "Lukas",
+      "orcid": ""
+    },
+    {
+      "author": "Peksa, Marek",
+      "familyName": "Peksa",
+      "givenName": "Marek",
+      "orcid": ""
+    },
+    {
+      "author": "Fellert, Dietmar",
+      "familyName": "Fellert",
+      "givenName": "Dietmar",
+      "orcid": ""
+    },
+    {
+      "author": "Böttger, Dirk",
+      "familyName": "Böttger",
+      "givenName": "Dirk",
+      "orcid": ""
+    },
+    {
+      "author": "Markwitz, Christian",
+      "familyName": "Markwitz",
+      "givenName": "Christian",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Agricultural Sciences"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Earth and Environmental Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Agricultural Sciences",
+      "id": "59bd2991-1433-4205-8489-ab50dc6b5af5",
+      "name": "Agricultural Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Earth and Environmental Sciences",
+      "id": "04cbafce-78ee-40e6-9129-38ff6c9068df",
+      "name": "Earth and Environmental Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "agroforestry",
+      "id": "6f4b1e85-03ce-46f6-bce1-fe38ae1ddfc8",
+      "name": "agroforestry",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "carbon dioxide",
+      "id": "a8e7d220-11ac-4024-babc-2fcd89977b6c",
+      "name": "carbon dioxide",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "eddy covariance",
+      "id": "8b1d68ce-b639-4df3-8bb2-c5eededb2277",
+      "name": "eddy covariance",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "water vapour",
+      "id": "1f692ef1-92d4-4535-af8b-1325a6f0c9e1",
+      "name": "water vapour",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

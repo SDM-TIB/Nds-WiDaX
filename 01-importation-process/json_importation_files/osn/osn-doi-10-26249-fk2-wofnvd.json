@@ -1,0 +1,171 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.26249/FK2/WOFNVD",
+  "doi_date_published": "2023",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "f3aa1c7c-20a9-482c-ab83-49632bfa8b96",
+  "isopen": false,
+  "license_id": "NONE",
+  "license_title": "NONE",
+  "metadata_created": "2026-11-04T11:33:53.354420",
+  "metadata_modified": "2026-11-04T11:33:53.354430",
+  "name": "osn-doi-10-26249-fk2-wofnvd",
+  "notes": "This data-set includes the innovation and respective developments of the modular construction framework of the Optocubes project. Construction of modular and scalable, low cost prototype breadboards and enclosures for agile prototype development of (laser-based) optical assemblies in many engineering processes is realized. Industrial aluminum extrusions and tailored, self-developed 3D-printed enclosure components are combined with commercially available hardware store components. \n\nThe data-set comprises the documentation of the ideas, concepts and construction principles, detailed technical drawings, construction manuals, component lists, CAD-files, etc., of the modular construction framework. \n\nThe research project 'Optocubes' is funded by the German Federal Ministry of Education and research (BMBF) within the funding program 'Photonics Research Germany' with contract number 13N15230.",
+  "num_resources": 0,
+  "num_tags": 7,
+  "organization": {
+    "id": "b37e15bb-c685-427a-81d7-0def68b039f8",
+    "name": "osnadata",
+    "title": "osnaData (The Research Data Repository of the Osnabrück University)",
+    "type": "organization",
+    "description": "The Research Data Repository of the Osnabrück University.",
+    "image_url": "logo-osnaData.png",
+    "created": "2026-11-04T11:33:41.097753",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "b37e15bb-c685-427a-81d7-0def68b039f8",
+  "private": false,
+  "publication_year": "2023",
+  "repository_name": "osnaData (The Research Data Repository of the Osnabrück University)",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2023",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "The optocubes project: modular construction framework",
+  "type": "dataset",
+  "url": "https://doi.org/10.26249/FK2/WOFNVD",
+  "authors": [
+    {
+      "author": "Bourdon, Bjoern",
+      "familyName": "Bourdon",
+      "givenName": "Bjoern",
+      "orcid": "0000-0002-4559-4522"
+    },
+    {
+      "author": "Toschke, Yannic",
+      "familyName": "Toschke",
+      "givenName": "Yannic",
+      "orcid": "0000-0002-7009-372X"
+    },
+    {
+      "author": "Osterheider, Mattis",
+      "familyName": "Osterheider",
+      "givenName": "Mattis",
+      "orcid": "0000-0001-6121-0210"
+    },
+    {
+      "author": "Imlau, Mirco",
+      "familyName": "Imlau",
+      "givenName": "Mirco",
+      "orcid": "0000-0002-5343-5636"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Engineering"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Physics"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "optocubes"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "photonics"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "optics"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "open-source"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "prototyping"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "3D printing"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "additive manufacturing"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "530 - Physics"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "600 - Technology (Applied sciences)"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "3D printing",
+      "id": "b8d78663-8e73-442c-8c85-41e207555681",
+      "name": "3D printing",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "additive manufacturing",
+      "id": "63ecbfb0-055e-471a-8bd3-112259765df0",
+      "name": "additive manufacturing",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "open-source",
+      "id": "bee1ddcc-dce8-47a5-87cc-e2fa98daaeb0",
+      "name": "open-source",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "optics",
+      "id": "bb7f4852-687b-4215-bd3e-d7a88d76d848",
+      "name": "optics",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "optocubes",
+      "id": "4eac4f5c-12e2-4312-a688-ab2d743132f2",
+      "name": "optocubes",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "photonics",
+      "id": "14b82c13-8f95-4a9a-997b-2cea0c3b75f4",
+      "name": "photonics",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "prototyping",
+      "id": "290dfacb-fce4-4527-875c-c86856708216",
+      "name": "prototyping",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

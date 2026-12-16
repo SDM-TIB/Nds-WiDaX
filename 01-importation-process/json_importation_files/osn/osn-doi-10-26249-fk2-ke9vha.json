@@ -1,0 +1,109 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.26249/FK2/KE9VHA",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "0626a5dc-7d49-4c06-b212-4297e15d2608",
+  "isopen": false,
+  "license_id": "CC0",
+  "license_title": "CC0",
+  "metadata_created": "2026-11-04T11:33:48.226318",
+  "metadata_modified": "2026-11-04T11:33:48.226327",
+  "name": "osn-doi-10-26249-fk2-ke9vha",
+  "notes": "This multimodal dataset contains all files that are required to rebuild the stabilization system that is described in our manuscript entitled \"A Modular and Low-Cost Active Phase Stabilization for Interferometry Drift\". The work introduces a low-cost, open hardware solution for active phase stabilization in interferometry. Its control-loop-based operation regulates the harmonics of an induced phase dither to zero, enabling stabilization at phase values of 0 ◦, 90 ◦, 180 ◦, or 270 ◦. The developed system is analog, modular, easily parameterizable, and cost-effective, with total expenses amounting to only 690 €. Its components include photodiode amplifiers, a lock-in amplifier, an integrator, an actuator, an actuator driver, and a graphical user interface for monitoring. An automatic reset mechanism within the integral component of the control loop allows compensation for arbitrarily large disturbances. The stabilization successfully compensated for multi-wavelength drift in a LEGO™-brick Michelson interferometer, maintaining stability over several hours. Self-stabilized holographic recording was demonstrated through two-wave mixing in iron-doped lithium niobate (LiNbO3:Fe), where closed-loop operation significantly increased the grating’s diffraction efficiency from 5% to over 50%. Given its cost and capabilities, the system is well-suited for educational purposes and\nhobbyist researchers. By reducing the requirements for long-term stability of the experimental setup, it facilitates broader access to these optical experiments.",
+  "num_resources": 0,
+  "num_tags": 1,
+  "organization": {
+    "id": "b37e15bb-c685-427a-81d7-0def68b039f8",
+    "name": "osnadata",
+    "title": "osnaData (The Research Data Repository of the Osnabrück University)",
+    "type": "organization",
+    "description": "The Research Data Repository of the Osnabrück University.",
+    "image_url": "logo-osnaData.png",
+    "created": "2026-11-04T11:33:41.097753",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "b37e15bb-c685-427a-81d7-0def68b039f8",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "osnaData (The Research Data Repository of the Osnabrück University)",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "A multimodal dataset for: a modular and low-cost active phase stabilization for interferometry drift",
+  "type": "dataset",
+  "url": "https://doi.org/10.26249/FK2/KE9VHA",
+  "authors": [
+    {
+      "author": "Mendroch, Damian",
+      "familyName": "Mendroch",
+      "givenName": "Damian",
+      "orcid": "0009-0003-1332-2527"
+    },
+    {
+      "author": "Bourdon, Björn",
+      "familyName": "Bourdon",
+      "givenName": "Björn",
+      "orcid": "0000-0002-4559-4522"
+    },
+    {
+      "author": "Berben, Dirk",
+      "familyName": "Berben",
+      "givenName": "Dirk",
+      "orcid": ""
+    },
+    {
+      "author": "Imlau, Mirco",
+      "familyName": "Imlau",
+      "givenName": "Mirco",
+      "orcid": "0000-0002-5343-5636"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Physics"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Phase stabilization, Interferometry, Holography, Two wave mixing, Self-stabilized recording"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Interferometry, Phase stabilization"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "370 - Education"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "530 - Physics"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "621.3 - Electric engineering"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Phase stabilization Interferometry Holography Two wave mixing Self-stabilized recording",
+      "id": "f5b89a98-b1af-4f56-b901-24f409efeeb4",
+      "name": "Phase stabilization Interferometry Holography Two wave mixing Self-stabilized recording",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

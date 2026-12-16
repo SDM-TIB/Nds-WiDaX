@@ -1,0 +1,189 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.48548/pubdata-6",
+  "doi_date_published": "",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "4395bd4f-7360-4b1b-9e71-eecc0d2fdd9b",
+  "isopen": false,
+  "license_id": "https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode",
+  "license_title": "https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode",
+  "metadata_created": "2026-11-04T12:37:12.609947",
+  "metadata_modified": "2026-11-04T12:37:12.609955",
+  "name": "leu-doi-10-48548-pubdata-6",
+  "notes": "The dataset includes statistical information and aggregated data on ecosystem services production and flows in three ethiopian woredas (districts gera, gumay and setema) and their associated kebeles (smallest administrative units). data were obtained from diverse sources such as official statistics (including census data 2007, woreda reports from 2019 and 2020) and via expert interviews, compiled and analyzed with attached code. additional data on the kebeles (altitude, wealth, remoteness, size, land cover and use by twelve categories) were calculated and compiled, inter alia through remote sensing techniques.",
+  "num_resources": 0,
+  "num_tags": 13,
+  "organization": {
+    "id": "3de71f52-f8ab-4cfa-b9f8-3f72f46f77a2",
+    "name": "leuphana",
+    "title": "PubData (Research data repository of Leuphana University Lüneburg)",
+    "type": "organization",
+    "description": "PubData is the insti­tutional repo­sitory of Leuphana Uni­versity Lüneburg providing services for the archiving and publishing of results, objects and datasets generated during all research, study and teaching activities in the scientific spectrum of the Leuphana with the aim to share, disseminate and reuse research and teaching objects and resources. This includes literature, research data and contextual materials and other publication formats, called “alternative“ in the PubData context, e.g. audio recordings, web resources like blogs or websites as well as cartographic materials or open educational resources and many more.",
+    "image_url": "logo-leuphana.png",
+    "created": "2026-11-04T12:37:10.574380",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "3de71f52-f8ab-4cfa-b9f8-3f72f46f77a2",
+  "private": false,
+  "publication_year": "2022",
+  "repository_name": "PubData (Research data repository of Leuphana University Lüneburg)",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Ecosystem service production and flows in gera, gumay, and setema woreda, ethiopia",
+  "type": "dataset",
+  "url": "https://doi.org/10.48548/pubdata-6",
+  "authors": [
+    {
+      "author": "Brück, Maria",
+      "familyName": "Brück",
+      "givenName": "Maria",
+      "orcid": "0000-0001-8656-8972"
+    },
+    {
+      "author": "Duguma, Dula Wakassa",
+      "familyName": "Duguma",
+      "givenName": "Dula Wakassa",
+      "orcid": "0000-0003-4581-8351"
+    },
+    {
+      "author": "Law, Elizabeth",
+      "familyName": "Law",
+      "givenName": "Elizabeth",
+      "orcid": "0000-0003-4456-1259"
+    },
+    {
+      "author": "Abson, David J.",
+      "familyName": "Abson",
+      "givenName": "David J.",
+      "orcid": "0000-0003-3755-785X"
+    },
+    {
+      "author": "Fischer, Jörn",
+      "familyName": "Fischer",
+      "givenName": "Jörn",
+      "orcid": "0000-0003-3187-8978"
+    },
+    {
+      "author": "Schultner, Jannik",
+      "familyName": "Schultner",
+      "givenName": "Jannik",
+      "orcid": "0000-0002-5865-7975"
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "Medien- und Informationszentrum, Leuphana Universität Lüneburg"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "Landwirtschaftliche Produktion"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Agriculture",
+      "id": "c4f2e61d-4cfe-4238-99ce-0e77528afb30",
+      "name": "Agriculture",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Bioeconomy",
+      "id": "b35bc6ca-e5c7-4331-b903-5188d7200fd7",
+      "name": "Bioeconomy",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Bioökonomie",
+      "id": "9c3aa19c-5544-4a7e-b8d5-dd71560ec423",
+      "name": "Bioökonomie",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Ecosystem",
+      "id": "db6fd7e6-bea4-4251-92d1-71ba34749000",
+      "name": "Ecosystem",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Ethiopia",
+      "id": "39d14e03-2e88-4c32-8b09-30279e1d2bdc",
+      "name": "Ethiopia",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Flow",
+      "id": "27a81fb3-fbfd-44ee-8185-785c2f390ad1",
+      "name": "Flow",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Landwirtschaft",
+      "id": "52377298-fdbd-449b-b2e5-894926bc5efb",
+      "name": "Landwirtschaft",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Production",
+      "id": "41109ec6-500f-48cc-92c6-0d06f56883f5",
+      "name": "Production",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Produktion",
+      "id": "2c06b4dc-3fd2-41a5-a2c1-e440a7ea52c1",
+      "name": "Produktion",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Produktionsbedingungen",
+      "id": "bb2f7b75-596c-4031-adb8-300197cbb894",
+      "name": "Produktionsbedingungen",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Warenfluss",
+      "id": "e610c89d-389d-41c3-a6b8-52bc18c1dc4e",
+      "name": "Warenfluss",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Äthiopien",
+      "id": "db7fd64a-ea47-4748-a250-00a80ec9de35",
+      "name": "Äthiopien",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Ökosystem",
+      "id": "62c16d23-9fbb-4cf4-ab7e-301d07cd4bf4",
+      "name": "Ökosystem",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

@@ -1,0 +1,87 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/N0S2QJ",
+  "doi_date_published": "2021",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "74315644-dc02-4893-ab8b-fdddbeae1a66",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:05:35.682299",
+  "metadata_modified": "2026-08-19T09:05:35.682305",
+  "name": "goe-doi-10-25625-n0s2qj",
+  "notes": "This dataset contains intermediate data products for some experiments in the PhD thesis \"Learned infinite elements for helioseismology\" (J.Preuß). We study the accuracy and efficiency of learned IEs for representing a solar atmosphere based on the VAL-C model. A brief description of the provided data is given below: The file \"power-spectrum-VALC-meshed.out\" contains the reference power spectrum computed with a fully meshed atmosphere. Harmonic degrees up to l=1000 and 7200 equidistant frequencies ranging from 0 mHz up to 8.3 mHz have been considered. The files \"power-spectrum-Nj-VALC.out\" contain the power spectra obtained with learned IEs using N=j for j in [0,1,2,3,4]. A description how the computed data has been obtained and how it should be postprocessed further is available at this Gitlab repository.",
+  "num_resources": 0,
+  "num_tags": 2,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2021",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2021",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Learned ie thesis: transparent boundary conditions for the val-c model",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/N0S2QJ",
+  "authors": [
+    {
+      "author": "Preuß, Janosch",
+      "familyName": "Preuß",
+      "givenName": "Janosch",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Astronomy and Astrophysics"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Mathematical Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Astronomy and Astrophysics",
+      "id": "0568bd1d-ded8-4a12-9e2b-3f9b6b8c45f4",
+      "name": "Astronomy and Astrophysics",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Mathematical Sciences",
+      "id": "ffa85625-cd90-4086-b70a-1f9d954f9ad4",
+      "name": "Mathematical Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

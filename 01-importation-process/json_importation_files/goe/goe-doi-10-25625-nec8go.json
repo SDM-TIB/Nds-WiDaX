@@ -1,0 +1,105 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/NEC8GO",
+  "doi_date_published": "2024",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "4035ccd9-9269-444d-a9b2-793c0443883a",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/licenses/by/4.0",
+  "license_title": "http://creativecommons.org/licenses/by/4.0",
+  "metadata_created": "2026-08-19T09:05:25.210128",
+  "metadata_modified": "2026-08-19T09:05:25.210134",
+  "name": "goe-doi-10-25625-nec8go",
+  "notes": "Data set and algorithms (Matlab) for reproducing numerical experiments in ``Local linear convergence of approximate projections onto regularized sets\", D. R. Luke, Nonlinear Analysis 75 (2012) 1531–1546.",
+  "num_resources": 0,
+  "num_tags": 4,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2024",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2024",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Replication data for: ​local linear convergence of approximate projections onto regularized sets​",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/NEC8GO",
+  "authors": [
+    {
+      "author": "Luke, Russell",
+      "familyName": "Luke",
+      "givenName": "Russell",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.1016/j.na.2011.08.027",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": "``Local linear convergence of approximate projections onto regularized sets\", D. R. Luke, Nonlinear Analysis 75 (2012) 1531–1546. doi 10.1016/j.na.2011.08.027"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Mathematical Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Mathematical Sciences",
+      "id": "ffa85625-cd90-4086-b70a-1f9d954f9ad4",
+      "name": "Mathematical Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "nonconvex",
+      "id": "a2ed93c1-c0d6-4139-bd04-97d7c915b90f",
+      "name": "nonconvex",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "optimization",
+      "id": "8e1456a9-15c4-4ad4-90cc-0b0dca464d64",
+      "name": "optimization",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "phase retrieval",
+      "id": "18c3cab6-90fc-4e10-8288-82ff0f234698",
+      "name": "phase retrieval",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

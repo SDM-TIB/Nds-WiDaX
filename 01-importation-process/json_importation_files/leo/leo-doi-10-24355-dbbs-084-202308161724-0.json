@@ -1,0 +1,110 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202308161724-0",
+  "doi_date_published": "2023",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "2365b757-b2ae-4f95-ad87-7576221797b6",
+  "isopen": false,
+  "license_id": "CC-BY-NC-SA-4.0",
+  "license_title": "CC-BY-NC-SA-4.0",
+  "metadata_created": "2026-11-04T12:36:08.938798",
+  "metadata_modified": "2026-11-04T12:36:08.938810",
+  "name": "leo-doi-10-24355-dbbs-084-202308161724-0",
+  "notes": "The TU4Teachers project collects data from pre-service teachers at the Technische Universität Braunschweig for the purpose of tracking their student career development and also for the evaluation of the teacher training program as a whole. In this study, pre-service teachers are defined as German university students who are studying for a teaching degree in order to be able to teach in schools. The dataset presented here contains a sub-sample of the overall project, which deals with the impact of the COVID-19 crisis on these pre-service teachers. As a global crisis, the COVID-19 pandemic hit everyone hard. Because young people at the beginning of their careers were at a crucial stage of their development when social distancing started, they were particularly affected. This influence on career planning and decisions may be particularly true for pre-service teachers, as their career perspectives changed dramatically during the crisis. The data set consists of two cohorts of student teachers who started their studies in the winter semester of 18/19 and in the winter semester of 19/20. In addition, the dataset contains three measurement points structured for the Corona crisis: January 2020 (and thus before the beginning of the crisis), April 2020 (at the beginning of the lockdown, switch to online teaching), June 2020 ( during a period of relative relaxation). In addition to demographic variables (age, gender, cohort), the dataset includes questionnaire variables on resilience (10 items, Schulte et al., 2016), social support (1 item, Wittner et al., 2019, 2020), perception of the Corona crisis as a career shock (1 item, Bright et al., 2005), and confidence in vocational choice (3 items, Neuenschwander et al., 2013).",
+  "num_resources": 0,
+  "num_tags": 4,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2023",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2023",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Resilience, social support, and confidence in vocational choice of pre-service teachers in times of corona crisis.",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202308161724-0",
+  "authors": [
+    {
+      "author": "Hirschberger, Stephanie",
+      "familyName": "Hirschberger",
+      "givenName": "Stephanie",
+      "orcid": "https://orcid.org/0000-0002-3941-234X"
+    },
+    {
+      "author": "Wittner, Britta",
+      "familyName": "Wittner",
+      "givenName": "Britta",
+      "orcid": "https://orcid.org/0000-0002-3765-9285"
+    },
+    {
+      "author": "Kauffeld, Simone",
+      "familyName": "Kauffeld",
+      "givenName": "Simone",
+      "orcid": "0000-0002-4158-5266"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00073917?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "158 Applied psychology"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "158 Angewandte Psychologie",
+      "id": "248afbc3-d39a-431b-a147-76766dd38ff9",
+      "name": "158 Angewandte Psychologie",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Coronakrise",
+      "id": "867821e6-68ca-4593-a98f-8bc5372b286b",
+      "name": "Coronakrise",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Lehramtsstudierende",
+      "id": "c50d08de-3ac5-42bb-a236-00715c9e2bfe",
+      "name": "Lehramtsstudierende",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Ressourcen",
+      "id": "5d4aa927-78bb-4222-8726-90ea15a5aaee",
+      "name": "Ressourcen",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

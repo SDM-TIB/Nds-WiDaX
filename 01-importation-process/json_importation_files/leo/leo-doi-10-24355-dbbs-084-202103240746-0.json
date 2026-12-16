@@ -1,0 +1,125 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202103240746-0",
+  "doi_date_published": "2021",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "923f45b6-de5d-4397-8c66-49260179b6dd",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:36:17.441836",
+  "metadata_modified": "2026-11-04T12:36:17.441844",
+  "name": "leo-doi-10-24355-dbbs-084-202103240746-0",
+  "notes": "Besides high-power light-emitting diodes with dimensions in the range of mm, micro-LEDs are increasingly gaining interest today, motivated by the future applications of micro-LEDs in augmented reality displays or for nanometrology and sensor technology. A key aspect of this miniaturization is the influence of the structure size, more precisely the surface region, on the electrical and optical properties of micro-LEDs, as the surface-to-volume ratio increases drastically with decreasing size. With this in mind, this data set was generated to investigate the effect of size on the electro-optical properties. The data set contains current-voltage (IV) and electroluminescence (EL) measurements and also secondary electron images of the investigated structures.",
+  "num_resources": 0,
+  "num_tags": 7,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2021",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2021",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Size-dependent electroluminescence and current-voltage measurements of blue ingan/gan micro-leds down to the submicron scale",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202103240746-0",
+  "authors": [
+    {
+      "author": "Stefan Wolter",
+      "familyName": "Wolter",
+      "givenName": "Stefan",
+      "orcid": ""
+    },
+    {
+      "author": "Hendrik Spende",
+      "familyName": "Spende",
+      "givenName": "Hendrik",
+      "orcid": ""
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00069424?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "530 Physics"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "530 Physik",
+      "id": "a2c028da-717d-4326-9247-5648c3db1370",
+      "name": "530 Physik",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "GaN",
+      "id": "25ab71d2-cfe8-4e5e-80ca-6213805b56d9",
+      "name": "GaN",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Micro-LED",
+      "id": "14f408c9-60d2-421f-a82f-840dd2f46e29",
+      "name": "Micro-LED",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "current-voltage measurements",
+      "id": "2e859a07-7cfd-4499-bec8-bba9dcf0967c",
+      "name": "current-voltage measurements",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "electroluminescence measurements",
+      "id": "79e6cf6b-c484-41fe-afe2-9c1b955adc32",
+      "name": "electroluminescence measurements",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "secondary electron images",
+      "id": "56233698-28b8-4072-a2b3-aed7984f80db",
+      "name": "secondary electron images",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "structure size",
+      "id": "dfe5ebbe-6ec1-418f-a1ac-0ad859db2a4b",
+      "name": "structure size",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

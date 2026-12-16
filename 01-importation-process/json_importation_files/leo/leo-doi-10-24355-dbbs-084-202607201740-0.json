@@ -1,0 +1,142 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202607201740-0",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "61c40a84-45bf-44da-a3cc-b05023309518",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:35:39.142693",
+  "metadata_modified": "2026-11-04T12:35:39.142700",
+  "name": "leo-doi-10-24355-dbbs-084-202607201740-0",
+  "notes": "This data was generated in association with the publication: \"A. Lüddecke, H. Zetzener and A. Kwade, Flowability of powder bed fusion metal particles with and without surface modification at very low stresses, Powder Technology (2026), https://doi.org/10.1016/j.powtec.2026.122981\" In this work, a ring shear tester was modified to enable the characterization of powder bed fusion powder's (stainless steel) flowability at very low normal stresses down to 25 Pa. The developed methodology was used to compare uncoated and silicon carbide nanoparticle-coated powders, demonstrating improved flowability for the coated powder while also highlighting the increasing measurement uncertainty and limitations of the method at the lowest stress levels. Raw stress-time data, as well as processed data from yield locus construction with the Schulze Software is provided.",
+  "num_resources": 0,
+  "num_tags": 7,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Dataset for the flowability of powder bed fusion metal particles with and without surface modification at very low stresses",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202607201740-0",
+  "authors": [
+    {
+      "author": "Lüddecke, Arne",
+      "familyName": "Lüddecke",
+      "givenName": "Arne",
+      "orcid": "0000-0002-3870-6581"
+    },
+    {
+      "author": "Wuschke, Anna",
+      "familyName": "Wuschke",
+      "givenName": "Anna",
+      "orcid": ""
+    },
+    {
+      "author": "Zetzener, Harald",
+      "familyName": "Zetzener",
+      "givenName": "Harald",
+      "orcid": "0009-0001-7789-1927"
+    },
+    {
+      "author": "Kwade, Arno",
+      "familyName": "Kwade",
+      "givenName": "Arno",
+      "orcid": "0000-0002-6348-7309"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00080152?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    },
+    {
+      "identifier": "10.1016/j.powtec.2026.122981",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "620 Engineering"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "620 Ingenieurwissenschaften",
+      "id": "5aa4b1b8-153b-48b6-b91e-3d94716b65fb",
+      "name": "620 Ingenieurwissenschaften",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Flowability",
+      "id": "db416b29-30d5-4144-8985-b197c34d191e",
+      "name": "Flowability",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Low normal stress",
+      "id": "3bcc8f51-7be9-4b06-9ede-80f9b2703a2d",
+      "name": "Low normal stress",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Nanoparticle-based coating",
+      "id": "c9fdabfc-60b9-4233-8e94-df1d2e18cd2e",
+      "name": "Nanoparticle-based coating",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Powder bed fusion powder",
+      "id": "ad4f0442-c13b-428a-ae6d-19b687511d0d",
+      "name": "Powder bed fusion powder",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Ring shear tester",
+      "id": "73604539-61c9-419c-b330-e47aa81518be",
+      "name": "Ring shear tester",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Wall friction",
+      "id": "a319224f-274d-4085-815a-64b2420659ad",
+      "name": "Wall friction",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

@@ -1,0 +1,116 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202512161740-0",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "1b5a3e95-8729-4735-bff2-55a609b4ae3d",
+  "isopen": false,
+  "license_id": "CC-BY-NC-4.0",
+  "license_title": "CC-BY-NC-4.0",
+  "metadata_created": "2026-11-04T12:35:41.988958",
+  "metadata_modified": "2026-11-04T12:35:41.988965",
+  "name": "leo-doi-10-24355-dbbs-084-202512161740-0",
+  "notes": "Cell culture media are commonly formulated to enhance cell growth and often lack the physiological nutrient composition found in human blood plasma. The impact of substrate availability on immune cell metabolism and function remains incompletely understood. Here, we demonstrate that changes in culture medium composition affect mitochondrial metabolic pathways, immune responses, and transport in macrophages. Using mass spectrometry and stable isotope tracing, we identify citrate as a mediator linking extracellular substrate availability to intracellular metabolism. We also observe increased IL-6 secretion and elevated expression of plasma membrane transporter NaDC3 (SLC13A3) under physiological carbon source conditions that are reversed when citrate is excluded from the medium. Our findings demonstrate that extracellular substrate composition influences macrophage immunometabolism and identify citrate as an extracellular signal that modulates immune responses. This work highlights the importance of physiologically relevant nutrient availability in studying and targeting immunometabolic pathways.",
+  "num_resources": 0,
+  "num_tags": 4,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Substrate availability and citrate alter tca cycle metabolism and slc13a3 in macrophage immune responses",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202512161740-0",
+  "authors": [
+    {
+      "author": "Woyciechowski, Lea",
+      "familyName": "Woyciechowski",
+      "givenName": "Lea",
+      "orcid": "0009-0005-8779-8039"
+    },
+    {
+      "author": "Willenbockel, Hanna",
+      "familyName": "Willenbockel",
+      "givenName": "Hanna",
+      "orcid": ""
+    },
+    {
+      "author": "Cordes, Thekla",
+      "familyName": "Cordes",
+      "givenName": "Thekla",
+      "orcid": "0000-0002-8097-191X"
+    },
+    {
+      "author": "Cordes, Thekla",
+      "familyName": "Cordes",
+      "givenName": "Thekla",
+      "orcid": "0000-0002-8097-191X"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00079499?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "572 Biochemistry"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "572 Biochemie",
+      "id": "8b54a09e-ee29-48ee-9310-f1f5228897c6",
+      "name": "572 Biochemie",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "intracellular metabolism",
+      "id": "e268e20d-ae13-4251-bf40-2b23b3388911",
+      "name": "intracellular metabolism",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "macrophage",
+      "id": "afd0b1aa-6b2c-48fd-b866-2e82fc2d968e",
+      "name": "macrophage",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "substrate availability",
+      "id": "f4a8f90b-d87a-4430-be2a-73a8e9e5dc6d",
+      "name": "substrate availability",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

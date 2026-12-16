@@ -1,0 +1,125 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202411140638-0",
+  "doi_date_published": "2024",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "b62199e0-ca23-4353-a3d0-de430248ac02",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:35:49.058835",
+  "metadata_modified": "2026-11-04T12:35:49.058842",
+  "name": "leo-doi-10-24355-dbbs-084-202411140638-0",
+  "notes": "A high quality genome sequence of Theobroma cacao is presented together with predicted polypeptide sequences and a functional annoation. The genome sequence was assembled based on ONT long reads using NextDenvo. BRAKER3 was used for the annotation of protein encoding genes.",
+  "num_resources": 0,
+  "num_tags": 1,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2024",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2024",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Genome sequence and annotation of theobroma cacao",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202411140638-0",
+  "authors": [
+    {
+      "author": "Pucker, Boas",
+      "familyName": "Pucker",
+      "givenName": "Boas",
+      "orcid": "0000-0002-3321-7471"
+    },
+    {
+      "author": "Marín Recinos, María Fernanda",
+      "familyName": "Marín Recinos",
+      "givenName": "María",
+      "orcid": "0000-0001-5575-1264"
+    },
+    {
+      "author": "Winnier, Sarah",
+      "familyName": "Winnier",
+      "givenName": "Sarah",
+      "orcid": ""
+    },
+    {
+      "author": "Lagerhausen, Kiersten",
+      "familyName": "Lagerhausen",
+      "givenName": "Kiersten",
+      "orcid": ""
+    },
+    {
+      "author": "Ajavi, Blessing",
+      "familyName": "Ajavi",
+      "givenName": "Blessing",
+      "orcid": ""
+    },
+    {
+      "author": "Wolff, Katharina",
+      "familyName": "Wolff",
+      "givenName": "Katharina",
+      "orcid": "0009-0009-9180-3549"
+    },
+    {
+      "author": "Friedhoff, Ronja",
+      "familyName": "Friedhoff",
+      "givenName": "Ronja",
+      "orcid": "0009-0002-0270-4661"
+    },
+    {
+      "author": "Dassow, Chiara Marie",
+      "familyName": "Dassow",
+      "givenName": "Chiara",
+      "orcid": "0009-0002-9413-2460"
+    },
+    {
+      "author": "Choudhary, Nancy",
+      "familyName": "Choudhary",
+      "givenName": "Nancy",
+      "orcid": "0000-0002-2562-7905"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00078186?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "580 Plants (Botany)"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "580 Pflanzen Botanik",
+      "id": "cae71229-60f4-42cf-980b-9856c1cabb6e",
+      "name": "580 Pflanzen Botanik",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

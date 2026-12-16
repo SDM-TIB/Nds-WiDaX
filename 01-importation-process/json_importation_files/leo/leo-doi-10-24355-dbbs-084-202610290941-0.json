@@ -1,0 +1,131 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202610290941-0",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "e6d1a5be-2667-4abc-b021-bd326d856753",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:35:37.882967",
+  "metadata_modified": "2026-11-04T12:35:37.882973",
+  "name": "leo-doi-10-24355-dbbs-084-202610290941-0",
+  "notes": "This dataset supports the experimental, numerical and analytical investigation of bolted steel plate connections between precast concrete floor slabs and beams. It contains experimental force–displacement records and original test logs, Excel workbooks with specimen information and saved numerical results, MATLAB scripts, a Mathcad worksheet, and selected figures illustrating the connection geometry, testing and failure patterns. CSV exports and supporting documentation are provided to facilitate reuse. Experimental records are available for nine specimens, and saved numerical results are provided for specimens T1–T11, with limitations and differences between sources documented in the accompanying README. Native Abaqus model files are not included. The dataset accompanies the article published in Structures (2025), DOI: 10.1016/j.istruc.2025.110004",
+  "num_resources": 0,
+  "num_tags": 7,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Dataset supporting “bolted steel plates for rigidly connecting decks to beams in precast concrete flooring systems”",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202610290941-0",
+  "authors": [
+    {
+      "author": "Baghdadi, Abtin",
+      "familyName": "Baghdadi",
+      "givenName": "Abtin",
+      "orcid": "0000-0003-1259-6174"
+    },
+    {
+      "author": "Ledderose, Lukas",
+      "familyName": "Ledderose",
+      "givenName": "Lukas",
+      "orcid": "0000-0003-3243-0251"
+    },
+    {
+      "author": "Kloft, Harald",
+      "familyName": "Kloft",
+      "givenName": "Harald",
+      "orcid": "0000-0003-4891-869X"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00080368?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "624 Civil engineering"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "624 Bauingenieurwesen",
+      "id": "705bac9e-dbe2-4579-9feb-7a819551b254",
+      "name": "624 Bauingenieurwesen",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Bolted plate",
+      "id": "b8e861e5-7c01-4558-8361-b23cf328dcc3",
+      "name": "Bolted plate",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Building system",
+      "id": "dd3c19b8-dc1a-48a6-b992-27f7d8a03226",
+      "name": "Building system",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Concrete connection",
+      "id": "3bf05806-339d-479d-9db7-23bd4f141e70",
+      "name": "Concrete connection",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Ingenieurbauten",
+      "id": "f919e6bc-7139-4283-9831-3356aafaf109",
+      "name": "Ingenieurbauten",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Precast",
+      "id": "69d58a05-69a5-48ac-92aa-62618b2235f7",
+      "name": "Precast",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Structural performance",
+      "id": "97a20d78-17c2-4984-bd9f-9029615db25b",
+      "name": "Structural performance",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

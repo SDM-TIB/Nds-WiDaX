@@ -1,0 +1,102 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/S6JS8E",
+  "doi_date_published": "2023",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "3d1e63a1-1106-4ac6-9aaf-a2b100546a9b",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:05:47.941224",
+  "metadata_modified": "2026-08-19T09:05:47.941234",
+  "name": "goe-doi-10-25625-s6js8e",
+  "notes": "High-resolution true-color orthophotos with 10 cm resolution of the area, which was covered by the airborne campaign in 2022. Note that ecw files are raster files with a high compression, which can be ingested in e.g. QGIS.",
+  "num_resources": 0,
+  "num_tags": 3,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2023",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2023",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "High-resolution true-color orthophotos with 10 cm resolution 2022",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/S6JS8E",
+  "authors": [
+    {
+      "author": "Schlund, Michael",
+      "familyName": "Schlund",
+      "givenName": "Michael",
+      "orcid": ""
+    },
+    {
+      "author": "Erasmi, Stefan",
+      "familyName": "Erasmi",
+      "givenName": "Stefan",
+      "orcid": ""
+    },
+    {
+      "author": "Knohl, Alexander",
+      "familyName": "Knohl",
+      "givenName": "Alexander",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Earth and Environmental Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Earth and Environmental Sciences",
+      "id": "04cbafce-78ee-40e6-9129-38ff6c9068df",
+      "name": "Earth and Environmental Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "High-resolution",
+      "id": "9c11d9bf-956f-4946-b2bb-abe39318a56b",
+      "name": "High-resolution",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Photos",
+      "id": "53673507-df60-458d-892d-9421c9697f37",
+      "name": "Photos",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

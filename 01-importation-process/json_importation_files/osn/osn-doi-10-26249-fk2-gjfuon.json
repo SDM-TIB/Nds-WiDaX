@@ -1,0 +1,67 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.26249/FK2/GJFUON",
+  "doi_date_published": "2023",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "b86a4aa1-ca06-4ff6-b5c2-4cbbc4535900",
+  "isopen": false,
+  "license_id": "NONE",
+  "license_title": "NONE",
+  "metadata_created": "2026-11-04T11:33:47.109133",
+  "metadata_modified": "2026-11-04T11:33:47.109141",
+  "name": "osn-doi-10-26249-fk2-gjfuon",
+  "notes": "This data set contains the source code for the compiler-implemented differential checksums as described in the following publication:\n\nChristoph Borchert, Horst Schirmeier, and Olaf Spinczyk.\nCompiler-Implemented Differential Checksums: Effective Detection and Correction of Transient and Permanent Memory Errors.\nIn Proceedings of the 53rd IEEE/IFIP International Conference on Dependable Systems and Networks (DSN '23).\nPiscataway, NJ, USA, June 2023. IEEE Press.",
+  "num_resources": 0,
+  "num_tags": 0,
+  "organization": {
+    "id": "b37e15bb-c685-427a-81d7-0def68b039f8",
+    "name": "osnadata",
+    "title": "osnaData (The Research Data Repository of the Osnabrück University)",
+    "type": "organization",
+    "description": "The Research Data Repository of the Osnabrück University.",
+    "image_url": "logo-osnaData.png",
+    "created": "2026-11-04T11:33:41.097753",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "b37e15bb-c685-427a-81d7-0def68b039f8",
+  "private": false,
+  "publication_year": "2023",
+  "repository_name": "osnaData (The Research Data Repository of the Osnabrück University)",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2023",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Source code for: compiler-implemented differential checksums: effective detection and correction of transient and permanent memory errors",
+  "type": "dataset",
+  "url": "https://doi.org/10.26249/FK2/GJFUON",
+  "authors": [
+    {
+      "author": "Borchert, Christoph",
+      "familyName": "Borchert",
+      "givenName": "Christoph",
+      "orcid": "0009-0000-8811-8537"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Computer and Information Science"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "004 - Data processing, computer science"
+    }
+  ],
+  "resources": [],
+  "tags": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

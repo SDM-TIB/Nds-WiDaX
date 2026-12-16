@@ -1,0 +1,137 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/K6KKIA",
+  "doi_date_published": "2024",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "76c3aed8-0603-4c02-962f-8269e1324b01",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:05:47.646905",
+  "metadata_modified": "2026-08-19T09:05:47.646912",
+  "name": "goe-doi-10-25625-k6kkia",
+  "notes": "The experimental measurement data was generated during the development, investigation and validation of a new ISFET-based measurement system for hydroponic crops. The aim was to analyse the output measurement signal for signal stability, measurement dynamics and signal reproducibility, and to develop an offset correction method for the ISFET sensors used.",
+  "num_resources": 0,
+  "num_tags": 8,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2024",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2024",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Isfet sensors measurement data for nutrient analysis in hydroponic systems",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/K6KKIA",
+  "authors": [
+    {
+      "author": "Riedel, Vadim",
+      "familyName": "Riedel",
+      "givenName": "Vadim",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Agricultural Sciences"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Chemistry"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Computer and Information Science"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Engineering"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Agricultural Sciences",
+      "id": "59bd2991-1433-4205-8489-ab50dc6b5af5",
+      "name": "Agricultural Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Chemistry",
+      "id": "4b0af288-a727-469d-b9f1-1f54c5ccc30e",
+      "name": "Chemistry",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Computer and Information Science",
+      "id": "d580482c-dc93-4ec2-bc93-d3ce8966a984",
+      "name": "Computer and Information Science",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Engineering",
+      "id": "af5dd902-e834-43c9-a886-14de57bbdf27",
+      "name": "Engineering",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "ISFET sensor",
+      "id": "8a3fd77f-0afc-4437-b6b9-ecf809dab104",
+      "name": "ISFET sensor",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "ion-sensitive sensor",
+      "id": "ad10945c-cea6-4b3f-9258-ddfc18d8e8ec",
+      "name": "ion-sensitive sensor",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "offset correction method",
+      "id": "f1171951-312b-4bb3-9fc5-c45f9008e23e",
+      "name": "offset correction method",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "utrients analysis in hydroponic system",
+      "id": "1d638c2e-8921-4d0b-8f7f-898daa1118ec",
+      "name": "utrients analysis in hydroponic system",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

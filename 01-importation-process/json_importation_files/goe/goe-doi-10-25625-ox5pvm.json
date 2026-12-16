@@ -1,0 +1,162 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/OX5PVM",
+  "doi_date_published": "2025",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "4227b7e8-0a56-4014-b7aa-787968469f77",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+  "license_title": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+  "metadata_created": "2026-07-21T12:30:04.401077",
+  "metadata_modified": "2026-08-19T09:00:59.816565",
+  "name": "goe-doi-10-25625-ox5pvm",
+  "notes": "This dataset contains data of a learning assessment conducted with school-aged children in 128 primary schools in Sokoto State, Nigeria, for the evaluation of the school development programme Nigerian Partnership for Education Project (NIPEP). It contains two survey waves, implemented in 2018 and 2019. The dataset contains codebook, raw data, questionnaires, and a manual for the learning assessment. The learning assessment has sections on literacy, numeracy captured in standard mathematics tasks, and a market simulation game.",
+  "num_resources": 0,
+  "num_tags": 7,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GRO.data (Göttingen University)",
+    "type": "organization",
+    "description": "As one of Germany’s oldest and most research-intensive universities, the **[University of Göttingen](https://uni-goettingen.de/)** is a major center for scientific excellence across natural sciences, mathematics, medicine, and the humanities. With a long-standing tradition of innovation and discovery, the university hosts numerous nationally and internationally funded research projects. It actively supports data stewardship, open science, and the long-term preservation of research data in compliance with FAIR principles.\r\n\r\n**[Göttingen Research Online Data (GRO.data)](https://data.goettingen-research-online.de/dataverse/gro)** is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the [Göttingen eResearch Alliance](https://www.eresearch.uni-goettingen.de/), a joint group of [SUB](https://www.sub.uni-goettingen.de/) and [GWDG](https://www.gwdg.de/).",
+    "image_url": "2026-11-04-125521.168375goettingen-logo.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2025",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "source_metadata_created": "2025",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Learning assessment for literacy and numeracy skills in school-aged children",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/OX5PVM",
+  "authors": [
+    {
+      "author": "Bogler, Lisa",
+      "familyName": "Bogler",
+      "givenName": "Lisa",
+      "orcid": ""
+    },
+    {
+      "author": "Weber, Ann-Charline",
+      "familyName": "Weber",
+      "givenName": "Ann-Charline",
+      "orcid": ""
+    },
+    {
+      "author": "Owolabi, Kehinde Elijah",
+      "familyName": "Owolabi",
+      "givenName": "Kehinde Elijah",
+      "orcid": ""
+    },
+    {
+      "author": "Ochmann, Sophie",
+      "familyName": "Ochmann",
+      "givenName": "Sophie",
+      "orcid": ""
+    },
+    {
+      "author": "Okunlola, Niyi",
+      "familyName": "Okunlola",
+      "givenName": "Niyi",
+      "orcid": ""
+    },
+    {
+      "author": "Vollmer, Sebastian",
+      "familyName": "Vollmer",
+      "givenName": "Sebastian",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://www.tandfonline.com/doi/full/10.1080/19439342.2021.2007980",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": "Sophie Ochmann, Kehinde Elijah Owolabi, Folake Olatunji-David, Niyi Okunlola &amp; Sebastian Vollmer (2022) The impact of grants in combination with school-based management trainings on primary education: a cluster-randomized trial in Northern Nigeria, Journal of Development Effectiveness, 14:3, 189-208."
+    },
+    {
+      "identifier": "https://doi.org/10.1016/j.econedurev.2024.102564",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": "Ann-Charline Weber, Lisa Bogler, and Sebastian Vollmer (2024) Formal vs. informal mathematics: Assessing numeracy with school and market items in a large sample of school-aged children in North-West Nigeria. Economics of Education Review, 102: 102564."
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Social Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Nigeria",
+      "id": "9f752f75-952f-40fc-a0e4-ed686defc0d0",
+      "name": "Nigeria",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Social Sciences",
+      "id": "80ab7d13-2d93-4ca8-aa1d-e954596d63da",
+      "name": "Social Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "informal mathematics",
+      "id": "c726028d-402f-468e-88c4-6fac8a520ad4",
+      "name": "informal mathematics",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "learning assessment",
+      "id": "762eaa51-58d4-4def-9f01-2e57ed699b99",
+      "name": "learning assessment",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "literacy",
+      "id": "35982d89-268d-4a81-a9b7-853280505e85",
+      "name": "literacy",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "numeracy",
+      "id": "38ce947c-c892-4252-a352-78d0801791c3",
+      "name": "numeracy",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "primary education",
+      "id": "83a7c5ec-d46c-422f-934c-48d66b3e3122",
+      "name": "primary education",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": [],
+  "services_used_list": ""
+}

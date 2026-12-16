@@ -1,0 +1,105 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/I9KDSL",
+  "doi_date_published": "2025",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "2e4f1e1b-9292-4200-9f69-371f8946fc3a",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/licenses/by-nc/4.0",
+  "license_title": "http://creativecommons.org/licenses/by-nc/4.0",
+  "metadata_created": "2026-08-19T08:56:51.240358",
+  "metadata_modified": "2026-08-19T08:56:51.240365",
+  "name": "goe-doi-10-25625-i9kdsl",
+  "notes": "This data set contains the data policy of the RTG 2654 at the University of Goettingen. The data policy describes the rules and processes that govern the data management at the RTG. It was approved by the RTG's General Assembly on 25 March 2025.",
+  "num_resources": 0,
+  "num_tags": 4,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2025",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2025",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Rtg 2654 data policy",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/I9KDSL",
+  "authors": [
+    {
+      "author": "Grosse, Melanie",
+      "familyName": "Grosse",
+      "givenName": "Melanie",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Agricultural Sciences"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Business and Management"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Social Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Agricultural Sciences",
+      "id": "59bd2991-1433-4205-8489-ab50dc6b5af5",
+      "name": "Agricultural Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Business and Management",
+      "id": "dc8f55d1-fb63-4bb7-91dc-e15fa85a3da6",
+      "name": "Business and Management",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Data Policy",
+      "id": "6c2f7d98-42d1-4c37-9e6d-1a33dbbdf862",
+      "name": "Data Policy",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Social Sciences",
+      "id": "80ab7d13-2d93-4ca8-aa1d-e954596d63da",
+      "name": "Social Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

@@ -1,0 +1,95 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202409230712-0",
+  "doi_date_published": "2024",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "bc8e3ef6-56ba-4e11-8d86-d0535dd6419f",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:35:49.979579",
+  "metadata_modified": "2026-11-04T12:35:49.979588",
+  "name": "leo-doi-10-24355-dbbs-084-202409230712-0",
+  "notes": "A high quality genome assembly of Cassava COL40 cultivar (completeness > 98 %; QV > 57) is presented together with predicted polypeptide sequences (completeness > 96 %) and functional annoation. The genome sequence of Cassava COL40 was assembled with Hifiasm from PacBio HiFi sequencing data. The assembly was scaffolded into pseudochromosomes and gene models were predicted with BRAKER3 by incorporating RNA-Seq hints of the COL40 cultivar and other Cassava cultivars and polypeptide sequences from Manihot esculenta and Viridiplantae as external hints. The predicted polypeptide sequences were functionally annotated by InterProScan5 and transposable elements (TEs) were predicted by EDTA (TE proportion > 58 %).",
+  "num_resources": 0,
+  "num_tags": 1,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2024",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2024",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Haplotype-resolved genome sequence of cassava (manihot esculenta) cultivar col40",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202409230712-0",
+  "authors": [
+    {
+      "author": "Pucker, Boas",
+      "familyName": "Pucker",
+      "givenName": "Boas",
+      "orcid": "0000-0002-3321-7471"
+    },
+    {
+      "author": "Thoben, Corinna",
+      "familyName": "Thoben",
+      "givenName": "Corinna",
+      "orcid": "0000-0002-3727-3489"
+    },
+    {
+      "author": "Sheat, Samar",
+      "familyName": "Sheat",
+      "givenName": "Samar",
+      "orcid": "0000-0002-5649-7795"
+    },
+    {
+      "author": "Winter, Stephan",
+      "familyName": "Winter",
+      "givenName": "Stephan",
+      "orcid": "0000-0003-0309-9934"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00077998?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "580 Plants (Botany)"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "580 Pflanzen Botanik",
+      "id": "cae71229-60f4-42cf-980b-9856c1cabb6e",
+      "name": "580 Pflanzen Botanik",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

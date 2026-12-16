@@ -1,0 +1,94 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/5JFAMK",
+  "doi_date_published": "2021",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "0ef1dfa6-0128-4be8-a07a-251e0c9f4f53",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:06:07.478176",
+  "metadata_modified": "2026-08-19T09:06:07.478182",
+  "name": "goe-doi-10-25625-5jfamk",
+  "notes": "In 2005, the Hungarian Electronic Library Association (MEK) digitized Tibor Demeter and Tiborné Demeter's bibliography entitled Bibliographia Hungarica with the help of Arcanum Adatbázis Kft., and then made it available at http://demeter.oszk.hu. In 2021, András Kiséry and Péter Király continued working on the bibliography, focusing primarily on data normalization. This repository contains the version provided by MEK in SQL format and the revised version in CSV format. The data management scripts written during the revision are available at https://github.com/pkiraly/patterns-of-translations. In 2023, we extracted records from the UNESCO's Index Translationum database where Hungarian was the source language, then filtered the works of fiction and merged it with the book descriptions from the Bibliographia Hungarica database. Finally we performed data cleaning and mornalization processes in the merged database (e.g. unifying personal and place names), run some quality assessment, and supplemented missing data (e.g., Hungarian titles where these were not available), and we also created new data fields (e.g., genre, standardized names) partly derived from existing fields, partly injecting values from external data sources. Occasionally we run some more intensive data cleaning and data check on records belonging particular authors (e.g. Jókai, Krasznahorkai). Magyarul: Demeter Tibor és Demeter Tiborné Bibliographia Hungarica cimű bibliográfiáját 2005-ben a Magyar Elektronikus Könyvtárért Egyesület digitalizáltatta az Arcanum Adatbázis Kft.-vel, majd azt a http://demeter.oszk.hu cimen szolgáltatta. 2021-ben Kiséry András és Király Péter tovább dolgozott a bibliográfián elsősorban az adatok normalizálására koncentrálva. Jelen repozitóriumban megtalálható a MEK-en szolgáltatott változat SQL formátumban, illetve az átddolgozott változat CSV formátumban. Az átdolgozás során irt adatkezelő scriptek a https://github.com/pkiraly/patterns-of-translations cimen érhetőek el. 2023-ban lekérdeztük az UNESCO Index Translationum adatbázis azon rekordjait, melyekben magyar volt a forrásnyelv, kiválogattuk a szépirodalmi alkotásokat és tisztítottuk az adatokat. A Bibliographia Hungarica adatbázisból kiválogattuk a könyveket és egyesítettük a két adatbázist. Az egyesített adatbázisban számos egységesítést végeztünk (személy és helynevek), ellenőriztünk adatokat illetve kiegészítettünk hiányzó adatokat (pl. magyar cím, ahol ez nem volt elérhető). Újabb adatmezőket készítettünk (pl. műfaj, egységesített nevek).",
+  "num_resources": 0,
+  "num_tags": 1,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2021",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2021",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Hungarian literary books in translation",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/5JFAMK",
+  "authors": [
+    {
+      "author": "Demeter Tibor",
+      "familyName": "Tibor",
+      "givenName": "Demeter",
+      "orcid": ""
+    },
+    {
+      "author": "Demeter Tiborné",
+      "familyName": "Tiborné",
+      "givenName": "Demeter",
+      "orcid": ""
+    },
+    {
+      "author": "Kiséry András",
+      "familyName": "",
+      "givenName": "",
+      "orcid": ""
+    },
+    {
+      "author": "Király Péter",
+      "familyName": "",
+      "givenName": "",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Arts and Humanities"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Arts and Humanities",
+      "id": "54652921-523d-413f-b627-e3bd0306da33",
+      "name": "Arts and Humanities",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

@@ -1,0 +1,104 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202511171435-0",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "47f56f02-dede-4af9-afb4-9299933521d3",
+  "isopen": false,
+  "license_id": "CC-BY-SA-4.0",
+  "license_title": "CC-BY-SA-4.0",
+  "metadata_created": "2026-11-04T12:35:42.266354",
+  "metadata_modified": "2026-11-04T12:35:42.266359",
+  "name": "leo-doi-10-24355-dbbs-084-202511171435-0",
+  "notes": "Der Datensatz enthält Ergebnisse hydrochemischen Analysen (Hauptionen), Messwerte der vor-Ort-Parameter, der stabilen Wasserisotopuntersuchungen und die Ergebnisse der Tritium-Helium-Datierung von Grundwässern aus 110 Grundwassermessstellen im Stadtgebiet. Ergänzend sind Isotopengehalte von Stichtagsproben ausgewählter größerer Braunschweiger Fließ- und Stillgewässer enthalten. Die Ergebnisse stammen aus der Dissertation von Tobias Langmann (Langmann 2026) bzw. dem HyPoWaBS-Projekt (2022-2024), das eine hydrogeologische Potentialstudie des Grundwasservorkommens in Braunschweig im Hinlick auf die Wasserversorgung der Stadt zum Ziel hatte.",
+  "num_resources": 0,
+  "num_tags": 4,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Grundwasser in braunschweig - hydrochemie, stabile wasserisotope und tritium-helium-alter",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202511171435-0",
+  "authors": [
+    {
+      "author": "Langmann, Tobias",
+      "familyName": "Langmann",
+      "givenName": "Tobias",
+      "orcid": "0009-0001-8899-8463"
+    },
+    {
+      "author": "Langmann, Tobias",
+      "familyName": "Langmann",
+      "givenName": "Tobias",
+      "orcid": "0009-0001-8899-8463"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00079409?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "551 Geology, hydrology & meteorology"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "551 Geologie",
+      "id": "0475753b-0908-4d43-a1c9-8db05f76dbde",
+      "name": "551 Geologie",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Grundwasser",
+      "id": "97722830-270e-4a3b-b97e-a4789d9592c0",
+      "name": "Grundwasser",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Hydrologie",
+      "id": "d297260d-7442-4c6d-9ce8-918ce8b32104",
+      "name": "Hydrologie",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Meteorologie",
+      "id": "42fa9642-80fc-449f-b2bc-e25db925e223",
+      "name": "Meteorologie",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

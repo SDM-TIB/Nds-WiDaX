@@ -1,0 +1,83 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202307051342-0",
+  "doi_date_published": "2023",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "4221c940-6948-464e-a92c-7016ce209196",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:36:09.420458",
+  "metadata_modified": "2026-11-04T12:36:09.420467",
+  "name": "leo-doi-10-24355-dbbs-084-202307051342-0",
+  "notes": "Legionella pneumophila (Lp) is a common etiological agent of bacterial pneumonia that causes Legionnaires' disease (LD). The bacterial membrane-associated virulence factor macrophage infectivity potentiator (Mip) exhibits peptidyl-prolyl-cis/trans-isomerase (PPIase) activity and contributes to the intra- and extracellular pathogenicity of Lp. Though Mip influences disease outcome, little is known about the metabolic consequences of altered Mip activity during infections. Here, we established a metabolic workflow and applied mass spectrometry approaches to decipher how Mip activity influences metabolism and pathogenicity. Impaired Mip activity in genetically engineered Lp strains decreases intracellular replication in cellular infection assays confirming the contribution of Mip for Lp pathogenicity. We observed that genetic and chemical alteration of Mip using the PPIase inhibitors rapamycin and FK506 induces metabolic reprogramming in Lp, specifically branched-chain amino acid (BCAA) metabolism. Rapamycin also inhibits PPIase activity of mammalian FK506 binding proteins and we observed that rapamycin induces a distinct metabolic signature in human macrophages compared to bacteria suggesting a potential involvement of Mip in normal bacteria and in infection. Our metabolic studies link Mip to alteration in BCAA metabolism and may help to decipher novel disease mechanisms associated with LD.",
+  "num_resources": 0,
+  "num_tags": 1,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2023",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2023",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "The virulence factor macrophage infectivity potentiator (mip) influences branched-chain amino acid metabolism and pathogenicity of legionella pneumophila",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202307051342-0",
+  "authors": [
+    {
+      "author": "Fabian Nikolka",
+      "familyName": "Nikolka",
+      "givenName": "Fabian",
+      "orcid": ""
+    },
+    {
+      "author": "Cordes, Thekla",
+      "familyName": "Cordes",
+      "givenName": "Thekla",
+      "orcid": "0000-0002-8097-191X"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00073357?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "572 Biochemistry"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "572 Biochemie",
+      "id": "8b54a09e-ee29-48ee-9310-f1f5228897c6",
+      "name": "572 Biochemie",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

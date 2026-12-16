@@ -1,0 +1,76 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/CKTIYG",
+  "doi_date_published": "2024",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "38be609a-02b7-4619-9966-ea0ac0ac2881",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:05:45.601892",
+  "metadata_modified": "2026-08-19T09:05:45.601899",
+  "name": "goe-doi-10-25625-cktiyg",
+  "notes": "The R Script \"Adjust_tables.R\" contains information for creating a species list and a table for the geometric parameters. The R Script \"Plots_descriptive.R\" contains the descriptive analysis and its plots. The R Script \"LM_Substrate.R\" provides information for creating a Linear Model, its tables and the residual plots. The R Script \"Map_Canaries.R\" provides information for creating a Map of the Canary Islands. In the R Script \"Shannon_Evenness.R\" the biodiversity metrics Shannon-Wiener Index (H), Evenness (J) and Species Richness are calculated and a Species Accumulation Curve is plotted for the Bachelor Thesis. In the R Script \"Script_BA_MDS_PERMANOVA_NEW.R\" contains more analysis for the Bachelor Thesis. In this script, NMDS plots were generated and PERMANOVA and ANOVA were conducted. Moreover, some descriptive statistics for the substrates were conducted.The R Script \"Adjust_tables.R\" contains information for creating a species list and a table for the geometric parameters. The R Script \"Plots_descriptive.R\" contains the descriptive analysis and its plots. The R Script \"LM_Substrate.R\" provides information for creating a Linear Model, its tables and the residual plots. The R Script \"Map_Canaries.R\" provides information for creating a Map of the Canary Islands. In the R Script \"Shannon_Evenness.R\" the biodiversity metrics Shannon-Wiener Index (H), Evenness (J) and Species Richness are calculated and a Species Accumulation Curve is plotted for the Bachelor Thesis. In the R Script \"Script_BA_MDS_PERMANOVA_NEW.R\" contains more analysis for the Bachelor Thesis. In this script, NMDS plots were generated and PERMANOVA and ANOVA were conducted. Moreover, some descriptive statistics for the substrates were conducted.",
+  "num_resources": 0,
+  "num_tags": 1,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2024",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2024",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "R scripts that were created and used for the bachelor thesis",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/CKTIYG",
+  "authors": [
+    {
+      "author": "Pages, Alicia",
+      "familyName": "Pages",
+      "givenName": "Alicia",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Earth and Environmental Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Earth and Environmental Sciences",
+      "id": "04cbafce-78ee-40e6-9129-38ff6c9068df",
+      "name": "Earth and Environmental Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

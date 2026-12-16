@@ -1,0 +1,142 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202602101603-0",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "a9998eea-fcf0-496f-b4b7-4c43ba1e025c",
+  "isopen": false,
+  "license_id": "CC-BY-NC-4.0",
+  "license_title": "CC-BY-NC-4.0",
+  "metadata_created": "2026-11-04T12:35:40.936603",
+  "metadata_modified": "2026-11-04T12:35:40.936607",
+  "name": "leo-doi-10-24355-dbbs-084-202602101603-0",
+  "notes": "The dataset contains input data for the life cycle assessment of potential scenarios for the in situ manufacturing of an unstabilized rammed earth wall, used to determine their environmental impacts. The analysis aims to assess and compare the environmental impacts of manual and robotic processes and to support the methodological foundation of the associated scientific publication.",
+  "num_resources": 0,
+  "num_tags": 6,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Comparative life cycle assessment of manual and robotic fabrication of an unstabilized rammed earth wall",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202602101603-0",
+  "authors": [
+    {
+      "author": "Lange, Michael",
+      "familyName": "Lange",
+      "givenName": "Michael",
+      "orcid": ""
+    },
+    {
+      "author": "Gosslar, Joschua",
+      "familyName": "Gosslar",
+      "givenName": "Joschua",
+      "orcid": "0000-0002-7060-0007"
+    },
+    {
+      "author": "Albrecht, Sophie",
+      "familyName": "Albrecht",
+      "givenName": "Sophie",
+      "orcid": "0009-0002-2486-5714"
+    },
+    {
+      "author": "Eichler, Hannes",
+      "familyName": "Eichler",
+      "givenName": "Hannes",
+      "orcid": "0009-0003-1967-411X"
+    },
+    {
+      "author": "Thiel, Charlotte",
+      "familyName": "Thiel",
+      "givenName": "Charlotte",
+      "orcid": "0000-0002-0092-468X"
+    },
+    {
+      "author": "Kloft, Harald",
+      "familyName": "Kloft",
+      "givenName": "Harald",
+      "orcid": "0000-0003-4891-869X"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00079724?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "691 "
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "691 Baumaterialien",
+      "id": "53448752-076e-48cb-81a8-7a79dc26b470",
+      "name": "691 Baumaterialien",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "In-situ manufacturing",
+      "id": "89ccd0b5-b0d0-4c19-a468-f35f1503e71b",
+      "name": "In-situ manufacturing",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Manual construction",
+      "id": "2f68d2ad-ebc1-41c5-a959-806bb3178139",
+      "name": "Manual construction",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Rammed earth wall",
+      "id": "60ceaf5c-3235-4bc3-abdc-38a60b7f3a92",
+      "name": "Rammed earth wall",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Robotic construction",
+      "id": "81c54c4d-23ec-4c05-871d-feb7069a26ff",
+      "name": "Robotic construction",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Umweltbilanz",
+      "id": "8870f340-cd92-4dcf-956f-15676a4a89ee",
+      "name": "Umweltbilanz",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

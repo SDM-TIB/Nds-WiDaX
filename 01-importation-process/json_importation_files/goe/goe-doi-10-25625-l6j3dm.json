@@ -1,0 +1,76 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/L6J3DM",
+  "doi_date_published": "2023",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "ae3b118c-f919-4ce2-b565-e5e3b817b699",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:05:25.769441",
+  "metadata_modified": "2026-08-19T09:05:25.769448",
+  "name": "goe-doi-10-25625-l6j3dm",
+  "notes": "Masterthesis \"Embedded Trefftz Trace DG Methods for PDEs on unfitted Surfaces\" These are the files to reproduce the results of the master thesis \"Embedded Trefftz Trace DG Methods for PDEs on unfitted Surfaces\" of Erik Schlesinger (examiner and co-examiner: Christoph Lehrenfeld & Paul Stocker) (2023-04-04). Documentation: The masterthesis document can be found in the 00_Text-directory Numerical Experiments and Implementations: Numerical Experiments of the Laplace-Beltrami problem in chapter 7 can be found in the ./01_Laplace-Beltrami/3D-directory. The hierarchy of the files is as follows: In run_LaplaceBeltr_3D.sh. In this file all runs for the cluster are recorded. The flags are set in run_LaplaceBeltr_3D.py itself using argparse. Moreover in run_LaplaceBeltr_3D.py the convergence test file ConvTest_LaplaceBeltr.py is called. In ConvTest_LaplaceBeltr.py in turn depending on the method flag, one of the solvers Solve_DG_TraceFEM_unfitted_3D.py, Solve_ProjDG_TraceFEM_unfitted_3D.py, Solve_TrefftzDG_TraceFEM_unfitted_3D.py is called. Further you can run Solve_CG_TraceFEM_unfitted_3D.py independent of this hierachy. The results will end up in the ./01_Laplace_Beltrami/3D/numerical_experiments-directory. Numerical Experiments of the Surface Vector-Laplace problem in chapter 8 can be found in the ./02_Surface-Vector-Laplace-directory with same hierarchy. Used libraries: Netgen/NGSolve: Netgen/NGSolve Netgen/NGSolve-add-on ngsxfem: ngsxfem Netgen/NGSolve-add-on ngstrefftz: ngstrefftz HPC Cluster: For computations on the HPC-cluster of the GWDG we recommend also the Instruction for HPC setup in Göttingen. Shortcut installtion setups of the libraries above are in the ./10_Install_Cluster-directory.",
+  "num_resources": 0,
+  "num_tags": 1,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2023",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2023",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Replication data for: embedded trefftz trace dg methods for pdes on unfitted surfaces",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/L6J3DM",
+  "authors": [
+    {
+      "author": "Schlesinger, Erik",
+      "familyName": "Schlesinger",
+      "givenName": "Erik",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Mathematical Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Mathematical Sciences",
+      "id": "ffa85625-cd90-4086-b70a-1f9d954f9ad4",
+      "name": "Mathematical Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

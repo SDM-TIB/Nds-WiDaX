@@ -1,0 +1,127 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/UTILIZ",
+  "doi_date_published": "2023",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "2db5ec86-0bbf-4684-a143-e9b967188154",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/licenses/by-nc/4.0",
+  "license_title": "http://creativecommons.org/licenses/by-nc/4.0",
+  "metadata_created": "2026-08-19T09:05:29.127919",
+  "metadata_modified": "2026-08-19T09:05:29.127926",
+  "name": "goe-doi-10-25625-utiliz",
+  "notes": "This dataset contains the simulation grid data developed during the project “Macro-scale modeling concepts for bacterial growth and transport in advective two-phase porous media systems” (DFG Project number 433108788). To re-simulate the microfluidic experiments a 2D simulation grid at continuum scale was generated based on the pore structure of a micromodel. The 2D design of the micromodel can be found in the file “linear_circle_micromodel.dxf”. The height of the pore structure is 50 µm. For the grid a compromise between having a grid cell size larger than the representative elementary volume (REV) and certain spatial resolution had to be found. The REV is defined to be the smallest volume for which macroscopic properties can represent the measurements. For the pore structure of the micromodel the REV has been determined for the porosity on nine exemplary positions. Assuming that the REV for porosity can also be applied for other properties such as permeability, saturation or microbial density, a grid cell size of 1x1 mm was selected. This results in 9x50=450 elements for the continuum scale grid. For each element an image-analyzing algorithm using Matlab determined the porosity. To determine the permeability, the pore structure was cut out for each element and two pore scale simulations were performed to determine the permeability in x- and y-direction. This was done by using the single phase creeping flow model in COMSOL Multiphysics, which uses the Stokes equations. The model was solved stationary. A flow through the model was described by applying constant pressure boundaries on opposite sides with an inlet pressure of 1000Pa and an outlet pressure of 0Pa. All other boundaries were set to no slip conditions and fluid properties were related to water. The result of each simulation is the volumetric flow rate across the boundary, which was used to calculate the permeability. The resulting properties (porosity and permeability in x- and y-direction) of the simulation grid can be found in the files “mm_porosity.txt”, ““mm_permx.txt” and “mm_permy.txt”. Ordering of the elements starts bottom left going to the right and line by line to the top.",
+  "num_resources": 0,
+  "num_tags": 6,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2023",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2023",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Micromodel simulation grid data",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/UTILIZ",
+  "authors": [
+    {
+      "author": "Hagemann, Birger",
+      "familyName": "Hagemann",
+      "givenName": "Birger",
+      "orcid": ""
+    },
+    {
+      "author": "Strobel, Gion",
+      "familyName": "Strobel",
+      "givenName": "Gion",
+      "orcid": ""
+    },
+    {
+      "author": "Wirth, Maximilian",
+      "familyName": "Wirth",
+      "givenName": "Maximilian",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Engineering"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Physics"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Computational fluid dynamics",
+      "id": "71a00cd6-1f4f-4e13-a766-a4ce573e18a5",
+      "name": "Computational fluid dynamics",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Engineering",
+      "id": "af5dd902-e834-43c9-a886-14de57bbdf27",
+      "name": "Engineering",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Microbiology",
+      "id": "9b788c27-d545-45ac-ae3a-6c1fff1a96c4",
+      "name": "Microbiology",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Microfluidics",
+      "id": "39ad2c6d-b5b8-4820-bdd2-18ad38e22990",
+      "name": "Microfluidics",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Numerical simulation",
+      "id": "0102c3d0-aca4-456b-a6a1-d26600e4ac45",
+      "name": "Numerical simulation",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Physics",
+      "id": "afd53c77-80de-4b48-8db9-2eb5c09495e8",
+      "name": "Physics",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

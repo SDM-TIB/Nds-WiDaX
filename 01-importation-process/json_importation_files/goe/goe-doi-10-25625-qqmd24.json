@@ -1,0 +1,122 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/QQMD24",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "642340fa-a496-4188-879f-fad1a3814f53",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/licenses/by/4.0",
+  "license_title": "http://creativecommons.org/licenses/by/4.0",
+  "metadata_created": "2026-08-19T09:06:09.297923",
+  "metadata_modified": "2026-08-19T09:06:09.297929",
+  "name": "goe-doi-10-25625-qqmd24",
+  "notes": "Im Rahmen des Projektes Zukunftslabor Gesundheit (ZL-G) wurde eine Umfrage zur Modellierung von Gesundheitsdaten durchgeführt. Das ZL-G war ein vom Niedersächsischen Ministerium für Wissenschaft und Kultur (MWK) gefördertes Projekt und war als Teil des Zentrums für Digitale Innovationen Niedersachsen (ZDIN) organisiert. In einem Teilprojekt fokussierte das ZL-G die plattformbasierte Datenhaltung und den Datenaustausch sowie zugrundeliegende Ansätze zur Modellierung von Gesundheitsdaten. Für die Formulierung von Empfehlungen wurde in einer bundesweiten Umfrage erhoben, welche Modellierungsansätze von Gesundheitsdaten in Projekten in der Praxis verwendet werden und welche Empfehlung zu deren Anwendung gegeben werden können.",
+  "num_resources": 0,
+  "num_tags": 7,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "(online-) fragebogen zur modellierung von gesundheitsdaten in deutschland (onmogedeu)",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/QQMD24",
+  "authors": [
+    {
+      "author": "Zukunftslabor Gesundheit",
+      "familyName": "",
+      "givenName": "",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Computer and Information Science"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Medicine, Health and Life Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Computer and Information Science",
+      "id": "d580482c-dc93-4ec2-bc93-d3ce8966a984",
+      "name": "Computer and Information Science",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Expert Survey",
+      "id": "e989bf18-c592-4f26-a460-6b6a6e226b02",
+      "name": "Expert Survey",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Health Data",
+      "id": "c1f7a398-f8f8-43f8-b8a3-09205b6f9f0b",
+      "name": "Health Data",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Health Information Interoperability",
+      "id": "b2db3b34-17ee-448d-89fc-33d2c9c67eef",
+      "name": "Health Information Interoperability",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Health and Life Sciences",
+      "id": "ce910145-7c67-457e-8ea9-19de404c9eae",
+      "name": "Health and Life Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Information Model",
+      "id": "1f681bc2-a4a9-4d3e-bfbf-7aef187b4649",
+      "name": "Information Model",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Medicine",
+      "id": "6ddf2cb3-ea3c-41ba-9d26-2fb4479fbc7c",
+      "name": "Medicine",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

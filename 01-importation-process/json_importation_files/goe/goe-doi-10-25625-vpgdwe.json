@@ -1,0 +1,152 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/VPGDWE",
+  "doi_date_published": "2023",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "91b618b2-38b6-42fe-97b0-5dde24fe146b",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:01:14.278425",
+  "metadata_modified": "2026-08-19T09:01:14.278435",
+  "name": "goe-doi-10-25625-vpgdwe",
+  "notes": "42 sap flux sample trees in the Harapan rainforest, Sumatra, Indonesia. Provided are the individual 3D point clouds of the 42 crowns along with the whole point clouds of the five study plots and the R code to calculate key crown dimension and shape metrics. The data support the findings of Röll et al. 2023, details can be found there. Abstract: Tropical rainforests are rich in tree species and comprise complex canopy structures. Transpiration by forest trees is a major hydrological flux which contributes to climate regulation. We explored the role of forest canopy structure on tree transpiration in a tropical rainforest on Sumatra, Indonesia. Drone-based photogrammetry and the structure from motion technique were used to compute high-resolution 3D point clouds and derive forest and tree structural variables. Transpiration of differently sized and vertically positioned trees was assessed with sap flux measurements. Per-tree transpiration rates increased linearly with several variables related to crown dimension and were further enhanced by top-heavy crown shape, dense leafage and increasing canopy openness as assessed with the gap light index. Under given environmental conditions, the two variables crown volume and top-heaviness explained 74% of the observed variance in per-tree transpiration. Transpiration rates per unit crown dimension were highest for small crowns, decreased non-linearly with increasing crown dimension and were little affected by other analyzed structural variables. Our study underlines the potential of 3D point cloud analyses for accurately determining the structure of complex forest canopies and thus better understanding and predicting transpiration rates of differently positioned trees.",
+  "num_resources": 0,
+  "num_tags": 5,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2023",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2023",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Tree water use, crown and canopy metrics in the harapan rainforest, sumatra",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/VPGDWE",
+  "authors": [
+    {
+      "author": "Röll, Alexander",
+      "familyName": "Röll",
+      "givenName": "Alexander",
+      "orcid": ""
+    },
+    {
+      "author": "Tongming Kang",
+      "familyName": "",
+      "givenName": "",
+      "orcid": ""
+    },
+    {
+      "author": "Peter Hahn",
+      "familyName": "Hahn",
+      "givenName": "Peter",
+      "orcid": ""
+    },
+    {
+      "author": "Joyson Ahongshangbam",
+      "familyName": "",
+      "givenName": "",
+      "orcid": ""
+    },
+    {
+      "author": "Florian Ellsäßer",
+      "familyName": "Ellsäßer",
+      "givenName": "Florian",
+      "orcid": ""
+    },
+    {
+      "author": "Hendrayanto",
+      "familyName": "",
+      "givenName": "",
+      "orcid": ""
+    },
+    {
+      "author": "Puja Sharma",
+      "familyName": "",
+      "givenName": "",
+      "orcid": ""
+    },
+    {
+      "author": "Thorge Wintz",
+      "familyName": "",
+      "givenName": "",
+      "orcid": ""
+    },
+    {
+      "author": "Dirk Hölscher",
+      "familyName": "Hölscher",
+      "givenName": "Dirk",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Earth and Environmental Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Earth and Environmental Sciences",
+      "id": "04cbafce-78ee-40e6-9129-38ff6c9068df",
+      "name": "Earth and Environmental Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "crown metrics",
+      "id": "d0a5cb88-35a4-4a5f-83a0-b8de6cab3a2f",
+      "name": "crown metrics",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "forest canopy",
+      "id": "986b7c77-6506-4b1e-9e9b-96992fe42554",
+      "name": "forest canopy",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "tropical rainforest",
+      "id": "33b1cbf4-9b2a-417c-9a8d-8257bde1d52f",
+      "name": "tropical rainforest",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "water use",
+      "id": "880ec34e-22af-4f7e-b498-6aa039c6faa8",
+      "name": "water use",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

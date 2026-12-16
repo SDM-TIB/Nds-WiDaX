@@ -28,7 +28,7 @@
   ];
 
   rr:subjectMap [
-    rr:template "{kg_domain}/{id}";
+    rr:template "{kg_domain}/dataset/{id}";
     rr:class dcat:Dataset;
   ];
 
@@ -64,7 +64,7 @@
     rr:predicate dct:issued;
     rr:objectMap [
       rr:datatype xsd:dateTime;
-      rml:reference "metadata_created"
+      rml:reference "source_metadata_created"
     ]
   ];
 
@@ -72,7 +72,7 @@
     rr:predicate dct:modified;
     rr:objectMap [
       rr:datatype xsd:dateTime;
-      rml:reference "metadata_modified"
+      rml:reference "source_metadata_modified"
     ]
   ];
 
@@ -199,7 +199,7 @@ rr:predicateObjectMap [
   rr:predicateObjectMap [
     rr:predicate dct:license;
     rr:objectMap [
-      rml:reference "license_url";
+      rml:reference "license_id";
     ]
   ].
 
@@ -235,7 +235,7 @@ rr:predicateObjectMap [
   ];
 
   rr:subjectMap [
-    rr:template "{kg_domain}/{id}";
+    rr:template "{kg_domain}/dataset/{id}";
     rr:class dcat:Dataset;
     
   ];
@@ -270,14 +270,14 @@ rr:predicateObjectMap [
   ];
 
   rr:subjectMap [
-    rr:template "{kg_domain}/{data_id}";
+    rr:template "{kg_domain}/dataset/{data_id}";
     rr:class dcat:Dataset;
   ];
 
   rr:predicateObjectMap [
     rr:predicate dcat:distribution;
     rr:objectMap [
-      rr:template "{kg_domain}/{id}"
+      rr:template "{kg_domain}/dataset/{data_id}/resource/{id}"
     ]
   ].
 
@@ -289,7 +289,7 @@ rr:predicateObjectMap [
   ];
 
   rr:subjectMap [
-    rr:template "{kg_domain}/{data_id}";
+    rr:template "{kg_domain}/dataset/{data_id}";
     rr:class dcat:Dataset;
     
   ];
@@ -297,7 +297,7 @@ rr:predicateObjectMap [
   rr:predicateObjectMap [
     rr:predicate dcat:keyword;
     rr:objectMap [
-      rr:template "{kg_domain}/{id}"
+      rr:template "{kg_domain}/dataset/?tags={name}"
     ]
   ].
 
@@ -309,7 +309,7 @@ rr:predicateObjectMap [
   ];
 
   rr:subjectMap [
-    rr:template "{kg_domain}/{id}";
+    rr:template "{kg_domain}/dataset/?tags={name}";
     rr:class skos:Concept;
   ];
 
@@ -342,7 +342,7 @@ rr:predicateObjectMap [
   ];
 
   rr:subjectMap [
-    rr:template "{kg_domain}/{id}";
+    rr:template "{kg_domain}/dataset/{data_id}/resource/{id}";
     rr:class dcat:Distribution
   ];
 
@@ -452,7 +452,7 @@ rr:predicateObjectMap [
   ];
 
   rr:subjectMap [
-    rr:template "{kg_domain}/{author}";
+    rr:template "http://ndswidax11.test.service.tib.eu/dataset/?q=Dietrich%2C+J%C3%B6rg{kg_domain}/dataset/?q={author}";
     rr:class pro:Author;
   ];
   rr:predicateObjectMap [
@@ -468,7 +468,7 @@ rr:predicateObjectMap [
     ]
   ];
   rr:predicateObjectMap [
-    rr:predicate owl:sameAs;
+    rr:predicate owl:sameAS;
     rr:objectMap [
       rr:template "{orcid}";
     ]
@@ -487,6 +487,6 @@ rr:predicateObjectMap [
   rr:predicateObjectMap [
     rr:predicate pro:owner;
     rr:objectMap [
-      rr:template "{kg_domain}/{id}";
+      rr:template "{kg_domain}/dataset/{id}";
     ]
   ].

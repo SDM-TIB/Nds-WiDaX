@@ -1,0 +1,120 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/VHFQO1",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "082c6bcb-f5b3-485f-8c23-2a800e41e0bb",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+  "license_title": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+  "metadata_created": "2026-08-19T09:02:58.447058",
+  "metadata_modified": "2026-08-19T09:02:58.447066",
+  "name": "goe-doi-10-25625-vhfqo1",
+  "notes": "The dataset comprises structured behavioral and electrophysiological data collected to investigate how associative learning of gain and loss outcomes modulates neural processing of visual stimuli. It includes trial-level measures of participants’ response times and choice accuracy during a relevance-acquisition task in which novel symbolic cues were paired with monetary gain, loss, or neutral outcomes, as well as concurrent psychophysiological recordings capturing event-related brain potentials (ERPs) and pupil dilation responses. Time-resolved EEG metrics include amplitudes and latencies of well-characterized ERP components reflecting early sensory and later evaluative processes, aligned to stimulus onset and feedback events, along with condition labels identifying gain, loss, and neutral learning phases. The dataset also contains quantified visual features of the stimuli (e.g., luminance and contrast), detailed task parameters (stimulus timing, block structure, counterbalancing variables), and participant metadata (age, gender, handedness). Accompanying preprocessing and analysis metadata document EEG acquisition settings (electrode montage, sampling rate, filter settings), artifact rejection procedures, pupil measurement specifications, and versioned scripts for signal processing and statistical modeling.",
+  "num_resources": 0,
+  "num_tags": 3,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "On the dynamics of gain and loss: electrophysiological evidence from associative learning",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/VHFQO1",
+  "authors": [
+    {
+      "author": "Grassi, Francesco",
+      "familyName": "Grassi",
+      "givenName": "Francesco",
+      "orcid": ""
+    },
+    {
+      "author": "Semmelhack, Esther A.",
+      "familyName": "Semmelhack",
+      "givenName": "Esther A.",
+      "orcid": ""
+    },
+    {
+      "author": "Ruge, Julia",
+      "familyName": "Ruge",
+      "givenName": "Julia",
+      "orcid": ""
+    },
+    {
+      "author": "Schacht, Anne",
+      "familyName": "Schacht",
+      "givenName": "Anne",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.1016/j.biopsycho.2023.108588",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": "Grassi, Francesco, Esther A. Semmelhack, Julia Ruge, and Anne Schacht. \"On the dynamics of gain and loss: Electrophysiological evidence from associative learning.\" ​Biological Psychology 180 (2023): 108588. ​https://doi.org/10.1016/j.biopsycho.2023.108588."
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Medicine, Health and Life Sciences"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Social Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Health and Life Sciences",
+      "id": "ce910145-7c67-457e-8ea9-19de404c9eae",
+      "name": "Health and Life Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Medicine",
+      "id": "6ddf2cb3-ea3c-41ba-9d26-2fb4479fbc7c",
+      "name": "Medicine",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Social Sciences",
+      "id": "80ab7d13-2d93-4ca8-aa1d-e954596d63da",
+      "name": "Social Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

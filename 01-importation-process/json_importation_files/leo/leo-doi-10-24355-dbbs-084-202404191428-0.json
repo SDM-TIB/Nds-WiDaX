@@ -1,0 +1,140 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202404191428-0",
+  "doi_date_published": "2024",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "dfbeac70-7224-4f40-a68b-0444ccf48330",
+  "isopen": false,
+  "license_id": "CC-BY-NC-4.0",
+  "license_title": "CC-BY-NC-4.0",
+  "metadata_created": "2026-11-04T12:35:51.348762",
+  "metadata_modified": "2026-11-04T12:35:51.348771",
+  "name": "leo-doi-10-24355-dbbs-084-202404191428-0",
+  "notes": "This collection contains a system dynamics model of the air transport system (ATS), developed to assess the different aviation environmental emission reduction strategies using the adoption of hydrogen-electric, hydrogen combustion and SAF. The model consists of the interaction between four major segments, namely air travel demand, airline industry, fuel producers and aircraft manufacturers. The provided files can be executed using the software Vensim. Furthermore, two data sets as an Excel file, containing a collection of initial values, parameters, exogenous variables and variables used to calibrate the ATS model are given.",
+  "num_resources": 0,
+  "num_tags": 7,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2024",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2024",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "A system dynamics air transport system simulation model to test transition pathways",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202404191428-0",
+  "authors": [
+    {
+      "author": "Talwar, Chetan",
+      "familyName": "Talwar",
+      "givenName": "Chetan",
+      "orcid": "0000-0002-9242-1077"
+    },
+    {
+      "author": "Joormann, Imke",
+      "familyName": "Joormann",
+      "givenName": "Imke",
+      "orcid": "0000-0002-0189-0557"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00077169?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    },
+    {
+      "identifier": "urn:nbn:de:gbv:084-2024041509591",
+      "identifier_type": "URN",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.24355/dbbs.084-202404150946-0",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00077013",
+      "identifier_type": "URL",
+      "relation_type": "References"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "629.1 "
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "629.1 Luft- und Raumfahrttechnik",
+      "id": "9bffe978-b0fd-4988-95fe-ccdc79479a67",
+      "name": "629.1 Luft- und Raumfahrttechnik",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Sustainable aviation fuel SAF",
+      "id": "f75b6fa0-7cc7-4a67-a168-47a1376ea5b8",
+      "name": "Sustainable aviation fuel SAF",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "System Dynamics",
+      "id": "a6a074d9-f79e-492b-a8d2-052b8ebd2e6c",
+      "name": "System Dynamics",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "air transport system ATS",
+      "id": "b4ede993-779f-437d-818c-dcd51ea46a44",
+      "name": "air transport system ATS",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "hydrogen combustion",
+      "id": "5846e25d-255e-45d8-af62-353dbc927c87",
+      "name": "hydrogen combustion",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "hydrogen-electric",
+      "id": "60d408f1-7fd7-48b7-83aa-8e4ad4a3d508",
+      "name": "hydrogen-electric",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "transition strategies-pathways",
+      "id": "6c6f4e90-1da2-486a-b8c3-55e857b8fa12",
+      "name": "transition strategies-pathways",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

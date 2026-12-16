@@ -1,0 +1,90 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/5N1FMC",
+  "doi_date_published": "2022",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "f2017a18-3070-44f7-95b4-09a8f25cbc85",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:03:16.294868",
+  "metadata_modified": "2026-08-19T09:03:16.294875",
+  "name": "goe-doi-10-25625-5n1fmc",
+  "notes": "A tremendous amount of data is generated for scientific work. These data will later be referenced for collaboration with other scientists. The Handle System® is involved at this stage by making the data available to others and resolving Persistent Identifiers (PIDs). Persistent Identifiers permanently point to a video, data, document or any other type of digital object, and their functionality are based on the Handle System®. The majority of PIDs are unique. The digital objects in any PID database are indirectly connected with current state data. The identifier resolution usually happens over DNS and URL systems. A client of the Handle System® software is run on the servers to create the entries in a PID database, which stores the URLs of the data objects. This process is carried out for almost all the customers of Persistent Identifier Consortium for eResearch, where the members cooperate for the Handle System® servers. There is a compelling need to provide the prefix administrators with a descriptive overview in order to verify whether the ePIC prefix policy is followed. Moreover, it should be clear to the members how many prefixes are created, how many primary or mirror instances are available, which service instance provides a mirror for which prefix, what configuration primary and mirror instances have, where primary or mirror instances are located and who the users of the prefixes are. The thesis was submitted in partial fulfillment of the requirements for the course “Applied Computer Science” and was supervised by Prof. Ramin Yahyapour (GWDG) and Dr. Sven Bingert (GWDG).",
+  "num_resources": 0,
+  "num_tags": 3,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2022",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2022",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Epic prefix policy validation",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/5N1FMC",
+  "authors": [
+    {
+      "author": "Cakir, Göksenin",
+      "familyName": "Cakir",
+      "givenName": "Göksenin",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Computer and Information Science"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Computer and Information Science",
+      "id": "d580482c-dc93-4ec2-bc93-d3ce8966a984",
+      "name": "Computer and Information Science",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "PID",
+      "id": "d62585a1-0280-4ad6-b0b5-9421ccd465ff",
+      "name": "PID",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "ePIC",
+      "id": "fc11e380-48ed-48fd-acd6-1880373712ef",
+      "name": "ePIC",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

@@ -1,0 +1,90 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/SPI2C4",
+  "doi_date_published": "2024",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "9fa22a67-ef39-4349-9ddb-6bc6810b98b7",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/licenses/by/4.0",
+  "license_title": "http://creativecommons.org/licenses/by/4.0",
+  "metadata_created": "2026-07-21T11:09:00.919159",
+  "metadata_modified": "2026-08-19T08:59:00.496041",
+  "name": "goe-doi-10-25625-spi2c4",
+  "notes": "Daily time series of stem diameter measurements, taken with high-resolution dendrometers (DC2 and DC3, Ecomatik, Munich, Germany). Measurements were taken on the 20 IMP plots of the RTG2300, i.e. quintets 3, 4, 6 and 8. Per plot, four trees per species were equipped with a dendrometer. The data set also contains variables derived from dendrometer data with the treenetproc R package, including growth, maximum daily shrinkage and daily minimum tree water deficit. Additionally, the data set includes environmental variables, which were gathered on the study plots and used for modeling of tree water deficit, such as precipitation, VPD, temperature and soil moisture. For detailed description of the data columns, see the metadata excel-file. Data is processed using the treenetproc R package, which includes exclusion of outliers, correction of jumps and calculation of variables, such as tree water deficit and irreversible growth. Then, it was summarized to daily values and merged with climate data. This data set covers years 2019-2022.",
+  "num_resources": 0,
+  "num_tags": 3,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GRO.data (Göttingen University)",
+    "type": "organization",
+    "description": "As one of Germany’s oldest and most research-intensive universities, the **[University of Göttingen](https://uni-goettingen.de/)** is a major center for scientific excellence across natural sciences, mathematics, medicine, and the humanities. With a long-standing tradition of innovation and discovery, the university hosts numerous nationally and internationally funded research projects. It actively supports data stewardship, open science, and the long-term preservation of research data in compliance with FAIR principles.\r\n\r\n**[Göttingen Research Online Data (GRO.data)](https://data.goettingen-research-online.de/dataverse/gro)** is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the [Göttingen eResearch Alliance](https://www.eresearch.uni-goettingen.de/), a joint group of [SUB](https://www.sub.uni-goettingen.de/) and [GWDG](https://www.gwdg.de/).",
+    "image_url": "2026-11-04-125521.168375goettingen-logo.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2024",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "source_metadata_created": "2024",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Dendrometer_and_climate_daily_2019-2022",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/SPI2C4",
+  "authors": [
+    {
+      "author": "Hackmann, Christina",
+      "familyName": "Hackmann",
+      "givenName": "Christina",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Earth and Environmental Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Earth and Environmental Sciences",
+      "id": "04cbafce-78ee-40e6-9129-38ff6c9068df",
+      "name": "Earth and Environmental Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "climate",
+      "id": "a9de002e-e918-45ab-9c0a-233fb630eba1",
+      "name": "climate",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "dendrometer",
+      "id": "149cf625-7ec2-47c9-99a3-18bb50d857d6",
+      "name": "dendrometer",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": [],
+  "services_used_list": ""
+}

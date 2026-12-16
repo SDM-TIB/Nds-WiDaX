@@ -1,0 +1,133 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.26249/FK2/YYIDKE",
+  "doi_date_published": "2022",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "a8e9be47-0614-41bb-bcd9-1fa0920de3e2",
+  "isopen": false,
+  "license_id": "CC0",
+  "license_title": "CC0",
+  "metadata_created": "2026-11-04T11:33:54.442790",
+  "metadata_modified": "2026-11-04T11:33:54.442798",
+  "name": "osn-doi-10-26249-fk2-yyidke",
+  "notes": "We collected these data from user interaction with version 2.0 of the SIDDATA study assistant software. Students from three German universities used the software, and the dataset contains data from all three universities, only from those students who explicitly agreed to donate their data. Data aggregation occurred over the course of 11 months, from December 2020 to November 2021.\nThe dataset consists of one .csv file with 41.520 rows representing one activity. The semantics and the context of data acquisition are described in detail in the related publication.",
+  "num_resources": 0,
+  "num_tags": 3,
+  "organization": {
+    "id": "b37e15bb-c685-427a-81d7-0def68b039f8",
+    "name": "osnadata",
+    "title": "osnaData (The Research Data Repository of the Osnabrück University)",
+    "type": "organization",
+    "description": "The Research Data Repository of the Osnabrück University.",
+    "image_url": "logo-osnaData.png",
+    "created": "2026-11-04T11:33:41.097753",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "b37e15bb-c685-427a-81d7-0def68b039f8",
+  "private": false,
+  "publication_year": "2022",
+  "repository_name": "osnaData (The Research Data Repository of the Osnabrück University)",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2022",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Siddata study assistant dataset from prototpye 2.0",
+  "type": "dataset",
+  "url": "https://doi.org/10.26249/FK2/YYIDKE",
+  "authors": [
+    {
+      "author": "Weber, Felix",
+      "familyName": "Weber",
+      "givenName": "Felix",
+      "orcid": "0000-0002-7012-3378"
+    },
+    {
+      "author": "Schrumpf, Johannes",
+      "familyName": "Schrumpf",
+      "givenName": "Johannes",
+      "orcid": "0000-0002-0068-273X"
+    },
+    {
+      "author": "Dettmer, Niklas",
+      "familyName": "Dettmer",
+      "givenName": "Niklas",
+      "orcid": "0000-0001-9944-1671"
+    },
+    {
+      "author": "Schurz, Katharina",
+      "familyName": "Schurz",
+      "givenName": "Katharina",
+      "orcid": "0000-0003-3804-1134"
+    },
+    {
+      "author": "Thelen, Tobias",
+      "familyName": "Thelen",
+      "givenName": "Tobias",
+      "orcid": "0000-0002-3337-6093"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Computer and Information Science"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Medicine, Health and Life Sciences"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Data-Driven Study Assistant"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "AI in Higher Education"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Innovative Learning Technologies"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "370 - Education"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "600 - Technology (Applied sciences)"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "AI in Higher Education",
+      "id": "d050bc76-f666-4ab9-802e-674e3c6b43a6",
+      "name": "AI in Higher Education",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Data-Driven Study Assistant",
+      "id": "6d5c5a3a-2078-411c-9388-5c303348dc1b",
+      "name": "Data-Driven Study Assistant",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Innovative Learning Technologies",
+      "id": "19d1f439-bd7e-4489-a726-e355fd716d45",
+      "name": "Innovative Learning Technologies",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

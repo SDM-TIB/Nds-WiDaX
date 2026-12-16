@@ -1,0 +1,94 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/D11VHS",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "4de6c3be-720d-4e75-bd13-7e7a9618c5de",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/licenses/by-nc/4.0",
+  "license_title": "http://creativecommons.org/licenses/by-nc/4.0",
+  "metadata_created": "2026-08-19T09:05:55.784158",
+  "metadata_modified": "2026-08-19T09:05:55.784166",
+  "name": "goe-doi-10-25625-d11vhs",
+  "notes": "Ein Datensatz, generiert aus Spielstatistiken abgerufen von der Website der Volleyball Bundesliga GmbH. Bestehend aus einer Stichprobe an 36 Spielen von 6 Mannschaften aus der 1. Bundesliga der Saison 2024/25. Der Datensatz enthält Berechnungen zur Aktionsdichte von Angriffen und Aufschlägen über die Spielzeit des jeweiligen Spielers. Ziel ist die externe Belastung der Schulter durch explosive Überkopfaktionen im Volleyball zu quantifizieren.",
+  "num_resources": 0,
+  "num_tags": 3,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Schulterbelastung im profi-volleyball - eine retrospektive analyse von aufschlags- und angriffsaktionen im wettkampf",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/D11VHS",
+  "authors": [
+    {
+      "author": "Freckmann, Lea",
+      "familyName": "Freckmann",
+      "givenName": "Lea",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Medicine, Health and Life Sciences"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Other"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Health and Life Sciences",
+      "id": "ce910145-7c67-457e-8ea9-19de404c9eae",
+      "name": "Health and Life Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Medicine",
+      "id": "6ddf2cb3-ea3c-41ba-9d26-2fb4479fbc7c",
+      "name": "Medicine",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Other",
+      "id": "1487ef23-a81d-4326-9631-c08408aec4ad",
+      "name": "Other",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

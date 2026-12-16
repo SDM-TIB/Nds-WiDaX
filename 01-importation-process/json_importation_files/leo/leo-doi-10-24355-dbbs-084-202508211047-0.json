@@ -1,0 +1,131 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202508211047-0",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "d336ff58-01c2-43e7-b7bb-d78d53fc3440",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:35:45.129949",
+  "metadata_modified": "2026-11-04T12:35:45.129958",
+  "name": "leo-doi-10-24355-dbbs-084-202508211047-0",
+  "notes": "Die Erstellung des Itinerars hatte zum Ziel, die Residenzorte Blankenburg (Harz), Braunschweig, Salzdahlum und Wolfenbüttel im Kontext der Residenzwechsel der regierenden Herzöge von Braunschweig-Wolfenbüttel zwischen 1671 und 1754 zu analysieren. Dabei sollte es ermöglicht werden, genauere Aussagen über die Aufenthaltsdauer der Herzöge im Jahresverlauf zu treffen, um tiefere Einblicke in die Nutzung der einzelnen Residenzen zu gewinnen zu können.",
+  "num_resources": 0,
+  "num_tags": 8,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Itinerar der herzöge von braunschweig-wolfenbüttel 1671-1754",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202508211047-0",
+  "authors": [
+    {
+      "author": "Mönnich, Sebastian",
+      "familyName": "Mönnich",
+      "givenName": "Sebastian",
+      "orcid": "0009-0009-8272-4646"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00079121?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    },
+    {
+      "identifier": "978-3-8353-6133-1",
+      "identifier_type": "ISBN",
+      "relation_type": "IsReferencedBy"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "900 History"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "900 Geschichte",
+      "id": "fc5478ce-fa57-465d-9ec8-f84caba95285",
+      "name": "900 Geschichte",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Hfische Kultur",
+      "id": "18f90524-0627-4f16-95e5-e0ac335ee3ea",
+      "name": "Hfische Kultur",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Itinerar",
+      "id": "2cfb4079-2fac-4e62-9249-6cce5407b03e",
+      "name": "Itinerar",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Kulturerbe",
+      "id": "e8b7a37a-2769-4aaf-8055-557b1a35cd61",
+      "name": "Kulturerbe",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Regionalgeschichte",
+      "id": "015c5a3a-a077-4c27-86c2-4f176004d4d9",
+      "name": "Regionalgeschichte",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Residenz",
+      "id": "3bd8e57c-cf91-4a6e-8c49-f7cd8205ed7c",
+      "name": "Residenz",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Residenzstadt",
+      "id": "a2308763-1268-49c4-a6da-8ba909b34361",
+      "name": "Residenzstadt",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Stadtentwicklung",
+      "id": "72876620-2829-4708-8705-31b6965492ce",
+      "name": "Stadtentwicklung",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

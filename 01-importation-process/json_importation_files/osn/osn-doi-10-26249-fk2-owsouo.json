@@ -1,0 +1,146 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.26249/FK2/OWSOUO",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "156fe875-b2f3-4fca-9e8b-dabcff435f74",
+  "isopen": false,
+  "license_id": "NONE",
+  "license_title": "NONE",
+  "metadata_created": "2026-11-04T11:33:49.810666",
+  "metadata_modified": "2026-11-04T11:33:49.810675",
+  "name": "osn-doi-10-26249-fk2-owsouo",
+  "notes": "<p>Extension of the <i>RocasMaize</i> image timeseries dataset with a new layer of plant-specific BBCH-stage annotations for the maize plants.\nThe annotations are provided for a subset of 462 images, each containing five to seven maize plants in the BBCH-stages 10 to 17.\nPixelmasks with the label <i>maize</i> for each annotated plant instance are provided with the additional BBCH-stage annotation as an instance-level attribute.\nThe dataset splits refer to the described experiments in the paper.<br>\n<br>\nThe zip-file <i>RocasMaize_BBCH_labeled_images</i> contains the RGB-images and the annotations in datumaro-formatted .json-files.\nFor a describtion of the datumaro-format see the <a href=\"https://open-edge-platform.github.io/datumaro/latest/docs/data-formats/formats/datumaro.html#\">documentation</a>. <br>\n<br>\nThe zip-file <i>RocasMaize_BBCH_fiftyone_dataset</i> contains the RGB-images and the annotations in the <i>FiftyOneDataset</i>-format of the open-source tool <a href=\"https://docs.voxel51.com/user_guide/import_datasets.html#fiftyone-dataset\">FiftyOne</a>. Please note to set the \"rel_dir\" parameter to the folder path of the extracted zip-file when importing the dataset into Fiftyone.<br>\n<br>\nThis work was carried out in the context of the funded projects RLA (funded by zukunft.niedersachsen, Grant: ZN4661) and Agri-Gaia (funded by German Federal Ministry for Economic Affairs and Climate Action, Grant: 01MK21004A).</p>",
+  "num_resources": 0,
+  "num_tags": 6,
+  "organization": {
+    "id": "b37e15bb-c685-427a-81d7-0def68b039f8",
+    "name": "osnadata",
+    "title": "osnaData (The Research Data Repository of the Osnabrück University)",
+    "type": "organization",
+    "description": "The Research Data Repository of the Osnabrück University.",
+    "image_url": "logo-osnaData.png",
+    "created": "2026-11-04T11:33:41.097753",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "b37e15bb-c685-427a-81d7-0def68b039f8",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "osnaData (The Research Data Repository of the Osnabrück University)",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Dataset for: image-based bbch-stage estimation of maize plants in the leaf development phase using multi-task learning",
+  "type": "dataset",
+  "url": "https://doi.org/10.26249/FK2/OWSOUO",
+  "authors": [
+    {
+      "author": "Bracke, Justus",
+      "familyName": "Bracke",
+      "givenName": "Justus",
+      "orcid": "0009-0003-6901-8268"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Agricultural Sciences"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Computer and Information Science"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Datasets"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Agriculture"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Crop Monitoring"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "RGB Imagery"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Maize"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "BBCH"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "004 - Data processing, computer science"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "580 - Botanical sciences"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "630 - Agriculture"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Agriculture",
+      "id": "c4f2e61d-4cfe-4238-99ce-0e77528afb30",
+      "name": "Agriculture",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "BBCH",
+      "id": "1e418518-f403-40ed-b380-e7cf6600bfcd",
+      "name": "BBCH",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Crop Monitoring",
+      "id": "58113702-f227-4224-82c2-aec206584cad",
+      "name": "Crop Monitoring",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Datasets",
+      "id": "ccec8f3f-92e3-4ef0-b9be-f985b062a946",
+      "name": "Datasets",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Maize",
+      "id": "7c8754b3-24b8-4b9e-b69b-4fe9fd079bbd",
+      "name": "Maize",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "RGB Imagery",
+      "id": "550ea332-694a-44d6-8212-866d95d3ab1f",
+      "name": "RGB Imagery",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

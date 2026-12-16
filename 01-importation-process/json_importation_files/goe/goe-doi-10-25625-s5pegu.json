@@ -1,0 +1,136 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/S5PEGU",
+  "doi_date_published": "2024",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "79e58786-501f-4ac3-8372-12d26a15e149",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:05:46.277036",
+  "metadata_modified": "2026-08-19T09:05:46.277044",
+  "name": "goe-doi-10-25625-s5pegu",
+  "notes": "We provide the raw cavity spectra recorded with the QCUMBER microwave spectrometer of the Obenchain group in Göttingen. The measurements include spectra for bromopropanol (mixture of 1-bromopropan-2-ol and 2-bromopropan-1-ol) and chloropropanol (mixture of 1-chloropropan-2-ol and 2-chloropropan-1-ol). The filenames follow the convention: Leading digits of the center frequency_Decimal Place of the center frequency_Number of averagesavgs.dat. For example, 10621_780_322avgs.dat corresponds to a center frequency of 10621.780 MHz with a total of 322 spectra being averaged. All data from the cavity experiment was collected using the FTMW++ program of Jens-Uwe Grabow. The program can be downloaded and installed freely on a Windows PC without any instrumentation. For a copy of the program you can contact the authors or contact Jens Grabow jens-uwe.grabow@pci.uni-hannover.de. See Melanie Schnell, Deike Banser, Jens-Uwe Grabow; \"Coaxially aligned electrodes for Stark-effect applied in resonators using a supersonic jet Fourier transform microwave spectrometer\" Rev. Sci. Instrum. 2004; 75 (6): 2111–2115. DOI: 10.1063/1.1755439 for details on the program.",
+  "num_resources": 0,
+  "num_tags": 7,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2024",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2024",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Raw microwave cavity data for bromo- and chloropropanols",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/S5PEGU",
+  "authors": [
+    {
+      "author": "Hartwig, Beppo",
+      "familyName": "Hartwig",
+      "givenName": "Beppo",
+      "orcid": ""
+    },
+    {
+      "author": "Obenchain, Daniel A.",
+      "familyName": "Obenchain",
+      "givenName": "Daniel A.",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.1039/D3CP04911F",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": "Beppo Hartwig, Melanie Schnell, Martin A. Suhm, Daniel A. Obenchain, \"Weak hydrogen bonding to halogens and chirality communication in propanols: Raman and microwave spectroscopy benchmark theory \", <i>Physical Chemistry Chemical Physics</i>, <b>2024</b>, <i>26</i>, 9432-9452"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Chemistry"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Physics"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Chemistry",
+      "id": "4b0af288-a727-469d-b9f1-1f54c5ccc30e",
+      "name": "Chemistry",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Physics",
+      "id": "afd53c77-80de-4b48-8db9-2eb5c09495e8",
+      "name": "Physics",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "gas phase",
+      "id": "0fe99877-ab4f-4396-9aa0-b1ca51475ab0",
+      "name": "gas phase",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "hydrogen bonding",
+      "id": "588ccff2-2d61-48a5-b1c6-348aad2f9629",
+      "name": "hydrogen bonding",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "jet spectroscopy",
+      "id": "bc77c0a4-4748-40b0-b31d-af9e14e71c75",
+      "name": "jet spectroscopy",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "microwave spectroscopy",
+      "id": "73fda9df-f39f-412a-874b-3ccead9d0089",
+      "name": "microwave spectroscopy",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "spectroscopy",
+      "id": "5344d8a4-6a59-4f1a-baa9-6b85d1036794",
+      "name": "spectroscopy",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

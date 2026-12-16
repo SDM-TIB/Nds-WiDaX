@@ -1,0 +1,123 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202503071410-0",
+  "doi_date_published": "2025",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "27a32d5d-083e-4d93-9586-f28c7f89b5a3",
+  "isopen": false,
+  "license_id": "CC-BY-SA-4.0",
+  "license_title": "CC-BY-SA-4.0",
+  "metadata_created": "2026-11-04T12:35:47.807482",
+  "metadata_modified": "2026-11-04T12:35:47.807491",
+  "name": "leo-doi-10-24355-dbbs-084-202503071410-0",
+  "notes": "The Dataset contains pictures and the corresponding video of experiments with a flexible trowel. The pictures are taken to verify the deformability of the developed trowel with and without lateral force - compensation. Without compensation the desired cubic spline shape was only observed for smaller deformations (>10mm per axis). With lateral compensation very good results were achieved (ca. +-70mm per axis).",
+  "num_resources": 0,
+  "num_tags": 6,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2025",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2025",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Bild- und videodaten zu versuchsreihe \"verformung von flexiblem oberflächenendeffektor\"",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202503071410-0",
+  "authors": [
+    {
+      "author": "David, Martin",
+      "familyName": "David",
+      "givenName": "Martin",
+      "orcid": "0000-0001-5386-4855"
+    },
+    {
+      "author": "Schwieger, Hans Helge",
+      "familyName": "Schwieger",
+      "givenName": "Hans",
+      "orcid": ""
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00078564?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/978-3-031-70031-6_7",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "600 Technology"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "600 Technik",
+      "id": "4b9339c9-7213-4d36-938f-b9bb4a8658d2",
+      "name": "600 Technik",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Additive Manufacturing in Construction",
+      "id": "f28033e8-f797-4734-b662-29f0bc9e52df",
+      "name": "Additive Manufacturing in Construction",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Automation in Construction",
+      "id": "e4d9216f-b28a-424b-bbdf-7b7ea28b5abe",
+      "name": "Automation in Construction",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Flexible Trowel",
+      "id": "9bd31ac2-e24d-4d2a-a1a8-ab7582e2f98b",
+      "name": "Flexible Trowel",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Robotic End Effectors",
+      "id": "fb05ad35-01e5-4e70-b59a-43e1fc5c7ff0",
+      "name": "Robotic End Effectors",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Surface Finishing",
+      "id": "71727c9e-88ef-4592-bec5-d23368704b31",
+      "name": "Surface Finishing",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

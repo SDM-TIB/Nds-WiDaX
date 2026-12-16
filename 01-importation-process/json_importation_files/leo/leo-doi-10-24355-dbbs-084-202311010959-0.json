@@ -1,0 +1,165 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202311010959-0",
+  "doi_date_published": "2023",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "949e7186-7874-45b0-acae-451b30806f32",
+  "isopen": false,
+  "license_id": "CC-BY-SA-4.0",
+  "license_title": "CC-BY-SA-4.0",
+  "metadata_created": "2026-11-04T12:36:07.959768",
+  "metadata_modified": "2026-11-04T12:36:07.959776",
+  "name": "leo-doi-10-24355-dbbs-084-202311010959-0",
+  "notes": "This dataset details the data collected by a Mini Buoy using the method presented in Balke et al. (2021) in the low marsh on Spiekeroog, Germany from January 2022 to March 2023 in a monthly resolution. A first analysis looking at data until July 2022 is presented in Keimer et al. (2023). Furthermore, Mini Buoy data collected in Butjadingen from March 2022 to March 2023 is included as well. This dataset includes the y acceleration measured by the Mini Buoy for two locations.",
+  "num_resources": 0,
+  "num_tags": 7,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2023",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2023",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Mini buoy measurements to evaluate flooding frequency and duration in the salt marsh from january 2022 to march 2023 (spiekeroog and butjadingen, germany)",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202311010959-0",
+  "authors": [
+    {
+      "author": "Keimer, Kara",
+      "familyName": "Keimer",
+      "givenName": "Kara",
+      "orcid": "0000-0001-6064-5773"
+    },
+    {
+      "author": "Kosmalla, Viktoria",
+      "familyName": "Kosmalla",
+      "givenName": "Viktoria",
+      "orcid": "0000-0002-9738-7058"
+    },
+    {
+      "author": "Prüter, Inga",
+      "familyName": "Prüter",
+      "givenName": "Inga",
+      "orcid": ""
+    },
+    {
+      "author": "Schönebeck, Jan-Michael",
+      "familyName": "Schönebeck",
+      "givenName": "Jan-Michael",
+      "orcid": ""
+    },
+    {
+      "author": "Lojek, Oliver",
+      "familyName": "Lojek",
+      "givenName": "Oliver",
+      "orcid": "0000-0003-1135-0105"
+    },
+    {
+      "author": "Schürenkamp, David",
+      "familyName": "Schürenkamp",
+      "givenName": "David",
+      "orcid": "0000-0002-9822-586X"
+    },
+    {
+      "author": "Goseberg, Nils",
+      "familyName": "Goseberg",
+      "givenName": "Nils",
+      "orcid": "0000-0002-1550-3001"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00074786?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    },
+    {
+      "identifier": "10.3389/fmars.2023.1095200",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.5194/hess-25-1229-2021",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "551 Geology, hydrology & meteorology"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "551 Geologie",
+      "id": "0475753b-0908-4d43-a1c9-8db05f76dbde",
+      "name": "551 Geologie",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Hydrologie",
+      "id": "d297260d-7442-4c6d-9ce8-918ce8b32104",
+      "name": "Hydrologie",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Meteorologie",
+      "id": "42fa9642-80fc-449f-b2bc-e25db925e223",
+      "name": "Meteorologie",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Mini Buoy",
+      "id": "c0582408-248b-4f61-baff-87e39ad671c6",
+      "name": "Mini Buoy",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "flooding duration",
+      "id": "5b19f50a-47ec-4ab6-917f-3296303849f1",
+      "name": "flooding duration",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "flooding frequency",
+      "id": "cabb1418-b006-454a-abfa-166134259d6d",
+      "name": "flooding frequency",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "salt marsh",
+      "id": "fff20386-1f76-43b9-8c2c-fb5fbd6afc88",
+      "name": "salt marsh",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

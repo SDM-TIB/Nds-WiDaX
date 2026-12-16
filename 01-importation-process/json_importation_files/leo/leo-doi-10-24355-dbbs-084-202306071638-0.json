@@ -1,0 +1,124 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202306071638-0",
+  "doi_date_published": "2023",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "0c50ee45-7bda-49cc-89e2-bcb0708df0d6",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:36:09.900228",
+  "metadata_modified": "2026-11-04T12:36:09.900235",
+  "name": "leo-doi-10-24355-dbbs-084-202306071638-0",
+  "notes": "The data set provides hydraulic boundary conditions and drag forces exerted by artificial flexible leafy vegetation elements collected in flume experiments in the framework of the research project Floodplain Flows – Flow-Vegetation Interaction. It is complemented by selected data sets in which drag forces on emergent rigid cylinders were collected. The experiments were carried out with different vegetation densities and different discharges and allow for the quantification of vegetation induced flow resistance based on both drag force measurements (drag forces acting on up to 10 plants were directly measured in the experiments) and bulk hydraulic values. The experiments were mostly carried with just submerged flow conditions. The data has already been used in various publications in which further information on the experimental setup, instrumentation, experimental procedure, and data analysis can be found.",
+  "num_resources": 0,
+  "num_tags": 6,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2023",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2023",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Interaction flow - flexible leafy vegetation",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202306071638-0",
+  "authors": [
+    {
+      "author": "Aberle, Jochen",
+      "familyName": "Aberle",
+      "givenName": "Jochen",
+      "orcid": "0000-0002-5435-2832"
+    },
+    {
+      "author": "Schoneboom, Thomas",
+      "familyName": "Schoneboom",
+      "givenName": "Thomas",
+      "orcid": ""
+    },
+    {
+      "author": "Pasquino, Vittorio",
+      "familyName": "Pasquino",
+      "givenName": "Vittorio",
+      "orcid": ""
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00073046?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "551 Geology, hydrology & meteorology"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "551 Geologie",
+      "id": "0475753b-0908-4d43-a1c9-8db05f76dbde",
+      "name": "551 Geologie",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Flow-vegetation Interaction",
+      "id": "758dadc4-c23a-49ed-9ec1-ef0a6e10284e",
+      "name": "Flow-vegetation Interaction",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Hydrologie",
+      "id": "d297260d-7442-4c6d-9ce8-918ce8b32104",
+      "name": "Hydrologie",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Meteorologie",
+      "id": "42fa9642-80fc-449f-b2bc-e25db925e223",
+      "name": "Meteorologie",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Vegetation",
+      "id": "569bfb9f-15c1-4382-a069-f4389ef6d47f",
+      "name": "Vegetation",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "drag forces",
+      "id": "0764645b-eaeb-4524-aa87-4ba277a75337",
+      "name": "drag forces",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

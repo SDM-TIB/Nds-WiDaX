@@ -1,0 +1,91 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/KOWAD7",
+  "doi_date_published": "2025",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "f8540208-ec96-4e8c-8402-e83777782709",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:01:12.316334",
+  "metadata_modified": "2026-08-19T09:01:12.316342",
+  "name": "goe-doi-10-25625-kowad7",
+  "notes": "This dataset was collected as part of an industrial research project aimed at improving the safety and separation efficiency of conveyor belt systems in barrier eddy current separators. It includes a comprehensive set of images and videos captured under various real-world industrial conditions—including high brightness, low-light scenarios, and strong machine-induced vibrations—while the conveyor belt was in motion. 1- Conveyor Misalignment Detection: Contains annotated images and videos used for detecting and correcting belt misalignment through machine vision. Data were recorded under dynamic industrial conditions to ensure robustness and reliability. 2- Thermal Fire Detection: Includes thermal camera images of the conveyor belt area above the magnetic drum. These images, analyzed for abnormal heat patterns, were used to develop a fire prevention system that detects the presence of ferromagnetic contaminants causing overheating. 3- Edge Detection: Contains both raw and labeled datasets of fine materials (e.g., aluminum, copper, plastic) moving on the conveyor belt. The data are used for detecting sharp-edged versus smooth particles via segmentation and classification models. The labeled dataset is annotated with segmentation masks, while the raw dataset includes original images from a line scan camera.",
+  "num_resources": 0,
+  "num_tags": 2,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2025",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2025",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Smartbelt-beltmisalignment",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/KOWAD7",
+  "authors": [
+    {
+      "author": "Kia, Shohreh",
+      "familyName": "Kia",
+      "givenName": "Shohreh",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://www.mdpi.com/2076-3417/15/11/5891",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": "@article{kia2025intelligent, title={Intelligent Monitoring of BECS Conveyors via Vision and the IoT for Safety and Separation Efficiency}, author={Kia, Shohreh and Leiding, Benjamin}, journal={Applied Sciences}, volume={15}, number={11}, pages={5891}, year={2025}, publisher={MDPI, Basel, Switzerland}, doi={10.3390/app15115891} }"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Computer and Information Science"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Computer and Information Science",
+      "id": "d580482c-dc93-4ec2-bc93-d3ce8966a984",
+      "name": "Computer and Information Science",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Machine Vision",
+      "id": "459feb4d-51df-4ff7-bb4b-0fdb31469cf3",
+      "name": "Machine Vision",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

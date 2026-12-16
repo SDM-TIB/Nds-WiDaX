@@ -1,0 +1,110 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202601071236-0",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "2959fece-2631-4f2c-bab6-857bac170a4e",
+  "isopen": false,
+  "license_id": "CC-BY-NC-4.0",
+  "license_title": "CC-BY-NC-4.0",
+  "metadata_created": "2026-11-04T12:35:41.692677",
+  "metadata_modified": "2026-11-04T12:35:41.692683",
+  "name": "leo-doi-10-24355-dbbs-084-202601071236-0",
+  "notes": "The molecular dynamics simulations were performed to investigate GGE as model compound for Lignin in different deep eutectic solvent - buffer solutions. This publication provides the input files for molecular dynamics simulations using GROMACS for the six different multi-component mixtures. The deep eutectic solvent is investigated with 2:1 and 4:1 EG:ChCl ratio in 12.5%, 25% and 50% DES:buffer solution. The buffer contains 0.4 mol glycine in water. Detailed information about the simulations and the evaluations are presented in the Paper: Efficient lignin dissolution and enzymatic depolymerization in ethylene glycol-based deep eutectic solvent mixtures: Integrated experimental and molecular dynamics study by Julian Schilke, Miriam Sprick, Gabriele Raabe and Anett Schallmey. The jupyter notebook calculates Kirkwood Buff Integrals based on radial distribution functions to gain insights into the affinities in the multi-component mixture of GGE in different DES-buffer solutions including the effect of the glycine buffer compound.",
+  "num_resources": 0,
+  "num_tags": 4,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Md_simulation_inputfiles",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202601071236-0",
+  "authors": [
+    {
+      "author": "Sprick, Miriam",
+      "familyName": "Sprick",
+      "givenName": "Miriam",
+      "orcid": ""
+    },
+    {
+      "author": "Raabe, Gabriele",
+      "familyName": "Raabe",
+      "givenName": "Gabriele",
+      "orcid": "0000-0003-2758-9460"
+    },
+    {
+      "author": "Sprick, Miriam",
+      "familyName": "Sprick",
+      "givenName": "Miriam",
+      "orcid": ""
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00079605?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "621.8 "
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "621.8 Maschinenbau",
+      "id": "99d8855e-bb51-4838-ad36-9dd3faae8aef",
+      "name": "621.8 Maschinenbau",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "GROMACS",
+      "id": "4453adc1-2e7f-4c24-b006-f455f4cd807a",
+      "name": "GROMACS",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Lignin",
+      "id": "3aa71802-5cf5-40fe-94fd-6d74d2cb12b8",
+      "name": "Lignin",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Molecular dynamics simulation",
+      "id": "4ec76608-efd4-41b5-81c0-159f442e3261",
+      "name": "Molecular dynamics simulation",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

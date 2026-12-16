@@ -1,0 +1,134 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202604161057-0",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "982aab81-aa92-42b7-b37d-dce1b143ee8a",
+  "isopen": false,
+  "license_id": "CC0-1.0-Universell",
+  "license_title": "CC0-1.0-Universell",
+  "metadata_created": "2026-11-04T12:35:40.627287",
+  "metadata_modified": "2026-11-04T12:35:40.627293",
+  "name": "leo-doi-10-24355-dbbs-084-202604161057-0",
+  "notes": "Urban green roofs have potential for local urban climate change mitigation, as they have been demonstrated to uptake CO2 from the atmosphere. However, most roofs are too small to qualify for area-integrating direct surface-atmosphere exchange measurements using the eddy covariance technique (EC), resulting in sparse data on net CO2 sequestration capacities. Small scale methods such as leaf chamber or automated surface chambers (AC) may provide a monitoring alternative for smaller roofs. To assess whether alternative methods can produce representative data on the CO2 sequestration capacity of an extensive green roof, simultaneous measurements at the scale of leaf, plants, and roof were conducted. The representativity of leaf scale measurements was strongly affected by spatial heterogeneity and high temperatures within the chamber. Linear regression indicated accurate scaling from plant to roof scale (slope=0.76) at diurnal mean temperatures around 14.2 °C and recurring precipitation. However, with daytime temperatures exceeding 25 °C, AC more significantly underestimated the roof CO2 assimilation capacity in comparison to EC (slope=0.63). Data from a prolonged drought period indicated that certain small-scale responses to water stress, such as the shift to CAM photosynthesis, captured by AC are not registered by EC. The dataset provided includes the eddy covariance, automated chamber, and leaf chamber data used for the comparison and for the footprint analysis in the above mentioned research article. Moreover, a dataset from the laboratory respiration analysis with the plant chamber is included. Further details on f. ex. resolution are specified in the README.txt file.",
+  "num_resources": 0,
+  "num_tags": 7,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Green roof co2 flux data measured with eddy covariance, automated chambers, and leaf chambers in obernburg, bavaria",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202604161057-0",
+  "authors": [
+    {
+      "author": "Gelhaus, Johanna",
+      "familyName": "Gelhaus",
+      "givenName": "Johanna",
+      "orcid": "0009-0002-3233-3881"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00079936?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    },
+    {
+      "identifier": "https://doi.org/10.1029/2026JG009972",
+      "identifier_type": "DOI",
+      "relation_type": "IsReferencedBy"
+    },
+    {
+      "identifier": "10.24355/dbbs.084-202604281426-0",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00079972",
+      "identifier_type": "URL",
+      "relation_type": "References"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "551 Geology, hydrology & meteorology"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "551 Geologie",
+      "id": "0475753b-0908-4d43-a1c9-8db05f76dbde",
+      "name": "551 Geologie",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Automated chambers",
+      "id": "d0858700-5a84-4a80-bd11-8c318d154355",
+      "name": "Automated chambers",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Eddy covariance",
+      "id": "3ee0c7dd-66a0-49f7-a079-340dbb1c460e",
+      "name": "Eddy covariance",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Green roof",
+      "id": "0daa3559-d7c8-47ed-852f-be75b66a0c80",
+      "name": "Green roof",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Hydrologie",
+      "id": "d297260d-7442-4c6d-9ce8-918ce8b32104",
+      "name": "Hydrologie",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Meteorologie",
+      "id": "42fa9642-80fc-449f-b2bc-e25db925e223",
+      "name": "Meteorologie",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Net ecosystem exchange",
+      "id": "b72050b0-c5d7-4c7a-b377-a493dc6c27ef",
+      "name": "Net ecosystem exchange",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

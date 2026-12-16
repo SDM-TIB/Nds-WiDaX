@@ -1,0 +1,151 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202201311536-0",
+  "doi_date_published": "2022",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "fc5b3072-fcef-4a1b-bcb7-2fe23c3b785b",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:36:14.298898",
+  "metadata_modified": "2026-11-04T12:36:14.298907",
+  "name": "leo-doi-10-24355-dbbs-084-202201311536-0",
+  "notes": "The aim of the investigation was to obtain practical experience and first results from the measurement of highly dynamic processes in the flow around multicopters and their structural reactions. During initial flight tests of a newly developed multicopter UAS (uncrewed aircraft system, 4 rotor configuration) with 25 kg maximum take-off weight a high frequency data acquisition system with different sensors was flying piggyback. Already existing sensors were used, as no funding for dedicated additional payload was available. Sensors were concentrated at one rotor arm. The data acquisition was limited to 8 channels, so different sensor combinations were flown in experimental configurations. Trajectories followed the needs for the multicopter flight testing and were not tailored for this investigation.",
+  "num_resources": 0,
+  "num_tags": 9,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2022",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2022",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Multicopter inflight measurement data of flow field and structure states",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202201311536-0",
+  "authors": [
+    {
+      "author": "Pätzold, Falk",
+      "familyName": "Pätzold",
+      "givenName": "Falk",
+      "orcid": "0000-0003-2126-8367"
+    },
+    {
+      "author": "Schlerf, Andreas",
+      "familyName": "Schlerf",
+      "givenName": "Andreas",
+      "orcid": ""
+    },
+    {
+      "author": "Bretschneider, Lutz",
+      "familyName": "Bretschneider",
+      "givenName": "Lutz",
+      "orcid": "0000-0002-5384-6128"
+    },
+    {
+      "author": "Bauknecht, Andre",
+      "familyName": "Bauknecht",
+      "givenName": "Andre",
+      "orcid": "0000-0002-4076-780X"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00070168?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "629.1 "
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "629.1 Luft- und Raumfahrttechnik",
+      "id": "9bffe978-b0fd-4988-95fe-ccdc79479a67",
+      "name": "629.1 Luft- und Raumfahrttechnik",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "BOS",
+      "id": "637c350a-6ea4-4ab4-950e-09acfad41445",
+      "name": "BOS",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Drohne Flugkrper",
+      "id": "65f0759d-4c95-4795-bda9-664677dbcd8e",
+      "name": "Drohne Flugkrper",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "UAS",
+      "id": "c56448ec-bf14-460e-8ea5-ec687f008b0d",
+      "name": "UAS",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "flight test",
+      "id": "6c8d46d7-a939-4ac6-80c6-aea4533661af",
+      "name": "flight test",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "flow field",
+      "id": "b05daf9e-9b88-4759-9118-c39cb6b2130a",
+      "name": "flow field",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "quadrocopter",
+      "id": "5f77f287-9b0f-4cd6-8e8c-7deede55000d",
+      "name": "quadrocopter",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "structure deformation",
+      "id": "49a95a4b-5f10-42bc-885f-c4a81fd4af80",
+      "name": "structure deformation",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "vibration",
+      "id": "3274d054-e77d-4146-9527-a68590aca557",
+      "name": "vibration",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

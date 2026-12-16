@@ -1,0 +1,105 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202309131139-0",
+  "doi_date_published": "2024",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "133a9c54-ba8a-45aa-ae42-79aa4c0cb71c",
+  "isopen": false,
+  "license_id": "MIT-License",
+  "license_title": "MIT-License",
+  "metadata_created": "2026-11-04T12:36:08.437633",
+  "metadata_modified": "2026-11-04T12:36:08.437640",
+  "name": "leo-doi-10-24355-dbbs-084-202309131139-0",
+  "notes": "This code allows users to calculate a grid emission factor at a high temporal resolution (15 minutes), based on publicly available data. Together with the referenced dataset, it belongs to the publication (https://doi.org/10.1039/D3EE04394K). The current version of the code can be found on GitHub (https://github.com/malteschaefer1/EFmethodmadness).",
+  "num_resources": 0,
+  "num_tags": 5,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2024",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Software - software",
+  "services_used_list": "",
+  "source_metadata_created": "2024",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Method to calculate high resolution grid emission factors: focus on methodological aspects",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202309131139-0",
+  "authors": [
+    {
+      "author": "Schäfer, Malte",
+      "familyName": "Schäfer",
+      "givenName": "Malte",
+      "orcid": "0000-0002-3544-2314"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00074379?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "333 Economics of land & energy"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "333 Boden- und Energiewirtschaft",
+      "id": "3a4d9bc7-6669-45e0-87b9-a2cd1a949224",
+      "name": "333 Boden- und Energiewirtschaft",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "electricity related emissions",
+      "id": "0ecf7500-b4b4-4ab1-8efc-f3156e2ed42e",
+      "name": "electricity related emissions",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "greenhouse gas emissions",
+      "id": "92ebd8fc-6ab5-4bf4-a32f-e1288788a9da",
+      "name": "greenhouse gas emissions",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "grid emission factors",
+      "id": "21c0e73a-7895-40c5-9751-68d8173ed475",
+      "name": "grid emission factors",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "scope 2 emissions",
+      "id": "01351a64-e0c6-42f4-a9b3-85f0a48e9112",
+      "name": "scope 2 emissions",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

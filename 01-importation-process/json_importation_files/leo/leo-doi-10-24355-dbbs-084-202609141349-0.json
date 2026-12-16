@@ -1,0 +1,154 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202609141349-0",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "95e90136-6260-4007-b46d-2a52066a9f7f",
+  "isopen": false,
+  "license_id": "",
+  "license_title": "",
+  "metadata_created": "2026-11-04T12:35:38.194087",
+  "metadata_modified": "2026-11-04T12:35:38.194092",
+  "name": "leo-doi-10-24355-dbbs-084-202609141349-0",
+  "notes": "This controlled-access dataset contains raw RGB video recordings acquired from 23 participants during real-world urban, highway, and rural driving scenarios. The recordings were collected as part of the study “Reliable Multimodal Signals for In-Vehicle Heartbeat Detection” and were used to derive image-based photoplethysmography (iPPG) signals for in-vehicle physiological monitoring research. Due to the potentially identifiable nature of the video data, access is granted only upon reasonable request and exclusively for scientific research purposes. The raw videos must not be published, made publicly accessible, redistributed to unauthorized third parties, or used for attempts to identify or re-identify participants. Access is subject to the applicable ethical, consent, and data protection requirements.",
+  "num_resources": 0,
+  "num_tags": 7,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Reliable multimodal signals for in-vehicle heartbeat detection: video files",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202609141349-0",
+  "authors": [
+    {
+      "author": "Bollmann, Julian",
+      "familyName": "Bollmann",
+      "givenName": "Julian",
+      "orcid": "0009-0009-7462-9577"
+    },
+    {
+      "author": "Warnecke, Joana M.",
+      "familyName": "Warnecke",
+      "givenName": "Joana",
+      "orcid": "0000-0003-3930-4100"
+    },
+    {
+      "author": "Ji, Dejie",
+      "familyName": "Ji",
+      "givenName": "Dejie",
+      "orcid": "0009-0008-5710-2733"
+    },
+    {
+      "author": "Flormann, Maximilian",
+      "familyName": "Flormann",
+      "givenName": "Maximilian",
+      "orcid": "0009-0002-7577-9074"
+    },
+    {
+      "author": "Henze, Roman",
+      "familyName": "Henze",
+      "givenName": "Roman",
+      "orcid": ""
+    },
+    {
+      "author": "Deserno, né Lehmann, Thomas Martin",
+      "familyName": "Deserno",
+      "givenName": "né",
+      "orcid": "0000-0003-3492-4407"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00080255?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    },
+    {
+      "identifier": "https://doi.org/10.24355/dbbs.084-202604301456-0",
+      "identifier_type": "DOI",
+      "relation_type": "IsReferencedBy"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "610.28 "
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "610.28 Untersttzende Techniken und Verfahren",
+      "id": "fe16cb2f-8bfd-4fdf-b979-9b15cd23c073",
+      "name": "610.28 Untersttzende Techniken und Verfahren",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Ausstattung",
+      "id": "137aff49-e942-4f48-8039-382f780f7382",
+      "name": "Ausstattung",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Electrocardiography",
+      "id": "a1ced0b4-0c25-4563-abaf-84c68d5772b2",
+      "name": "Electrocardiography",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Gerte",
+      "id": "99e899bd-29a2-49b1-b855-2e84bbbcf23c",
+      "name": "Gerte",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Materialien",
+      "id": "af9221e4-10c0-4b2e-838c-d6ee7dc7ea06",
+      "name": "Materialien",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Photoplethysmography",
+      "id": "48f4988a-52e1-4257-b718-a2027af6a2fc",
+      "name": "Photoplethysmography",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "in-vehicle health monitoring",
+      "id": "4ca6405a-379f-4562-ae36-e90acd0ecf8d",
+      "name": "in-vehicle health monitoring",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

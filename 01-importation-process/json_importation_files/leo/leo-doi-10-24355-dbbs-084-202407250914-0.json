@@ -1,0 +1,110 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202407250914-0",
+  "doi_date_published": "2024",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "2e8ed751-7ce4-48b1-bb1a-0f3b27fbe2c9",
+  "isopen": false,
+  "license_id": "CC-BY-SA-4.0",
+  "license_title": "CC-BY-SA-4.0",
+  "metadata_created": "2026-11-04T12:35:50.789160",
+  "metadata_modified": "2026-11-04T12:35:50.789168",
+  "name": "leo-doi-10-24355-dbbs-084-202407250914-0",
+  "notes": "This deliverable includes a brief description of the first database on the site-specific Design Load Cases (DLCs) based on historical metocean data. The dataset includes metocean data, statistical analysis and site-specific DLCs across the three areas of study defined in the INF4INiTY project: Scottish Sea, Baltic Sea and Adriatic Sea. In addition to the dataset, this deliverable includes a Graphical User Interface (GUI) for the analysis of specific locations within these three areas and the generation of the site-specific DLCs. The aim of this initial version of the database is to provide a first characterisation of the areas of interest in order to use the DLCs on the design of the different innovations planned in various work packages (WPs) INF4INiTY. As the project proceeds, the second database will extend the site-specific DLCs including forecasted data for different horizons and under diverse climate change scenarios. The deliverable is divided into six brief sections describing the (i) the GUI, (ii) characteristics of the data, (iii) the three areas of study and technological requirements, (iv) historical metocean data, (v) site-specific statistical analysis and reporting, and (vi) site-specific DLCs.",
+  "num_resources": 0,
+  "num_tags": 4,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2024",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2024",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Site-specific design load cases for floating offshore wind turbine applications i: historical data",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202407250914-0",
+  "authors": [
+    {
+      "author": "Penalba, Markel",
+      "familyName": "Penalba",
+      "givenName": "Markel",
+      "orcid": "0000-0002-8396-7334"
+    },
+    {
+      "author": "Martinez Perurena, Ander",
+      "familyName": "Martinez Perurena",
+      "givenName": "Ander",
+      "orcid": "0009-0006-4102-1168"
+    },
+    {
+      "author": "Centeno-Telleria, Manu",
+      "familyName": "Centeno-Telleria",
+      "givenName": "Manu",
+      "orcid": "0000-0002-1362-3552"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00077703?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "551 Geology, hydrology & meteorology"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "551 Geologie",
+      "id": "0475753b-0908-4d43-a1c9-8db05f76dbde",
+      "name": "551 Geologie",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Hydrologie",
+      "id": "d297260d-7442-4c6d-9ce8-918ce8b32104",
+      "name": "Hydrologie",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Meteorologie",
+      "id": "42fa9642-80fc-449f-b2bc-e25db925e223",
+      "name": "Meteorologie",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "metocean data",
+      "id": "bc094dc1-d17d-4a94-9d4b-7e15390caa54",
+      "name": "metocean data",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

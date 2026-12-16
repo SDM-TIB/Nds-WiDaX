@@ -1,0 +1,115 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/DN1X3A",
+  "doi_date_published": "2021",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "925fdcdc-81a4-42b9-8535-5012fd38d949",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T08:56:55.969697",
+  "metadata_modified": "2026-08-19T08:56:55.969705",
+  "name": "goe-doi-10-25625-dn1x3a",
+  "notes": "Metadatenharmonisierung in ETL-Prozessen",
+  "num_resources": 0,
+  "num_tags": 6,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2021",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2021",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Metadatenharmonisierung in etl-prozessen mit skohub im projekt wirlernenonline",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/DN1X3A",
+  "authors": [
+    {
+      "author": "Roertgen, Steffen",
+      "familyName": "Roertgen",
+      "givenName": "Steffen",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Computer and Information Science"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Social Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Computer and Information Science",
+      "id": "d580482c-dc93-4ec2-bc93-d3ce8966a984",
+      "name": "Computer and Information Science",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "ETL",
+      "id": "b2e8f6c3-bd9e-498a-895f-a2a6afe638f3",
+      "name": "ETL",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "RDF",
+      "id": "b44b0001-c0ba-472a-b2aa-d3bfd380b6b1",
+      "name": "RDF",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "SKOS",
+      "id": "13799fcd-2d5a-444e-94d9-cdce58b1f5d2",
+      "name": "SKOS",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Social Sciences",
+      "id": "80ab7d13-2d93-4ca8-aa1d-e954596d63da",
+      "name": "Social Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "education metadata",
+      "id": "2d3a273b-412f-4a6f-9707-0f09fad34009",
+      "name": "education metadata",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

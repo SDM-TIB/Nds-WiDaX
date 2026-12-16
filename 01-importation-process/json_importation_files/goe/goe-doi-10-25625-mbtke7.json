@@ -1,0 +1,123 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/MBTKE7",
+  "doi_date_published": "2023",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "ead65087-12fa-44c6-9c68-c782bd293d6a",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:01:23.586613",
+  "metadata_modified": "2026-08-19T09:01:23.586626",
+  "name": "goe-doi-10-25625-mbtke7",
+  "notes": "The Regional Organization Similarity Index (ROSI) is a new high-abstraction measure of similarity between the institutional designs of any two given ROs. ROSI is generated from an original dataset of 76 ROs in the period from 1945 to 2018, which in turn is based on a hand-coded corpus of 276 founding and amending treaties. ROSI compares individual ROs across time and space, and furthers our understanding of the universe of international organizations (IOs) more generally. To be included in the dataset, ROs had to meet three criteria: 1) They consist of at least two contiguous states who define their membership therein on a regional basis (e.g. Southern Africa, Caribbean) ; 2) They are multipurpose in scope, rather than coalescing around a single issue area (such as the Organization of Arab Petroleum Exporting Countries); and, 3) They are sufficiently institutionalized to require regular meetings and rules governing decision making.",
+  "num_resources": 0,
+  "num_tags": 4,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2023",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2023",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Replication data for: patterns of (dis)similarity in the design of regional organizations: the regional organizations similarity index (rosi)",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/MBTKE7",
+  "authors": [
+    {
+      "author": "Jetschke, Anja",
+      "familyName": "Jetschke",
+      "givenName": "Anja",
+      "orcid": ""
+    },
+    {
+      "author": "Münch, Sören",
+      "familyName": "Münch",
+      "givenName": "Sören",
+      "orcid": ""
+    },
+    {
+      "author": "Cardozo-Silva, Adriana",
+      "familyName": "Cardozo-Silva",
+      "givenName": "Adriana",
+      "orcid": ""
+    },
+    {
+      "author": "Theiner, Patrick",
+      "familyName": "Theiner",
+      "givenName": "Patrick",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.1093/isp/ekaa006",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": "Jetschke, Anja, Sören Münch, Adriana Rocío Cardozo-Silva, and Patrick Theiner. 2021. \"Patterns of (Dis)similarity in the Design of Regional Organizations: The Regional Organizations Similarity Index (ROSI).\" International Studies Perspectives 22 (2): 181-200."
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Social Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Social Sciences",
+      "id": "80ab7d13-2d93-4ca8-aa1d-e954596d63da",
+      "name": "Social Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "diffusion",
+      "id": "80f25fe4-21dc-4533-8aba-f126575ec6f4",
+      "name": "diffusion",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "institutional design",
+      "id": "30535f2d-cff9-4b90-b602-2d62a6824840",
+      "name": "institutional design",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "international organizations",
+      "id": "b7d06e9d-3ef3-4ab0-8c9e-68718c960249",
+      "name": "international organizations",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

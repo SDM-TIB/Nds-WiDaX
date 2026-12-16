@@ -1,0 +1,108 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/19BZAL",
+  "doi_date_published": "2025",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "e14729fa-53d9-4bbe-9301-eff4c1560dc5",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/licenses/by/4.0",
+  "license_title": "http://creativecommons.org/licenses/by/4.0",
+  "metadata_created": "2026-07-21T12:04:50.944276",
+  "metadata_modified": "2026-08-19T09:00:54.439166",
+  "name": "goe-doi-10-25625-19bzal",
+  "notes": "Supplementary Material for Bruns, C., Bekas, V., Labisch, S. and Dirks, J.-H. (2025). Cuticular microstructure of the locust femur-tibia Joint. Open Biology. This data contains image stacks of CT-Scans of the femur-tibia joint in the mesothoracic leg of Locusta migratoria at different joint positions as well as STL files.",
+  "num_resources": 0,
+  "num_tags": 3,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GRO.data (Göttingen University)",
+    "type": "organization",
+    "description": "As one of Germany’s oldest and most research-intensive universities, the **[University of Göttingen](https://uni-goettingen.de/)** is a major center for scientific excellence across natural sciences, mathematics, medicine, and the humanities. With a long-standing tradition of innovation and discovery, the university hosts numerous nationally and internationally funded research projects. It actively supports data stewardship, open science, and the long-term preservation of research data in compliance with FAIR principles.\r\n\r\n**[Göttingen Research Online Data (GRO.data)](https://data.goettingen-research-online.de/dataverse/gro)** is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the [Göttingen eResearch Alliance](https://www.eresearch.uni-goettingen.de/), a joint group of [SUB](https://www.sub.uni-goettingen.de/) and [GWDG](https://www.gwdg.de/).",
+    "image_url": "2026-11-04-125521.168375goettingen-logo.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2025",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "source_metadata_created": "2025",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Replication data for: cuticular microstructure of the locust femur-tibia joint",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/19BZAL",
+  "authors": [
+    {
+      "author": "Dirks, Jan-Henning",
+      "familyName": "Dirks",
+      "givenName": "Jan-Henning",
+      "orcid": ""
+    },
+    {
+      "author": "Labisch, Susanna",
+      "familyName": "Labisch",
+      "givenName": "Susanna",
+      "orcid": ""
+    },
+    {
+      "author": "Bruns, Christoph",
+      "familyName": "Bruns",
+      "givenName": "Christoph",
+      "orcid": ""
+    },
+    {
+      "author": "Bekas, Vassileios",
+      "familyName": "Bekas",
+      "givenName": "Vassileios",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Other"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Locusta migragoria",
+      "id": "4218876f-5a12-4bbe-a165-4fede481fe66",
+      "name": "Locusta migragoria",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Other",
+      "id": "1487ef23-a81d-4326-9631-c08408aec4ad",
+      "name": "Other",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "microCT",
+      "id": "e603d8de-bacd-4f1a-96e6-6fd9d01a5788",
+      "name": "microCT",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": [],
+  "services_used_list": ""
+}

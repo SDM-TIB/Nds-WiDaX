@@ -1,0 +1,104 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202510051748-0",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "60691db4-8ef6-4487-b61a-ca9486a45173",
+  "isopen": false,
+  "license_id": "CC-BY-NC-SA-4.0",
+  "license_title": "CC-BY-NC-SA-4.0",
+  "metadata_created": "2026-11-04T12:35:43.628653",
+  "metadata_modified": "2026-11-04T12:35:43.628660",
+  "name": "leo-doi-10-24355-dbbs-084-202510051748-0",
+  "notes": "Mit der heute zur Verfügung stehenden Rechenleistung ist es leicht möglich Vorhersagemodelle mit einer Vielzahl an Objekten und Merkmalen zu trainieren. Mit steigender Anzahl an Variablen wird es zunehmend komplexer die Rationale eines Modells zu verstehen, was sich wiederum negativ auf dessen Interpretierbarkeit auswirken kann. Letztendlich kann es dadurch zum Overfitting kommen, d. h. einer Überanpassung des Modells an die Trainingsdaten. Eine vielversprechende Strategie um dies zu verhindern, liegt darin die Dimensionalität des Merkmalsraums zu reduzieren und so die Interpretierbarkeit des Modells möglichst zu erhalten. In dieser Arbeit wird ein hoch-dimensionales paarweises Screening der Merkmale durchgeführt, das auf der klassenbedingten und nicht-klassenbedingten empirischen Verteilungsfunktion beruht. Dieses wird mit etablierten Verfahren wie dem t-Test und dem Wilcoxon-Rangsummentest auf einem unabhängigen Testdatensatz verglichen. Mit den jeweils bestbewerteten Variablen werden folgend Random-Forest-Klassifikatoren trainiert und damit ihre Leistungsfähigkeit verglichen. Im hier untersuchten Zwei-Klassen-Problem sollen Naturstoffe von rein synthetischen Molekülen unterschieden werden. Nach sorgfältiger Aufbereitung der Strukturdatenbanken wird eine Auswahl an Moleküldeskriptoren berechnet und dem Screening unterzogen. Untersucht werden die umfangreiche Sammlung Dragon, sowie algorithmisch generierte Fragment-Deskriptoren und in manuell selektierter Deskriptorsatz, der auf erwarteten sowie publizierten Eigenschaften der zwei Molekülklassen basiert. Als Vergleich dienen MACCS keys und ein Extended-Connectivity Fingerprint. Einige dieser Deskriptorsätze, insbesondere die der Dragon-Sammlung, lassen ein hohes Maß an interner Korrelation vermuten. Da der verwendete Screening-Algorithmus nicht in der Lage ist interne Korrelation zu bewerten, wird eine Analyse auf Redundanz durchgeführt. So können möglicherweise redundante Variablen identifiziert und aus dem Modellbildungsprozess ausgeschlossen werden. Die Modellgüte wird folgend evaluiert, sowohl für die einzelnen Deskriptorsätze als auch für vielversprechende Kombinationen daraus.",
+  "num_resources": 0,
+  "num_tags": 4,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Variablenselektion von hoch-dimensionalen deskriptoren zur erkennung von naturstoffen in moleküldatenbanken: anhang d.1",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202510051748-0",
+  "authors": [
+    {
+      "author": "Kretzschmar, Max",
+      "familyName": "Kretzschmar",
+      "givenName": "Max",
+      "orcid": ""
+    },
+    {
+      "author": "Baumann, Knut",
+      "familyName": "Baumann",
+      "givenName": "Knut",
+      "orcid": "0000-0001-9459-0045"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00079250?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "540 Chemistry"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "540 Chemie",
+      "id": "22327fd7-c7b4-4826-8992-6f83cb34e846",
+      "name": "540 Chemie",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Computational chemistry",
+      "id": "5c76dedb-dbc9-4d92-accf-98a24a5d8a1d",
+      "name": "Computational chemistry",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Maschinelles Lernen",
+      "id": "4f520ba5-75de-45a2-ae0f-34bc2fd8a605",
+      "name": "Maschinelles Lernen",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Naturstoff",
+      "id": "3812110c-783f-4cd1-bcc0-6adf114507c2",
+      "name": "Naturstoff",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

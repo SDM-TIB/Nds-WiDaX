@@ -1,0 +1,232 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.48548/pubdata-118",
+  "doi_date_published": "",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "9402c952-1472-4d3b-8fe9-22691012d130",
+  "isopen": false,
+  "license_id": "https://creativecommons.org/licenses/by-sa/4.0/legalcode",
+  "license_title": "https://creativecommons.org/licenses/by-sa/4.0/legalcode",
+  "metadata_created": "2026-11-04T12:37:28.212633",
+  "metadata_modified": "2026-11-04T12:37:28.212640",
+  "name": "leu-doi-10-48548-pubdata-118",
+  "notes": "This dataset compiles data investigating carabid beetles sampled from 1999 until 2001 and again from 2020 until 2022 at the same locations with identical methods. sampling was conducted using pitfall traps. the traps consisted of a 400 ml honey jar featuring an extended pvc rim plate. they were placed in a piece of pvc pipe and covered with a metal roof. each trap contained 200 ml of trapping fluid (50% solution of monoethylene glycol and water). from 2020 until 2022, the researchers located the exact trap locations (with a tolerance of <2 m) using the gps locations and tree survey maps. in all years, sampling was conducted from mid-april to early november. the pitfall traps were emptied fortnightly, yielding 15 samples per trap and sampling year. subsequently, the carabid beetles were determined to the species level according to müller-motzfeld (2004) by thomas kolling and dirk pflugmacher in 1999-2001 and by fabio weiss and thomas kolling in 2020-2022. the eleven study sites of this study were chosen as representative selection of managed and unmanaged beech forests of old stand age and comparable environmental site conditions. two of the sites (serrahn and grumsin) have been declared unesco world heritage sites as part of the \"ancient and primeval beech forests of the carpathians and other regions of europe\"; two others (heilige hallen and fauler ort) represent the oldest known lowland beech forests without timber use in germany. the majority of the sites (seven, including grumsin) are part of the schorfheide-chorin biosphere reserve, while serrahn is part of the müritz national park.",
+  "num_resources": 0,
+  "num_tags": 20,
+  "organization": {
+    "id": "3de71f52-f8ab-4cfa-b9f8-3f72f46f77a2",
+    "name": "leuphana",
+    "title": "PubData (Research data repository of Leuphana University Lüneburg)",
+    "type": "organization",
+    "description": "PubData is the insti­tutional repo­sitory of Leuphana Uni­versity Lüneburg providing services for the archiving and publishing of results, objects and datasets generated during all research, study and teaching activities in the scientific spectrum of the Leuphana with the aim to share, disseminate and reuse research and teaching objects and resources. This includes literature, research data and contextual materials and other publication formats, called “alternative“ in the PubData context, e.g. audio recordings, web resources like blogs or websites as well as cartographic materials or open educational resources and many more.",
+    "image_url": "logo-leuphana.png",
+    "created": "2026-11-04T12:37:10.574380",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "3de71f52-f8ab-4cfa-b9f8-3f72f46f77a2",
+  "private": false,
+  "publication_year": "2024",
+  "repository_name": "PubData (Research data repository of Leuphana University Lüneburg)",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Carabid beetles of old beech forests - repeated sampling 1999-2001 and 2020-2022",
+  "type": "dataset",
+  "url": "https://doi.org/10.48548/pubdata-118",
+  "authors": [
+    {
+      "author": "Weiß, Fabio",
+      "familyName": "Weiß",
+      "givenName": "Fabio",
+      "orcid": "0000-0003-1078-1528"
+    },
+    {
+      "author": "Winter, Susanne",
+      "familyName": "Winter",
+      "givenName": "Susanne",
+      "orcid": "0009-0009-5580-7550"
+    },
+    {
+      "author": "Pflugmacher, Dirk",
+      "familyName": "Pflugmacher",
+      "givenName": "Dirk",
+      "orcid": "0000-0002-2226-4029"
+    },
+    {
+      "author": "Kolling, Thomas",
+      "familyName": "Kolling",
+      "givenName": "Thomas",
+      "orcid": ""
+    },
+    {
+      "author": "Linde, Andreas",
+      "familyName": "Linde",
+      "givenName": "Andreas",
+      "orcid": "0000-0002-0154-7943"
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "Medien- und Informationszentrum, Leuphana Universität Lüneburg"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "Biodiversität"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Abundance",
+      "id": "eab95f78-0096-4637-8b2c-97a37b1d5b69",
+      "name": "Abundance",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Biodiversity",
+      "id": "a50ac4c3-4db6-44fd-9f4b-a572cfaf1262",
+      "name": "Biodiversity",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Biodiversität",
+      "id": "6d73a80b-7a34-4e8e-824a-fd9756764730",
+      "name": "Biodiversität",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Biosphere Reserve",
+      "id": "0f0e8a92-af5a-4dae-9ce9-f5bb3deac63d",
+      "name": "Biosphere Reserve",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Biosphärenreservat",
+      "id": "455b588c-5dc3-4ad1-8f05-c566c5b53e56",
+      "name": "Biosphärenreservat",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Carabids",
+      "id": "57440e90-4e66-429f-8263-3d7201423a85",
+      "name": "Carabids",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Forest",
+      "id": "25692c0c-b980-4c31-8793-911fdb527a3b",
+      "name": "Forest",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Ground Beetles",
+      "id": "450df622-6c77-4278-a285-e2e6b77a6cdb",
+      "name": "Ground Beetles",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Insect Decline",
+      "id": "0cebc8e8-c343-4b18-addf-8317ee0e1ebb",
+      "name": "Insect Decline",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Insect Monitoring",
+      "id": "0aa40fd9-d7be-4e59-8331-1739ae968709",
+      "name": "Insect Monitoring",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Insects",
+      "id": "66209bea-e7a9-47ac-80f5-65869b6c2e55",
+      "name": "Insects",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Insekten",
+      "id": "13bc38d7-b694-4bae-b00e-3bbb0a0842fa",
+      "name": "Insekten",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Insektenmonitoring",
+      "id": "a2033d11-ec7d-4bdb-ae02-3b00e4b8ff39",
+      "name": "Insektenmonitoring",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Insektenrückgang",
+      "id": "65a4eeff-b78d-4dcc-834e-2ab273471469",
+      "name": "Insektenrückgang",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Käfer",
+      "id": "30d380d6-a985-46c2-bd1d-3f12f309bff1",
+      "name": "Käfer",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Laufkäfer",
+      "id": "816b9d3c-055d-4d4e-9e0d-e8221a4b333b",
+      "name": "Laufkäfer",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Time Series",
+      "id": "0825de2f-4e6c-424b-bf35-a2a017c42986",
+      "name": "Time Series",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Vorkommen",
+      "id": "ceea8b7d-21a4-46b3-80b8-b4a8a544587e",
+      "name": "Vorkommen",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Wald",
+      "id": "d4b6bce6-b39b-46ce-93dc-57e1b0c5e369",
+      "name": "Wald",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Zeitreihe",
+      "id": "acc5420d-eeb2-4f8f-9b5f-1c1ab75491c5",
+      "name": "Zeitreihe",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

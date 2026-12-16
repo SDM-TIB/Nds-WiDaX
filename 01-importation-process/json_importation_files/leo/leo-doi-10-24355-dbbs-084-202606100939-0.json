@@ -1,0 +1,111 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202606100939-0",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "07e362c5-2de3-4094-bd5f-4522d8946469",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:35:39.582770",
+  "metadata_modified": "2026-11-04T12:35:39.582777",
+  "name": "leo-doi-10-24355-dbbs-084-202606100939-0",
+  "notes": "The dataset comprises thermogravimetric analysis data for black cast PMMA under non-isothermal and isothermal conditions. The focus is on the influence of the particle size used in the experiments.",
+  "num_resources": 0,
+  "num_tags": 5,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Thermogravimetric decomposition data for black cast pmma: the effect of sample size",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202606100939-0",
+  "authors": [
+    {
+      "author": "Armbrust, Felix",
+      "familyName": "Armbrust",
+      "givenName": "Felix",
+      "orcid": "0009-0008-5039-1026"
+    },
+    {
+      "author": "Zehfuß, Jochen",
+      "familyName": "Zehfuß",
+      "givenName": "Jochen",
+      "orcid": "0009-0004-6547-2479"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00080049?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "620. "
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "620.1 Engineering Mechanics and Materials",
+      "id": "226a66aa-73b5-469d-8a04-97ea0770b745",
+      "name": "620.1 Engineering Mechanics and Materials",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "620.1 Technische Mechanik und Werkstoffe",
+      "id": "9a39baa2-cca3-4b1e-9b5c-3300cb14ba15",
+      "name": "620.1 Technische Mechanik und Werkstoffe",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Polymethylmethacrylate",
+      "id": "b1451d43-cf99-4251-a51a-1f20e1eef8f6",
+      "name": "Polymethylmethacrylate",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Thermogravimetric analysis",
+      "id": "953f62ec-8fc3-42ca-b9a2-9cc4af030b76",
+      "name": "Thermogravimetric analysis",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Transport effects",
+      "id": "fa49aae0-6d5d-4ea3-8485-606027856266",
+      "name": "Transport effects",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

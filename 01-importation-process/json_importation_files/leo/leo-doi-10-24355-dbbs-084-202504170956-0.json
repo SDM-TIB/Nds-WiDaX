@@ -1,0 +1,103 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202504170956-0",
+  "doi_date_published": "2025",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "dd3e8b6c-ae28-47df-8ac5-14ec1e8e9d75",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:35:46.944306",
+  "metadata_modified": "2026-11-04T12:35:46.944314",
+  "name": "leo-doi-10-24355-dbbs-084-202504170956-0",
+  "notes": "Please use the latest version 2.0 of the data set available under: https://doi.org/10.24355/dbbs.084-202508070641-0 Thermogravimetric analyses (TGA) and micro-scale combustion calorimeter (MCC) experiments were carried out for a study on influences on micro-scale experiments in the context of kinetic modelling of the decomposition of cast polymethyl methacrylate (PMMA). Two different sample configurations (preparation methods) were used for the experiments: pieces and powder.",
+  "num_resources": 0,
+  "num_tags": 3,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2025",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2025",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Thermogravimetric and microscale calorimeter data on cast pmma (version 1.0)",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202504170956-0",
+  "authors": [
+    {
+      "author": "Armbrust, Felix",
+      "familyName": "Armbrust",
+      "givenName": "Felix",
+      "orcid": "0009-0008-5039-1026"
+    },
+    {
+      "author": "Zehfuß, Jochen",
+      "familyName": "Zehfuß",
+      "givenName": "Jochen",
+      "orcid": "0009-0004-6547-2479"
+    },
+    {
+      "author": "Riese, Olaf",
+      "familyName": "Riese",
+      "givenName": "Olaf",
+      "orcid": "0000-0002-9332-835X"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00078641?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "660 Chemical engineering"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "660 Chemische Verfahrenstechnik",
+      "id": "30d81393-7eb1-4361-b628-94496060fe78",
+      "name": "660 Chemische Verfahrenstechnik",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "micro-scale combustion calorimeter",
+      "id": "c64247b1-4ae5-4075-b8ca-75cd5447085d",
+      "name": "micro-scale combustion calorimeter",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "thermogravimetric analysis",
+      "id": "07ab45eb-08f0-4ca2-851c-de94cf9df58f",
+      "name": "thermogravimetric analysis",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

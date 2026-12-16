@@ -1,0 +1,156 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/ATAAGM",
+  "doi_date_published": "2022",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "be09748e-e8ab-4669-89d7-5d456f4ac338",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T08:56:55.499146",
+  "metadata_modified": "2026-08-19T08:56:55.499153",
+  "name": "goe-doi-10-25625-ataagm",
+  "notes": "Replication data for the analyses of scientific article: \"The dot-probe attention bias task as method to assess psychological wellbeing after anesthesia: Design and analysis recommendations from a study with adult female long-tailed macaques (Macaca fascicularis)\"",
+  "num_resources": 0,
+  "num_tags": 7,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2022",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2022",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Replication data for: \"the dot-probe attention bias task as method to assess psychological wellbeing after anesthesia: a study with adult female long-tailed macaques (macaca fascicularis)\"",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/ATAAGM",
+  "authors": [
+    {
+      "author": "Cassidy, Lauren",
+      "familyName": "Cassidy",
+      "givenName": "Lauren",
+      "orcid": ""
+    },
+    {
+      "author": "Bethell, Emily J",
+      "familyName": "Bethell",
+      "givenName": "Emily J",
+      "orcid": ""
+    },
+    {
+      "author": "Brockhausen, Ralf",
+      "familyName": "Brockhausen",
+      "givenName": "Ralf",
+      "orcid": ""
+    },
+    {
+      "author": "Boretius, Susann",
+      "familyName": "Boretius",
+      "givenName": "Susann",
+      "orcid": ""
+    },
+    {
+      "author": "Treue, Stefan",
+      "familyName": "Treue",
+      "givenName": "Stefan",
+      "orcid": ""
+    },
+    {
+      "author": "Pfefferle, Dana",
+      "familyName": "",
+      "givenName": "",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.1159/000521440",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": "Cassidy, L. C., Bethell, E. J., Brockhausen, R. R., Boretius, S., Treue, S., &amp; Pfefferle, D. (2021). The dot-probe attention bias task as a method to assess psychological wellbeing after anesthesia: A study with adult female long-tailed macaques (<i>Macaca fascicularis</i>). European Surgical Research."
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Medicine, Health and Life Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Health and Life Sciences",
+      "id": "ce910145-7c67-457e-8ea9-19de404c9eae",
+      "name": "Health and Life Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Medicine",
+      "id": "6ddf2cb3-ea3c-41ba-9d26-2fb4479fbc7c",
+      "name": "Medicine",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "affect",
+      "id": "32523342-40c6-430e-8a97-62e6f27724c5",
+      "name": "affect",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "anesthesia",
+      "id": "f21ad5b2-a637-4f6a-b923-314d8c65ebde",
+      "name": "anesthesia",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "attention bias",
+      "id": "7e95c9d0-0469-40e2-888b-773a5d76e985",
+      "name": "attention bias",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "dot-probe task",
+      "id": "9bfdc7d4-1d3a-4085-8ce8-c05e8d9b2b60",
+      "name": "dot-probe task",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "emotion",
+      "id": "bfc95515-2410-46b0-a2a3-ae7fb1e0bbbd",
+      "name": "emotion",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

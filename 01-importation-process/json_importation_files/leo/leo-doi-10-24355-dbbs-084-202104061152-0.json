@@ -1,0 +1,126 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202104061152-0",
+  "doi_date_published": "2021",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "4e35f7a0-0719-4528-974a-8e1ce5164654",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:36:17.260713",
+  "metadata_modified": "2026-11-04T12:36:17.260720",
+  "name": "leo-doi-10-24355-dbbs-084-202104061152-0",
+  "notes": "Neben einem Verzeichnis von Forsten im Herzogtum Braunschweig (Wolfenbüttelscher Distrikt und Elm-Distrikt) aus dem Jahr 1704 enthält der Datensatz Angaben über den Holzertrag (1749-1764) und die Forstetats (1775) sowie über die Baumartenzusammensetzung im Untersuchungsgebiet für 1698, 1732 und 1748 pro Forst und Waldbesitzart bzw. Revier, Hauung und Forstort.\r\nIn addition to a list of forests in the Duchy of Brunswick (Wolfenbüttel District and Elm District) from 1704, the data set contains information on timber yields (1749-1764) and forest budgets (1775) as well as on the tree species composition in the study area for 1698, 1732 and 1748 per forest and forest ownership type or forest district, felling and forest stand.",
+  "num_resources": 0,
+  "num_tags": 8,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2021",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2021",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Der wald zwischen harz und aller in der frühen neuzeit (1550-1800)",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202104061152-0",
+  "authors": [
+    {
+      "author": "Steinsiek, Peter-Michael",
+      "familyName": "Steinsiek",
+      "givenName": "Peter-Michael",
+      "orcid": ""
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00069451?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "577 Ecology"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "577 kologie",
+      "id": "d1bcb64e-a0ad-41b8-9981-6e9e3ced9801",
+      "name": "577 kologie",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Baumartenzusammensetzung",
+      "id": "9f484c9f-f732-4008-857f-3f76a1ebcbbb",
+      "name": "Baumartenzusammensetzung",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Brunsvicensien der Universittsbibliothek Braunschweig",
+      "id": "060162d0-d894-4510-9bdb-65455a946348",
+      "name": "Brunsvicensien der Universittsbibliothek Braunschweig",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Forsten im Frstentum Braunschweig-Wolfenbttel",
+      "id": "51e007ff-2e0a-463d-b6a7-db1348716d2b",
+      "name": "Forsten im Frstentum Braunschweig-Wolfenbttel",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Forstwirtschaft",
+      "id": "4c20c495-df5d-4443-81ab-eefc2530e960",
+      "name": "Forstwirtschaft",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Herzogtum Braunschweig",
+      "id": "f9bacc3e-cdd6-41b0-ba91-11779035921b",
+      "name": "Herzogtum Braunschweig",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Waldbesitzverhltnisse",
+      "id": "4c67336c-b9ad-401e-b92d-567a2106a452",
+      "name": "Waldbesitzverhltnisse",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "nrdliches Harzvorland",
+      "id": "d8c6b9cc-710c-430b-84b1-32b97e18dc31",
+      "name": "nrdliches Harzvorland",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

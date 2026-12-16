@@ -1,0 +1,136 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202210201440-0",
+  "doi_date_published": "2023",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "d208cc05-a9b9-48e0-b395-67f408965a8a",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:36:12.223414",
+  "metadata_modified": "2026-11-04T12:36:12.223426",
+  "name": "leo-doi-10-24355-dbbs-084-202210201440-0",
+  "notes": "Early detection of health issues is critical to ensuring timely and effective medical care. Our study aimed to improve the assessment of a patient's health by utilizing an in-vehicle health monitoring system that incorporates primary vital signs such as respiratory rate. To achieve this, we designed a redundant sensor system composed of an accelerometer, a piezoelectric sensor, and a camera for image photoplethysmogram (iPPG). The sensor system was tested on 15 subjects under four different conditions: rest, city driving, highway driving, and rural driving, with a total recording time of 5 minutes for rest and 15 minutes for each of the driving conditions. The recorded signals and ground truth data were analyzed and are now publicly available, offering a valuable resource for the reproduction of our results and the improvement of existing algorithms for health assessments.",
+  "num_resources": 0,
+  "num_tags": 7,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2023",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2023",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Robust in-vehicle respiratory rate detection using multimodal signal fusion",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202210201440-0",
+  "authors": [
+    {
+      "author": "Warnecke, Joana M.",
+      "familyName": "Warnecke",
+      "givenName": "Joana",
+      "orcid": "0000-0003-3930-4100"
+    },
+    {
+      "author": "Lasenby, Joan",
+      "familyName": "Lasenby",
+      "givenName": "Joan",
+      "orcid": "0000-0002-0571-0218"
+    },
+    {
+      "author": "Deserno, Thomas M.",
+      "familyName": "Deserno",
+      "givenName": "Thomas",
+      "orcid": "0000-0003-3492-4407"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00071478?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    },
+    {
+      "identifier": "https://doi.org/10.1038/s41598-023-47504-y",
+      "identifier_type": "DOI",
+      "relation_type": "IsReferencedBy"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "610 Medicine & health"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "610 Medizin und Gesundheit",
+      "id": "e9c45c84-d9ef-4a0c-b73a-aaaf52491e1e",
+      "name": "610 Medizin und Gesundheit",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Continuous Health Monitoring",
+      "id": "57da60cd-48ad-46b9-af76-2fca72f2e861",
+      "name": "Continuous Health Monitoring",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Digital Health Prevention",
+      "id": "b21f5592-e173-43d4-a7a3-290ba8adb37b",
+      "name": "Digital Health Prevention",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Earlier Detection of Cardiovascular Diseases",
+      "id": "27067848-668f-43f6-adc0-2313c8596286",
+      "name": "Earlier Detection of Cardiovascular Diseases",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Sensor Fusion",
+      "id": "f9665c32-7fa4-49aa-9ef0-2dc7c373793a",
+      "name": "Sensor Fusion",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Sensor System",
+      "id": "3bb8d5cf-6148-424d-a70d-b7450352d503",
+      "name": "Sensor System",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Smart Car",
+      "id": "496a2cf6-ac79-4ae9-8c3c-9454e784f130",
+      "name": "Smart Car",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

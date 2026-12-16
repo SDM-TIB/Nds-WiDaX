@@ -1,0 +1,149 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/0M1PTJ",
+  "doi_date_published": "2024",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "4e45b965-a054-48e0-8095-495d398e9d51",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:05:24.270247",
+  "metadata_modified": "2026-08-19T09:05:24.270253",
+  "name": "goe-doi-10-25625-0m1ptj",
+  "notes": "This dataset was produced by simulations done in \"A General Framework for Interpretable Neural Learning based on Local Information-Theoretic Goal Functions\"",
+  "num_resources": 0,
+  "num_tags": 6,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2024",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2024",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Replication data for \"a general framework for interpretable neural learning based on local information-theoretic goal functions\"",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/0M1PTJ",
+  "authors": [
+    {
+      "author": "Makkeh, Abdullah Ali",
+      "familyName": "Makkeh",
+      "givenName": "Abdullah Ali",
+      "orcid": ""
+    },
+    {
+      "author": "Graetz, Marcel",
+      "familyName": "Graetz",
+      "givenName": "Marcel",
+      "orcid": ""
+    },
+    {
+      "author": "Schneider, Andreas C.",
+      "familyName": "Schneider",
+      "givenName": "Andreas C.",
+      "orcid": ""
+    },
+    {
+      "author": "Ehrlich, David A.",
+      "familyName": "Ehrlich",
+      "givenName": "David A.",
+      "orcid": ""
+    },
+    {
+      "author": "Priesemann, Viola",
+      "familyName": "Priesemann",
+      "givenName": "Viola",
+      "orcid": ""
+    },
+    {
+      "author": "Wibral, Michael",
+      "familyName": "Wibral",
+      "givenName": "Michael",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://www.pnas.org/doi/abs/10.1073/pnas.2408125122",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": "Makkeh, A., Graetz, M., Schneider, A. C., Ehrlich, D. A., Priesemann, V., &amp; Wibral, M. (2025). A general framework for interpretable neural learning based on local information-theoretic goal functions. Proceedings of the National Academy of Sciences, 122(10), e2408125122."
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Computer and Information Science"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Artificial Intellegence",
+      "id": "b8a55126-283a-4f10-ace4-8137ec6c6437",
+      "name": "Artificial Intellegence",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Computer and Information Science",
+      "id": "d580482c-dc93-4ec2-bc93-d3ce8966a984",
+      "name": "Computer and Information Science",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Infomorphic Networks",
+      "id": "e02502c6-e8ee-40aa-803b-0d166646871f",
+      "name": "Infomorphic Networks",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Information Theory",
+      "id": "8d1a486d-d1c4-45b6-ad1e-a07ee76c7960",
+      "name": "Information Theory",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Partial Information Decomposition",
+      "id": "fc380f9e-2189-4216-a456-dd4e894da8d4",
+      "name": "Partial Information Decomposition",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Theoretical neuroscience",
+      "id": "60351c39-75cc-46ce-b607-1b28a496b870",
+      "name": "Theoretical neuroscience",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

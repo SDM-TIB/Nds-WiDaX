@@ -1,0 +1,139 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202610291020-0",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "10598625-0607-4aef-b619-d2126ab149c0",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:35:37.279083",
+  "metadata_modified": "2026-11-04T12:35:37.279090",
+  "name": "leo-doi-10-24355-dbbs-084-202610291020-0",
+  "notes": "This dataset supports the investigation of a steel-insert connector for crossing precast concrete beams under combined bending and shear. It contains eleven original HBM Catman test logs and corresponding CSV exports, a worksheet export, published specimen summaries, original MATLAB processing scripts, Python checking and plotting tools, test photographs and supporting figures. Documentation describes measurement channels, acquisition settings, specimen identification and differences between raw measurements and published processed results. Recorded values are preserved without additional filtering or smoothing. Archived working summaries and illustrative finite-element overlays are distinguished from final published results. Native Abaqus model files are not included.",
+  "num_resources": 0,
+  "num_tags": 9,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Dataset supporting “experimental and numerical study of a steel-insert connector for crossing precast concrete beams under combined bending and shear”",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202610291020-0",
+  "authors": [
+    {
+      "author": "Baghdadi, Abtin",
+      "familyName": "Baghdadi",
+      "givenName": "Abtin",
+      "orcid": "0000-0003-1259-6174"
+    },
+    {
+      "author": "Kloft, Harald",
+      "familyName": "Kloft",
+      "givenName": "Harald",
+      "orcid": "0000-0003-4891-869X"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00080372?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "624 Civil engineering"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "624 Bauingenieurwesen",
+      "id": "705bac9e-dbe2-4579-9feb-7a819551b254",
+      "name": "624 Bauingenieurwesen",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Bearingtie mechanism",
+      "id": "89462c42-d931-4a64-aadf-d1bef09f3b6c",
+      "name": "Bearingtie mechanism",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Cross-beam joint",
+      "id": "a1cbaec6-11b5-4686-9602-a459671806f3",
+      "name": "Cross-beam joint",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Detachable-oriented connection",
+      "id": "dba5d383-d734-4c16-b4ff-bdf6e09e010f",
+      "name": "Detachable-oriented connection",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Ingenieurbauten",
+      "id": "f919e6bc-7139-4283-9831-3356aafaf109",
+      "name": "Ingenieurbauten",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Local confinement",
+      "id": "7471865b-eda4-444f-8f06-5089a5642717",
+      "name": "Local confinement",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Nonlinear finite element analysis",
+      "id": "354fcd01-2e44-4747-9fb0-13d3994d598a",
+      "name": "Nonlinear finite element analysis",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Precast concrete",
+      "id": "5f8630a0-e265-4a5f-98a7-8c5f1bfbea75",
+      "name": "Precast concrete",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Steel insert",
+      "id": "9c0a297b-a93e-4ef7-8176-fed9f7e0514c",
+      "name": "Steel insert",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

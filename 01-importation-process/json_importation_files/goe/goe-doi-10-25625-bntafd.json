@@ -1,0 +1,83 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/BNTAFD",
+  "doi_date_published": "2023",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "aa2f0b4e-bc26-4bce-9640-8da60a84c7c5",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T08:56:50.191289",
+  "metadata_modified": "2026-08-19T08:56:50.191296",
+  "name": "goe-doi-10-25625-bntafd",
+  "notes": "Modified version (BLASTn & BLCA ready) of the file SILVA_138.1_SSURef_tax_silva_trunc.fasta.gz for ngs4ecoprod (https://github.com/dschnei1/ngs4ecoprod). Further details of the preparation procedure can be found in README.txt within the archive (silva_NR99_138.1.tar.gz). Original file: https://www.arb-silva.de/fileadmin/silva_databases/release_138.1/Exports/SILVA_138.1_SSURef_NR99_tax_silva_trunc.fasta.gz If you use this database please cite the original authors of the SILVA database: Quast C, Pruesse E, Yilmaz P, Gerken J, Schweer T, Yarza P, Peplies J, Glöckner FO (2013) The SILVA ribosomal RNA gene database project: improved data processing and web-based tools. Nucl. Acids Res. 41 (D1): D590-D596 doi: 10.1093/nar/gks1219 The SILVA databases are licensed under Creative Commons Attribution 4.0 (CC-BY 4.0): https://creativecommons.org/licenses/by/4.0/ https://creativecommons.org/licenses/by/4.0/legalcode",
+  "num_resources": 0,
+  "num_tags": 2,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2023",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2023",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Silva nr99 138.1 for ngs4ecoprod",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/BNTAFD",
+  "authors": [
+    {
+      "author": "Schneider, Dominik",
+      "familyName": "Schneider",
+      "givenName": "Dominik",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Other"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Other",
+      "id": "1487ef23-a81d-4326-9631-c08408aec4ad",
+      "name": "Other",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "SILVA NR99 138.1 database",
+      "id": "fdab620a-2b1d-4ef5-a519-49b7b2443005",
+      "name": "SILVA NR99 138.1 database",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

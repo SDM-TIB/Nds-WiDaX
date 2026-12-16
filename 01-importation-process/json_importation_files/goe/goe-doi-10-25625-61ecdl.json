@@ -1,0 +1,76 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/61ECDL",
+  "doi_date_published": "2023",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "a2dabbb5-0456-4d1a-8e16-a36d739da826",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:05:22.316800",
+  "metadata_modified": "2026-08-19T09:05:22.316806",
+  "name": "goe-doi-10-25625-61ecdl",
+  "notes": "Function as a Service (FaaS) has become a prominent cloud computing paradigm during recent years, where developers hand small functions to cloud providers for them to automatically invoke on triggers, such as HTTP requests complete with auto scaling and typically monitoring and logging, instead of renting (virtual) machines and caring for scaling and other amenities themselves. Scientific computing is still dominated by the classic batch scheduling model although FaaS can provide a better user experience in many usecases, for example when developers want to expose HPC services to external users. There is a multitude of open source FaaS runtimes available to self-host, but most of them are not focused on use in HPC environments and therefore might make suboptimal use of the available hardware, are difficult to install due to complex dependencies or permissions, or make it difficult to integrate special HPC hardware or software libraries. FaaS runtimes always require load balancing and delegating function invocations to distributed machines, which the HPX library provides, as it strives to enable local and distributed concurrency and parallelism with fine grained tasks. This work explores utilizing these abilities of HPX as the basis for an HPC FaaS runtime. Most FaaS runtimes require isolation to protect their tenants and infrastructure from malicious actors and accidental faults in developer code. WebAssembly is an assembly-like language, compilation target and sandbox to execute untrusted code in the browser with near-native performance, which is seeing increased use in FaaS applications. A novel FaaS runtime design based on HPX and WASM is presented and its implementation performance and usability was evaluated using benchmarks of the whole system, as well as of individual components. We demonstrate how our approach achieves 10% higher throughput and a 16% reduced average latency compared to an HTTP-based implementation in certain settings. Furthermore, the prospect of streaming, as opposed to bulk transfer of function inputs and outputs is evaluated and discussed.",
+  "num_resources": 0,
+  "num_tags": 1,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2023",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2023",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "An hpc faas runtime based on hpx and modern lightweight isolation",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/61ECDL",
+  "authors": [
+    {
+      "author": "Hördt, Jakob",
+      "familyName": "Hördt",
+      "givenName": "Jakob",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Computer and Information Science"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Computer and Information Science",
+      "id": "d580482c-dc93-4ec2-bc93-d3ce8966a984",
+      "name": "Computer and Information Science",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

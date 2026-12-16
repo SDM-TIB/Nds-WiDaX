@@ -1,0 +1,135 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202601151221-0",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "638afbd7-1f9f-4da8-8ee0-85252ee86a1c",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:35:41.539438",
+  "metadata_modified": "2026-11-04T12:35:41.539446",
+  "name": "leo-doi-10-24355-dbbs-084-202601151221-0",
+  "notes": "FDM-based 4D printing is a cost-efficient approach for manufacturing smart structures from thermoplastic filaments. During printing, pre-strain is stored in the deposited lines and later released during thermal activation, causing shape change. While printing parameters mainly influence shrinkage, even consistent process settings result in bending. This work investigates the thermal history during FDM-based 4D printing and its effect on layer-wise pre-strain and shape change. First, the influence of nozzle temperature, printing speed, part cooling fan, and build plate temperature on the cooling of a single printed line is quantified. Second, the thermal history of multilayer structures is examined using temperature and time metrics for the thermal event during deposition (T_{print, max}, \\Delta t_{print,T>T_g}) and overprinting (T_{reheat, max}, \\Delta t_{reheat,T>T_g}). Finally, the multilayer structures are thermally activated, and the shape change is characterized using shrinkage and curvature, which indicate the pre-strain and its gradient across the specimen height. The multilayer structures shrink and bend. The curvature direction indicates higher pre-strain in the bottom layers. Thermal history metrics increase towards higher layers, indicating more relaxation, which reduces pre-strain in the top layers. This indicates that the thermal history has a decisive role in pre-strain formation. The reduction of the nozzle temperature by 30 °C causes a shrinkage increase of 8-10 % and a curvature increase of 25-30 1/m. Notably, activating the part cooling fan causes a shrinkage increase of 1-2 % and a curvature decrease of 2-5 1/m, which is consistent with smaller changes in thermal history metrics. Furthermore, this study indicates that the relaxation strongly depends on variations in printer design, process parameters, or material. Consequently, modifications that alter the polymer melt's flow, heat transfer, thermal capacity, or viscoelastic relaxation affect the shrinkage and curvature.",
+  "num_resources": 0,
+  "num_tags": 6,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Experimental investigation of the thermal history in fdm-based 4d printing",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202601151221-0",
+  "authors": [
+    {
+      "author": "Herder, Philipp",
+      "familyName": "Herder",
+      "givenName": "Philipp",
+      "orcid": "0009-0007-6954-9754"
+    },
+    {
+      "author": "Cerbe, Ferdinand",
+      "familyName": "Cerbe",
+      "givenName": "Ferdinand",
+      "orcid": "0000-0002-6165-7378"
+    },
+    {
+      "author": "Sinapius, Michael",
+      "familyName": "Sinapius",
+      "givenName": "Michael",
+      "orcid": "0000-0002-1873-9140"
+    },
+    {
+      "author": "Hühne, Christian",
+      "familyName": "Hühne",
+      "givenName": "Christian",
+      "orcid": "0000-0002-2218-1223"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00079620?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    },
+    {
+      "identifier": "https://doi.org/10.1088/1361-665X/ae7686",
+      "identifier_type": "DOI",
+      "relation_type": "IsReferencedBy"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "621 Applied physics"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "4D-Druck",
+      "id": "f1c03af5-9cbf-4988-bd30-2619443bee24",
+      "name": "4D-Druck",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "621 Angewandte Physik",
+      "id": "2f30569a-125c-493f-b209-78919cfd2a86",
+      "name": "621 Angewandte Physik",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Fused Deposition Modeling",
+      "id": "8a96ae2e-3108-4c0a-b183-587e0c1e3bf4",
+      "name": "Fused Deposition Modeling",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Rapid Prototyping Fertigung",
+      "id": "16b8472b-5eca-4555-b393-ae513ac16c21",
+      "name": "Rapid Prototyping Fertigung",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Thermoplast",
+      "id": "75aaba33-58f3-4ac8-8936-362b3e63f5a5",
+      "name": "Thermoplast",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "thermal analysis",
+      "id": "fbd7dbc9-53c0-434c-a0de-02cd030ea6b4",
+      "name": "thermal analysis",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

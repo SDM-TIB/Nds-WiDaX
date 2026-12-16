@@ -1,0 +1,90 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/NBXHAI",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "ce022335-0f25-4510-a1ce-a02047df017c",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:06:02.021674",
+  "metadata_modified": "2026-08-19T09:06:02.021681",
+  "name": "goe-doi-10-25625-nbxhai",
+  "notes": "Source: FoResLab SP: 07 Status: completed Type: Lidar Point Cloud Point density: >1000pts/sqm Data format: LAS 1.4 format 7 (.laz) Date of acquisition: December 2025 to March 2026 Short description: lidar pointcloud acquired with DJI Zenmuse L2 sensor on board a DJI M350 RTK drone. Flights were conducted in 80-90m AGL with ~5m/s. Spatial extent: 50x50m plots extent with a 5 meter buffer Final metric table of box-dimension, canopy cover, effective number of layers, foliage height diversity and vertical evenness.",
+  "num_resources": 0,
+  "num_tags": 3,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Uav laser scanning data (leaf-off 2026)",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/NBXHAI",
+  "authors": [
+    {
+      "author": "Dobelmann, Svenja",
+      "familyName": "Dobelmann",
+      "givenName": "Svenja",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Earth and Environmental Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Earth and Environmental Sciences",
+      "id": "04cbafce-78ee-40e6-9129-38ff6c9068df",
+      "name": "Earth and Environmental Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Lidar",
+      "id": "e74aad29-fcac-453d-ba45-ba5767b22943",
+      "name": "Lidar",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "ULS",
+      "id": "5e9e292b-e034-4e49-beb0-fc7f3aac7503",
+      "name": "ULS",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

@@ -1,0 +1,111 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/VKQ2WJ",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "e168c6e5-75e1-41b7-9583-fdb0bb9a63f3",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/licenses/by-sa/4.0",
+  "license_title": "http://creativecommons.org/licenses/by-sa/4.0",
+  "metadata_created": "2026-08-19T09:06:37.222116",
+  "metadata_modified": "2026-08-19T09:06:37.222123",
+  "name": "goe-doi-10-25625-vkq2wj",
+  "notes": "Export (XML) der Normdatensätze (Zeitschriften, Personen, Körperschaften, Systemstellen, Gattungsbegriffe, Orte [GeoNames]), die in den Projekten GJZ 18, IdRZ 18 und IdZ 18 verwendet werden --- EN: XML export of authority records (journals, persons, corporate bodies, classifications, genre terms, places [GeoNames]) used in the projects GJZ 18, IdRZ 18, and IdZ 18",
+  "num_resources": 0,
+  "num_tags": 6,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Normdatensätze",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/VKQ2WJ",
+  "authors": [
+    {
+      "author": "Gelehrte Journale und Zeitungen der Aufklärung",
+      "familyName": "",
+      "givenName": "",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Arts and Humanities"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Arts and Humanities",
+      "id": "54652921-523d-413f-b627-e3bd0306da33",
+      "name": "Arts and Humanities",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Johann Samuel Ersch",
+      "id": "db536a5a-0859-4757-b3fa-56d4c9d2db07",
+      "name": "Johann Samuel Ersch",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Krperschaft",
+      "id": "0620fde7-9921-4a78-9090-71d56bed3930",
+      "name": "Krperschaft",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Normdatei",
+      "id": "2eabd40e-ffe4-4315-9f3c-cc19fec63434",
+      "name": "Normdatei",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Person",
+      "id": "f61c870d-1c9a-46db-92b7-a7d779b10d3b",
+      "name": "Person",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Zeitschrift",
+      "id": "067e9a3c-0c1c-4850-99cc-41cb15bfeec8",
+      "name": "Zeitschrift",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

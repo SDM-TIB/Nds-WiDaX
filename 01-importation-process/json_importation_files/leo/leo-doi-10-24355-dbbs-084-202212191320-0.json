@@ -1,0 +1,119 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202212191320-0",
+  "doi_date_published": "2023",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "a7ecb547-a1d9-45fe-9521-ee75b787da92",
+  "isopen": false,
+  "license_id": "CC-BY-NC-SA-4.0",
+  "license_title": "CC-BY-NC-SA-4.0",
+  "metadata_created": "2026-11-04T12:36:11.605122",
+  "metadata_modified": "2026-11-04T12:36:11.605130",
+  "name": "leo-doi-10-24355-dbbs-084-202212191320-0",
+  "notes": "Fouling is a widely observed phenomenon during the operation of heat exchangers throughout different process industries and results in a significant loss of performance. Therefore, several research projects focus on different strategies to either mitigate, prevent or remove occurring deposits which requires both a profound knowledge about the underlying mechanisms, e.g. eposition of fouling layers, structural, mechanical and chemical characteristics, and a resilient method to detect fouling layers. To improve the understanding of relevant phenomena, especially for protein deposits, fouling was investigated in an optically accessible micro-structured heat exchanger. Occurring protein fouling layers were stained by supplying a blue dye into the heat exchanger channels and photographed with a DSLR for further evaluation. The image processing tool automatically detects the relevant image section, straightens it and creates a binary image, which contains colored and uncolored pixels for occupied and clean areas of the image section. Further details about the used setup can be found in Spiegel et al. 2022 (https://doi.org/10.1016/j.fbp.2022.05.010).",
+  "num_resources": 0,
+  "num_tags": 7,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2023",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Software - software",
+  "services_used_list": "",
+  "source_metadata_created": "2023",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Automated fouling image analysis",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202212191320-0",
+  "authors": [
+    {
+      "author": "Spiegel, Christoph",
+      "familyName": "Spiegel",
+      "givenName": "Christoph",
+      "orcid": "0000-0002-6983-1457"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00071805?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "005 Computer programming, programs & data"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "005 Programmierung",
+      "id": "a8f7552c-b59e-4a30-96b5-58f1f7405317",
+      "name": "005 Programmierung",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Daten",
+      "id": "7ee41e6d-e0c5-4207-a22b-975d364ba8d0",
+      "name": "Daten",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Fouling",
+      "id": "de01adbb-ca84-47bd-b882-ea919005d840",
+      "name": "Fouling",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Heat Exchanger",
+      "id": "ba476fd6-49a4-460a-a4a3-84cd147ff2f4",
+      "name": "Heat Exchanger",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Image",
+      "id": "ddbbc932-6d9e-4d2b-b87e-575fc401848c",
+      "name": "Image",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Programme",
+      "id": "146ef317-cf33-4b6a-b3f7-e1af12514b18",
+      "name": "Programme",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Python",
+      "id": "765b0803-e553-4957-8a02-8cab9457bec5",
+      "name": "Python",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

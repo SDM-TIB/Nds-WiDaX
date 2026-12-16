@@ -1,0 +1,149 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202003180800-0",
+  "doi_date_published": "2020",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "ccc628e0-e545-4468-9280-3060306755a4",
+  "isopen": false,
+  "license_id": "CC-BY-NC-SA-4.0",
+  "license_title": "CC-BY-NC-SA-4.0",
+  "metadata_created": "2026-11-04T12:36:17.856858",
+  "metadata_modified": "2026-11-04T12:36:17.856866",
+  "name": "leo-doi-10-24355-dbbs-084-202003180800-0",
+  "notes": "Based on eleven indicators, thirteen TOPOI, here understood as settlement types of similar characteristics, were found in two exemplary study regions in Lower Saxony, Germany revea-ling new insights into the interrelation of settlement units in an urban-rural context. The data is provided as a file geodata-base (.gdb) including two components, a file geodatabase table and a file geodatabase feature class. File geodatabase feature class contains shapes of the settlement units, the table cont-ains the classification in settlement types with the correspon-ding indicator values.",
+  "num_resources": 0,
+  "num_tags": 7,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2020",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2020",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Topoi – urban rural settlement types – version 1.0",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202003180800-0",
+  "authors": [
+    {
+      "author": "Carlow, Vanessa Miriam",
+      "familyName": "Carlow",
+      "givenName": "Vanessa",
+      "orcid": "0000-0003-0513-9717"
+    },
+    {
+      "author": "Mumm, Olaf",
+      "familyName": "Mumm",
+      "givenName": "Olaf",
+      "orcid": "0000-0001-6628-7874"
+    },
+    {
+      "author": "Neumann, Dirk",
+      "familyName": "Neumann",
+      "givenName": "Dirk",
+      "orcid": "0000-0002-2020-978X"
+    },
+    {
+      "author": "Sedrez, Maycon",
+      "familyName": "Sedrez",
+      "givenName": "Maycon",
+      "orcid": "0000-0002-0536-6816"
+    },
+    {
+      "author": "Zeringue, Ryan",
+      "familyName": "Zeringue",
+      "givenName": "Ryan",
+      "orcid": "0000-0002-9256-3403"
+    },
+    {
+      "author": "Institute for Sustainable Urbanism",
+      "familyName": "",
+      "givenName": "",
+      "orcid": ""
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00068609?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "550 Earth sciences & geology"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "550 Geowissenschaften",
+      "id": "69cc3d7a-e56a-4cb1-a3a3-ba8e95bebd7c",
+      "name": "550 Geowissenschaften",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Institute for Sustainable Urbanism",
+      "id": "1bad938b-c1d5-4015-9a56-029f49a3e3fd",
+      "name": "Institute for Sustainable Urbanism",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Lower Saxony",
+      "id": "ad8bc125-bf8b-4a3a-9412-45477b3f1d55",
+      "name": "Lower Saxony",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "TU Braunschweig",
+      "id": "1b616cd6-e343-4020-bc8a-8f8ac1589d70",
+      "name": "TU Braunschweig",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "classification of settlement types",
+      "id": "08a31cda-b347-4d25-aff2-fd567618080a",
+      "name": "classification of settlement types",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "geospatial analysis",
+      "id": "5bd8adad-a086-427a-8f49-c8ff2a5b6114",
+      "name": "geospatial analysis",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "urban-rural linkages",
+      "id": "e0c37849-d257-4d5a-94b4-823af052cbcf",
+      "name": "urban-rural linkages",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

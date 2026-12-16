@@ -1,0 +1,97 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/JA4XAT",
+  "doi_date_published": "2025",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "d3fbf3e1-c41a-47e4-a1ef-ea01bdfb44cc",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T08:56:52.810189",
+  "metadata_modified": "2026-08-19T08:56:52.810197",
+  "name": "goe-doi-10-25625-ja4xat",
+  "notes": "A dataset of collected O-H/O-D vibrational shifts of molecular complexes, based on gas phase IR data.",
+  "num_resources": 0,
+  "num_tags": 4,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2025",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2025",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Vibrational shifts library",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/JA4XAT",
+  "authors": [
+    {
+      "author": "Mata, Ricardo",
+      "familyName": "Mata",
+      "givenName": "Ricardo",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Chemistry"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Chemistry",
+      "id": "4b0af288-a727-469d-b9f1-1f54c5ccc30e",
+      "name": "Chemistry",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Fourier Transform Infrared",
+      "id": "3073e60e-1250-4585-81cb-518bfff139cd",
+      "name": "Fourier Transform Infrared",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Hydrogen Bonding",
+      "id": "1242cbff-ffc8-4861-9b9d-6ecb944e5283",
+      "name": "Hydrogen Bonding",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Spectroscopy",
+      "id": "fdee791b-2707-4678-9670-1afdc6a63db0",
+      "name": "Spectroscopy",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

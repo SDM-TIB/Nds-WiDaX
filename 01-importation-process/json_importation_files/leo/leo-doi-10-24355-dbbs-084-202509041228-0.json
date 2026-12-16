@@ -1,0 +1,145 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202509041228-0",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "badea1d5-5181-410a-9a12-73ef75a2bdac",
+  "isopen": false,
+  "license_id": "CC-BY-NC-4.0",
+  "license_title": "CC-BY-NC-4.0",
+  "metadata_created": "2026-11-04T12:35:44.799377",
+  "metadata_modified": "2026-11-04T12:35:44.799387",
+  "name": "leo-doi-10-24355-dbbs-084-202509041228-0",
+  "notes": "Offshore structures are subject to marine biofouling, which increases the surface roughness and thus loads on the structures. This dataset provides high-resolution point clouds of cylinders overgrown by marine biofouling, enabling analysis through spatial statistics. The dataset contains point clouds of eleven stainless steel cylinders positioned in the Jade Bight and submerged for 28-29 months for biofouling to populate the surfaces. The cylinders were 65 cm long and varied in diameter (D = 27.3; 10.2 cm). The cylinders were positioned at two pontoons, A and B, approximately 1 and 2 km from the shoreline, respectively. Each pontoon was equipped with six cylinders. The cylinders were permanently submerged at least 1.0 m below the water surface. One cylinder got lost due to heavy corrosion. Point clouds were generated using close-range structure-from-motion (SfM) photogrammetry using hand-held cameras. Each point cloud was generated from 191 – 350 photographs with an overlap of >90%. L and I-shaped reference bars were placed around each sample to aid 3D reconstruction. Image processing and 3D model reconstruction were performed using Agishoft Metashape Professional (v2.0.1). The point clouds consist of 2435216 – 3771036 and 4502453 – 5599009 points for the cylinders with diameters of 10.2 and 27.3 cm, respectively.",
+  "num_resources": 0,
+  "num_tags": 4,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Point clouds of cylinders overgrown by marine biofouling",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202509041228-0",
+  "authors": [
+    {
+      "author": "Jobs, Darion",
+      "familyName": "Jobs",
+      "givenName": "Darion",
+      "orcid": "0009-0009-2749-6783"
+    },
+    {
+      "author": "Krautwald, Clemens",
+      "familyName": "Krautwald",
+      "givenName": "Clemens",
+      "orcid": "0000-0001-8928-1352"
+    },
+    {
+      "author": "Hitzegrad, Jan",
+      "familyName": "Hitzegrad",
+      "givenName": "Jan",
+      "orcid": "0000-0003-2895-6103"
+    },
+    {
+      "author": "Busch, Henri",
+      "familyName": "Busch",
+      "givenName": "Henri",
+      "orcid": "0009-0004-3543-4762"
+    },
+    {
+      "author": "Schweiger, Constantin",
+      "familyName": "Schweiger",
+      "givenName": "Constantin",
+      "orcid": "0000-0001-6770-9776"
+    },
+    {
+      "author": "Windt, Christian",
+      "familyName": "Windt",
+      "givenName": "Christian",
+      "orcid": "0000-0001-5301-6653"
+    },
+    {
+      "author": "Schürenkamp, David",
+      "familyName": "Schürenkamp",
+      "givenName": "David",
+      "orcid": "0000-0002-9822-586X"
+    },
+    {
+      "author": "Goseberg, Nils",
+      "familyName": "Goseberg",
+      "givenName": "Nils",
+      "orcid": "0000-0002-1550-3001"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00079139?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    },
+    {
+      "identifier": "10.3389/fbuil.2026.1832922",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "627 Hydraulic engineering"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "627 Wasserbau",
+      "id": "a70445fd-ba9c-4d2c-a073-5c244b9cd1d8",
+      "name": "627 Wasserbau",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Biofouling",
+      "id": "aa04937c-2f81-41a0-8042-9e78c7ad09ee",
+      "name": "Biofouling",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Offshorebauwerk",
+      "id": "47f70008-d7c4-4e03-830c-ae66315f97e8",
+      "name": "Offshorebauwerk",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Photogrammetry",
+      "id": "51049b73-3675-4eb0-b224-4e71063190b4",
+      "name": "Photogrammetry",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

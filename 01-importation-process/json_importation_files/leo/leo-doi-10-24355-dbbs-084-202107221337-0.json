@@ -1,0 +1,125 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202107221337-0",
+  "doi_date_published": "2021",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "25e502df-e85d-4358-8cfc-037f7b7a05d5",
+  "isopen": false,
+  "license_id": "",
+  "license_title": "",
+  "metadata_created": "2026-11-04T12:36:16.444462",
+  "metadata_modified": "2026-11-04T12:36:16.444469",
+  "name": "leo-doi-10-24355-dbbs-084-202107221337-0",
+  "notes": "Please contact the authors Agnes Straaten (agnes.straaten@tu-braunschweig.de) or Stephan Weber (s.weber@tu-braunschweig.de) to make a request for the research data. Size-resolved particle number fluxes in the size range 10 nm < particle diameter (Dp) < 200 nm were measured over a 3-year period (April 2017 - March 2020) using the eddy covariance technique at an urban site in Berlin, Germany. The observations indicated the site as a net source of particles with a median total particle number flux of FTNC = 0.86 x 108 m-2 s-1. The turbulent surface-atmosphere exchange of particles was clearly dominated by ultrafine particles (Dp < 100 nm) with a share of 96 % of total particle number flux (FUFP = 0.83 x 108 m-2 s-1). Annual estimates of median FTNC and FUFP slightly decreased by - 9.6 % (- 8.9 % for FUFP) from the first to the second observation year and a further - 5.9 % (- 6.1 % for FUFP) from the second to the third year. The annual variation might be due to different reasons such as variation of flux footprints in the individual years, a slight reduction of traffic intensity in the third year or progressive transition of the vehicle fleet towards a higher share of low-emission standards or electric drive. Size resolved measurements illustrated events of bidirectional fluxes, i.e. simultaneous emission and deposition fluxes within the size spectrum, which occurred more often in spring, late summer and autumn than in winter. Multi-year observations of size-resolved particle fluxes proved to be important for deeper understanding of particle exchange processes with the urban surface and the pronounced influence of traffic at this urban site. This dataset provides the presented data in the below mentioned research article Straaten & Weber (2021). For further details please take a look into that article.",
+  "num_resources": 0,
+  "num_tags": 7,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2021",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2021",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Three years of size-resolved eddy-covariance particle number flux measurements in berlin, germany",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202107221337-0",
+  "authors": [
+    {
+      "author": "Straaten, Agnes",
+      "familyName": "Straaten",
+      "givenName": "Agnes",
+      "orcid": "0000-0002-4339-1529"
+    },
+    {
+      "author": "Weber, Stephan",
+      "familyName": "Weber",
+      "givenName": "Stephan",
+      "orcid": "0000-0003-0335-4691"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00069675?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "550 Earth sciences & geology"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "3-year period",
+      "id": "af9ba177-cfe8-4ad0-ac1a-976cd7f1f62d",
+      "name": "3-year period",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "550 Geowissenschaften",
+      "id": "69cc3d7a-e56a-4cb1-a3a3-ba8e95bebd7c",
+      "name": "550 Geowissenschaften",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Berlin",
+      "id": "e908a8d7-efee-4cc9-b539-56e4644f5fc8",
+      "name": "Berlin",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Size-resolved particle number fluxes",
+      "id": "2cb8a8bf-6af3-4f61-9200-502fb8357a92",
+      "name": "Size-resolved particle number fluxes",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "eddy covariance",
+      "id": "8b1d68ce-b639-4df3-8bb2-c5eededb2277",
+      "name": "eddy covariance",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "ultrafine",
+      "id": "ada92760-2785-4258-8aad-2eb56c59a317",
+      "name": "ultrafine",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "urban site",
+      "id": "ddf003fc-5f24-461f-8612-29cc492a8e2b",
+      "name": "urban site",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

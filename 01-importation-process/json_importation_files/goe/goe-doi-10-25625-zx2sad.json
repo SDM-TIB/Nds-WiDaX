@@ -1,0 +1,97 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/ZX2SAD",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "b266a85f-f14d-472e-b2f4-74b42ca6809c",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+  "license_title": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+  "metadata_created": "2026-08-19T09:02:58.973883",
+  "metadata_modified": "2026-08-19T09:02:58.973889",
+  "name": "goe-doi-10-25625-zx2sad",
+  "notes": "The dataset comprises structured developmental behavioral data obtained from a decision-experiment study with 165 children aged 4 to 7 years examining performance on true belief (TB) and false belief (FB) theory-of-mind tasks. It includes trial-level choice and accuracy data for both TB and FB tasks under standard and pragmatically modified experimental conditions designed to isolate competence versus performance limitations. The dataset contains binary and categorical response outcomes for each trial, task condition labels indicating task version and modification type, age group identifiers, and participant identifiers enabling cross-sectional comparisons. Participant demographic information (age in months, gender), detailed task sequencing metadata, and complete metadata on experimental design, task materials, pragmatic modification procedures, and scoring criteria are provided. Data were collected under standardized developmental testing protocols and enable reproducible analyses of children’s theory-of-mind performance, the impact of pragmatic task factors, and age-related changes in mental state reasoning from early to middle childhood.",
+  "num_resources": 0,
+  "num_tags": 2,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Why do children from age four fail true belief tasks? a decision experiment testing competence versus performance limitation accounts",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/ZX2SAD",
+  "authors": [
+    {
+      "author": "Schidelko, Lydia Paulin",
+      "familyName": "Schidelko",
+      "givenName": "Lydia Paulin",
+      "orcid": ""
+    },
+    {
+      "author": "Rakoczy, Hannes",
+      "familyName": "Rakoczy",
+      "givenName": "Hannes",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.1111/cogs.70069",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": "Schidelko, Lydia Paulin, and Hannes Rakoczy. \"Why Do Children From Age 4 Fail True Belief Tasks? A Decision Experiment Testing Competence Versus Performance Limitation Accounts.\" ​Cognitive Science 49, no. 6 (2025): e70069. ​https://doi.org/10.1111/cogs.70069."
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Medicine, Health and Life Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Health and Life Sciences",
+      "id": "ce910145-7c67-457e-8ea9-19de404c9eae",
+      "name": "Health and Life Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Medicine",
+      "id": "6ddf2cb3-ea3c-41ba-9d26-2fb4479fbc7c",
+      "name": "Medicine",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

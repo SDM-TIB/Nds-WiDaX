@@ -1,0 +1,131 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202610291013-0",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "e2d8ffc9-b539-4d28-a41b-751dcbc40546",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:35:37.446711",
+  "metadata_modified": "2026-11-04T12:35:37.446717",
+  "name": "leo-doi-10-24355-dbbs-084-202610291013-0",
+  "notes": "This dataset supports an experimental study of the compressive capacity of concrete dry joints produced by shotcrete, extrusion and particle-bed additive manufacturing with robotic subtractive finishing. It includes original evaluation workbooks, a combined research-data workbook, numerical curve data recovered from stored spreadsheet charts, and supporting PDFs containing curves, joint geometry, test photographs and finite-element visualisations. The data cover monolithic specimens and smooth, triangular, truncated-pyramid and arc joints with milled, sawn or as-printed interfaces. Available evaluations contain 99 individual compression records across 33 configuration groups, together with strain-channel records, scan metrics and material information. Source references, missing records and differences between the supplied files and the publication are documented. Native simulation models and complete raw sensor logs are not included.",
+  "num_resources": 0,
+  "num_tags": 7,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Dataset supporting “compressive capacity of concrete dry joints across shotcrete, extrusion, and particle-bed additive manufacturing with robotic subtractive finishing”",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202610291013-0",
+  "authors": [
+    {
+      "author": "Baghdadi, Abtin",
+      "familyName": "Baghdadi",
+      "givenName": "Abtin",
+      "orcid": "0000-0003-1259-6174"
+    },
+    {
+      "author": "Dörrie, Robin",
+      "familyName": "Doerrie",
+      "givenName": "Robin",
+      "orcid": "0000-0001-8473-7219"
+    },
+    {
+      "author": "Kloft, Harald",
+      "familyName": "Kloft",
+      "givenName": "Harald",
+      "orcid": "0000-0003-4891-869X"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00080371?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "624 Civil engineering"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "624 Bauingenieurwesen",
+      "id": "705bac9e-dbe2-4579-9feb-7a819551b254",
+      "name": "624 Bauingenieurwesen",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Building Material",
+      "id": "fc1afaa0-8295-482b-b972-73ef784204c8",
+      "name": "Building Material",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Calcium-based cement",
+      "id": "49729cff-5762-4474-871c-07b0c852064f",
+      "name": "Calcium-based cement",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Concrete",
+      "id": "de911282-4753-4744-9688-068e2fa9f8bf",
+      "name": "Concrete",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Ingenieurbauten",
+      "id": "f919e6bc-7139-4283-9831-3356aafaf109",
+      "name": "Ingenieurbauten",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Konstruktionswerkstoff",
+      "id": "b3885689-4183-49b9-b8ba-b66c472c6148",
+      "name": "Konstruktionswerkstoff",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Verbundwerkstoff",
+      "id": "10033eba-b19e-4148-bf83-3cc9ae8991e3",
+      "name": "Verbundwerkstoff",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

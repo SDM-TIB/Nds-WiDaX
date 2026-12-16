@@ -1,0 +1,125 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/2CKLC2",
+  "doi_date_published": "2025",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "4434de25-48de-47c9-b42d-d29b7b1303af",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/licenses/by-sa/4.0",
+  "license_title": "http://creativecommons.org/licenses/by-sa/4.0",
+  "metadata_created": "2026-07-21T10:48:57.482959",
+  "metadata_modified": "2026-08-19T08:58:55.617269",
+  "name": "goe-doi-10-25625-2cklc2",
+  "notes": "The raw SQL dump from our MySQL database",
+  "num_resources": 0,
+  "num_tags": 6,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GRO.data (Göttingen University)",
+    "type": "organization",
+    "description": "As one of Germany’s oldest and most research-intensive universities, the **[University of Göttingen](https://uni-goettingen.de/)** is a major center for scientific excellence across natural sciences, mathematics, medicine, and the humanities. With a long-standing tradition of innovation and discovery, the university hosts numerous nationally and internationally funded research projects. It actively supports data stewardship, open science, and the long-term preservation of research data in compliance with FAIR principles.\r\n\r\n**[Göttingen Research Online Data (GRO.data)](https://data.goettingen-research-online.de/dataverse/gro)** is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the [Göttingen eResearch Alliance](https://www.eresearch.uni-goettingen.de/), a joint group of [SUB](https://www.sub.uni-goettingen.de/) and [GWDG](https://www.gwdg.de/).",
+    "image_url": "2026-11-04-125521.168375goettingen-logo.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2025",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "source_metadata_created": "2025",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Qumran digital mariadb database",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/2CKLC2",
+  "authors": [
+    {
+      "author": "Brown-deVost, Bronson",
+      "familyName": "Brown-deVost",
+      "givenName": "Bronson",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.1515/9783110534139",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": "Hebräisches und aramäisches Wörterbuch zu den Texten vom Toten Meer Einschließlich der Manuskripte aus der Kairoer Geniza Band 1 Aleph – Beth"
+    },
+    {
+      "identifier": "https://doi.org/10.1515/9783110611182",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": "Hebräisches und aramäisches Wörterbuch zu den Texten vom Toten Meer Einschließlich der Manuskripte aus der Kairoer Geniza Band 2 Gimmel – Zajin"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Arts and Humanities"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Arts and Humanities",
+      "id": "54652921-523d-413f-b627-e3bd0306da33",
+      "name": "Arts and Humanities",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "sh85013684",
+      "id": "8c58dac9-c042-4482-aee2-4b031352c568",
+      "name": "sh85013684",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "sh85080688",
+      "id": "251e7177-ae60-4053-971c-4dec41ecc40f",
+      "name": "sh85080688",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "sh85080689",
+      "id": "870d50ca-c630-4ac7-90ce-c945c5714081",
+      "name": "sh85080689",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "sh85080722",
+      "id": "66641cae-b271-4ddd-b008-8fc691a23e3a",
+      "name": "sh85080722",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "sh88000377",
+      "id": "867a9480-d02f-47be-9d5b-803fe578653b",
+      "name": "sh88000377",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": [],
+  "services_used_list": ""
+}

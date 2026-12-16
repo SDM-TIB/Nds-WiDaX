@@ -1,0 +1,124 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202212191051-0",
+  "doi_date_published": "2023",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "d601d6a1-257e-44cf-b647-848914d294cc",
+  "isopen": false,
+  "license_id": "MIT-License",
+  "license_title": "MIT-License",
+  "metadata_created": "2026-11-04T12:36:11.753316",
+  "metadata_modified": "2026-11-04T12:36:11.753322",
+  "name": "leo-doi-10-24355-dbbs-084-202212191051-0",
+  "notes": "Byzantine fault tolerant (BFT) protocols have previously been developed mainly in C or Java. C offers high performance but is more error-prone, leading to more potential Byzantine faults, whereas Java offers memory safety at the cost of performance. The Rust programming language combines the performance advantages of C with safe memory management, and newer releases now enable the implementation of complex, non-blocking asynchronous frameworks, as is needed for efficient BFT frameworks. This archive contains Themis a BFT framework implementation in Rust.",
+  "num_resources": 0,
+  "num_tags": 6,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2023",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Software - software",
+  "services_used_list": "",
+  "source_metadata_created": "2023",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Themis: bft framework written in rust + pbft implementation",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202212191051-0",
+  "authors": [
+    {
+      "author": "Schwarz-Rüsch, Signe",
+      "familyName": "Schwarz-Rüsch",
+      "givenName": "Signe",
+      "orcid": "0000-0002-6305-1943"
+    },
+    {
+      "author": "Kai, Bleeke",
+      "familyName": "Kai",
+      "givenName": "Bleeke",
+      "orcid": "0000-0001-6262-305X"
+    },
+    {
+      "author": "Kapitza, Rüdiger",
+      "familyName": "Kapitza",
+      "givenName": "Rüdiger",
+      "orcid": "0000-0002-8116-7763"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00071804?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "005 Computer programming, programs & data"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "005 Programmierung",
+      "id": "a8f7552c-b59e-4a30-96b5-58f1f7405317",
+      "name": "005 Programmierung",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Byzantine fault tolerance",
+      "id": "46912a68-3b7a-43c5-b6c0-41f92f54af52",
+      "name": "Byzantine fault tolerance",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Consensus",
+      "id": "bab63581-9920-4eb9-9fdd-c2468df47c5d",
+      "name": "Consensus",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Daten",
+      "id": "7ee41e6d-e0c5-4207-a22b-975d364ba8d0",
+      "name": "Daten",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Programme",
+      "id": "146ef317-cf33-4b6a-b3f7-e1af12514b18",
+      "name": "Programme",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Rust",
+      "id": "61ae4198-7d7f-4ef3-acfb-9a6207ab51c3",
+      "name": "Rust",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

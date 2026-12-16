@@ -1,0 +1,104 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202403151154-0",
+  "doi_date_published": "2024",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "2ca08928-12e8-4cc7-917b-8ca6a06bd819",
+  "isopen": false,
+  "license_id": "",
+  "license_title": "",
+  "metadata_created": "2026-11-04T12:36:06.332436",
+  "metadata_modified": "2026-11-04T12:36:06.332444",
+  "name": "leo-doi-10-24355-dbbs-084-202403151154-0",
+  "notes": "The dataset contains the software publication artifacts for the software \"elPaSo Research - Elementary parallel solver research module for high performance vibroacoustic simulations\" versioned 24.03.2. The research code “Elementary Parallel Solver (elPaSo)” is the in-house vibroacoustic simulation tool constantly developed since 1996 at TU Braunschweig, presently extended and maintained by the Institute for Acoustics and Dynamics (InAD), TU Braunschweig, Germany. The tool has been used extensively for research and teaching for many years. The current elPaSo project, written in C++, includes advanced computational methods for performing vibroacoustic simulations extending the functionalities of elPaSo Core module. Model order reduction implementations are also available as a part of this research code.",
+  "num_resources": 0,
+  "num_tags": 4,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2024",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Software - software",
+  "services_used_list": "",
+  "source_metadata_created": "2024",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Elpaso research - elementary parallel solver research module for high performance vibroacoustic simulations",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202403151154-0",
+  "authors": [
+    {
+      "author": "Sreekumar, Harikrishnan K.",
+      "familyName": "Sreekumar",
+      "givenName": "Harikrishnan K.",
+      "orcid": "0000-0001-9803-7968"
+    },
+    {
+      "author": "Langer, Sabine",
+      "familyName": "Langer",
+      "givenName": "Sabine",
+      "orcid": "0000-0002-5814-044X"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00076767?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "620 Engineering"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "620 Ingenieurwissenschaften",
+      "id": "5aa4b1b8-153b-48b6-b91e-3d94716b65fb",
+      "name": "620 Ingenieurwissenschaften",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "High Performance Computing",
+      "id": "3b0beffb-d5bb-4a93-a388-9a9b3089ab04",
+      "name": "High Performance Computing",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Vibroacoustics",
+      "id": "c42d6000-0a85-4ecf-8973-1462de3eae4f",
+      "name": "Vibroacoustics",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "elPaSo",
+      "id": "40d44c69-a927-4b13-ab97-09663ba567f8",
+      "name": "elPaSo",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

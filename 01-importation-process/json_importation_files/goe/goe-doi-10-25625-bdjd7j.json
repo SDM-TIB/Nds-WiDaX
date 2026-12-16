@@ -1,0 +1,122 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/BDJD7J",
+  "doi_date_published": "2021",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "376aae42-5ec0-42e6-9eee-a87bf515afed",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T08:56:56.125851",
+  "metadata_modified": "2026-08-19T08:56:56.125861",
+  "name": "goe-doi-10-25625-bdjd7j",
+  "notes": "This dataset contains a Docker image for reproducing the numerical experiments in the PhD thesis Title: Learned infinite elements for helioseismology Author: Janosch Preuß Advisors: Prof. Christoph Lehrenfeld, Prof. Thorsten Hohage, Dr. Damien Fournier Doctoral programme: Georg-August University School of Science (GAUSS) It includes all software and most of the data for the reproduction. To keep the image of a reasonable size, the remaining data has been uploaded in the following datasets on GRO.data: Learned IE thesis: Comparison of different atmospheric models for helioseismology Learned IE thesis: Comparison of transparent boundary conditions for the Atmo model Learned IE thesis: Transparent boundary conditions for the VAL-C model There is no need for action from the user here since the docker image contains scripts which automatically download this data for further postprocessing if required. The image was built based on the github repository https://gitlab.gwdg.de/learned_infinite_elements/diss_jp_repro at commit: ac895f4a341444e5eb186d93276345578ef765a1. The tarball diss_jp_repro.tar.gz contains an archive of this repository. A README file is included in the repository as well as in the docker image learnedIE_diss_repro.tar, which contains detailed instructions (which commands to execute and so on) on how to obtain the results given in the thesis. An online version of the README file can be found here. The image can additionally be found on Docker Hub: janosch2888/diss_jp:191021. Important note: If you have a problem with downloading the docker image, please use the alternative URL https://data.goettingen-research-online.de/download/learnedIE_diss_repro.tar .",
+  "num_resources": 0,
+  "num_tags": 7,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2021",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2021",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Learned ie thesis: docker image",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/BDJD7J",
+  "authors": [
+    {
+      "author": "Preuß, Janosch",
+      "familyName": "Preuß",
+      "givenName": "Janosch",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Astronomy and Astrophysics"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Mathematical Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "33C10",
+      "id": "cade8288-8dc1-49a9-afe7-8412166d419b",
+      "name": "33C10",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "35J05",
+      "id": "7c39023d-030c-484e-a744-23d0ddc61e6a",
+      "name": "35J05",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "35L05",
+      "id": "fbed03ed-d5ba-48be-8eb1-8e1ba72c7b54",
+      "name": "35L05",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "65N30",
+      "id": "d98ffdd1-1db8-4d87-adca-6dc6b4b05985",
+      "name": "65N30",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "85-08",
+      "id": "7aa422fa-e6ef-4852-900b-4d305e2315cb",
+      "name": "85-08",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Astronomy and Astrophysics",
+      "id": "0568bd1d-ded8-4a12-9e2b-3f9b6b8c45f4",
+      "name": "Astronomy and Astrophysics",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Mathematical Sciences",
+      "id": "ffa85625-cd90-4086-b70a-1f9d954f9ad4",
+      "name": "Mathematical Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

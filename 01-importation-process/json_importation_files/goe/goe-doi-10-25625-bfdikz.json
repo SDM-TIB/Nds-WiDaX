@@ -1,0 +1,124 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/BFDIKZ",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "da3b7ed6-7c58-47d4-907d-d6e54b9a69b6",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/licenses/by/4.0",
+  "license_title": "http://creativecommons.org/licenses/by/4.0",
+  "metadata_created": "2026-08-19T09:06:31.081797",
+  "metadata_modified": "2026-08-19T09:06:31.081802",
+  "name": "goe-doi-10-25625-bfdikz",
+  "notes": "This dataset presents a curated set of representative reactions from organic synthesis. For every reaction the optimized reactant and product structures are provided, as well as the log files to ensure transparency & reproducibility. Extensive metadata information is provided to improve general reusability and potentially use in automated workflows. The set was originally created to test double-ended methods for the description of reaction pathways representative of lab chemistry.",
+  "num_resources": 0,
+  "num_tags": 7,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "General reactivity indexed chemistry (grinch) dataset",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/BFDIKZ",
+  "authors": [
+    {
+      "author": "Mücke, Maike",
+      "familyName": "Mücke",
+      "givenName": "Maike",
+      "orcid": ""
+    },
+    {
+      "author": "Mata, Ricardo A.",
+      "familyName": "Mata",
+      "givenName": "Ricardo A.",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Chemistry"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Chemistry",
+      "id": "4b0af288-a727-469d-b9f1-1f54c5ccc30e",
+      "name": "Chemistry",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Computational chemistry",
+      "id": "5c76dedb-dbc9-4d92-accf-98a24a5d8a1d",
+      "name": "Computational chemistry",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "DielsAlder reaction",
+      "id": "1e8884b9-e46e-45d8-b481-3a2fe2d80e66",
+      "name": "DielsAlder reaction",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "molecular conformation",
+      "id": "b34d2a04-9123-4455-9037-8c3bb6ec83b3",
+      "name": "molecular conformation",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "reaction mechanism",
+      "id": "b479d771-c1d9-43b2-9ed2-42ee32707a57",
+      "name": "reaction mechanism",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "ring-forming reaction",
+      "id": "a5ba5fbb-1988-40f5-991a-8c53b0d925f8",
+      "name": "ring-forming reaction",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "water",
+      "id": "e67b55d6-fd09-4e0e-a24b-7dbabaaef30e",
+      "name": "water",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

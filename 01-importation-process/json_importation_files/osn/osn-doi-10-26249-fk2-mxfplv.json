@@ -1,0 +1,101 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.26249/FK2/MXFPLV",
+  "doi_date_published": "2022",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "b17a0fe6-b318-4422-a6ff-ab1c993ffd22",
+  "isopen": false,
+  "license_id": "CC0",
+  "license_title": "CC0",
+  "metadata_created": "2026-11-04T11:33:49.017948",
+  "metadata_modified": "2026-11-04T11:33:49.017957",
+  "name": "osn-doi-10-26249-fk2-mxfplv",
+  "notes": "This repository contains the computed runtimes of state-of-the-art horizontal visibility algorithms for synthetic and empirical time series. The provided Python code was used to compute the runtime data and includes implementations of various horizontal visibility algorithms. The main contribution is a newly developed algorithm that extends the fast weighted horizontal visibility algorithm of Zhu et al. . The proposed algorithm works efficiently on streamed data, is multi-processing capable, and has linear runtime in the worst case.",
+  "num_resources": 0,
+  "num_tags": 3,
+  "organization": {
+    "id": "b37e15bb-c685-427a-81d7-0def68b039f8",
+    "name": "osnadata",
+    "title": "osnaData (The Research Data Repository of the Osnabrück University)",
+    "type": "organization",
+    "description": "The Research Data Repository of the Osnabrück University.",
+    "image_url": "logo-osnaData.png",
+    "created": "2026-11-04T11:33:41.097753",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "b37e15bb-c685-427a-81d7-0def68b039f8",
+  "private": false,
+  "publication_year": "2022",
+  "repository_name": "osnaData (The Research Data Repository of the Osnabrück University)",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2022",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Runtime data of horizontal visibility algorithms for synthetic and empirical time series",
+  "type": "dataset",
+  "url": "https://doi.org/10.26249/FK2/MXFPLV",
+  "authors": [
+    {
+      "author": "Schmidt, Jonas",
+      "familyName": "Schmidt",
+      "givenName": "Jonas",
+      "orcid": ""
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Computer and Information Science"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Graph Theory"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Computational Complexity Theory"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Horizontal Visibility Graphs"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "004 - Data processing, computer science"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Computational Complexity Theory",
+      "id": "e2874f2d-f230-4acb-a4e7-e9ad7575ec12",
+      "name": "Computational Complexity Theory",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Graph Theory",
+      "id": "503f6ab3-93a7-46ad-8371-4d997019e2f0",
+      "name": "Graph Theory",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Horizontal Visibility Graphs",
+      "id": "86d979d0-7789-454b-a7ee-2dda9a4d6078",
+      "name": "Horizontal Visibility Graphs",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

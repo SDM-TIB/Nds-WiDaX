@@ -1,0 +1,129 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202509160932-0",
+  "doi_date_published": "2025",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "cd4b1598-cad6-427d-8737-19447d48467d",
+  "isopen": false,
+  "license_id": "CC-BY-SA-4.0",
+  "license_title": "CC-BY-SA-4.0",
+  "metadata_created": "2026-11-04T12:35:44.077260",
+  "metadata_modified": "2026-11-04T12:35:44.077266",
+  "name": "leo-doi-10-24355-dbbs-084-202509160932-0",
+  "notes": "Discharge data at the sluice Dangaster Siel. Dangaster Siel runs the inland drainage system of an area about 329 square kilometers near city of Dangast. To model future impacts of climate change and create adaptation strategies of the drainage system, discharge data from the drainage Areas are crucial to calibrate and validate hydrological models. This Dataset can be used as a basis for hydrological modeling in the coastal Areas of lower saxony.",
+  "num_resources": 0,
+  "num_tags": 5,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2025",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2025",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Sluice and pumping station monitoring on the coast of lower saxony – dangaster siel",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202509160932-0",
+  "authors": [
+    {
+      "author": "Hilgendorff, Jan-Hendrik",
+      "familyName": "Hilgendorff",
+      "givenName": "Jan-Hendrik",
+      "orcid": ""
+    },
+    {
+      "author": "Langmann, Tobias",
+      "familyName": "Langmann",
+      "givenName": "Tobias",
+      "orcid": ""
+    },
+    {
+      "author": "Müller, Henning",
+      "familyName": "Müller",
+      "givenName": "Henning",
+      "orcid": ""
+    },
+    {
+      "author": "Schöniger, Hans Matthias",
+      "familyName": "Schöniger",
+      "givenName": "Hans",
+      "orcid": ""
+    },
+    {
+      "author": "Schröter, Kai",
+      "familyName": "Schröter",
+      "givenName": "Kai",
+      "orcid": "0000-0002-3173-7019"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00079170?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "551 Geology, hydrology & meteorology"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "551 Geologie",
+      "id": "0475753b-0908-4d43-a1c9-8db05f76dbde",
+      "name": "551 Geologie",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Hydrologie",
+      "id": "d297260d-7442-4c6d-9ce8-918ce8b32104",
+      "name": "Hydrologie",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Meteorologie",
+      "id": "42fa9642-80fc-449f-b2bc-e25db925e223",
+      "name": "Meteorologie",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "inland drainage system",
+      "id": "beb7842a-9f46-4521-a940-12f5f2258555",
+      "name": "inland drainage system",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "water discharge",
+      "id": "55a26454-4980-499b-a39d-1a18f9ab3104",
+      "name": "water discharge",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

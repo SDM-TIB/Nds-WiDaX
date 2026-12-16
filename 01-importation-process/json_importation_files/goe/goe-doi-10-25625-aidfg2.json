@@ -1,0 +1,112 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/AIDFG2",
+  "doi_date_published": "2022",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "517e12f6-de0f-4b37-9c67-833536699cef",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:02:55.265786",
+  "metadata_modified": "2026-08-19T09:02:55.265791",
+  "name": "goe-doi-10-25625-aidfg2",
+  "notes": "Raster models of NDVI over the PTPN 6 estate (Area 1), Batanghari regency (Area 2), Harapan rainforest protected area (Area 3), and Sarolangun regency (Area 4), in Jambi, Sumatra, Indonesia. Pixel size: 1m. Geographic Coordinate System: EPSG 32748.",
+  "num_resources": 0,
+  "num_tags": 3,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2022",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2022",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Normalized difference vegetation indices (ndvis) at 1 m resolution",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/AIDFG2",
+  "authors": [
+    {
+      "author": "Camarretta, Nicolo",
+      "familyName": "Camarretta",
+      "givenName": "Nicolo",
+      "orcid": ""
+    },
+    {
+      "author": "Knohl, Alexander",
+      "familyName": "Knohl",
+      "givenName": "Alexander",
+      "orcid": ""
+    },
+    {
+      "author": "Erasmi, Stefan",
+      "familyName": "Erasmi",
+      "givenName": "Stefan",
+      "orcid": ""
+    },
+    {
+      "author": "Schlund, Michael",
+      "familyName": "Schlund",
+      "givenName": "Michael",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Agricultural Sciences"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Earth and Environmental Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Agricultural Sciences",
+      "id": "59bd2991-1433-4205-8489-ab50dc6b5af5",
+      "name": "Agricultural Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Earth and Environmental Sciences",
+      "id": "04cbafce-78ee-40e6-9129-38ff6c9068df",
+      "name": "Earth and Environmental Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "NDVI",
+      "id": "0e2a4fb6-13e7-4b37-a4b9-bc943d4987ee",
+      "name": "NDVI",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

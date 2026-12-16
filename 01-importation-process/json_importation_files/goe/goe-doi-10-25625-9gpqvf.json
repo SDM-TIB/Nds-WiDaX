@@ -1,0 +1,84 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/9GPQVF",
+  "doi_date_published": "2025",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "5013d0a9-0bea-4e46-9bf7-2611bbd72ed4",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-07-21T12:30:44.282175",
+  "metadata_modified": "2026-08-19T09:01:00.027033",
+  "name": "goe-doi-10-25625-9gpqvf",
+  "notes": "Data and code from \"Effects of mixed forests and introduced Douglas-fir on the dynamics of European beech seeds and seedlings\" Information about seed survival, seed germination and seedling survival of European beech - Fagus sylvatica. Experiments were performed on 12 forests in northern Germany in 2022 and 2023. Variables correlated to seed and seedling dynamics were: small mammal abundance (voles and mice), ungulate access, seed production, seed burial, canopy cover, distance to nearest adult tree, seedling aggregation, understory density, browsing damage, soil properties, and basal areas of Norway Spruce European beech, and Douglas fir. Please check Readme for detailed information on variables Code is on R language. Simply unpack the rar file and click on the R Project. We recommend running the scripts in the same order as in the 'Scripts' folder.",
+  "num_resources": 0,
+  "num_tags": 1,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GRO.data (Göttingen University)",
+    "type": "organization",
+    "description": "As one of Germany’s oldest and most research-intensive universities, the **[University of Göttingen](https://uni-goettingen.de/)** is a major center for scientific excellence across natural sciences, mathematics, medicine, and the humanities. With a long-standing tradition of innovation and discovery, the university hosts numerous nationally and internationally funded research projects. It actively supports data stewardship, open science, and the long-term preservation of research data in compliance with FAIR principles.\r\n\r\n**[Göttingen Research Online Data (GRO.data)](https://data.goettingen-research-online.de/dataverse/gro)** is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the [Göttingen eResearch Alliance](https://www.eresearch.uni-goettingen.de/), a joint group of [SUB](https://www.sub.uni-goettingen.de/) and [GWDG](https://www.gwdg.de/).",
+    "image_url": "2026-11-04-125521.168375goettingen-logo.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2025",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "source_metadata_created": "2025",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Data and code from \"effects of mixed forests and introduced douglas-fir on the dynamics of european beech seeds and seedlings\"",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/9GPQVF",
+  "authors": [
+    {
+      "author": "Uchoa Mittelman, Pedro",
+      "familyName": "Uchoa Mittelman",
+      "givenName": "Pedro",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.1016/j.foreco.2025.122766",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": "Mittelman &amp; Balkenhol, 2025 Effects of mixed forests and introduced Douglas-fir on the dynamics of European beech seeds and seedlings. Forest Ecology and Management"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Earth and Environmental Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Earth and Environmental Sciences",
+      "id": "04cbafce-78ee-40e6-9129-38ff6c9068df",
+      "name": "Earth and Environmental Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": [],
+  "services_used_list": ""
+}

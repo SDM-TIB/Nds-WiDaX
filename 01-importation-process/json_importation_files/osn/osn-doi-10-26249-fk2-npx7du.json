@@ -1,0 +1,78 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.26249/FK2/NPX7DU",
+  "doi_date_published": "2024",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "90a3ab8b-84d3-48c7-a808-f4b9543d60e1",
+  "isopen": false,
+  "license_id": "CC0",
+  "license_title": "CC0",
+  "metadata_created": "2026-11-04T11:33:49.335319",
+  "metadata_modified": "2026-11-04T11:33:49.335326",
+  "name": "osn-doi-10-26249-fk2-npx7du",
+  "notes": "Excessive cytokine signaling resulting from dysregulation of a cytokine or its receptor can be a main driver of cancer, autoimmune or hematopoietic disorders. Here we leverage protein design to create tailored cytokine receptor blockers with idealized properties. Specifically, we aimed to tackle the granulocyte-colony stimulating factor receptor (G-CSFR), a mediator of different types of leukemia and autoinflammatory diseases. By modifying designed G-CSFR binders, we engineered hyper-stable proteins that function as nanomolar signaling antagonists. X-ray crystallography showed atomic-level agreement with the experimental structure of an exemplary design. Furthermore, the most potent design blocks G-CSFR in acute myeloid leukemia cells and primary hematopoietic stem cells. Thus, the resulting designs can be used for inhibiting or homing to G-CSFR-expressing cells. Our work also demonstrates that designed cytokine mimics can be used to derive non-activating variants for tackling a range of cytokine receptors.",
+  "num_resources": 0,
+  "num_tags": 0,
+  "organization": {
+    "id": "b37e15bb-c685-427a-81d7-0def68b039f8",
+    "name": "osnadata",
+    "title": "osnaData (The Research Data Repository of the Osnabrück University)",
+    "type": "organization",
+    "description": "The Research Data Repository of the Osnabrück University.",
+    "image_url": "logo-osnaData.png",
+    "created": "2026-11-04T11:33:41.097753",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "b37e15bb-c685-427a-81d7-0def68b039f8",
+  "private": false,
+  "publication_year": "2024",
+  "repository_name": "osnaData (The Research Data Repository of the Osnabrück University)",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2024",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "A strategy to design protein-based antagonists against type i cytokine receptors",
+  "type": "dataset",
+  "url": "https://doi.org/10.26249/FK2/NPX7DU",
+  "authors": [
+    {
+      "author": "Pollmann, Christoph",
+      "familyName": "Pollmann",
+      "givenName": "Christoph",
+      "orcid": "0000-0002-1473-0288"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://omero.cellnanos.uni-osnabrueck.de/webclient/?show=project-15707",
+      "identifier_type": "URL",
+      "relation_type": "IsCitedBy"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Medicine, Health and Life Sciences"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "570 - Life sciences"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "610 - Medical sciences, medicine"
+    }
+  ],
+  "resources": [],
+  "tags": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

@@ -1,0 +1,118 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/H6TY5B",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "21972e74-9e20-4af3-bda1-1ec433ee95dc",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/licenses/by/4.0",
+  "license_title": "http://creativecommons.org/licenses/by/4.0",
+  "metadata_created": "2026-08-19T09:06:09.964978",
+  "metadata_modified": "2026-08-19T09:06:09.964985",
+  "name": "goe-doi-10-25625-h6ty5b",
+  "notes": "Vortrag im Rahmen des FDM-Campus Hannover zu Metadaten im Praxisalltag. Forschungsdaten sind nur so wertvoll wie ihre Beschreibung – doch oft bleibt die nachhaltige Dokumentation im Forschungsalltag auf der Strecke. In diesem Impulsseminar wird erklärt, was Metadaten und Metadatenschemata sind und wie sie langfristig Zeit sparen. Anhand einfach umzusetzender praktischer Beispiele werden einfache Strategien zur Dokumentation gezeigt, die sofort auf aktuelle Projekte angewendet werden können. Themen: Was sind eigentlich Metadaten? Metadaten im Forschungsalltag Warum Metadatenschemata? Das richtige Schema finden Lernziel(e): Nach dem Online-Modul ist die teilnehmende Person in der Lage: den Begriff Metadaten zu definieren eigenständig Metadaten im Alltag zu sammeln und dokumentieren unter Anleitung ein passendes Metadatenschema für die eigene Arbeit auszuwählen",
+  "num_resources": 0,
+  "num_tags": 5,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Metadaten im praxisalltag",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/H6TY5B",
+  "authors": [
+    {
+      "author": "Lehmann, Sebastian B. C.",
+      "familyName": "Lehmann",
+      "givenName": "Sebastian B. C.",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.20290969",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": "Erlebach, A., Hassenstein, M. J., Lehmann, S. B. C., Mund, S., &amp; Tute, E. (2026). FDM-Campus Hannover - Ein hochschulübergreifendes Weiterbildungsprojekt im Forschungsdatenmanagement. Zenodo. https://doi.org/10.5281/zenodo.20290970"
+    },
+    {
+      "identifier": "https://doi.org/10.25625/EKEEFB",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": "Lehmann, Sebastian B. C.; Altemeier, Franziska; Nina, Düvel, 2026, \"Nachhaltige Wissenschaft mit Forschungsdatenmanagement - Eine Einführung für Betreuende von Qualifizierungsarbeiten\", https://doi.org/10.25625/EKEEFB, GRO.data, V2"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Other"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Metadaten",
+      "id": "e32f508d-67a0-45ad-9da8-f648d4a6da64",
+      "name": "Metadaten",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Metadatenmodell",
+      "id": "fbe09616-741b-4b43-8133-5269c56c7fd1",
+      "name": "Metadatenmodell",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Metadatenschema",
+      "id": "d3ad254d-28d6-4bd4-a7ea-ddf9100d3653",
+      "name": "Metadatenschema",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Metadatenschemata",
+      "id": "8fa0a3d7-8aed-47ea-af24-56ccc13e6ca1",
+      "name": "Metadatenschemata",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Other",
+      "id": "1487ef23-a81d-4326-9631-c08408aec4ad",
+      "name": "Other",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

@@ -1,0 +1,111 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202511240727-0",
+  "doi_date_published": "2025",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "2b51c8d4-123f-4083-aadc-2a58990db102",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:35:42.132849",
+  "metadata_modified": "2026-11-04T12:35:42.132855",
+  "name": "leo-doi-10-24355-dbbs-084-202511240727-0",
+  "notes": "Collection of STL model files that were used for 3D printing of spectroelectrochemical cells. They were employed to study the electrocatalytic hydrogenation of 5-HMF on Cu coupled with ATR-FTIR spectroscopy. All versions of the cell design are compatible with the baseplate of a \"Jackfish spectroelectrochemical cell\" set by PIKE Technologies, USA.",
+  "num_resources": 0,
+  "num_tags": 5,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2025",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2025",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Model files of 3d printed divided spectroelectrochemical cell for operando ft-ir spectroscopy using metal foam electrodes",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202511240727-0",
+  "authors": [
+    {
+      "author": "Stobbe, Tobias",
+      "familyName": "Stobbe",
+      "givenName": "Tobias",
+      "orcid": ""
+    },
+    {
+      "author": "Munirathinam, Balakrishnan",
+      "familyName": "Munirathinam",
+      "givenName": "Balakrishnan",
+      "orcid": "0000-0002-7499-6424"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00079416?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "541 Physical chemistry"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "541 Physikalische Chemie",
+      "id": "9dfb88f2-32cd-4dc6-8841-722d8b95fd57",
+      "name": "541 Physikalische Chemie",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "FT-IR spectroscopy",
+      "id": "7bb8721a-95c4-4f53-9e14-f13ec9107d86",
+      "name": "FT-IR spectroscopy",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Hydroxymethylfurfurol",
+      "id": "59999210-f6ad-4124-ac46-91ee0014f014",
+      "name": "Hydroxymethylfurfurol",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "electrocatalytic hydrogenation",
+      "id": "6e46e592-99c4-4958-8d8c-f1807c4c4455",
+      "name": "electrocatalytic hydrogenation",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "spectroelectrochemistry",
+      "id": "07582899-cbaa-47a8-9aba-e9500195009e",
+      "name": "spectroelectrochemistry",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

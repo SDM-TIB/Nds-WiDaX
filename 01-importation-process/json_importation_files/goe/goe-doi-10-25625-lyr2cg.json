@@ -1,0 +1,116 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/LYR2CG",
+  "doi_date_published": "2023",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "26f4fdef-abf2-4295-9fcf-7586c78762e7",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:05:40.662249",
+  "metadata_modified": "2026-08-19T09:05:40.662257",
+  "name": "goe-doi-10-25625-lyr2cg",
+  "notes": "Replication Data for: Analysis of divergence-preserving unfitted finite element methods for the mixed Poisson problem Requirement: ngsxfem (version xfem 2.1.2301). Installation instructions are provided at http://github.com/ngsxfem/ngsxfem (easiest is a pip installation) and a docker image is hosted at https://hub.docker.com/r/ngsxfem/ngsxfem . Reproduction instructions: Call the python script \"unfmixed.py\" for convergence studies. By default the Dirichlet case and several post-processing versions are active. The parameters are given at the beginning of the script and should be self-explanatory.",
+  "num_resources": 0,
+  "num_tags": 5,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2023",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2023",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Replication data for: analysis of divergence-preserving unfitted finite element methods for the mixed poisson problem",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/LYR2CG",
+  "authors": [
+    {
+      "author": "Lehrenfeld, Christoph",
+      "familyName": "Lehrenfeld",
+      "givenName": "Christoph",
+      "orcid": ""
+    },
+    {
+      "author": "Voulis, Igor",
+      "familyName": "Voulis",
+      "givenName": "Igor",
+      "orcid": ""
+    },
+    {
+      "author": "van Beeck, Tim",
+      "familyName": "van Beeck",
+      "givenName": "Tim",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Mathematical Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Mathematical Sciences",
+      "id": "ffa85625-cd90-4086-b70a-1f9d954f9ad4",
+      "name": "Mathematical Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Mixed FEM",
+      "id": "7cf270af-764e-42b0-a8b9-d9f579341439",
+      "name": "Mixed FEM",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Numerical analysis",
+      "id": "b979aae9-d33b-4bde-87eb-f1cc23623eb2",
+      "name": "Numerical analysis",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Poisson problem",
+      "id": "feaa157b-f014-475b-9060-a3a76350d758",
+      "name": "Poisson problem",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Unfitted FEM",
+      "id": "fbd34d6b-dc5e-4b7b-9095-a52a0b8cf74c",
+      "name": "Unfitted FEM",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

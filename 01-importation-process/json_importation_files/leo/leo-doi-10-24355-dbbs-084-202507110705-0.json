@@ -1,0 +1,105 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202507110705-0",
+  "doi_date_published": "2025",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "7e54a443-9428-44de-8f9a-2c524b513510",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:35:45.777078",
+  "metadata_modified": "2026-11-04T12:35:45.777086",
+  "name": "leo-doi-10-24355-dbbs-084-202507110705-0",
+  "notes": "Die bereitgestellten Dateien beinhalten eine Sammlung von Konzepten und Technologien zur Integration nicht-struktureller Funktionen in Strukturelle Bauteile bzw. Materialstrukturen. Die Sammlung beinhaltet Beispiele für die Funktionen \"elektrischen Strom leiten\", \"elektrische Energie speichern\", \"elektrische Energie erzeugen\", \"Licht erzeugen, leiten und emittieren\" sowie \"Wärme erzeugen, leiten und emittieren\". Neben allgemeinen Informationen und Quellenangaben sind Informationen zur Art der Lösung, der Anwednung, des Reifegrads, der Größenordnung der Strukturen, der genauen Funktionsbeschreibung und -umsetzung sowie der prinzipiellen Art der Integration aufgeführt. Der Katalog wird sowohl grafisch als PDF-Datei, als auch einlesbar als CSV-Datei bereitgestellt.",
+  "num_resources": 0,
+  "num_tags": 5,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2025",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2025",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Kataloge für multifunktionale konzepte und technologien",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202507110705-0",
+  "authors": [
+    {
+      "author": "Fröhlich, Tim",
+      "familyName": "Fröhlich",
+      "givenName": "Tim",
+      "orcid": "0000-0001-8540-0414"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00078938?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "620 Engineering"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "620 Ingenieurwissenschaften",
+      "id": "5aa4b1b8-153b-48b6-b91e-3d94716b65fb",
+      "name": "620 Ingenieurwissenschaften",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Bauteil",
+      "id": "914cddb2-4ac5-44ed-8322-633bc8d3a02b",
+      "name": "Bauteil",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Methodisches Konstruieren",
+      "id": "1d7ce104-23c9-4de5-a7a9-12dd5bb2565d",
+      "name": "Methodisches Konstruieren",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Multifunktionalitt",
+      "id": "0a7d7550-41ec-4115-9f34-0a07f466146b",
+      "name": "Multifunktionalitt",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Produktentwicklung",
+      "id": "640830c8-336e-4c0c-a9d5-ebea70ec93d0",
+      "name": "Produktentwicklung",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

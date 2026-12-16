@@ -1,0 +1,101 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/8Z4BKA",
+  "doi_date_published": "2024",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "296bbc62-a8e0-4caf-b2bf-eaf636cf56ea",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/licenses/by/4.0",
+  "license_title": "http://creativecommons.org/licenses/by/4.0",
+  "metadata_created": "2026-08-19T09:05:24.531582",
+  "metadata_modified": "2026-08-19T09:05:24.531590",
+  "name": "goe-doi-10-25625-8z4bka",
+  "notes": "Data for class ``PtychographyExperiment\" in the ProxToolbox. This should get automatically downloaded if you try to run one of the ptychography demos and do not already have this data locally. (2024-04-29)",
+  "num_resources": 0,
+  "num_tags": 2,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2024",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2024",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Data for class ``ptychographyexperiment\" in the proxtoolbox",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/8Z4BKA",
+  "authors": [
+    {
+      "author": "Luke, Russell",
+      "familyName": "Luke",
+      "givenName": "Russell",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://link.springer.com/book/10.1007/978-3-030-34413-9",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": "Nanoscale Photonic Imaging, Editors: Tim Salditt, Alexander Egner, D. Russell Luke (2020)"
+    },
+    {
+      "identifier": "https://epubs.siam.org/doi/10.1137/14098168X",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": "Proximal Heterogeneous Block Implicit-Explicit Method and Application to Blind Ptychographic Diffraction Imaging, SIAM Journal on Imaging SciencesVol. 8, Iss. 1 (2015)10.1137/14098168X"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Mathematical Sciences"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Physics"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Mathematical Sciences",
+      "id": "ffa85625-cd90-4086-b70a-1f9d954f9ad4",
+      "name": "Mathematical Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Physics",
+      "id": "afd53c77-80de-4b48-8db9-2eb5c09495e8",
+      "name": "Physics",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

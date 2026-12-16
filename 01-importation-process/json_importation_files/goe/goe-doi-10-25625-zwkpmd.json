@@ -1,0 +1,76 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/ZWKPMD",
+  "doi_date_published": "2023",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "064cbbe6-569d-449c-bb60-f89204be2916",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:05:46.554916",
+  "metadata_modified": "2026-08-19T09:05:46.554923",
+  "name": "goe-doi-10-25625-zwkpmd",
+  "notes": "DFT calculations on Thiazolium, Thiamine and the TKT cluster models. pKa calculations with explicit water molecules. Cluster calculations are in the directory: Cluster pka calculations are in the directory: pka Calculations on the Thiamine and Thiazolium molecules are in the directories named after the molecule. The subdirectories are organized by the overall charge of the system. The following directories are organized based on the tautomeric form of the Thiamine. For the pKa calculations, the acid and the base directories contain the mentioned form of the molecule under study.",
+  "num_resources": 0,
+  "num_tags": 1,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2023",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2023",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Replication data for: \"dynamic protonation states underlie carbene formation in thdp-dependent enzymes: a theoretical study\"",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/ZWKPMD",
+  "authors": [
+    {
+      "author": "Uranga, Jon",
+      "familyName": "Uranga",
+      "givenName": "Jon",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Chemistry"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Chemistry",
+      "id": "4b0af288-a727-469d-b9f1-1f54c5ccc30e",
+      "name": "Chemistry",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

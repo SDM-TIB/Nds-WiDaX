@@ -1,0 +1,79 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.26249/FK2/Z8NISK",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "6ab49fbf-d472-4bb1-82e9-192f6edb426b",
+  "isopen": false,
+  "license_id": "NONE",
+  "license_title": "NONE",
+  "metadata_created": "2026-11-04T11:33:54.597633",
+  "metadata_modified": "2026-11-04T11:33:54.597643",
+  "name": "osn-doi-10-26249-fk2-z8nisk",
+  "notes": "The ELF dataset (Earthquake-induced Link Failure scenarios) contains Probabilistic Shared Risk Link Groups (PSRLGs) for 30 public network topologies. For each topology, the dataset provides a set of possible link failure scenarios together with their annual probabilities of occurrence, derived from seismic hazard modelling. The dataset is intended to support research on traffic engineering, network resiliency, and robust routing under geographically correlated failures.",
+  "num_resources": 0,
+  "num_tags": 0,
+  "organization": {
+    "id": "b37e15bb-c685-427a-81d7-0def68b039f8",
+    "name": "osnadata",
+    "title": "osnaData (The Research Data Repository of the Osnabrück University)",
+    "type": "organization",
+    "description": "The Research Data Repository of the Osnabrück University.",
+    "image_url": "logo-osnaData.png",
+    "created": "2026-11-04T11:33:41.097753",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "b37e15bb-c685-427a-81d7-0def68b039f8",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "osnaData (The Research Data Repository of the Osnabrück University)",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Elf dataset: earthquake-induced link failure scenarios for traffic engineering resiliency",
+  "type": "dataset",
+  "url": "https://doi.org/10.26249/FK2/Z8NISK",
+  "authors": [
+    {
+      "author": "Janzen, Bennet",
+      "familyName": "Janzen",
+      "givenName": "Bennet",
+      "orcid": "0009-0008-0449-6660"
+    },
+    {
+      "author": "Richardt, Leon",
+      "familyName": "Richardt",
+      "givenName": "Leon",
+      "orcid": "0009-0003-7867-0370"
+    },
+    {
+      "author": "Aschenbruck, Nils",
+      "familyName": "Aschenbruck",
+      "givenName": "Nils",
+      "orcid": ""
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Computer and Information Science"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "004 - Data processing, computer science"
+    }
+  ],
+  "resources": [],
+  "tags": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

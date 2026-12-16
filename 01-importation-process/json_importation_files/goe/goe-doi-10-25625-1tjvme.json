@@ -1,0 +1,101 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/1TJVME",
+  "doi_date_published": "2023",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "d841df32-309b-4cc4-a789-0846b495a470",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/licenses/by/4.0",
+  "license_title": "http://creativecommons.org/licenses/by/4.0",
+  "metadata_created": "2026-08-19T09:01:10.144131",
+  "metadata_modified": "2026-08-19T09:01:10.144139",
+  "name": "goe-doi-10-25625-1tjvme",
+  "notes": "Data for publications \"Heterogenitätsbewusste Digitale Gestaltung Eines Einführungsmoduls in Der Informatik\" and \"Cooperative Gamification in a Computer Science Introductory Module\", referenced in chapter 5. Additional data used for chapter 6. Module evaluation data at the end of the semester: - Winter semester 2018/19 - from StudIP - Winter semester 2019/20 - from LimeSurvey - Winter semester 2020/21 - from LimeSurvey - Winter semester 2021/22 - from LimeSurvey Weekly evaluation data for Coding Classes for winter semester 2019/20 Written interview data with student tutors: - Winter semester 2019/20 - Winter semester 2020/21 - Winter semester 2021/22 Group interview protocol with selected student tutor on the basis of written interview from winter semester 2019/20 Algo-counter data from 10/19/2020 to 02/22/2021 (winter semester 2020/21)",
+  "num_resources": 0,
+  "num_tags": 2,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2023",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2023",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Data from module evaluations (students and tutors) from 2019 to 2022 including gamification data and algo-counter data",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/1TJVME",
+  "authors": [
+    {
+      "author": "Ossovski, Elisaweta",
+      "familyName": "Ossovski",
+      "givenName": "Elisaweta",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.21240/mpaed/48/2022.06.14.X",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": "Ossovski, Elisaweta, Michael Brinkmeier, Ann-Katrin Becker, Laura Hembrock, Daniel Kalbreyer, und Sven Klecker. 2022. «Heterogenitätsbewusste Digitale Gestaltung Eines Einführungsmoduls in Der Informatik». MedienPädagogik: Zeitschrift für Theorie Und Praxis Der Medienbildung 48 (Digitalisierung als Katalysator):170-90. https://doi.org/10.21240/mpaed/48/2022.06.14.X."
+    },
+    {
+      "identifier": "https://dl.acm.org/doi/10.1145/3507923.3507953",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": "Elisaweta Ossovski, Daniel Kalbreyer, Laura Hembrock, and Michael Brinkmeier. 2022. Cooperative Gamification in a Computer Science Introductory Module. In Proceedings of the 10th Computer Science Education Research Conference (CSERC '21). Association for Computing Machinery, New York, NY, USA, 70–78. https://doi.org/10.1145/3507923.3507953"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Computer and Information Science"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Other"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Computer and Information Science",
+      "id": "d580482c-dc93-4ec2-bc93-d3ce8966a984",
+      "name": "Computer and Information Science",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Other",
+      "id": "1487ef23-a81d-4326-9631-c08408aec4ad",
+      "name": "Other",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

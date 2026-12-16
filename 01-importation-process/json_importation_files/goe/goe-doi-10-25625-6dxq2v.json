@@ -1,0 +1,98 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/6DXQ2V",
+  "doi_date_published": "2022",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "9a3965b7-f78b-453a-8345-686283de06fe",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:02:55.605010",
+  "metadata_modified": "2026-08-19T09:02:55.605015",
+  "name": "goe-doi-10-25625-6dxq2v",
+  "notes": "The set contains melt inclusions composition (Major elements) and H2O content. Presented melt inclusions from 4 different caldera eruptions: Vetrovoy Isthmus (Iturup Island), Lvinaya Past' (Iturup Island), Kurilskoe Lake (Kamchatka), Okataina (Taupo, New Zealand). These data were obtained during the development of a method for determining water in melt inclusions by Raman spectroscopy and EDS EMPA. Therefore, each analysis of the melt inclusion is accompanied by three analyzes of the water content (1 EDS) and two analyzes by Raman spectroscopy, implying different ways of calculating the water content. Major elements analyzed by EDS. Details are in the publication.",
+  "num_resources": 0,
+  "num_tags": 3,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2022",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2022",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Melt inclusions",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/6DXQ2V",
+  "authors": [
+    {
+      "author": "Kotov Alexey",
+      "familyName": "",
+      "givenName": "",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://link.springer.com/article/10.1134/S0869591121040044",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": "Kotov, A.A., Smirnov, S.Z., Plechov, P.Y. et al. Method for Determining Water Content in Natural Rhyolitic Melts by Raman Spectroscopy and Electron Microprobe Analysis. Petrology 29, 386–403 (2021). https://doi.org/10.1134/S0869591121040044"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Earth and Environmental Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Caldera eruption",
+      "id": "0193f691-8651-4acf-942f-59940c8063ad",
+      "name": "Caldera eruption",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Earth and Environmental Sciences",
+      "id": "04cbafce-78ee-40e6-9129-38ff6c9068df",
+      "name": "Earth and Environmental Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Melt inclusion",
+      "id": "fca5adb6-daf6-4ca9-8b2c-7701e2a9d1b8",
+      "name": "Melt inclusion",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

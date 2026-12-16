@@ -1,0 +1,134 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202311161438-0",
+  "doi_date_published": "2024",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "c027aadb-df9f-470e-90ef-4b05d2d2bc32",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:36:07.657123",
+  "metadata_modified": "2026-11-04T12:36:07.657130",
+  "name": "leo-doi-10-24355-dbbs-084-202311161438-0",
+  "notes": "This data set provides the hydraulic boundary conditions, bed shear stress measurements, and near-bed flow field velocity measurements collected in flume experiments presented in the article \"Bed Shear Stress and Near-bed Flow through Sparse Arrays of Rigid Emergent Vegetation\" (Aliaga & Aberle, 2024). This research explores bed shear stress and near-bed flow characteristics in sparse arrays of rigid emergent cylinders mimicking vegetation. For this purpose, a novel adaptation of a shear plate was used to directly measure the bed shear stress acting at the canopy scale. These bed shear stress measurements were analyzed in relation to spatially averaged near-bed flow quantities for different array densities.",
+  "num_resources": 0,
+  "num_tags": 6,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2024",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2024",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Bed shear stress and near-bed flow through sparse arrays of rigid emergent vegetation",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202311161438-0",
+  "authors": [
+    {
+      "author": "Aliaga, José",
+      "familyName": "Aliaga",
+      "givenName": "José",
+      "orcid": "0000-0001-9600-1427"
+    },
+    {
+      "author": "Aliaga, Jose",
+      "familyName": "Aliaga",
+      "givenName": "José",
+      "orcid": "0000-0001-9600-1427"
+    },
+    {
+      "author": "Aberle, Jochen",
+      "familyName": "Aberle",
+      "givenName": "Jochen",
+      "orcid": "0000-0002-5435-2832"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00075063?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    },
+    {
+      "identifier": "10.1029/2023WR035879",
+      "identifier_type": "DOI",
+      "relation_type": "IsReferencedBy"
+    },
+    {
+      "identifier": "https://doi.org/10.25171/InstGeoph_PAS_Publs-2021-016",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "551 Geology, hydrology & meteorology"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "551 Geologie",
+      "id": "0475753b-0908-4d43-a1c9-8db05f76dbde",
+      "name": "551 Geologie",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Bed shear stress",
+      "id": "dc7ca1c7-6bb5-4a77-ac90-c95de61c89f6",
+      "name": "Bed shear stress",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Hydrologie",
+      "id": "d297260d-7442-4c6d-9ce8-918ce8b32104",
+      "name": "Hydrologie",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Meteorologie",
+      "id": "42fa9642-80fc-449f-b2bc-e25db925e223",
+      "name": "Meteorologie",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Shear plate",
+      "id": "843fa2d3-a1a0-470f-b52e-83d3eae9ef59",
+      "name": "Shear plate",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Vegetation",
+      "id": "569bfb9f-15c1-4382-a069-f4389ef6d47f",
+      "name": "Vegetation",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

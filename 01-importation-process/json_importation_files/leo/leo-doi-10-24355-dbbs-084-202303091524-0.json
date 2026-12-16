@@ -1,0 +1,172 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202303091524-0",
+  "doi_date_published": "2023",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "9d2c97cb-de39-4a4d-acfb-c70d31f7b4ec",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:36:10.738086",
+  "metadata_modified": "2026-11-04T12:36:10.738094",
+  "name": "leo-doi-10-24355-dbbs-084-202303091524-0",
+  "notes": "This dataset details the experimental data that were addressed and analysed in Goseberg et al. (2016, http://dx.doi.org/10.1016/j.coastaleng.2016.08.012), titled \"Experimental analysis of debris motion due the obstruction from fixed obstacles in tsunami-like flow conditions\". The data were collected in 2015 at Waseda University, Tokyo, Japan. The data was recorded in the tsunami wave basin of the Shibayama group at Waseda University. The data publication contains all relevant data that are needed to reproduce the figures printed in the original publication; this data publication was produced and stored on the occasion of and in preparation to the \"Mapping & Modelling Benchmarking Workshop: Tsunami Debris\", to be held May 22-23, in Newport, Oregon, US. The workshop has been organized under the leadership co-chairs Dan Cox and Patrick Lynett.",
+  "num_resources": 0,
+  "num_tags": 9,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2023",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2023",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Experimental dataset describing the debris motion due to the obstruction from fixed obstacles in tsunami-like flow conditions",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202303091524-0",
+  "authors": [
+    {
+      "author": "Goseberg, Nils",
+      "familyName": "Goseberg",
+      "givenName": "Nils",
+      "orcid": "0000-0002-1550-3001"
+    },
+    {
+      "author": "Stolle, Jacob",
+      "familyName": "Stolle",
+      "givenName": "Jacob",
+      "orcid": "0000-0003-0902-9339"
+    },
+    {
+      "author": "Nistor, Ioan",
+      "familyName": "Nistor",
+      "givenName": "Ioan",
+      "orcid": "0000-0001-8436-4781"
+    },
+    {
+      "author": "Shibayama, Tomoya",
+      "familyName": "Shibayama",
+      "givenName": "Tomoya",
+      "orcid": "0000-0002-2348-244X"
+    },
+    {
+      "author": "Spröer, Felix",
+      "familyName": "Spröer",
+      "givenName": "Felix",
+      "orcid": "0000-0003-2298-9780"
+    },
+    {
+      "author": "Krautwald, Clemens",
+      "familyName": "Krautwald",
+      "givenName": "Clemens",
+      "orcid": "0000-0001-8928-1352"
+    },
+    {
+      "author": "Goseberg, Nils",
+      "familyName": "Goseberg",
+      "givenName": "Nils",
+      "orcid": ""
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00072424?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "627 Hydraulic engineering"
+    },
+    {
+      "subject_area_name": "624 Civil engineering"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "624 Bauingenieurwesen",
+      "id": "705bac9e-dbe2-4579-9feb-7a819551b254",
+      "name": "624 Bauingenieurwesen",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "627 Wasserbau",
+      "id": "a70445fd-ba9c-4d2c-a073-5c244b9cd1d8",
+      "name": "627 Wasserbau",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Debris",
+      "id": "3a118645-8ef4-4fc2-8f4d-8861e3cc18cb",
+      "name": "Debris",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Ingenieurbauten",
+      "id": "f919e6bc-7139-4283-9831-3356aafaf109",
+      "name": "Ingenieurbauten",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "coastal engineering",
+      "id": "f042c224-b2f7-489b-8324-566b80e2d54a",
+      "name": "coastal engineering",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "debris motion",
+      "id": "34be3c6c-be5d-44d0-b5be-15aec5bd0e6c",
+      "name": "debris motion",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "debris tracking",
+      "id": "56c55025-b1df-4c86-a308-9f3fd7aa064a",
+      "name": "debris tracking",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "obstracle",
+      "id": "93d81f70-e8f9-4b6b-8675-a3ad4fc7855d",
+      "name": "obstracle",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "tsunami",
+      "id": "fe75fd03-0981-4409-8305-f0e7d442de5e",
+      "name": "tsunami",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

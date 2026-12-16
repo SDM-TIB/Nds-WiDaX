@@ -1,0 +1,151 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-201904091124-0",
+  "doi_date_published": "2019",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "0b72e826-7786-42bc-96c1-06ad6444793e",
+  "isopen": false,
+  "license_id": "CC-BY-NC-ND-4.0",
+  "license_title": "CC-BY-NC-ND-4.0",
+  "metadata_created": "2026-11-04T12:36:18.014556",
+  "metadata_modified": "2026-11-04T12:36:18.014565",
+  "name": "leo-doi-10-24355-dbbs-084-201904091124-0",
+  "notes": "The paper provides two complete sets of data that can be used in estimating and validating traffic demand in a real motorway network in the urban area of Duisburg, Germany. The first set contains real data collected for a field study. The second set is gathered from a simulation model of the same motorway network to verify the results of the field study. Each dataset contains five files; (A): local detector data collected by inductive loops, and (B): trajectories of vehicles which were reconstructed from floating car data (FCD), (C) two network elements files (D): section detector data recorded by automatic number-plate recognition devices (ANPR). All data is processed, analyzed and aggregated if necessary. The processed dataset is presented in tables in separate CSV files. Additionally, the road network, to which all traffic data refers, is extracted from OpenStreetMap (OSM) and documented in a json file.",
+  "num_resources": 0,
+  "num_tags": 9,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2019",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2019",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "A ground-truth dataset for the validation of traffic demand estimation",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-201904091124-0",
+  "authors": [
+    {
+      "author": "Dabbas, Hekmat",
+      "familyName": "Dabbas",
+      "givenName": "Hekmat",
+      "orcid": ""
+    },
+    {
+      "author": "Fourati, Walid",
+      "familyName": "Fourati",
+      "givenName": "Walid",
+      "orcid": "0000-0002-1351-6992"
+    },
+    {
+      "author": "Friedrich, Bernhard",
+      "familyName": "Friedrich",
+      "givenName": "Bernhard",
+      "orcid": "0000-0003-4290-3614"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00066509?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "625 Engineering of railroads & roads"
+    },
+    {
+      "subject_area_name": "388 Transportation; ground transportation"
+    },
+    {
+      "subject_area_name": "711 "
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "388 Verkehr",
+      "id": "4af5614e-5465-4772-bb6d-d875320cb2dd",
+      "name": "388 Verkehr",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "625 Straenbau",
+      "id": "aa25b600-12ca-4570-8319-04c32b20e028",
+      "name": "625 Straenbau",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "711 Raumplanung Stdtebau",
+      "id": "5423594e-cf06-4e80-850a-db3beae19b1d",
+      "name": "711 Raumplanung Stdtebau",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "OD matrix",
+      "id": "313f11ae-067e-4d76-95d2-dc4873794157",
+      "name": "OD matrix",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Schienenverkehrstechnik",
+      "id": "06ff4d29-207a-41ac-9b42-409ac69acf81",
+      "name": "Schienenverkehrstechnik",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Straenverkehr",
+      "id": "e7827ccd-1e78-4806-b2a4-19e90e2d235b",
+      "name": "Straenverkehr",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "automatic number plate recognition",
+      "id": "c6222c45-1f34-4790-84bd-704c2821fc61",
+      "name": "automatic number plate recognition",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "detector counts",
+      "id": "887c47a7-fc90-4bf2-836d-a4dae0d04784",
+      "name": "detector counts",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "floating car data",
+      "id": "5855e3b5-1789-434a-83d2-ca318d5c7e5d",
+      "name": "floating car data",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

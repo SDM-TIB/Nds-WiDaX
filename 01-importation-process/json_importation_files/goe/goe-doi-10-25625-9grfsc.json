@@ -1,0 +1,76 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/9GRFSC",
+  "doi_date_published": "2021",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "3297f886-86ae-4918-9df3-021a448f5957",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:03:11.620077",
+  "metadata_modified": "2026-08-19T09:03:11.620083",
+  "name": "goe-doi-10-25625-9grfsc",
+  "notes": "The technology of cloud computing enables the efficient use of distributed and on-demand resources. Busi- nesses have attempted to utilize the benefits of cloud computing through the migration of their legacy applications to a cloud environment to offer a software-as-a-service model. This model is beneficial if legacy applications support a multi-tenancy architecture, enabling the customers to share a single application at any given time. The two significant benefits of a multi-tenancy architecture include the low maintenance costs and efficient usage of hardware resources. However, the migration of a single-tenancy legacy application comprises numerous intricacies and an equal number of challenges. We have described the necessary steps required to migrate applications to the cloud environment and the incorporation of additional components for the deployment of multi-tenancy. This paper includes the description for designing and implementing multi-tenancy architectures for successful migration of legacy applications to the cloud environment, along with the evaluation of the devised solution through the legacy application Diversity Workbench. The thesis was submitted in partial fulfillment of the requirements for the course “Applied Computer Science” and was supervised by Prof. Ramin Yahyapour (GWDG) and Dr. Sven Bingert (GWDG).",
+  "num_resources": 0,
+  "num_tags": 1,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2021",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2021",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Community software as a service integrated to a modern data center",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/9GRFSC",
+  "authors": [
+    {
+      "author": "Rzayev, Nijat",
+      "familyName": "Rzayev",
+      "givenName": "Nijat",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Computer and Information Science"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Computer and Information Science",
+      "id": "d580482c-dc93-4ec2-bc93-d3ce8966a984",
+      "name": "Computer and Information Science",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

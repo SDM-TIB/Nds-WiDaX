@@ -1,0 +1,90 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/NGG0Q7",
+  "doi_date_published": "2022",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "b3c12e8d-1ed6-4681-8bb2-eb02160aab17",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/licenses/by/4.0",
+  "license_title": "http://creativecommons.org/licenses/by/4.0",
+  "metadata_created": "2026-08-19T09:01:26.811763",
+  "metadata_modified": "2026-08-19T09:01:26.811771",
+  "name": "goe-doi-10-25625-ngg0q7",
+  "notes": "A compilation of published radiometric dates for igneous, metamorphic, and sedimentary rocks from the South American Andes and adjacent parts of South America have been tabulated for access by researchers via GEOROC. The compilations exist as three distinct spreadsheets for access via MS Excel, Google Sheets, and other spreadsheet applications. Initial igneous compilations were utilized in two publications by the author, Pilger (1981, 1984), The compilations have been added to in subsequent years with the metamorphic and sedimentary compilations separated in the last few years. Locations in latitude and longitude are largely taken from the original source, if provided, with UTM locations maintained and converted; in some cases, sample locations were digitized from electronic maps if coordinates were otherwise not available. Analytical results are not included to prevent the files from becoming too large. The existing compilation incorporates compilations by other workers in smaller regions of the Andes. References to original and compilation sources are included. While I am updating reconstructions of the South American and Nazca/Farallon plates, incorporating recent studies in the three oceans, for comparison with the igneous dates for the past 80 m. y., it is hoped that the spreadsheets will be of value to other workers.",
+  "num_resources": 0,
+  "num_tags": 1,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2022",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2022",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Radiometric dates from the south american andes and adjacent areas: a compilation",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/NGG0Q7",
+  "authors": [
+    {
+      "author": "Pilger, Rex H Jr",
+      "familyName": "Pilger",
+      "givenName": "Rex H Jr",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.1130/0016-7606(1981)92%3C448:praral%3E2.0.co;2",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": "Pilger, R. H. (1981). Plate reconstructions, aseismic ridges, and low-angle subduction beneath the Andes. Geological Society of America Bulletin, 92(7), 448-456."
+    },
+    {
+      "identifier": "https://doi.org/10.1144/gsjgs.141.5.0793",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": "Pilger, R. H., Jr. (1984). Cenozoic plate kinematics, subduction and magmatism: South American Andes. Journal of the Geological Society, 141(5), 793–802."
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Earth and Environmental Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Earth and Environmental Sciences",
+      "id": "04cbafce-78ee-40e6-9129-38ff6c9068df",
+      "name": "Earth and Environmental Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

@@ -1,0 +1,133 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/S1ECME",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "18f36bf2-ecaf-4d8a-a1a0-a251621dc9c9",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:05:44.928914",
+  "metadata_modified": "2026-08-19T09:05:44.928921",
+  "name": "goe-doi-10-25625-s1ecme",
+  "notes": "This dataset accompanies a replicated 3-factorial sapling growth experiment investigating how drought, nitrogen (N) availability, and tree neighborhood composition influence the drought response of European beech (Fagus sylvatica), Norway spruce (Picea abies), and Douglas fir (Pseudotsuga menziesii). The experiment tested three soil moisture levels (high, medium, low), two N levels (ambient and high), and two neighborhood compositions (pure and mixed cultures). Measured variables include biomass, stomatal conductance (GS), shoot water potential (predawn ΨPD, midday, and turgor loss point ΨTLP), xylem embolism resistance (Ψ50), minimum epidermal conductance (Gmin), and derived traits such as hydroscape area, time to stomatal closure (TΨGS90), and time to ΨTLP (TTLP). The data reveal pronounced interspecific differences in drought physiology—particularly in Gmin and water potential dynamics—and demonstrate that species neighborhood and N availability jointly modulate tree drought responses. Mixtures enhanced GS in Douglas fir but reduced it in spruce and beech, while N addition primarily affected GS without altering hydraulic safety. These findings indicate that species identity and composition play a larger role than N availability in determining drought resilience. Overall, the dataset provides detailed physiological and growth measurements that can inform models and management strategies for climate-resilient mixed-species forests in Central Europe.",
+  "num_resources": 0,
+  "num_tags": 8,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Evaluation of plant water status dynamics and drought tolerance of juvenile european beech, douglas fir and norway spruce trees in relation to their neighborhood and nitrogen supply",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/S1ECME",
+  "authors": [
+    {
+      "author": "Paligi, Sharath",
+      "familyName": "Paligi",
+      "givenName": "Sharath",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://onlinelibrary.wiley.com/doi/abs/10.1111/ele.12670",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": "Meinzer FC, Woodruff DR, Marias DE, Smith DD, McCulloh KA, Howard AR, Magedman AL (2016) Mapping ‘hydroscapes’ along the iso- to anisohydric continuum of stomatal regulation of plant water status. Ecology Letters 19:1343–1352. https://onlinelibrary.wiley.com/doi/abs/10.1111/ele.12670 (4 August 2021, date last accessed )."
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Earth and Environmental Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Earth and Environmental Sciences",
+      "id": "04cbafce-78ee-40e6-9129-38ff6c9068df",
+      "name": "Earth and Environmental Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Plant physiology",
+      "id": "c88d047e-d449-487d-8843-ddcaf000d4e0",
+      "name": "Plant physiology",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "desiccation tolerance",
+      "id": "ff7a6079-a000-4522-8f15-35a5a8c086fb",
+      "name": "desiccation tolerance",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "embolism resistance",
+      "id": "d65a9adb-ef03-4796-87bb-e5a312af8779",
+      "name": "embolism resistance",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "mixed forest",
+      "id": "2906f4ec-365d-4ec2-a607-2d21d4166a6e",
+      "name": "mixed forest",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "monoculture",
+      "id": "43da28ce-e935-4a11-b7ed-a24e359758fc",
+      "name": "monoculture",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "three-factorial experiment",
+      "id": "d8a6f10b-b6b6-4b22-9456-89d6233ce411",
+      "name": "three-factorial experiment",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "turgor loss point",
+      "id": "3397bef5-e21e-4b0f-9aad-43dcda3df925",
+      "name": "turgor loss point",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

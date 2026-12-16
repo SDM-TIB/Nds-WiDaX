@@ -1,0 +1,149 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/UTIMMI",
+  "doi_date_published": "2024",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "00100a0d-bd07-42b3-b8e9-e6a0e3be055b",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:05:50.935020",
+  "metadata_modified": "2026-08-19T09:05:50.935029",
+  "name": "goe-doi-10-25625-utimmi",
+  "notes": "The experimental measurement data was generated during the development, investigation, and validation of new readout electronics for a multi-sensor module, also known as a lab-on-chip. The purpose was to analyse the output measurement signal for signal stability, measurement dynamics, and signal reproducibility.",
+  "num_resources": 0,
+  "num_tags": 8,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2024",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2024",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Isfet sensors measurement data for soil nutrient analysis",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/UTIMMI",
+  "authors": [
+    {
+      "author": "Riedel, Vadim",
+      "familyName": "Riedel",
+      "givenName": "Vadim",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.51202/9783181023617",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": "Tsukor, V., Hinck, S., Nietfeld, W., Lorenz, F., Najdenko, E., Möller, A., Mentrup, D., Mosler, T., Ruckelshausen, A.: Automated mobile field laboratory for on-the-go soil-nutrient analysis with the ISFET multi-sensor module. In Proceedings 77th International Conference on Agricultural Engineering, 8. - 9. November 2019, Hannover, Germany. In: VDI-Berichte Nr. 2361, VDI Verlag GmbH, Düsseldorf 2017, p. 377 - 382. ISBN: 978-3-18-092361-1"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Agricultural Sciences"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Chemistry"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Computer and Information Science"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Engineering"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Other"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Agricultural Sciences",
+      "id": "59bd2991-1433-4205-8489-ab50dc6b5af5",
+      "name": "Agricultural Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Chemistry",
+      "id": "4b0af288-a727-469d-b9f1-1f54c5ccc30e",
+      "name": "Chemistry",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Computer and Information Science",
+      "id": "d580482c-dc93-4ec2-bc93-d3ce8966a984",
+      "name": "Computer and Information Science",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Engineering",
+      "id": "af5dd902-e834-43c9-a886-14de57bbdf27",
+      "name": "Engineering",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "ISFET sensor",
+      "id": "8a3fd77f-0afc-4437-b6b9-ecf809dab104",
+      "name": "ISFET sensor",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Other",
+      "id": "1487ef23-a81d-4326-9631-c08408aec4ad",
+      "name": "Other",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "ion-sensitive sensor",
+      "id": "ad10945c-cea6-4b3f-9258-ddfc18d8e8ec",
+      "name": "ion-sensitive sensor",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "soil nutrients analysis",
+      "id": "eedcd3a0-89d1-46f7-a1f0-2f66cc20742c",
+      "name": "soil nutrients analysis",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

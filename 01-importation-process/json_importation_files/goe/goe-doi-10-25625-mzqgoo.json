@@ -1,0 +1,109 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/MZQGOO",
+  "doi_date_published": "2021",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "154e837b-60bd-4601-b39d-5850a54b220b",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-07-21T12:36:05.873328",
+  "metadata_modified": "2026-08-19T09:01:01.333431",
+  "name": "goe-doi-10-25625-mzqgoo",
+  "notes": "-Consumer demand for 3 dishes: Spaghetti Bolognese, meatballs with rice and peas, buns with sausage -Individually adapted choice based conjoint -Structure of data +1/3 raw data (wide data) +2/3 long data (formatted to long) +3/3 analysed_data (labelled and modelled data) +3/3 labelled data (=analysed data with label of each Variable in 2nd row) -We also provide the original survey: survey.pdf -and the coding in Stata 17: +1/3 how raw data was created +2/3 how data was transformed from wide to long +3/3 how data was labelled and analysed",
+  "num_resources": 0,
+  "num_tags": 4,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GRO.data (Göttingen University)",
+    "type": "organization",
+    "description": "As one of Germany’s oldest and most research-intensive universities, the **[University of Göttingen](https://uni-goettingen.de/)** is a major center for scientific excellence across natural sciences, mathematics, medicine, and the humanities. With a long-standing tradition of innovation and discovery, the university hosts numerous nationally and internationally funded research projects. It actively supports data stewardship, open science, and the long-term preservation of research data in compliance with FAIR principles.\r\n\r\n**[Göttingen Research Online Data (GRO.data)](https://data.goettingen-research-online.de/dataverse/gro)** is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the [Göttingen eResearch Alliance](https://www.eresearch.uni-goettingen.de/), a joint group of [SUB](https://www.sub.uni-goettingen.de/) and [GWDG](https://www.gwdg.de/).",
+    "image_url": "2026-11-04-125521.168375goettingen-logo.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2021",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "source_metadata_created": "2021",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "The price penalty for red meat substitutes in popular dishes - choice based conjoint data",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/MZQGOO",
+  "authors": [
+    {
+      "author": "Lemken, Dominic",
+      "familyName": "Lemken",
+      "givenName": "Dominic",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://journals.plos.org/plosone/article/authors?id=10.1371/journal.pone.0252675",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": "The price penalty for red meat substitutes in popular dishes and the diversity in substitution"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Agricultural Sciences"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Business and Management"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Agricultural Sciences",
+      "id": "59bd2991-1433-4205-8489-ab50dc6b5af5",
+      "name": "Agricultural Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Business and Management",
+      "id": "dc8f55d1-fb63-4bb7-91dc-e15fa85a3da6",
+      "name": "Business and Management",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "consumer data",
+      "id": "32c182ff-d699-460d-b84b-375419b464ea",
+      "name": "consumer data",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "discrete choice and survey data",
+      "id": "a0a4c55a-9b53-4382-8e9d-18684502a3d7",
+      "name": "discrete choice and survey data",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": [],
+  "services_used_list": ""
+}

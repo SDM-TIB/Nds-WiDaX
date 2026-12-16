@@ -1,0 +1,111 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202610291003-0",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "ef6a0b56-d74b-46bb-9402-c400485fe4ce",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:35:37.749482",
+  "metadata_modified": "2026-11-04T12:35:37.749487",
+  "name": "leo-doi-10-24355-dbbs-084-202610291003-0",
+  "notes": "This dataset supports a discrete-event scheduling study comparing four structural systems for a six-storey residential building: cast-in-situ reinforced concrete, a steel frame with in-situ floors, a commercial precast skeletal frame, and a Hybrid Precast Concrete–Steel Frame (HPCSF). It includes MATLAB scripts for Particle Swarm Optimisation and resource-constrained scheduling, construction-task inputs, saved schedules, critical-path results, resource-flow data, and supporting figures. Task inputs describe activity durations, dependencies and requirements for labourers, technicians, cranes and hoists. CSV exports and documentation facilitate inspection and reuse. The model covers on-site construction and assembly. Differences between documented and implemented inputs and limitations affecting reproduction of historical optimisation runs are described in the accompanying documentation.",
+  "num_resources": 0,
+  "num_tags": 5,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Dataset supporting “a discrete-event scheduling framework for structural system selection under crane and crew constraints: application to discuss a hybrid precast building”",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202610291003-0",
+  "authors": [
+    {
+      "author": "Baghdadi, Abtin",
+      "familyName": "Baghdadi",
+      "givenName": "Abtin",
+      "orcid": "0000-0003-1259-6174"
+    },
+    {
+      "author": "Kloft, Harald",
+      "familyName": "Kloft",
+      "givenName": "Harald",
+      "orcid": "0000-0003-4891-869X"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00080369?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "624 Civil engineering"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "624 Bauingenieurwesen",
+      "id": "705bac9e-dbe2-4579-9feb-7a819551b254",
+      "name": "624 Bauingenieurwesen",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Building Construction and Design",
+      "id": "171b7b1f-807e-4caf-816e-77cd1d297301",
+      "name": "Building Construction and Design",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Construction Management",
+      "id": "2ee27cab-b2c0-4eba-b4a4-7f48a123268d",
+      "name": "Construction Management",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Ingenieurbauten",
+      "id": "f919e6bc-7139-4283-9831-3356aafaf109",
+      "name": "Ingenieurbauten",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Structural Mechanics",
+      "id": "e5e26b9d-7b8f-4e11-ac75-0e72dc07a793",
+      "name": "Structural Mechanics",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

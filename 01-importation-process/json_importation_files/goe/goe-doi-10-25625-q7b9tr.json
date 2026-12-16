@@ -1,0 +1,115 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/Q7B9TR",
+  "doi_date_published": "2025",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "226ad3ff-346c-4036-b6b8-81577340f2f0",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:05:28.735153",
+  "metadata_modified": "2026-08-19T09:05:28.735162",
+  "name": "goe-doi-10-25625-q7b9tr",
+  "notes": "Per plot evapotranspiration (ET) and evaporative fraction (EF) values for EFForTS-BEE. Based on UAV thermography recorded 2023 and subsequent energy balance modeling (QWater). Per plot vegetation indices based on UAV flights using a multispectral camera. Data recorded in 2023.",
+  "num_resources": 0,
+  "num_tags": 6,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2025",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2025",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Evaporative fraction of tree islands in an oil palm landscape increases with island area",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/Q7B9TR",
+  "authors": [
+    {
+      "author": "Wintz, Thorge",
+      "familyName": "Wintz",
+      "givenName": "Thorge",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Agricultural Sciences"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Earth and Environmental Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Agricultural Sciences",
+      "id": "59bd2991-1433-4205-8489-ab50dc6b5af5",
+      "name": "Agricultural Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "EF",
+      "id": "3e054890-f35f-488b-afa4-0237980217d0",
+      "name": "EF",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "ET",
+      "id": "5a9802ca-cb19-4229-a226-bc33a1582345",
+      "name": "ET",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Earth and Environmental Sciences",
+      "id": "04cbafce-78ee-40e6-9129-38ff6c9068df",
+      "name": "Earth and Environmental Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "UAV",
+      "id": "a4ce8173-2dcb-4ce9-b7ec-724dacf41ade",
+      "name": "UAV",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "multispectral",
+      "id": "25b69296-bb31-4f84-87a3-6e0b5cca4271",
+      "name": "multispectral",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

@@ -1,0 +1,180 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202201181353-0",
+  "doi_date_published": "2022",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "967099e8-02eb-4179-9fcc-1a7f79c1addb",
+  "isopen": false,
+  "license_id": "CC-BY-NC-SA-4.0",
+  "license_title": "CC-BY-NC-SA-4.0",
+  "metadata_created": "2026-11-04T12:36:15.034940",
+  "metadata_modified": "2026-11-04T12:36:15.034950",
+  "name": "leo-doi-10-24355-dbbs-084-202201181353-0",
+  "notes": "Recreational green spaces are associated with human thriving and well-being. During the COVID-19 pandemic a spotlight has been shed on the importance of these spaces such as recreational green in close proximity to the place of residence. In a novel approach, we apply a multiscale analysis using different density measurements, correlations between density and green space, as well as the influence of architectural form and spatial structures to understand the accessibility of recreational green on the micro-scale of a building block. For this purpose, we use geospatial-data analysis and in-depth neighborhood studies to compare two cities in Asia and Europe revealing different ways of organizing density in the built environment and identifying a derivation of approaches for sustainable development in dense urban regions. The geodatabase includes information on building footprints, derived settlement units and core urban areas for the Berlin-Brandenburg urban region and Qingdao urban region and population grid. Vegetation has been isolated from satellite images using NDVI for both study regions, neighborhood site borders, neighborhood site buildings, neighborhood site vegetation and calculated green densities. The research was done by SpACE Lab at ISU (TU Braunschweig) in collaboration with the College of Urban Planning (CAUP) at Tongji University Shanghai (China).",
+  "num_resources": 0,
+  "num_tags": 14,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2022",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2022",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Green densities – urban core area and associated bulding stock, population and vegetation in the urban regions of berlin (germany) and qingdao (china).",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202201181353-0",
+  "authors": [
+    {
+      "author": "Zeringue, Ryan",
+      "familyName": "Zeringue",
+      "givenName": "Ryan",
+      "orcid": "0000-0002-9256-3403"
+    },
+    {
+      "author": "Mumm, Olaf",
+      "familyName": "Mumm",
+      "givenName": "Olaf",
+      "orcid": "0000-0001-6628-7874"
+    },
+    {
+      "author": "Carlow, Vanessa Miriam",
+      "familyName": "Carlow",
+      "givenName": "Vanessa",
+      "orcid": "0000-0003-0513-9717"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00070096?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "550 Earth sciences & geology"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "550 Geowissenschaften",
+      "id": "69cc3d7a-e56a-4cb1-a3a3-ba8e95bebd7c",
+      "name": "550 Geowissenschaften",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Berlin",
+      "id": "e908a8d7-efee-4cc9-b539-56e4644f5fc8",
+      "name": "Berlin",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Geodata",
+      "id": "a67b502b-c4d7-408d-9950-1726940e9bd2",
+      "name": "Geodata",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "NDVI",
+      "id": "0e2a4fb6-13e7-4b37-a4b9-bc943d4987ee",
+      "name": "NDVI",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Qingdao",
+      "id": "e7b00e32-7b1b-484a-96b8-8030fe00d77d",
+      "name": "Qingdao",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "TOPOI",
+      "id": "23b5d2ce-9cea-4eee-8729-0b682c6cdaa3",
+      "name": "TOPOI",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "building stock",
+      "id": "c43bbb2b-a4e9-4e16-a032-fd34a8a90e2a",
+      "name": "building stock",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "core urban area",
+      "id": "d6984bc3-4b9f-45ca-8b4a-6e59c7b9cdb8",
+      "name": "core urban area",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "green density",
+      "id": "09c6d298-b19f-488f-98ed-16520e0ee9bb",
+      "name": "green density",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "population",
+      "id": "d8fc59ad-3915-43d7-8d17-fcb7fd1136b3",
+      "name": "population",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "recreational green",
+      "id": "75076bba-1d33-49a2-8768-437fdcf5ae83",
+      "name": "recreational green",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "settlement units",
+      "id": "825a422a-731b-4265-b0e7-199ea77af904",
+      "name": "settlement units",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "urban density",
+      "id": "5afdb5d9-8d12-4682-96cd-82c037bcbcd9",
+      "name": "urban density",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "urban green spaces",
+      "id": "59238661-f0d9-4975-ad41-262e202f4a34",
+      "name": "urban green spaces",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

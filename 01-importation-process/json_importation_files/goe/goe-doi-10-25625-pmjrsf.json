@@ -1,0 +1,185 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/PMJRSF",
+  "doi_date_published": "2025",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "ac49ef08-170a-4eb3-8ba9-c672b1d27403",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/licenses/by/4.0",
+  "license_title": "http://creativecommons.org/licenses/by/4.0",
+  "metadata_created": "2026-07-21T10:47:30.908456",
+  "metadata_modified": "2026-08-19T08:58:55.499723",
+  "name": "goe-doi-10-25625-pmjrsf",
+  "notes": "The dataset contains the raw data (Excel file) and the R script used to conduct the statistical analyses presented in \"Optimizing the design of flower areas to enhance their effectiveness in supporting ground-active predators: a meta-analysis across Europe\" (Journal of Applied Ecology)",
+  "num_resources": 0,
+  "num_tags": 14,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GRO.data (Göttingen University)",
+    "type": "organization",
+    "description": "As one of Germany’s oldest and most research-intensive universities, the **[University of Göttingen](https://uni-goettingen.de/)** is a major center for scientific excellence across natural sciences, mathematics, medicine, and the humanities. With a long-standing tradition of innovation and discovery, the university hosts numerous nationally and internationally funded research projects. It actively supports data stewardship, open science, and the long-term preservation of research data in compliance with FAIR principles.\r\n\r\n**[Göttingen Research Online Data (GRO.data)](https://data.goettingen-research-online.de/dataverse/gro)** is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the [Göttingen eResearch Alliance](https://www.eresearch.uni-goettingen.de/), a joint group of [SUB](https://www.sub.uni-goettingen.de/) and [GWDG](https://www.gwdg.de/).",
+    "image_url": "2026-11-04-125521.168375goettingen-logo.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2025",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "source_metadata_created": "2025",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Data and code from: optimizing the design of flower areas to enhance their effectiveness in supporting ground-active predators: a meta-analysis across europe",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/PMJRSF",
+  "authors": [
+    {
+      "author": "Zhang, Qian",
+      "familyName": "Zhang",
+      "givenName": "Qian",
+      "orcid": ""
+    },
+    {
+      "author": "Catrin Westphal",
+      "familyName": "Westphal",
+      "givenName": "Catrin",
+      "orcid": ""
+    },
+    {
+      "author": "Sandra Elena Schweiger",
+      "familyName": "Schweiger",
+      "givenName": "Sandra Elena",
+      "orcid": ""
+    },
+    {
+      "author": "Marco Ferrante",
+      "familyName": "Ferrante",
+      "givenName": "Marco",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Agricultural Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Agricultural Sciences",
+      "id": "59bd2991-1433-4205-8489-ab50dc6b5af5",
+      "name": "Agricultural Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Aranaea",
+      "id": "9793d0fd-1546-4347-82f1-96ef2c9d523c",
+      "name": "Aranaea",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Carabidae",
+      "id": "a5144e24-d782-4747-97fe-fd90904345ab",
+      "name": "Carabidae",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "agri-environment scheme",
+      "id": "d97ab050-68e0-424c-b0cc-e0a425bef35c",
+      "name": "agri-environment scheme",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "agroecology",
+      "id": "7669e14d-8921-4a0b-ac4f-42716d621d94",
+      "name": "agroecology",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "conservation biological control",
+      "id": "130586bf-238b-47b1-9df4-a2c2d3881067",
+      "name": "conservation biological control",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "conservation biology",
+      "id": "5fe14ecf-1661-4726-b37c-5ada5bc8fd08",
+      "name": "conservation biology",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "ecological intensification",
+      "id": "5e598c45-e6f8-46ea-898a-90e61da964db",
+      "name": "ecological intensification",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "flower field",
+      "id": "d465c33e-38f8-4b49-94bd-483396011c82",
+      "name": "flower field",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "ground beetle",
+      "id": "f0b2d6e3-4982-4af0-8dac-c85c5c34e917",
+      "name": "ground beetle",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "meta-analysis",
+      "id": "5cd43c14-d966-4b2d-befe-05d5ab9b44ce",
+      "name": "meta-analysis",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "natural enemies",
+      "id": "191fa607-f883-471a-8b86-8bd76f2ea92d",
+      "name": "natural enemies",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "spider",
+      "id": "ebdcae5f-bb10-4aba-be93-167e0a9daf99",
+      "name": "spider",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "sustainable agriculture",
+      "id": "3e7ac3eb-6a26-4130-b3b1-c5b48a382e7f",
+      "name": "sustainable agriculture",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": [],
+  "services_used_list": ""
+}

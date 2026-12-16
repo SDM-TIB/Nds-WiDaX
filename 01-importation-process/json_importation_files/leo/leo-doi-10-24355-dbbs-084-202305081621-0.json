@@ -1,0 +1,83 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202305081621-0",
+  "doi_date_published": "2023",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "36c9eb95-577f-4c26-9e70-90d86f7c8d2a",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:36:10.263959",
+  "metadata_modified": "2026-11-04T12:36:10.263966",
+  "name": "leo-doi-10-24355-dbbs-084-202305081621-0",
+  "notes": "This dataset contains the results of an online survey conducted on the topic \"current and potential use of augmented reality in (geographic) citizen science projects\". In addition to the answers of the participants, the survey questionnaire is included. Since the survey was conducted anonymously the answers were edited in such a way that no conclusions can be drawn about individual citizen science projects. All subsequent changes are marked.",
+  "num_resources": 0,
+  "num_tags": 1,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2023",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2023",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Survey data set on the current and potential use of augmented reality in (geographic) citizen science projects",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202305081621-0",
+  "authors": [
+    {
+      "author": "Berger, Cosima",
+      "familyName": "Berger",
+      "givenName": "Cosima",
+      "orcid": "0000-0002-0202-1476"
+    },
+    {
+      "author": "Gerke, Markus",
+      "familyName": "Gerke",
+      "givenName": "Markus",
+      "orcid": "0000-0002-2221-6182"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00072722?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "006 Special computer methods"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "006 Spezielle Methoden der Informatik",
+      "id": "2ccda548-f6e6-4c7f-8799-6478fa7e6611",
+      "name": "006 Spezielle Methoden der Informatik",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

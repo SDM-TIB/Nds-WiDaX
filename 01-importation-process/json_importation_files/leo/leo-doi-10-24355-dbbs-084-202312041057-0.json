@@ -1,0 +1,160 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202312041057-0",
+  "doi_date_published": "2024",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "b89b22e5-f2c5-4852-8850-b1d524ceb50a",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:36:07.344938",
+  "metadata_modified": "2026-11-04T12:36:07.344946",
+  "name": "leo-doi-10-24355-dbbs-084-202312041057-0",
+  "notes": "For prospective applications of the sixth generation of mobile systems, the terahertz communication is a promising technology. The evolved data center with additionally integrated wireless links is one use case of the first THz standard IEEE Std 802.15.3d-2017. The characterization of the wireless channel with regard to multipath propagation plays a fundamental role for the development of protocols, efficient algorithms and the system design. The published data contain channel impulse responses (CIRs) measured in a real data center and extracted multipath components (MPCs) of the propagation channel and the radio channel. Double-directional channel measurements are conducted in Top-of-Rack (ToR) and Medium Height (MH) scenarios and Point-to-Point (P2P) radio channel measurements are performed in Top-of-Rack (ToR), Medium Height (MH), and Intra-Rack setups.",
+  "num_resources": 0,
+  "num_tags": 9,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2024",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2024",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Calibrated impulse responses and extracted multipath components from channel sounding at 300 ghz in a data center",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202312041057-0",
+  "authors": [
+    {
+      "author": "Eckhardt, Johannes M.",
+      "familyName": "Eckhardt",
+      "givenName": "Johannes",
+      "orcid": "0000-0002-9016-9023"
+    },
+    {
+      "author": "Doeker, Tobias",
+      "familyName": "Doeker",
+      "givenName": "Tobias",
+      "orcid": "0000-0002-6655-5004"
+    },
+    {
+      "author": "Kürner, Thomas",
+      "familyName": "Kürner",
+      "givenName": "Thomas",
+      "orcid": "0000-0002-5914-0783"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00075376?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    },
+    {
+      "identifier": "10.1109/OJAP.2024.3391798",
+      "identifier_type": "DOI",
+      "relation_type": "IsReferencedBy"
+    },
+    {
+      "identifier": "10.24355/dbbs.084-202405061045-0",
+      "identifier_type": "DOI",
+      "relation_type": "IsReferencedBy"
+    },
+    {
+      "identifier": "10.24355/dbbs.084-201908301357-0",
+      "identifier_type": "DOI",
+      "relation_type": "IsReferencedBy"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "621.3 "
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "621.3 Elekto-",
+      "id": "5ecf9aea-a09c-496f-87cc-83e7ad38cf66",
+      "name": "621.3 Elekto-",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Beleuchtung",
+      "id": "d33fa5c7-a3df-439b-a645-4d18eef8b886",
+      "name": "Beleuchtung",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Data centers",
+      "id": "9e207990-f880-45f9-8974-9503a6da79af",
+      "name": "Data centers",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Elektronik",
+      "id": "ce630379-d73e-4c53-99dd-36bc0664582c",
+      "name": "Elektronik",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Kommunikations- und Computertechnik",
+      "id": "aae5ffc7-a245-4901-847a-c0ad84f60646",
+      "name": "Kommunikations- und Computertechnik",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Terahertz communications",
+      "id": "2134c2b1-10cf-4748-9e06-caa9634a94a6",
+      "name": "Terahertz communications",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Wireless communication",
+      "id": "aed38a2e-c249-4415-b530-e8173a128c49",
+      "name": "Wireless communication",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "magnetische",
+      "id": "1af09e72-a74d-4425-a2d8-98637beb7721",
+      "name": "magnetische",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "optische",
+      "id": "77e0f48c-661c-48c1-88dc-9d3dc5ad9640",
+      "name": "optische",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

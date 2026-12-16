@@ -1,0 +1,141 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202306151052-0",
+  "doi_date_published": "2023",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "6fda177c-6ee8-495e-a67d-90eccd304d32",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:36:09.735322",
+  "metadata_modified": "2026-11-04T12:36:09.735332",
+  "name": "leo-doi-10-24355-dbbs-084-202306151052-0",
+  "notes": "How cells coordinate their metabolism with division determines the rate of cell proliferation. Dynamic patterns of metabolite synthesis during the cell cycle are unexplored. We report the first isotope tracing analysis in synchronous, growing budding yeast cells. Synthesis of leucine, a branched-chain amino acid (BCAA), increased through the G1 phase of the cell cycle, peaking later during DNA replication. Cells lacking Bat1, a mitochondrial aminotransferase that synthesizes BCAAs, grew slower, were smaller, and were delayed in the G1 phase, phenocopying cells in which the growth-promoting kinase complex TORC1 was moderately inhibited. Loss of Bat1 lowered the levels of BCAAs and reduced TORC1 activity. Exogenous provision of BCAAs to cells lacking Bat1 promoted cell division and increased TORC1 activity. In wild-type cells, TORC1 activity was dynamic in the cell cycle, starting low in early G1 but increasing later in the cell cycle. These results suggest a link between BCAA synthesis from glucose to TORC1 activation in the G1 phase of the cell cycle.How cells coordinate their metabolism with division determines the rate of cell proliferation. Dynamic patterns of metabolite synthesis during the cell cycle are unexplored. We report the first isotope tracing analysis in synchronous, growing budding yeast cells. Synthesis of leucine, a branched-chain amino acid (BCAA), increased through the G1 phase of the cell cycle, peaking later during DNA replication. Cells lacking Bat1, a mitochondrial aminotransferase that synthesizes BCAAs, grew slower, were smaller, and were delayed in the G1 phase, phenocopying cells in which the growth-promoting kinase complex TORC1 was moderately inhibited. Loss of Bat1 lowered the levels of BCAAs and reduced TORC1 activity. Exogenous provision of BCAAs to cells lacking Bat1 promoted cell division and increased TORC1 activity. In wild-type cells, TORC1 activity was dynamic in the cell cycle, starting low in early G1 but increasing later in the cell cycle. These results suggest a link between BCAA synthesis from glucose to TORC1 activation in the G1 phase of the cell cycle.",
+  "num_resources": 0,
+  "num_tags": 5,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2023",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2023",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Branched chain amino acid synthesis is coupled to tor activation early in the cell cycle in yeast",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202306151052-0",
+  "authors": [
+    {
+      "author": "Blank, Heidi M.",
+      "familyName": "Blank",
+      "givenName": "Heidi",
+      "orcid": ""
+    },
+    {
+      "author": "Reuse, Carsten",
+      "familyName": "Reuse",
+      "givenName": "Carsten",
+      "orcid": ""
+    },
+    {
+      "author": "Reuse, Carsten",
+      "familyName": "Reuse",
+      "givenName": "Carsten",
+      "orcid": ""
+    },
+    {
+      "author": "Schmidt-Hohagen, Kerstin",
+      "familyName": "Schmidt-Hohagen",
+      "givenName": "Kerstin",
+      "orcid": ""
+    },
+    {
+      "author": "Hammer, Staci E.",
+      "familyName": "Hammer",
+      "givenName": "Staci",
+      "orcid": ""
+    },
+    {
+      "author": "Hiller, Karsten",
+      "familyName": "Hiller",
+      "givenName": "Karsten",
+      "orcid": ""
+    },
+    {
+      "author": "Polymenis, Michael",
+      "familyName": "Polymenis",
+      "givenName": "Michael",
+      "orcid": ""
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00073183?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "571 Physiology & related subjects"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "571 Physiologie und verwandte Themen",
+      "id": "8a610806-2166-479f-8472-fc49f0ca06a8",
+      "name": "571 Physiologie und verwandte Themen",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "GC-MS",
+      "id": "ccf5edd6-5b18-4bfd-8af8-45fd0f6549a4",
+      "name": "GC-MS",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "TOR activity",
+      "id": "9e640ba1-c077-49c9-99c9-72ab33662506",
+      "name": "TOR activity",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "cell cycle yeast",
+      "id": "885445aa-1844-476b-8d4c-37f3102ca50b",
+      "name": "cell cycle yeast",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "stable isotope labeling",
+      "id": "985c1a81-3f90-48ac-a89a-d0859320559a",
+      "name": "stable isotope labeling",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

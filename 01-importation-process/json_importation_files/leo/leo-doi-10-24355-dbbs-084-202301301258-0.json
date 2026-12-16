@@ -1,0 +1,110 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202301301258-0",
+  "doi_date_published": "2023",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "4d80d531-d357-4de6-b16d-084da81b927e",
+  "isopen": false,
+  "license_id": "GNU-GPLv3-(GNU-General-Public-License-3)",
+  "license_title": "GNU-GPLv3-(GNU-General-Public-License-3)",
+  "metadata_created": "2026-11-04T12:36:11.026460",
+  "metadata_modified": "2026-11-04T12:36:11.026468",
+  "name": "leo-doi-10-24355-dbbs-084-202301301258-0",
+  "notes": "The dataset contain the software publication artifacts for the software \"elPaSo AUTOMATE - Automated testing framework for validation and verification of a vibroacoustic simulation tool\" versioned 23.01.1. elPaSo AUTOMATE is an automated testing framework for the vibroacoustic simulation code elPaSo developed by Institute for Acoustics, TU Braunschweig, Germany. This project is aimed at automatically testing and verifying the proper functioning of elPaSo on every commit in a CI framework. AUTOMATE performs specific tests evaluating the code update for different test parameters such as accuracy, performance, etc by executing different acoustic benchmarks. The results from the different tests are then reported in various forms. Depending upon the user input, the AUTOMATE tool compares the results obtained with benchmarked results which can be from an old stable elPaSo version or results from a commercial software like ABAQUS.",
+  "num_resources": 0,
+  "num_tags": 4,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2023",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Software - software",
+  "services_used_list": "",
+  "source_metadata_created": "2023",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Elpaso automate - automated testing framework for validation and verification of a vibroacoustic simulation tool",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202301301258-0",
+  "authors": [
+    {
+      "author": "Sreekumar, Harikrishnan K.",
+      "familyName": "Sreekumar",
+      "givenName": "Harikrishnan",
+      "orcid": "0000-0001-9803-7968"
+    },
+    {
+      "author": "Blech, Christopher",
+      "familyName": "Blech",
+      "givenName": "Christopher",
+      "orcid": "0000-0002-2517-5101"
+    },
+    {
+      "author": "Langer, Sabine C.",
+      "familyName": "Langer",
+      "givenName": "Sabine",
+      "orcid": "0000-0002-5814-044X"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00072073?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "620 Engineering"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "620 Ingenieurwissenschaften",
+      "id": "5aa4b1b8-153b-48b6-b91e-3d94716b65fb",
+      "name": "620 Ingenieurwissenschaften",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Software Testing",
+      "id": "378005a4-df62-4365-a65a-29199bee9d92",
+      "name": "Software Testing",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Vibroacoustics",
+      "id": "c42d6000-0a85-4ecf-8973-1462de3eae4f",
+      "name": "Vibroacoustics",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "elPaSo",
+      "id": "40d44c69-a927-4b13-ab97-09663ba567f8",
+      "name": "elPaSo",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

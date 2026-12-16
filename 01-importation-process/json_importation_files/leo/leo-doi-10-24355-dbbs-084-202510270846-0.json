@@ -1,0 +1,175 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202510270846-0",
+  "doi_date_published": "2025",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "9a111ad4-def1-42b5-b6a1-f89e83b01831",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:35:43.039023",
+  "metadata_modified": "2026-11-04T12:35:43.039030",
+  "name": "leo-doi-10-24355-dbbs-084-202510270846-0",
+  "notes": "This dataset provides all additional data required to reproduce the experiments and verify the findings presented in the accompanying paper, “Accentuated Milled Wax Formwork for Thin Shell Robotic Shotcreted Architectural Low CO₂ Concrete Façade Elements.” The study introduces a novel digital fabrication process for producing waste-free wax formwork for architectural concrete applications within a closed-loop material system. It presents (a) a repeatable large-scale production method for wax blocks using an optimized single casting process; (b) four innovative, high-precision milling strategies incorporating accentuated surface patterns; (c) the investigation of coating systems to enhance concrete surface quality and facilitate demolding; and (d) the integration of robotic shotcreting with a low-CO₂ fine-grain concrete. The dataset includes the milling scripts, material product information and concrete mixture formulation organized in three-datasets that comprehensively document the investigations. These data support the reproducibility of the experimental procedures and the validation of the results described in the publication, particularly the fabrication of four fiber-reinforced, multi-curved thin-shell façade panels with parametric surface accentuations.",
+  "num_resources": 0,
+  "num_tags": 9,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2025",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2025",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Dataset on accentuated milled wax formwork for thin-shell robotic shotcreted architectural low-co2 concrete façade elements",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202510270846-0",
+  "authors": [
+    {
+      "author": "Jonischkies, Sven",
+      "familyName": "Jonischkies",
+      "givenName": "Sven",
+      "orcid": "0000-0002-2286-6601"
+    },
+    {
+      "author": "Mainka, Jeldrik Laurent Constantin",
+      "familyName": "Mainka",
+      "givenName": "Jeldrik",
+      "orcid": "0000-0002-8941-5661"
+    },
+    {
+      "author": "Kloft, Harald",
+      "familyName": "Kloft",
+      "givenName": "Harald",
+      "orcid": "0000-0003-4891-869X"
+    },
+    {
+      "author": "Kumaravel, Bhavatarini",
+      "familyName": "Kumaravel",
+      "givenName": "Bhavatarini",
+      "orcid": "0009-0006-0319-3655"
+    },
+    {
+      "author": "Søndergaard, Asbjørn",
+      "familyName": "Søndergaard",
+      "givenName": "Asbjørn",
+      "orcid": "0000-0002-5801-3934"
+    },
+    {
+      "author": "Martin, Falk",
+      "familyName": "Martin",
+      "givenName": "Falk",
+      "orcid": ""
+    },
+    {
+      "author": "Hack, Norman",
+      "familyName": "Hack",
+      "givenName": "Norman",
+      "orcid": "0000-0002-5261-6726"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00079371?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "624 Civil engineering"
+    },
+    {
+      "subject_area_name": "624.18 "
+    },
+    {
+      "subject_area_name": "720 Architecture"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "624 Bauingenieurwesen",
+      "id": "705bac9e-dbe2-4579-9feb-7a819551b254",
+      "name": "624 Bauingenieurwesen",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "624.18 Baustoffe",
+      "id": "0879b149-54f6-4e26-b615-daacc937f502",
+      "name": "624.18 Baustoffe",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "720 Architektur",
+      "id": "47a9f5cb-8c91-4411-83af-d9d76d763246",
+      "name": "720 Architektur",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Ingenieurbauten",
+      "id": "f919e6bc-7139-4283-9831-3356aafaf109",
+      "name": "Ingenieurbauten",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "digital fabrication",
+      "id": "79f053a0-630e-41d0-8953-dd3c51edf85a",
+      "name": "digital fabrication",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "parametric design",
+      "id": "6689b9d7-a984-4634-bc88-590c72569740",
+      "name": "parametric design",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "sustainable precast concrete production",
+      "id": "13880fcc-ed1b-4b4c-adf3-4c424e345b2a",
+      "name": "sustainable precast concrete production",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "waste-free formwork",
+      "id": "8369163a-f41d-4242-95c0-c2b17deaaa61",
+      "name": "waste-free formwork",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "wax formwork technology",
+      "id": "a5f7deb9-99d1-42c4-97e8-9697b0b157a9",
+      "name": "wax formwork technology",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

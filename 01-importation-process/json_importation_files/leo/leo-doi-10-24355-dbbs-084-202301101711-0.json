@@ -1,0 +1,110 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202301101711-0",
+  "doi_date_published": "2024",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "528a967f-50d8-4dff-a151-e687569db38e",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:36:11.338624",
+  "metadata_modified": "2026-11-04T12:36:11.338630",
+  "name": "leo-doi-10-24355-dbbs-084-202301101711-0",
+  "notes": "This data has been compiled online via the software Limesurvey (https://www.limesurvey.org/) during the period between 15th of November of 2021 and 23rd of March of 2022. The data includes the questions presented in the online survey as so as the replies of the respondents. The original questionnaire as was shown to the participants is presented in the PDF file: StakeholderQuestionnaire_LHPHS. Then, all participants' answers are shown in the .cvs files. There are two files, one with the original participants' answers (in english, german or spanish) and another one with all answers translated to english. This english dataset was then used for a publication, it contains responses of different stakeholders from the fields of european companies from different sectors (for instance and not limited to: civil engineering, mechanical engineering, turbine manufacturers, TSOs) as well as governmental associations and small local groups from the coastal areas in the German North Sea. The data gathered views respecting the low-head pumped hydro storage technology with the aim of understanding stakeholder attitudes towards this innovative technology.\r\nDiese Daten wurden im Zeitraum zwischen dem 15. November 2021 und dem 23. März 2022 online mit der Software Limesurvey (https://www.limesurvey.org/) erhoben. Die Daten umfassen sowohl die in der Online-Umfrage gestellten Fragen als auch die Antworten der Befragten. Der Originalfragebogen, der den Teilnehmern vorgelegt wurde, ist in der PDF-Datei enthalten: StakeholderQuestionnaire_LHPHS. Anschließend werden die Antworten aller Teilnehmer in den .cvs-Dateien angezeigt. Es gibt zwei Dateien, eine mit den Originalantworten der Teilnehmer (auf Englisch, Deutsch oder Spanisch) und eine weitere mit allen Antworten, die ins Englische übersetzt wurden. Dieser englische Datensatz wurde dann für eine Publikation verwendet. Er enthält die Antworten verschiedener Interessengruppen aus dem Bereich europäischer Unternehmen aus verschiedenen Sektoren (zum Beispiel, aber nicht nur: Bauwesen, Maschinenbau, Turbinenhersteller, Übertragungsnetzbetreiber) sowie von Regierungsverbänden und kleinen lokalen Gruppen aus den Küstengebieten der deutschen Nordsee. Die Daten wurden in Bezug auf die Niederdruck-Pumpspeichertechnologie mit dem Ziel erhoben, die Einstellung der Beteiligten zu dieser innovativen Technologie zu verstehen.",
+  "num_resources": 0,
+  "num_tags": 5,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2024",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2024",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Stakeholder views about the low-head pumped hydro storage technology",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202301101711-0",
+  "authors": [
+    {
+      "author": "Ansorena Ruiz, Ruben",
+      "familyName": "Ansorena Ruiz",
+      "givenName": "Ruben",
+      "orcid": "0000-0003-4286-8003"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00071841?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    },
+    {
+      "identifier": "https://doi.org/10.1186/s13705-024-00466-z",
+      "identifier_type": "DOI",
+      "relation_type": "IsReferencedBy"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "333 Economics of land & energy"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "333 Boden- und Energiewirtschaft",
+      "id": "3a4d9bc7-6669-45e0-87b9-a2cd1a949224",
+      "name": "333 Boden- und Energiewirtschaft",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Stakeholder analysis",
+      "id": "1f743076-eb51-4af9-b009-3568ef0e0973",
+      "name": "Stakeholder analysis",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "low-head pumped hydro storage",
+      "id": "a15fadc5-651b-4d60-b554-e538b1c36aec",
+      "name": "low-head pumped hydro storage",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "renewable energy",
+      "id": "5325db3d-bdd1-491a-a5b0-12554d3d71a8",
+      "name": "renewable energy",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "social sciences",
+      "id": "43377a66-7906-4242-aa4d-c532c8f8504b",
+      "name": "social sciences",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

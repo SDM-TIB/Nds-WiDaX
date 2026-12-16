@@ -1,0 +1,96 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/QJZ9XI",
+  "doi_date_published": "2022",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "e0027da5-fbb1-4e8f-9d7b-878514b8fdb5",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-07-21T11:17:16.257438",
+  "metadata_modified": "2026-08-19T08:59:02.239268",
+  "name": "goe-doi-10-25625-qjz9xi",
+  "notes": "Raster data of vegetation canopy height derived from spaceborne interferometric synthetic aperture radar (InSAR) data of TanDEM-X with the support of spaceborne laser data of GEDI. In total, the four acquisitions cover the Harapan landscape and the majority of the Bukit Duabelas landscape of the Jambi province, Sumatra, Indonesia. Four variants of vegetation canopy height exist based on different estimation models. The use of the estimation model depends on focused land use type. In general, the sinc empirical estimation model is recommended to use. Pixel size: 25m. Geographic Coordinate System: EPSG 32748.",
+  "num_resources": 0,
+  "num_tags": 3,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GRO.data (Göttingen University)",
+    "type": "organization",
+    "description": "As one of Germany’s oldest and most research-intensive universities, the **[University of Göttingen](https://uni-goettingen.de/)** is a major center for scientific excellence across natural sciences, mathematics, medicine, and the humanities. With a long-standing tradition of innovation and discovery, the university hosts numerous nationally and internationally funded research projects. It actively supports data stewardship, open science, and the long-term preservation of research data in compliance with FAIR principles.\r\n\r\n**[Göttingen Research Online Data (GRO.data)](https://data.goettingen-research-online.de/dataverse/gro)** is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the [Göttingen eResearch Alliance](https://www.eresearch.uni-goettingen.de/), a joint group of [SUB](https://www.sub.uni-goettingen.de/) and [GWDG](https://www.gwdg.de/).",
+    "image_url": "2026-11-04-125521.168375goettingen-logo.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2022",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "source_metadata_created": "2022",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Rasters of vegetation canopy height estimated with spaceborne tandem-x data",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/QJZ9XI",
+  "authors": [
+    {
+      "author": "Schlund, Michael",
+      "familyName": "Schlund",
+      "givenName": "Michael",
+      "orcid": ""
+    },
+    {
+      "author": "Erasmi, Stefan",
+      "familyName": "Erasmi",
+      "givenName": "Stefan",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Earth and Environmental Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Earth and Environmental Sciences",
+      "id": "04cbafce-78ee-40e6-9129-38ff6c9068df",
+      "name": "Earth and Environmental Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "TanDEM-X",
+      "id": "716e7e4b-9b9e-4034-bcb7-45e3b7a0fe9d",
+      "name": "TanDEM-X",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Vegetation canopy height",
+      "id": "e4343430-5875-47cb-bf15-55f325909c0e",
+      "name": "Vegetation canopy height",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": [],
+  "services_used_list": ""
+}

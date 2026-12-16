@@ -1,0 +1,174 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202404230724-0",
+  "doi_date_published": "2024",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "5c9f0d70-645b-4515-907b-c14047856686",
+  "isopen": false,
+  "license_id": "CC-BY-SA-4.0",
+  "license_title": "CC-BY-SA-4.0",
+  "metadata_created": "2026-11-04T12:35:51.160484",
+  "metadata_modified": "2026-11-04T12:35:51.160493",
+  "name": "leo-doi-10-24355-dbbs-084-202404230724-0",
+  "notes": "This dataset presents comprehensive geometric and mechanical attributes of Calamagrostis arenaria (formerly Ammophila arenaria), commonly known as marram grass, collected across diverse dune habitats on Spiekeroog Island from December 2021 to December 2022. The dataset includes field observations and three-point bending tests conducted on field samples, capturing seasonal variations and local disparities in plant morphology and mechanical properties. A novel categorization of marram grass based on its mechanical properties is introduced, resulting in the classification of sprout (sp), flowering stem (st), green (lg), and brown leaves (lb). The (bio)mechanical data in this dataset, obtained from bending tests, are presented as arithmetic means ± their standard deviations.",
+  "num_resources": 0,
+  "num_tags": 9,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2024",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2024",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Geometric and mechanical properties dataset of marram grass (calamagrostis arenaria, formerly ammophila arenaria) across dune habitats on spiekeroog island (december 2021 - december 2022): exploring seasonal and site-specific variability in marram grass' geometric and mechanical traits through field investigations and bending tests",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202404230724-0",
+  "authors": [
+    {
+      "author": "Kosmalla, Viktoria",
+      "familyName": "Kosmalla",
+      "givenName": "Viktoria",
+      "orcid": "0000-0002-9738-7058"
+    },
+    {
+      "author": "Keimer, Kara",
+      "familyName": "Keimer",
+      "givenName": "Kara",
+      "orcid": "0000-0001-6064-5773"
+    },
+    {
+      "author": "Ahrenbeck, Lukas",
+      "familyName": "Ahrenbeck",
+      "givenName": "Lukas",
+      "orcid": ""
+    },
+    {
+      "author": "Mehrtens, Björn",
+      "familyName": "Mehrtens",
+      "givenName": "Björn",
+      "orcid": "0000-0003-1415-7466"
+    },
+    {
+      "author": "Lojek, Oliver",
+      "familyName": "Lojek",
+      "givenName": "Oliver",
+      "orcid": "0000-0003-1135-0105"
+    },
+    {
+      "author": "Schürenkamp, David",
+      "familyName": "Schürenkamp",
+      "givenName": "David",
+      "orcid": "0000-0002-9822-586X"
+    },
+    {
+      "author": "Goseberg, Nils",
+      "familyName": "Goseberg",
+      "givenName": "Nils",
+      "orcid": "0000-0002-1550-3001"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00077257?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    },
+    {
+      "identifier": "https://doi.org/10.5194/egusphere-2024-2688",
+      "identifier_type": "DOI",
+      "relation_type": "IsReferencedBy"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "571 Physiology & related subjects"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "571 Physiologie und verwandte Themen",
+      "id": "8a610806-2166-479f-8472-fc49f0ca06a8",
+      "name": "571 Physiologie und verwandte Themen",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Ammophila arenaria",
+      "id": "22ebbb3b-3874-41d6-8a26-f67ab1281d5e",
+      "name": "Ammophila arenaria",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Biomechanik",
+      "id": "8830bcca-2293-4b11-b263-ba7b5ce37475",
+      "name": "Biomechanik",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Calamagrostis arenaria",
+      "id": "ca21af63-8600-412f-a7ee-498cd3575cb9",
+      "name": "Calamagrostis arenaria",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Dnenpflanzen",
+      "id": "9826d26d-494c-4f79-92fc-1a9f25e13958",
+      "name": "Dnenpflanzen",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Strandhafer",
+      "id": "37e8bed0-4e3b-4de1-a378-c5f9a00c87c1",
+      "name": "Strandhafer",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "biomechnical properties",
+      "id": "47e2a7af-cbe3-45b9-a824-6a355f1d08eb",
+      "name": "biomechnical properties",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "coastal dunes",
+      "id": "8bdfdb6b-86aa-41fd-997a-b99a1dc1db1a",
+      "name": "coastal dunes",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "marram grass",
+      "id": "e1f3b579-17cc-4719-a242-137bb44284f9",
+      "name": "marram grass",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

@@ -1,0 +1,131 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/OLKTWO",
+  "doi_date_published": "2024",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "a6477bce-3a24-462a-948e-43c361bfc997",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-07-21T11:42:39.103796",
+  "metadata_modified": "2026-08-19T08:59:08.598742",
+  "name": "goe-doi-10-25625-olktwo",
+  "notes": "7 Figures (location map, section, isotope plot, polished sections and drawings), 3 Tables of geochemical data, and 1 Supplementary Figure (ammonites) of Lower Jurassic microbialite (Jurensismergel) of the Ohmden section (Lower Jurassic, Southern Germany).",
+  "num_resources": 0,
+  "num_tags": 6,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GRO.data (Göttingen University)",
+    "type": "organization",
+    "description": "As one of Germany’s oldest and most research-intensive universities, the **[University of Göttingen](https://uni-goettingen.de/)** is a major center for scientific excellence across natural sciences, mathematics, medicine, and the humanities. With a long-standing tradition of innovation and discovery, the university hosts numerous nationally and internationally funded research projects. It actively supports data stewardship, open science, and the long-term preservation of research data in compliance with FAIR principles.\r\n\r\n**[Göttingen Research Online Data (GRO.data)](https://data.goettingen-research-online.de/dataverse/gro)** is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the [Göttingen eResearch Alliance](https://www.eresearch.uni-goettingen.de/), a joint group of [SUB](https://www.sub.uni-goettingen.de/) and [GWDG](https://www.gwdg.de/).",
+    "image_url": "2026-11-04-125521.168375goettingen-logo.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2024",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "source_metadata_created": "2024",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Data and supporting information for publication \"die mikrobialithbank des jurensismergels von ohmden (toarcium, baden-württemberg): mikrofazies, geochemie und hexactinellide schwämme\" by arp g. et al., jahresberichte und mitteilungen des oberrheinischen geologischen vereins, neue folge",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/OLKTWO",
+  "authors": [
+    {
+      "author": "Arp, Gernot",
+      "familyName": "Arp",
+      "givenName": "Gernot",
+      "orcid": ""
+    },
+    {
+      "author": "Behr, Caroline",
+      "familyName": "Behr",
+      "givenName": "Caroline",
+      "orcid": ""
+    },
+    {
+      "author": "Karius, Volker",
+      "familyName": "Karius",
+      "givenName": "Volker",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://www.schweizerbart.de/series/jber_oberrh",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": "Gernot Arp, Caroline Behr, and Volker Karius (2024): Die Mikrobialithbank des Jurensismergels von Ohmden (Toarcium, Baden-Württemberg): Mikrofazies, Geochemie und hexactinellide Schwämme. - Jahresberichte und Mitteilungen des Oberrheinischen Geologischen Vereins, Neue Folge, 106: 283–306; Stuttgart."
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Earth and Environmental Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Earth and Environmental Sciences",
+      "id": "04cbafce-78ee-40e6-9129-38ff6c9068df",
+      "name": "Earth and Environmental Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Jurensismergel Formation",
+      "id": "1449b3b3-59dc-45b0-b2d6-e429df3a0bc9",
+      "name": "Jurensismergel Formation",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Swabian Alb",
+      "id": "e8681858-7dbb-4a9d-a824-a73cdb033f14",
+      "name": "Swabian Alb",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Toarcian",
+      "id": "3a254141-6250-444e-8593-7245d7773a8a",
+      "name": "Toarcian",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "porifera",
+      "id": "335b17b5-4312-48b2-9964-1e88de9d4033",
+      "name": "porifera",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "stromatolites",
+      "id": "16bc549a-575c-4d48-b92a-4692391c103e",
+      "name": "stromatolites",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": [],
+  "services_used_list": ""
+}

@@ -1,0 +1,248 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.48548/pubdata-4053",
+  "doi_date_published": "",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "9d37ef71-1554-4404-bd8a-630d5f89df26",
+  "isopen": false,
+  "license_id": "https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode",
+  "license_title": "https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode",
+  "metadata_created": "2026-11-04T12:37:30.368379",
+  "metadata_modified": "2026-11-04T12:37:30.368386",
+  "name": "leu-doi-10-48548-pubdata-4053",
+  "notes": "The dataset is the basis for a systematic literature reviews that compares transdisciplinary and lab-based sustainability research in urban and rural areas. it comprises data extracted from scopus on february 11th, 2026. the search string yielded 1,604 hits for peer-reviewed journal articles. after title-abstract-keyword screening 477 articles were included. the 100 most relevant articles were analysed in a qualitative full-text screening. respective methodology and details on the coding process are found in the article and the corresponding electronic supplementary material.",
+  "num_resources": 0,
+  "num_tags": 24,
+  "organization": {
+    "id": "3de71f52-f8ab-4cfa-b9f8-3f72f46f77a2",
+    "name": "leuphana",
+    "title": "PubData (Research data repository of Leuphana University Lüneburg)",
+    "type": "organization",
+    "description": "PubData is the insti­tutional repo­sitory of Leuphana Uni­versity Lüneburg providing services for the archiving and publishing of results, objects and datasets generated during all research, study and teaching activities in the scientific spectrum of the Leuphana with the aim to share, disseminate and reuse research and teaching objects and resources. This includes literature, research data and contextual materials and other publication formats, called “alternative“ in the PubData context, e.g. audio recordings, web resources like blogs or websites as well as cartographic materials or open educational resources and many more.",
+    "image_url": "logo-leuphana.png",
+    "created": "2026-11-04T12:37:10.574380",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "3de71f52-f8ab-4cfa-b9f8-3f72f46f77a2",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "PubData (Research data repository of Leuphana University Lüneburg)",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Inclusion-exclusion-table and qualitative coding of a systematic literature review on transdisciplinary and lab-based sustainability research in urban and rural areas",
+  "type": "dataset",
+  "url": "https://doi.org/10.48548/pubdata-4053",
+  "authors": [
+    {
+      "author": "Pfendtner-Heise, Jannis",
+      "familyName": "Pfendtner-Heise",
+      "givenName": "Jannis",
+      "orcid": "0009-0001-4248-6884"
+    },
+    {
+      "author": "Berg-Mölleken, Dagmar",
+      "familyName": "Berg-Mölleken",
+      "givenName": "Dagmar",
+      "orcid": "0009-0009-9399-7092"
+    },
+    {
+      "author": "Wehrden, Henrik von",
+      "familyName": "Wehrden",
+      "givenName": "Henrik von",
+      "orcid": "0000-0003-2087-5552"
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "Medien- und Informationszentrum, Leuphana Universität Lüneburg"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "Nachhaltigkeitswissenschaft"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Agglomeration",
+      "id": "bd3742b2-1174-4e5e-949e-de13c01169f7",
+      "name": "Agglomeration",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Ballungsraum",
+      "id": "4230990a-6199-402c-a070-3decc75dbe11",
+      "name": "Ballungsraum",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "City",
+      "id": "b90c2844-bef1-4cbc-80ae-aca155c0f7ee",
+      "name": "City",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Dorf",
+      "id": "47513f39-0ee5-42c0-a96d-7cd11f0a8cf5",
+      "name": "Dorf",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Forschungsliteratur",
+      "id": "7d72051e-9525-473c-8763-3381e141bbb0",
+      "name": "Forschungsliteratur",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Lab Approach",
+      "id": "80dbfe9a-f0f3-4d7b-97ec-220fa1030824",
+      "name": "Lab Approach",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Laboransatz",
+      "id": "08f3bc3b-2425-4b44-b34a-7313fb549571",
+      "name": "Laboransatz",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Ländlicher Raum",
+      "id": "8f19ae21-bd6f-42c0-88c1-351a2bbaad65",
+      "name": "Ländlicher Raum",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Nachhaltigkeit",
+      "id": "705baa50-f739-4a6b-91af-2da043fc1c66",
+      "name": "Nachhaltigkeit",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Nachhaltigkeitsforschung",
+      "id": "226f59e3-cc7f-40dc-bf94-bd73228050e4",
+      "name": "Nachhaltigkeitsforschung",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Real-world Laboratory",
+      "id": "19cf6eaa-00b3-4ddc-88a5-6d755369a400",
+      "name": "Real-world Laboratory",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Reallabor",
+      "id": "1870a224-675b-484f-9e52-71f1db4a456b",
+      "name": "Reallabor",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Research Literature",
+      "id": "7e5b0a83-1580-4347-bf1c-0fd5e9f8ef34",
+      "name": "Research Literature",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Rural Area",
+      "id": "bdc35b4a-b6f8-44d8-a84f-ddfcc153598a",
+      "name": "Rural Area",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Stadt",
+      "id": "e73ec8f8-cc90-481c-a536-df87695419fd",
+      "name": "Stadt",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Städtischer Raum",
+      "id": "6060c484-cf8a-407c-9459-023baaa34d20",
+      "name": "Städtischer Raum",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Sustainability",
+      "id": "a3ef538d-5a24-481a-bd74-2165e5d5d458",
+      "name": "Sustainability",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Sustainability Research",
+      "id": "4dad504d-e2c0-4127-9fbb-830db4c7d280",
+      "name": "Sustainability Research",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Systematic Review",
+      "id": "5f4fb052-42c9-4112-86e7-b2e69a85d7ab",
+      "name": "Systematic Review",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Town",
+      "id": "96316dbf-23b9-4cff-a853-94df2701f6ac",
+      "name": "Town",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Transdisciplinarity",
+      "id": "4c8057ea-52d0-487c-bfba-0b1ea1b61e6a",
+      "name": "Transdisciplinarity",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Transdisziplinarität",
+      "id": "e3c7f166-6f84-46c9-9143-ec2b38c23471",
+      "name": "Transdisziplinarität",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Urban Area",
+      "id": "91bff96f-9cb9-4d4f-b994-9d00a16c267e",
+      "name": "Urban Area",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Village",
+      "id": "ca2631b2-0d30-4b74-918b-c752e1cead1a",
+      "name": "Village",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

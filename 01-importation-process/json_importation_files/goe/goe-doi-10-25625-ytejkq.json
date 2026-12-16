@@ -1,0 +1,135 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/YTEJKQ",
+  "doi_date_published": "2023",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "a4301078-e278-454b-8154-31751e983861",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:05:26.783560",
+  "metadata_modified": "2026-08-19T09:05:26.783568",
+  "name": "goe-doi-10-25625-ytejkq",
+  "notes": "Complete simulation and optimization code and raw data used for the Paper: \"Bayesian Optimization to Estimate Hyperﬁne Couplings from 19F ENDOR Spectra\"",
+  "num_resources": 0,
+  "num_tags": 4,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2023",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2023",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Code and experimental data for: \"bayesian optimization to estimate hyperﬁne couplings from 19f endor spectra\"",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/YTEJKQ",
+  "authors": [
+    {
+      "author": "Kehl, Annemarie",
+      "familyName": "Kehl",
+      "givenName": "Annemarie",
+      "orcid": ""
+    },
+    {
+      "author": "Wiechers, Henrik",
+      "familyName": "Wiechers",
+      "givenName": "Henrik",
+      "orcid": ""
+    },
+    {
+      "author": "Bennati, Marina",
+      "familyName": "Bennati",
+      "givenName": "Marina",
+      "orcid": ""
+    },
+    {
+      "author": "Pokern, Yvo",
+      "familyName": "Pokern",
+      "givenName": "Yvo",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://www.sciencedirect.com/science/article/pii/S109078072300126X",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": "\"Bayesian Optimization to Estimate Hyperﬁne Couplings from 19F ENDOR Spectra\""
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Chemistry"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Computer and Information Science"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Mathematical Sciences"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Physics"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Chemistry",
+      "id": "4b0af288-a727-469d-b9f1-1f54c5ccc30e",
+      "name": "Chemistry",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Computer and Information Science",
+      "id": "d580482c-dc93-4ec2-bc93-d3ce8966a984",
+      "name": "Computer and Information Science",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Mathematical Sciences",
+      "id": "ffa85625-cd90-4086-b70a-1f9d954f9ad4",
+      "name": "Mathematical Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Physics",
+      "id": "afd53c77-80de-4b48-8db9-2eb5c09495e8",
+      "name": "Physics",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

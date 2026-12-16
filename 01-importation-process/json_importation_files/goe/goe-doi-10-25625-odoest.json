@@ -1,0 +1,125 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/ODOEST",
+  "doi_date_published": "2025",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "5395bb96-1e30-481c-91dd-034e7eb22dea",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/licenses/by-nc/4.0",
+  "license_title": "http://creativecommons.org/licenses/by-nc/4.0",
+  "metadata_created": "2026-08-19T09:05:31.620168",
+  "metadata_modified": "2026-08-19T09:05:31.620178",
+  "name": "goe-doi-10-25625-odoest",
+  "notes": "This dataset contains the results of the experiment conducted to investigate the interplay between features of (Italian) idiomatic expressions and linguistic contexts in which the literal aspect of an idiom is relevant. The dataset includes two data files (“res_all_items.csv,” comprising all experimental items, including control items; “res_idioms.csv,” including only results for critical items) and a \"README.txt\" describing them in detail. In addition, the .Rmd file containing the codes to replicate the statistical analysis is provided.",
+  "num_resources": 0,
+  "num_tags": 8,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2025",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2025",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Italian idioms in literal and creative contexts: experimental results on the contextual integration of idiom literal completions",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/ODOEST",
+  "authors": [
+    {
+      "author": "Pagliai, Irene",
+      "familyName": "Pagliai",
+      "givenName": "Irene",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Arts and Humanities"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Arts and Humanities",
+      "id": "54652921-523d-413f-b627-e3bd0306da33",
+      "name": "Arts and Humanities",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Idiomaticity",
+      "id": "5cdf4d1f-4e14-4106-b320-317aa50f882a",
+      "name": "Idiomaticity",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Italian",
+      "id": "7b89e126-d8df-4f5a-949f-46773eedcc43",
+      "name": "Italian",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Language processing",
+      "id": "8eb78159-ba2a-41ac-84b7-6e603905895d",
+      "name": "Language processing",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "experimental linguistics",
+      "id": "88fd1731-09d5-4af1-916d-f60998ef6636",
+      "name": "experimental linguistics",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "idioms",
+      "id": "f9f736fa-045e-4cbc-864e-9e70eb190397",
+      "name": "idioms",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "linguistic creativity",
+      "id": "80317980-5d79-4623-a5bd-983d29a09b86",
+      "name": "linguistic creativity",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "psycholinguistics",
+      "id": "564c2e8d-9880-44be-b9c6-f747e25d6389",
+      "name": "psycholinguistics",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

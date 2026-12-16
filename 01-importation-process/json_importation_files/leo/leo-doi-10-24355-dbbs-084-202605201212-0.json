@@ -1,0 +1,148 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202605201212-0",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "5edf3f09-33bd-45bb-acd7-0897c486f148",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:35:39.737351",
+  "metadata_modified": "2026-11-04T12:35:39.737377",
+  "name": "leo-doi-10-24355-dbbs-084-202605201212-0",
+  "notes": "As a contribution to the 4th Workshop of the Measurement & Computation of Fire Phenomena (MaCFP) Working Group of the International Association for Fire Safety Science (IAFSS), the Institute of Building Materials, Concrete Construction and Fire Safety (iBMB) at Technische Universität Braunschweig generated a comprehensive experimental dataset. The dataset comprises results from thermogravimetric analysis (TGA), microscale combustion calorimetry (MCC) and cone calorimetry under both open and controlled atmosphere conditions. The key experimental parameters and experimental conditions are documented in the accompanying README file.",
+  "num_resources": 0,
+  "num_tags": 8,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Contribution to the 4th workshop of the measurement & computation of fire phenomena (macfp) working group of the international association for fire safety science: experimental data",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202605201212-0",
+  "authors": [
+    {
+      "author": "Armbrust, Felix",
+      "familyName": "Armbrust",
+      "givenName": "Felix",
+      "orcid": "0009-0008-5039-1026"
+    },
+    {
+      "author": "Zehfuß, Jochen",
+      "familyName": "Zehfuß",
+      "givenName": "Jochen",
+      "orcid": "0009-0004-6547-2479"
+    },
+    {
+      "author": "Riese, Olaf",
+      "familyName": "Riese",
+      "givenName": "Olaf",
+      "orcid": "0000-0002-9332-835X"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00080005?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    },
+    {
+      "identifier": "10.24355/dbbs.084-202604271326-0",
+      "identifier_type": "DOI",
+      "relation_type": "IsNewVersionOf"
+    },
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00079967",
+      "identifier_type": "URL",
+      "relation_type": "IsNewVersionOf"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "628 Sanitary & municipal engineering"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "628 Versorgungs- und Entsorgungstechnik",
+      "id": "a81a567b-2763-4500-9805-ccc2d63beeaf",
+      "name": "628 Versorgungs- und Entsorgungstechnik",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Cone Calorimetry",
+      "id": "39329dad-75a8-48df-ae20-b3b6b1010b11",
+      "name": "Cone Calorimetry",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "MaCFP",
+      "id": "5bc01454-7567-4756-836c-0f7e78908b3a",
+      "name": "MaCFP",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Microscale Combustion Calorimeter",
+      "id": "2c237db2-44b6-4537-ab70-a89b1b5f35fe",
+      "name": "Microscale Combustion Calorimeter",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Pine Wood",
+      "id": "bda33c0e-8116-44d7-ab13-d2f56e5898b6",
+      "name": "Pine Wood",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Pyrolysis",
+      "id": "8b1a35a1-cc88-491a-b684-b5027dafd319",
+      "name": "Pyrolysis",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Thermogravimetric Analysis",
+      "id": "85b75f28-d6d6-4559-a3ff-c8f49ef4f2bd",
+      "name": "Thermogravimetric Analysis",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Umwelttechnik",
+      "id": "7fc057b1-fd3e-4927-b6aa-a5f899b5f615",
+      "name": "Umwelttechnik",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

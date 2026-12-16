@@ -1,0 +1,103 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.26249/FK2/PK9YDR",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "1a90afa8-4d37-465a-a4c0-f50a2d29a00a",
+  "isopen": false,
+  "license_id": "NONE",
+  "license_title": "NONE",
+  "metadata_created": "2026-11-04T11:33:50.123639",
+  "metadata_modified": "2026-11-04T12:32:39.864393",
+  "name": "osn-doi-10-26249-fk2-pk9ydr",
+  "notes": "<p>This dataset contains the hyperspectral data of ADA 2025, a multimodal dataset for water-deficit stress detection in sugar beets. Three beds (W1 control, W2 and W3 water deficit) of 72 plants each were imaged by a gantry robot (FarmBot Genesis v1.6) five times a day from 12 August to 22 September 2025. Each plant and run has one raw push-broom hyperspectral cube (Resonon Pika L, 256 x 256 pixels x 300 bands, ~384-1025 nm, JPEG 2000) with its metadata JSON.</p><p>This version contains the full set with all 216 plants and all runs. It is the version described in and used for the accompanying paper and replaces version 1 (a subset of 15 plants), which should no longer be used.</p><p>There is one ZIP archive per plant, named by modality, bed and plant (e.g. hsi_W1_A2.zip), holding the plant's folders by date and run hour (e.g. W1_A2/2025_09_01/15/). Download and extraction scripts, file documentation and the exemplary analyses are available at the dataset's associated repo on GitHub: https://github.com/pippowell/ada2025</p>",
+  "num_resources": 0,
+  "num_tags": 1,
+  "organization": {
+    "id": "b37e15bb-c685-427a-81d7-0def68b039f8",
+    "name": "osnadata",
+    "title": "osnaData (Osnabrück University)",
+    "type": "organization",
+    "description": "**[Osnabrück University](https://www.uni-osnabrueck.de/)** is a leading institution in the fields of humanities, social sciences, and natural sciences, with a particular emphasis on interdisciplinary research and international collaboration. The university is recognized for its contributions to peace and conflict research, digital humanities, and environmental sciences. It promotes open access to research data and adheres to rigorous standards in data management and preservation. Its research data repository can be found at **[osnaData](https://osnadata.ub.uni-osnabrueck.de/)**.",
+    "image_url": "2026-11-04-125605.744721logoosnadata.png",
+    "created": "2026-11-04T11:33:41.097753",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "b37e15bb-c685-427a-81d7-0def68b039f8",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "osnaData (The Research Data Repository of the Osnabrück University)",
+  "resource_type": "Dataset",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Ada 2025: a multimodal dataset for water-deficit stress detection in sugar beets - hyperspectral data",
+  "type": "dataset",
+  "url": "https://doi.org/10.26249/FK2/PK9YDR",
+  "authors": [
+    {
+      "author": "Powell, Piper",
+      "orcid": "0000-0001-8488-0970"
+    },
+    {
+      "author": "Franz, Robert",
+      "familyName": "Franz",
+      "givenName": "Robert",
+      "orcid": "0009-0005-3084-2932"
+    },
+    {
+      "author": "Smith, Amos",
+      "familyName": "Smith",
+      "givenName": "Amos",
+      "orcid": "0009-0008-5187-2403"
+    },
+    {
+      "author": "Ihorst, Isaak",
+      "familyName": "Ihorst",
+      "givenName": "Isaak",
+      "orcid": "0009-0002-9299-2344"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Agricultural Sciences"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Computer and Information Science"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Hyperspectral Imagery"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "004 - Data processing, computer science"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "580 - Botanical sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Hyperspectral Imagery",
+      "id": "7ce72ea0-4568-4d10-978d-62bcb8278951",
+      "name": "Hyperspectral Imagery",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": [],
+  "services_used_list": ""
+}

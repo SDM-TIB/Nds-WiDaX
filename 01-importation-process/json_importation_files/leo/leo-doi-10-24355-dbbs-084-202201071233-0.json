@@ -1,0 +1,198 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202201071233-0",
+  "doi_date_published": "2022",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "3d9a4c2c-c2db-4f38-a332-e6f37499a4c6",
+  "isopen": false,
+  "license_id": "CC-BY-NC-SA-4.0",
+  "license_title": "CC-BY-NC-SA-4.0",
+  "metadata_created": "2026-11-04T12:36:15.220437",
+  "metadata_modified": "2026-11-04T12:36:15.220446",
+  "name": "leo-doi-10-24355-dbbs-084-202201071233-0",
+  "notes": "In this study, focusing on the city of Qingdao as a case study, life cycle resource use and carbon emission were investigated on the basis of typified buildings. A matrix of building carbon intensity was established, which can be used as a benchmark in design practice. It simplifies the process of estimation especially on large scale such as neighbourhood or city, and still remain the sensibility to design changes. The data contains building footprints of three neighbourhoods in Qingdao containing information on building function, “r“ or “c“ (“residential“ and “commercial“ respectively), building height, number of stories, building area, and resource usage. Based on satellite imagery by ESRI and validated through field research. A second part describes the borders for the three neighbourhoods. The data is provided as a file geodatabase (.gdb) including two components, a file geodatabase table and a file geodatabase feature class. File geodatabase feature class contains shapes of the building footprints, site borders, and data on energy usage.",
+  "num_resources": 0,
+  "num_tags": 14,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2022",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2022",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Building stock and associated resource consumption in three neighbourhoods of qingdao (china) – version 1.0",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202201071233-0",
+  "authors": [
+    {
+      "author": "Zeringue, Ryan",
+      "familyName": "Zeringue",
+      "givenName": "Ryan",
+      "orcid": "0000-0002-9256-3403"
+    },
+    {
+      "author": "Mumm, Olaf",
+      "familyName": "Mumm",
+      "givenName": "Olaf",
+      "orcid": "0000-0001-6628-7874"
+    },
+    {
+      "author": "Zhu, Panyu",
+      "familyName": "Zhu",
+      "givenName": "Panyu",
+      "orcid": ""
+    },
+    {
+      "author": "Endres, Elisabeth",
+      "familyName": "Endres",
+      "givenName": "Elisabeth",
+      "orcid": ""
+    },
+    {
+      "author": "Carlow, Vanessa Miriam",
+      "familyName": "Carlow",
+      "givenName": "Vanessa",
+      "orcid": "0000-0003-0513-9717"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00070066?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "550 Earth sciences & geology"
+    },
+    {
+      "subject_area_name": "620 Engineering"
+    },
+    {
+      "subject_area_name": "624 Civil engineering"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "550 Geowissenschaften",
+      "id": "69cc3d7a-e56a-4cb1-a3a3-ba8e95bebd7c",
+      "name": "550 Geowissenschaften",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "620 Ingenieurwissenschaften",
+      "id": "5aa4b1b8-153b-48b6-b91e-3d94716b65fb",
+      "name": "620 Ingenieurwissenschaften",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "624 Bauingenieurwesen",
+      "id": "705bac9e-dbe2-4579-9feb-7a819551b254",
+      "name": "624 Bauingenieurwesen",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "China",
+      "id": "377d6fd3-a807-4801-8a01-728a24bcb0fd",
+      "name": "China",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "EAST-Cities",
+      "id": "ec4924c5-bc34-4c7a-b103-d3da806ff059",
+      "name": "EAST-Cities",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Geodata",
+      "id": "a67b502b-c4d7-408d-9950-1726940e9bd2",
+      "name": "Geodata",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Ingenieurbauten",
+      "id": "f919e6bc-7139-4283-9831-3356aafaf109",
+      "name": "Ingenieurbauten",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Qingdao",
+      "id": "e7b00e32-7b1b-484a-96b8-8030fe00d77d",
+      "name": "Qingdao",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "building stock",
+      "id": "c43bbb2b-a4e9-4e16-a032-fd34a8a90e2a",
+      "name": "building stock",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "carbon reduction",
+      "id": "bc62b125-0b38-4e41-b55d-6616ce8a40ce",
+      "name": "carbon reduction",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "geodatabase",
+      "id": "b114651e-6f85-4efa-a82d-90e5399ff2ac",
+      "name": "geodatabase",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "life cycle assessment",
+      "id": "53406ac0-2b43-464e-b04d-13ad1c228296",
+      "name": "life cycle assessment",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "resource consumption",
+      "id": "af236f83-6518-46c7-9361-9b5b3c34d6e4",
+      "name": "resource consumption",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "spatial indicators",
+      "id": "6c9df2cc-2b6b-4a3d-bbf6-32c692ec2569",
+      "name": "spatial indicators",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

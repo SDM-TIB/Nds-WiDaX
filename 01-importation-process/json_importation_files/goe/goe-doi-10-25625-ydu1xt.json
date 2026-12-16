@@ -1,0 +1,84 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/YDU1XT",
+  "doi_date_published": "2022",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "617aea0f-8cf2-41b7-8db8-8d12fe889689",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:05:14.564102",
+  "metadata_modified": "2026-08-19T09:05:14.564110",
+  "name": "goe-doi-10-25625-ydu1xt",
+  "notes": "When referring to this dataset, please cite the corresponding research article (J. Chem. Phys. 156, 234109 (2022); https://doi.org/10.1063/5.0092063) instead of citing this dataset. This dataset includes the data and figure gnuplot-script files necessary to produce all figures for the article \"Real-time non-adiabatic dynamics in the one-dimensional Holstein model: Trajectory-based vs exact methods\", J. Chem. Phys. 156, 234109 (2022), with the exception of the \"Data from Ref. 87\"-lines in Fig. 33 and Fig. 34. These two figures include data from Ref. 87, for which we refer to the authors of that reference. The \"data\" folder includes the data obtained from our simulations with the various methods presented in the article. See the detailed README.txt within that folder for the structure of the data. The \"figure_scripts\" folder includes all gnuplot figure scripts to produce the figures of the paper (excluding the \"Data from Ref. 87\"-lines in Figs. 33 and 34). See the contained README.txt in that folder for more details.",
+  "num_resources": 0,
+  "num_tags": 1,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2022",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2022",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Replication data for: real-time non-adiabatic dynamics in the one-dimensional holstein model: trajectory-based vs exact methods",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/YDU1XT",
+  "authors": [
+    {
+      "author": "ten Brink, Michael",
+      "familyName": "ten Brink",
+      "givenName": "Michael",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.1063/5.0092063",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": "M. ten Brink, S. Gräber, M. Hopjan, D. Jansen, J. Stolpp, F. Heidrich-Meisner, and P. E. Blöchl. Real-time non-adiabatic dynamics in the one-dimensional Holstein model: Trajectory-based vs exact methods, J. Chem. Phys. 156, 234109 (2022)."
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Physics"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Physics",
+      "id": "afd53c77-80de-4b48-8db9-2eb5c09495e8",
+      "name": "Physics",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

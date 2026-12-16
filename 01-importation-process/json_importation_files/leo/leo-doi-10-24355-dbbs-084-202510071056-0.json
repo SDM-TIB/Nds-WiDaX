@@ -1,0 +1,126 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202510071056-0",
+  "doi_date_published": "2025",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "1af70f1c-d10a-4cb1-ab3c-2ee5a2cb103d",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:35:43.482142",
+  "metadata_modified": "2026-11-04T12:35:43.482148",
+  "name": "leo-doi-10-24355-dbbs-084-202510071056-0",
+  "notes": "This data provide here as supplementary information shows the image results of image reconstruction using traditional imaging methods (GN, TV) and our trained machine learning models during the development and testing of the 1D-CNN model for the microEIT system. Groundtruch, CNN images trained with different SNR datasets, CNN images trained with 33dB but load with different SNR dataset, GN images load with different SNR dataset and TV images load with different SNR dataset are also provided. Image reconstruction results obtained using our 1D-CNN show significant advantages over the two traditional methods. This was replicated for two common excitation/measurement modes and was extended to objects with different conductivity and of varying quantities.",
+  "num_resources": 0,
+  "num_tags": 4,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2025",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2025",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Microeit simulation images (electric sight)",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202510071056-0",
+  "authors": [
+    {
+      "author": "Liu, Chang",
+      "familyName": "Liu",
+      "givenName": "Chang",
+      "orcid": "0009-0003-2177-1437"
+    },
+    {
+      "author": "Chen, Xingyang",
+      "familyName": "Chen",
+      "givenName": "Xingyang",
+      "orcid": ""
+    },
+    {
+      "author": "Winkler, Thomas E.",
+      "familyName": "Winkler",
+      "givenName": "Thomas",
+      "orcid": "0000-0002-2331-4833"
+    },
+    {
+      "author": "Constantinou, Iordania",
+      "familyName": "Constantinou",
+      "givenName": "Iordania",
+      "orcid": "0000-0002-3609-7292"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00079268?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    },
+    {
+      "identifier": "10.24355/dbbs.084-202505271502-0",
+      "identifier_type": "DOI",
+      "relation_type": "IsNewVersionOf"
+    },
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00078755",
+      "identifier_type": "URL",
+      "relation_type": "IsNewVersionOf"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "6 "
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "600 Technik",
+      "id": "4b9339c9-7213-4d36-938f-b9bb4a8658d2",
+      "name": "600 Technik",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Maschinelles Lernen",
+      "id": "4f520ba5-75de-45a2-ae0f-34bc2fd8a605",
+      "name": "Maschinelles Lernen",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Medizin",
+      "id": "9d4dbf7b-2b62-481a-95eb-ff721f383268",
+      "name": "Medizin",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "angewandte Wissenschaften",
+      "id": "128dab3c-266d-4363-89cf-837ba96b6732",
+      "name": "angewandte Wissenschaften",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

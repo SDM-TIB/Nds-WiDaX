@@ -1,0 +1,140 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/R1CN7N",
+  "doi_date_published": "2025",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "9ea0753e-03bb-420e-9355-cc06cdc186d9",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-07-21T12:51:45.544168",
+  "metadata_modified": "2026-08-19T09:01:05.331049",
+  "name": "goe-doi-10-25625-r1cn7n",
+  "notes": "Datasets from fatigue tests of asphalt specimens with an embedded fabric-based sensor system under laboratory conditions. The Data was created in the preliminary SenAD project (Sensorintegration in Asphalt für ein datenbasiertes Degradationsmonitoring/ Sensor integration in asphalt for data-based degradation monitoring) finished in 2021 and can be interpreted using the jupyter notebooks (https://doi.org/10.25625/PQDAEQ). The objective is to derive the degradation state of the asphalt base layer on the basis of sensor measurements obtained by means of a novel hybrid sensor fabric integrated directly into the asphalt base layer. The Dataset contains 32 files (from experiments with 32 asphalt specimens with embedded copper-nickel wires of 4 different diameters: 0.2 mm, 0.3 mm, 0.4 mm, 0.6 mm) with two columns each. First Column shows the recorded voltage measurements from the sensor fabric [in mV], second column shows the calculated fatigue of the asphalt specimen under load from the hydraulic testing machine.",
+  "num_resources": 0,
+  "num_tags": 7,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GRO.data (Göttingen University)",
+    "type": "organization",
+    "description": "As one of Germany’s oldest and most research-intensive universities, the **[University of Göttingen](https://uni-goettingen.de/)** is a major center for scientific excellence across natural sciences, mathematics, medicine, and the humanities. With a long-standing tradition of innovation and discovery, the university hosts numerous nationally and internationally funded research projects. It actively supports data stewardship, open science, and the long-term preservation of research data in compliance with FAIR principles.\r\n\r\n**[Göttingen Research Online Data (GRO.data)](https://data.goettingen-research-online.de/dataverse/gro)** is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the [Göttingen eResearch Alliance](https://www.eresearch.uni-goettingen.de/), a joint group of [SUB](https://www.sub.uni-goettingen.de/) and [GWDG](https://www.gwdg.de/).",
+    "image_url": "2026-11-04-125521.168375goettingen-logo.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2025",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "source_metadata_created": "2025",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Senad1_dataset: project senad - machine learning-based degradation monitoring for asphalt road pavements",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/R1CN7N",
+  "authors": [
+    {
+      "author": "Dunkel, Jürgen",
+      "familyName": "Dunkel",
+      "givenName": "Jürgen",
+      "orcid": ""
+    },
+    {
+      "author": "Bruns, Ralf",
+      "familyName": "Bruns",
+      "givenName": "Ralf",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.1007/s41062-025-02415-x",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": "Bruns, R., Dunkel, J., Greve, M. et al. Learning road degradation with asphalt-integrated sensor fabric. Innov. Infrastruct. Solut. 11, 9 (2026). https://doi.org/10.1007/s41062-025-02415-x"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Computer and Information Science"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Earth and Environmental Sciences"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Engineering"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Computer and Information Science",
+      "id": "d580482c-dc93-4ec2-bc93-d3ce8966a984",
+      "name": "Computer and Information Science",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Degradation monitoring",
+      "id": "ff54862e-f89f-4992-bb79-8bb88fd3161e",
+      "name": "Degradation monitoring",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Earth and Environmental Sciences",
+      "id": "04cbafce-78ee-40e6-9129-38ff6c9068df",
+      "name": "Earth and Environmental Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Engineering",
+      "id": "af5dd902-e834-43c9-a886-14de57bbdf27",
+      "name": "Engineering",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Road condition monitoring",
+      "id": "bbba2638-5b9c-4973-ad16-e5cef95fbf60",
+      "name": "Road condition monitoring",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Sensor fabric",
+      "id": "c4f83f6f-2891-4716-b964-cb616e834484",
+      "name": "Sensor fabric",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Smart infrastructure",
+      "id": "a001f361-e996-4eb3-892a-2015358187b5",
+      "name": "Smart infrastructure",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": [],
+  "services_used_list": ""
+}

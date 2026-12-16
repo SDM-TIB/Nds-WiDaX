@@ -1,0 +1,108 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/8RLLZT",
+  "doi_date_published": "2023",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "e435e26f-6997-49c3-9e55-81a74c73f760",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T08:56:49.708981",
+  "metadata_modified": "2026-08-19T08:56:49.708988",
+  "name": "goe-doi-10-25625-8rllzt",
+  "notes": "This dataset contains data of ecosystem-scale CO2 and N2O fluxes based on eddy covariance measurements, data of point-scale N2O fluxes based on vented soil chamber measurements, and measurements of microclimatic variables in PTPN6 oil palm plantation, Jambi Province, Indonesia, during the period August 2017 to April 2019.",
+  "num_resources": 0,
+  "num_tags": 5,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2023",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2023",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "N2o flux (eddy covariance and vented soil chamber) and microclimatic measurements, ptpn6 oil palm plantation, jambi, indonesia",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/8RLLZT",
+  "authors": [
+    {
+      "author": "Stiegler, Christian",
+      "familyName": "Stiegler",
+      "givenName": "Christian",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Agricultural Sciences"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Earth and Environmental Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Agricultural Sciences",
+      "id": "59bd2991-1433-4205-8489-ab50dc6b5af5",
+      "name": "Agricultural Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Earth and Environmental Sciences",
+      "id": "04cbafce-78ee-40e6-9129-38ff6c9068df",
+      "name": "Earth and Environmental Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "N2O flux",
+      "id": "af501fc3-8aed-444e-a03a-75fce1563fde",
+      "name": "N2O flux",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "eddy covariance",
+      "id": "8b1d68ce-b639-4df3-8bb2-c5eededb2277",
+      "name": "eddy covariance",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "vented soil chamber",
+      "id": "ea86921b-3fe7-4521-897e-ba836396e4f8",
+      "name": "vented soil chamber",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

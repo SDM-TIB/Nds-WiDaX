@@ -1,0 +1,137 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202206080745-0",
+  "doi_date_published": "2022",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "4ecd6756-fbcb-4cdf-8642-c7417e426d0f",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:36:13.267629",
+  "metadata_modified": "2026-11-04T12:36:13.267639",
+  "name": "leo-doi-10-24355-dbbs-084-202206080745-0",
+  "notes": "Lightweight construction in structural engineering meets the principles of contemporary requirements for resource-efficient design and has already established itself as a building block for sustainable management in the construction industry of the high modernism. However, little is known about the planning, execution and sale of marketable lightweight metal structures, which were developed in parallel in the GDR and the Federal Republic of Germany under disparate conditions from the end of the 1960s onwards. The \"VEB Metalleichtbaukombinat\" (MLK), a association of enterprises of structural steel engineering in the GDR, represents an association of constructive steel construction companies in the GDR in the years 1969 to 1990. In order to record and classify the serial manufactured buildings from the years 1969 to 1989, it is necessary to evaluate corresponding archival records, interviews with contemporary witnesses and material investigations, which provide the basis for a critical assessment of serial manufactured buildings built and still standing today. In the subsequent analysis from an industrial archaeological perspective, existing serial manufactured MLK buildings will be viewed from the perspective of monument conservation. Specific characteristics of individual systems can be derived from hall structures, such as the centre distances of the frames, the skylights and the roof pitch and shape given via the supporting structure. These represent the attributes for the manual as well as for the systematic evaluation of aerial photographs. For this purpose, the approach of deep learning, a special method of machine learning, is used to automatically record such structures. Submission of additional locations is encouraged via Email (a.heinrich@bauwerkserhaltung.tu-braunschweig.de). Publication of the data will make use of revisions, released irregularly. The focus of the locations is on serial manufactured steel buildings with lattice constructions, but the buildings may be helpful also without serial properties or with solid wall beam. The content is a compilation of recorded locations of rod network nets »Type Ruhland« of the MKL (GDR).",
+  "num_resources": 0,
+  "num_tags": 7,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2022",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2022",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Database of recorded serial manufactured mlk-buildings (gdr) (release 1)",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202206080745-0",
+  "authors": [
+    {
+      "author": "Heinrich, Annkathrin",
+      "familyName": "Heinrich",
+      "givenName": "Annkathrin",
+      "orcid": ""
+    },
+    {
+      "author": "Mende, Volker",
+      "familyName": "Mende",
+      "givenName": "Volker",
+      "orcid": ""
+    },
+    {
+      "author": "Wesche, Leonhard",
+      "familyName": "Wesche",
+      "givenName": "Leonhard",
+      "orcid": ""
+    },
+    {
+      "author": "Achanccaray, Pedro",
+      "familyName": "Achanccaray",
+      "givenName": "Pedro",
+      "orcid": "0000-0002-7324-9611"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00070760?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "624 Civil engineering"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "624 Bauingenieurwesen",
+      "id": "705bac9e-dbe2-4579-9feb-7a819551b254",
+      "name": "624 Bauingenieurwesen",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Ingenieurbauten",
+      "id": "f919e6bc-7139-4283-9831-3356aafaf109",
+      "name": "Ingenieurbauten",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "VEB Metalleichtbaukombinat MLK",
+      "id": "724fa701-f7f9-425a-8b34-e4d49bf5cb58",
+      "name": "VEB Metalleichtbaukombinat MLK",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "deep learning",
+      "id": "a4a21769-4812-4fa4-a247-678ff63bf899",
+      "name": "deep learning",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "manufactured buildings from the years 1969 to 1989",
+      "id": "b82b6d00-62ac-48fa-af32-9cbb980b5064",
+      "name": "manufactured buildings from the years 1969 to 1989",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "marketable lightweight metal structures",
+      "id": "353c6acd-adef-467d-9fe6-6d3891df14a1",
+      "name": "marketable lightweight metal structures",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "serial manufactured MLK-buildings",
+      "id": "b6c77e0f-91ce-451f-8e34-9457be0be8d8",
+      "name": "serial manufactured MLK-buildings",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

@@ -1,0 +1,166 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202305021335-0",
+  "doi_date_published": "2023",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "2d3d5b27-7e84-445c-a74b-11da1ff488d0",
+  "isopen": false,
+  "license_id": "CC-BY-NC-4.0",
+  "license_title": "CC-BY-NC-4.0",
+  "metadata_created": "2026-11-04T12:36:10.421704",
+  "metadata_modified": "2026-11-04T12:36:10.421710",
+  "name": "leo-doi-10-24355-dbbs-084-202305021335-0",
+  "notes": "The dataset includes the experimental wave flume data that were addressed and analysed in Plant trait-mediated drag forces on seedlings of four tidal marsh pioneer species (Steinigeweg et al., 2023). The flume data were collected in 2018 in the GWK at the Forschungszentrum Küste, Hannover, Germany to test if drag forces experienced by seedlings of four tidal marsh species increase in a species-specific manner, and if they are individual plant trait-mediated. This data publication contains the original data sets of the drag and ADV sensors and all relevant data that are needed to reproduce the results and figures of the named publication.",
+  "num_resources": 0,
+  "num_tags": 6,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2023",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2023",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Drag-plant interaction under varying horizontal orbital velocities: experimental dataset describing the drag-plant interaction due to varying horizontal orbital velocities under storm surge conditions",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202305021335-0",
+  "authors": [
+    {
+      "author": "Steinigeweg, Charlotte S.",
+      "familyName": "Steinigeweg",
+      "givenName": "Charlotte",
+      "orcid": "0000-0002-5946-725X"
+    },
+    {
+      "author": "Löbel, Swantje",
+      "familyName": "Löbel",
+      "givenName": "Swantje",
+      "orcid": "0000-0001-9975-263X"
+    },
+    {
+      "author": "Schröder, Boris",
+      "familyName": "Schröder",
+      "givenName": "Boris",
+      "orcid": ""
+    },
+    {
+      "author": "Schoutens, Ken",
+      "familyName": "Schoutens",
+      "givenName": "Ken",
+      "orcid": "0000-0003-2373-8019"
+    },
+    {
+      "author": "Reents, Svenja",
+      "familyName": "Reents",
+      "givenName": "Svenja",
+      "orcid": "0000-0003-1735-0798"
+    },
+    {
+      "author": "Evans, Ben R.",
+      "familyName": "Evans",
+      "givenName": "Ben",
+      "orcid": "0000-0003-0643-526X"
+    },
+    {
+      "author": "Temmerman, Stijn",
+      "familyName": "Temmerman",
+      "givenName": "Stijn",
+      "orcid": ""
+    },
+    {
+      "author": "Bouma, Tjeerd J.",
+      "familyName": "Bouma",
+      "givenName": "Tjeerd",
+      "orcid": "0000-0001-7824-7546"
+    },
+    {
+      "author": "Möller, Iris",
+      "familyName": "Möller",
+      "givenName": "Iris",
+      "orcid": "0000-0003-1971-2932"
+    },
+    {
+      "author": "Paul, Maike",
+      "familyName": "Paul",
+      "givenName": "Maike",
+      "orcid": "0000-0002-7006-1867"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00072703?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "577 Ecology"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "577 kologie",
+      "id": "d1bcb64e-a0ad-41b8-9981-6e9e3ced9801",
+      "name": "577 kologie",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Drag forces",
+      "id": "72b57b9b-0b3a-48c9-b381-eadd88ea69a0",
+      "name": "Drag forces",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Flume experiment",
+      "id": "d7ad8ee0-fc29-437b-b9b8-145c17f94c8d",
+      "name": "Flume experiment",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Plant Traits",
+      "id": "4abad0c0-b834-4de4-86f7-c3932191a75d",
+      "name": "Plant Traits",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Seedlings",
+      "id": "2fd2d19e-87be-4d3f-89d0-a227480b7991",
+      "name": "Seedlings",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Tidal marshes",
+      "id": "e32c727b-3967-4dea-b0a5-6136b948c857",
+      "name": "Tidal marshes",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

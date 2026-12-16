@@ -1,0 +1,170 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202203170707-0",
+  "doi_date_published": "2022",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "41b4a4aa-b84f-4f2f-a8f4-787b3d5694cc",
+  "isopen": false,
+  "license_id": "CC-BY-ND-4.0",
+  "license_title": "CC-BY-ND-4.0",
+  "metadata_created": "2026-11-04T12:36:13.437096",
+  "metadata_modified": "2026-11-04T12:36:13.437103",
+  "name": "leo-doi-10-24355-dbbs-084-202203170707-0",
+  "notes": "We developed electrocardiogram (ECG) electrodes for continuous monitoring during driving and recorded the data in four different scenarios: i. rest, ii. city, iii. highway, and iv. rural. The recording durations are five min for rest, 15 min for each of the other conditions. The results show that the features of the ECG signal like P-, R-, and T-wave are visible. The data set contains the ECG recorded on the steering wheel and an ECG reference signal.",
+  "num_resources": 0,
+  "num_tags": 7,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2022",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2022",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Printed and flexible ecg electrodes attached to the steering wheel for continuous in-cabin health monitoring",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202203170707-0",
+  "authors": [
+    {
+      "author": "Warnecke, Joana M.",
+      "familyName": "Warnecke",
+      "givenName": "Joana",
+      "orcid": ""
+    },
+    {
+      "author": "Ganapathy, Nagarajan",
+      "familyName": "Ganapathy",
+      "givenName": "Nagarajan",
+      "orcid": ""
+    },
+    {
+      "author": "Koch, Eugen",
+      "familyName": "Koch",
+      "givenName": "Eugen",
+      "orcid": ""
+    },
+    {
+      "author": "Dietzel, Andreas",
+      "familyName": "Dietzel",
+      "givenName": "Andreas",
+      "orcid": ""
+    },
+    {
+      "author": "Flormann, Maximilian",
+      "familyName": "Flormann",
+      "givenName": "Maximilian",
+      "orcid": ""
+    },
+    {
+      "author": "Henze, Roman",
+      "familyName": "Henze",
+      "givenName": "Roman",
+      "orcid": ""
+    },
+    {
+      "author": "Deserno, Thomas M.",
+      "familyName": "Deserno",
+      "givenName": "Thomas",
+      "orcid": ""
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00070485?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    },
+    {
+      "identifier": "urn:nbn:de:gbv:084-2022112412033",
+      "identifier_type": "URN",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.3390/s22114198",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00071708",
+      "identifier_type": "URL",
+      "relation_type": "References"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "610 Medicine & health"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "610 Medizin und Gesundheit",
+      "id": "e9c45c84-d9ef-4a0c-b73a-aaaf52491e1e",
+      "name": "610 Medizin und Gesundheit",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "ECG electrodes",
+      "id": "c6227286-e345-48dc-ba37-e87785b9a73c",
+      "name": "ECG electrodes",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "city street",
+      "id": "1256b625-e951-4b8c-bdda-55c80cecce69",
+      "name": "city street",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "continuous monitoring during driving",
+      "id": "94d2842a-0ada-4800-b23e-5ece627d90a6",
+      "name": "continuous monitoring during driving",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "highway",
+      "id": "7b8f0783-8222-4097-ab0f-cdddf4f686ee",
+      "name": "highway",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "rural road",
+      "id": "7992bfd1-1f08-48a8-983d-72eddfa54621",
+      "name": "rural road",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "three conditions rest",
+      "id": "eb72cc9d-8473-44a1-a48a-29a59b9d6060",
+      "name": "three conditions rest",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

@@ -1,0 +1,105 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202601211621-0",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "d703f644-5de8-400e-8643-2c302d178f7b",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:35:41.209568",
+  "metadata_modified": "2026-11-04T12:35:41.209575",
+  "name": "leo-doi-10-24355-dbbs-084-202601211621-0",
+  "notes": "Between 2019 and 2025, 147 urban trees, belonging to nine species/cultivars were scanned with a terrestrial laser scanner. Sampling was carried out under leaf-off conditions on windless, dry winter days. One tree was scanned in summer, but was dead and had already lost all its leaves. Point clouds of the trees were obtained with the Riegl VZ400i terrestrial laser scanner. The scanner was positioned at least at four scan positions per tree to achieve full 360° coverage. The laser pulse repetition rate was set to 1200 kHz and the scan resolution to 20 millidegrees, which results in approximately one point per every 7 mm in 20 m distance from the scanner. The individual laser scans were registered and processed with the software RiSCAN PRO 2.18.1. Postprocessing included manually removing objects leaning at tree trunks (e.g., bikes) and filtering points with a high deviation (>=10) and low reflectance (-22). The density of the tree clouds was reduced to one point per cm³. Each tree was exported as a X,Y,Z point cloud. All but two specimens are on municipal land; the remaining two are on the campuses of Technische Universität Braunschweig and the Julius Kühn Institute. This dataset contains all point clouds and a table of geographic coordinates and scan dates.",
+  "num_resources": 0,
+  "num_tags": 5,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Point clouds of 147 trees in braunschweig, germany: terrestrial laser scans of free-standing acer pseudoplatanus, corylus colurna, ginkgo biloba, liquidambar styraciflua, ostrya carpinifolia, quercus robur, quercus robur ‘fastigiata,’ tilia cordata and tilia tomentosa",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202601211621-0",
+  "authors": [
+    {
+      "author": "Strohbach, Michael W.",
+      "familyName": "Strohbach",
+      "givenName": "Michael",
+      "orcid": "0000-0002-4696-0774"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00079633?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "550 Earth sciences & geology"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "550 Geowissenschaften",
+      "id": "69cc3d7a-e56a-4cb1-a3a3-ba8e95bebd7c",
+      "name": "550 Geowissenschaften",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Parkbaum",
+      "id": "41a44c05-1b5e-4827-8839-0e19e34938e3",
+      "name": "Parkbaum",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Straenbaum",
+      "id": "7a1006da-ce00-4224-a082-21c6ca6287f7",
+      "name": "Straenbaum",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Terrestrisches Laserscanning",
+      "id": "c79e52a4-6ff7-4964-a182-4b940f8b4159",
+      "name": "Terrestrisches Laserscanning",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "street tree",
+      "id": "d651e974-7276-48cf-9260-9aaa4f082c89",
+      "name": "street tree",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

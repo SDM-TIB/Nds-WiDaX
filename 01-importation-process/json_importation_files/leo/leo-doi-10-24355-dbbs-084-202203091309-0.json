@@ -1,0 +1,97 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202203091309-0",
+  "doi_date_published": "2022",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "703ed447-19ea-4ea4-a950-747566f48423",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:36:13.758601",
+  "metadata_modified": "2026-11-04T12:36:13.758608",
+  "name": "leo-doi-10-24355-dbbs-084-202203091309-0",
+  "notes": "Since its discovery in inflammatory macrophages, itaconate has attracted much attention due to its anti-microbial and immunomodulatory activity. However, instead of investigating itaconate itself, most studies employed derivatized forms of itaconate and thus the role of non-derivatized itaconate needs to be scrutinized. Mesaconate, a metabolite structurally very close to itaconate, has never been implicated in mammalian cells. Here we show that mesaconate is synthesized in inflammatory macrophages from itaconate. We find that both, non-derivatized itaconate and mesaconate dampen the glycolytic activity to a similar extent, whereas only itaconate is able to repress TCA cycle activity and cellular respiration. In contrast to itaconate, mesaconate does not inhibit succinate dehydrogenase. Despite their distinct impact on metabolism, both metabolites exert similar immunomodulatory effects in pro-inflammatory macrophages, specifically a reduction of IL-6 and IL-12 secretion and an increase of CXCL10 production in a NRF2- and ATF3-independent manner. We show that neither a treatment with mesaconate nor itaconate impairs IL-1β secretion and inflammasome activation. In summary, our results identify mesaconate as a novel immunomodulatory metabolite in macrophages, which interferes to a lesser extent with cellular metabolism than itaconate.",
+  "num_resources": 0,
+  "num_tags": 3,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2022",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2022",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Mesaconate is synthesized from itaconate and exerts immunomodulatory effects in macrophages - datasets and figures",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202203091309-0",
+  "authors": [
+    {
+      "author": "He, Wei",
+      "familyName": "He",
+      "givenName": "Wei",
+      "orcid": ""
+    },
+    {
+      "author": "Hiller, Karsten",
+      "familyName": "Hiller",
+      "givenName": "Karsten",
+      "orcid": ""
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00070461?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "572 Biochemistry"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "572 Biochemie",
+      "id": "8b54a09e-ee29-48ee-9310-f1f5228897c6",
+      "name": "572 Biochemie",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Macrophages",
+      "id": "d77adadf-0c92-48ef-b720-2681c612cc6c",
+      "name": "Macrophages",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Mesaconate",
+      "id": "d513a1bb-b436-4e24-b7fd-92ea6b6e7e57",
+      "name": "Mesaconate",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

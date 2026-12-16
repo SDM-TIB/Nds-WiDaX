@@ -1,0 +1,118 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202401090827-0",
+  "doi_date_published": "2024",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "4d28d1f6-e69c-48de-bdda-65d457fd6490",
+  "isopen": false,
+  "license_id": "MIT-License",
+  "license_title": "MIT-License",
+  "metadata_created": "2026-11-04T12:36:06.969206",
+  "metadata_modified": "2026-11-04T12:36:06.969215",
+  "name": "leo-doi-10-24355-dbbs-084-202401090827-0",
+  "notes": "This repository contains all the code and data used for producing the results documented in the dissertation titled \"Corporate greenhouse gas emissions accounting for emissions from electricity consumption\" by the same author.",
+  "num_resources": 0,
+  "num_tags": 4,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2024",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Software - software",
+  "services_used_list": "",
+  "source_metadata_created": "2024",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Corporate greenhouse gas accounting for emissions from electricity consumption: code accompanying the dissertation",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202401090827-0",
+  "authors": [
+    {
+      "author": "Schäfer, Malte",
+      "familyName": "Schäfer",
+      "givenName": "Malte",
+      "orcid": "0000-0002-3544-2314"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00075726?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    },
+    {
+      "identifier": "10.24355/dbbs.084-202406111015-0",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "urn:nbn:de:gbv:084-2024061110161",
+      "identifier_type": "URN",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "978-3-8027-8388-3",
+      "identifier_type": "ISBN",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00077496",
+      "identifier_type": "URL",
+      "relation_type": "References"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "670 Manufacturing"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "670 Industrielle Fertigung",
+      "id": "48926a27-7070-4f4c-a57c-b9cf4201a932",
+      "name": "670 Industrielle Fertigung",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "cororate ghg accounting",
+      "id": "3b6465de-0d33-4bc1-ad0f-518d4c6fb9f6",
+      "name": "cororate ghg accounting",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "electricity",
+      "id": "7fffddce-f1be-4761-b291-91cd555d0ad0",
+      "name": "electricity",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "scope 2 emissions",
+      "id": "01351a64-e0c6-42f4-a9b3-85f0a48e9112",
+      "name": "scope 2 emissions",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

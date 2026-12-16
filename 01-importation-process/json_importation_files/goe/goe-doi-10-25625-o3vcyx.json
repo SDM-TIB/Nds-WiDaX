@@ -1,0 +1,119 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/O3VCYX",
+  "doi_date_published": "2022",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "90fb4817-d4f1-4932-b674-7f1dc69cfe85",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:03:23.204586",
+  "metadata_modified": "2026-08-19T09:03:23.204594",
+  "name": "goe-doi-10-25625-o3vcyx",
+  "notes": "Water infiltration capacity at EFForTS-BEE: To quantify soil water infiltration capacity, we measured saturated soil hydraulic conductivity (K_fs, cm h-1) using a dual-head infiltrometer (Saturo, Meter, USA) from March to May 2018 near the subplot center in 35 (out of 52) experimental plots of EFForTS-BEE and in the four management-as-usual control plots. Due to a broken instrument, the 17 remaining experimental plots were measured using a custom manual double-ring infiltrometer, which tends to yield higher Kfs estimates than the dual-head approach because there is no correction for lateral flow. In three plots, Kfs was measured with both devices; we plotted these values against each other and found a close linear relationship (R² = 0.98, P = 0.066), which we used to correct the values from the 17 plots that were measured with the manual double-ring approach (Kfs_corr = 1.44 + 0.55 Kfs_double_ring) to allow for comparability across all 56 plots. In the dataset, plot ID, measurement date and the according saturated soil hydraulic conductivity values are provided as taken from the digital reading of the Saturo device and the manual reading with the double-ring approach (K_fs_raw, cm h-1). Plots measured with the Saturo dual-head infiltrometer are marked with 'S', while plots measured with the custom manual double-ring infiltrometer are marked with 'R'. The final column presents the final K_fs values (K_fs_final, cm h-1), i.e. after linear correction (see above) for the plots measured with the double-ring approach.",
+  "num_resources": 0,
+  "num_tags": 4,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2022",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2022",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Infiltration rates bee",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/O3VCYX",
+  "authors": [
+    {
+      "author": "Kückes, Johanna",
+      "familyName": "Kückes",
+      "givenName": "Johanna",
+      "orcid": ""
+    },
+    {
+      "author": "Röll, Alexander",
+      "familyName": "Röll",
+      "givenName": "Alexander",
+      "orcid": ""
+    },
+    {
+      "author": "Hendrayanto",
+      "familyName": "",
+      "givenName": "",
+      "orcid": ""
+    },
+    {
+      "author": "Hölscher, Dirk",
+      "familyName": "Hölscher",
+      "givenName": "Dirk",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Agricultural Sciences"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Earth and Environmental Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Agricultural Sciences",
+      "id": "59bd2991-1433-4205-8489-ab50dc6b5af5",
+      "name": "Agricultural Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Earth and Environmental Sciences",
+      "id": "04cbafce-78ee-40e6-9129-38ff6c9068df",
+      "name": "Earth and Environmental Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "soil hydraulic conductivity",
+      "id": "0cf1b77f-8180-4c68-ab15-27b6566ea799",
+      "name": "soil hydraulic conductivity",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "soil water infiltration",
+      "id": "3c421a8d-4772-41d8-b1ec-47b02b839b7a",
+      "name": "soil water infiltration",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

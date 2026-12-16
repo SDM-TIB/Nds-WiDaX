@@ -1,0 +1,138 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202608101431-0",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "f349424a-c736-431d-998d-8c585a93a39e",
+  "isopen": false,
+  "license_id": "CC-BY-NC-SA-4.0",
+  "license_title": "CC-BY-NC-SA-4.0",
+  "metadata_created": "2026-11-04T12:35:38.696333",
+  "metadata_modified": "2026-11-04T12:35:38.696341",
+  "name": "leo-doi-10-24355-dbbs-084-202608101431-0",
+  "notes": "Der Ordner enthält Messdaten und Bilder zu Experimenten, die im Rahmen der Disseration erstellt wurden.",
+  "num_resources": 0,
+  "num_tags": 6,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Forschungsdaten zu \"automatisierte integration von stabförmigen bewehrungen zur verstärkung additiv gefertigter betonbauteile\"",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202608101431-0",
+  "authors": [
+    {
+      "author": "David, Martin",
+      "familyName": "David",
+      "givenName": "Martin",
+      "orcid": "0000-0001-5386-4855"
+    },
+    {
+      "author": "David, Martin",
+      "familyName": "David",
+      "givenName": "Martin",
+      "orcid": "0000-0001-5386-4855"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00080205?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    },
+    {
+      "identifier": "10.24355/dbbs.084-202606081826-0",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "urn:nbn:de:gbv:084-2026072807255",
+      "identifier_type": "URN",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "978-3-8027-8419-4",
+      "identifier_type": "ISBN",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00080045",
+      "identifier_type": "URL",
+      "relation_type": "References"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "670 Manufacturing"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "670 Industrielle Fertigung",
+      "id": "48926a27-7070-4f4c-a57c-b9cf4201a932",
+      "name": "670 Industrielle Fertigung",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Automation",
+      "id": "d0f3730b-a178-45ce-bb54-faf975d1fbe3",
+      "name": "Automation",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Betonbau",
+      "id": "1f2a154f-e4ed-4184-aacf-1c11384a3ed9",
+      "name": "Betonbau",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Bewehrung",
+      "id": "1c0d575c-215b-4834-99bb-5aa2c51a1b15",
+      "name": "Bewehrung",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Rapid Prototyping Fertigung",
+      "id": "16b8472b-5eca-4555-b393-ae513ac16c21",
+      "name": "Rapid Prototyping Fertigung",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Verbundverhalten",
+      "id": "e60b7850-6a18-472d-bf95-8752d01ff2c9",
+      "name": "Verbundverhalten",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

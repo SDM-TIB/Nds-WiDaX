@@ -1,0 +1,142 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/KHZ56B",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "fdc8fce7-2524-467e-8889-08cc781bd169",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-07-21T11:23:36.527353",
+  "metadata_modified": "2026-08-19T09:06:33.327540",
+  "name": "goe-doi-10-25625-khz56b",
+  "notes": "Provided are the xyz structure files at B3LYP-D3(BJ,abc)/def2-QZVP level for the following monomers: - TEMPOL - 4-hydroxy-2,2,6,6-tetramethylpiperidin (HTMP) - Cyclohexanol Also provided are the xyz structure files at B3LYP-D3(BJ,abc)/def2-TZVP level for the following dimers: - TEMPOL + TEMPOL - TEMPO + TEMPOL - TEMPO + Cyclohexanol",
+  "num_resources": 0,
+  "num_tags": 7,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Xyz structure files of the most stable monomers of tempol, 4-hydroxy-2,2,6,6-tetramethylpiperidin, cylcohexanol and the dimers of tempol, tempo + tempol and tempo + cyclohexanol",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/KHZ56B",
+  "authors": [
+    {
+      "author": "Donnerstag, Dana",
+      "familyName": "Donnerstag",
+      "givenName": "Dana",
+      "orcid": ""
+    },
+    {
+      "author": "Sennert, Elisabeth",
+      "familyName": "Sennert",
+      "givenName": "Elisabeth",
+      "orcid": ""
+    },
+    {
+      "author": "Suhm, Martin A.",
+      "familyName": "Suhm",
+      "givenName": "Martin A.",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.1002/poc.70084",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": "D. Donnerstag, E. Sennert, and M. A. Suhm, “ A Hydrogen-Bonded Organic Biradical in the Gas Phase,” Journal of Physical Organic Chemistry 39, no. 7 (2026): e70084."
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Chemistry"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Physics"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "B3LYP",
+      "id": "60265ea2-d992-4f13-b12a-9d4e551689f2",
+      "name": "B3LYP",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Chemistry",
+      "id": "4b0af288-a727-469d-b9f1-1f54c5ccc30e",
+      "name": "Chemistry",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Physics",
+      "id": "afd53c77-80de-4b48-8db9-2eb5c09495e8",
+      "name": "Physics",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "conformations",
+      "id": "294af31a-c735-4b60-a9ac-e62367adb3c4",
+      "name": "conformations",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "density functional theory",
+      "id": "983482b8-c64d-4e7b-99b4-371083192d31",
+      "name": "density functional theory",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "quantum chemistry",
+      "id": "591798ab-5bd7-4d7b-b8fd-320e44afcc28",
+      "name": "quantum chemistry",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "radicals",
+      "id": "695c8675-9c5f-485d-9f8c-3cd162dfd554",
+      "name": "radicals",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

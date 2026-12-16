@@ -1,0 +1,88 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/TUCQ4C",
+  "doi_date_published": "2024",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "0a36d5ef-681c-4931-9a2c-b0f34274e715",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/licenses/by-nc/4.0",
+  "license_title": "http://creativecommons.org/licenses/by-nc/4.0",
+  "metadata_created": "2026-08-19T09:01:15.670692",
+  "metadata_modified": "2026-08-19T09:01:15.670702",
+  "name": "goe-doi-10-25625-tucq4c",
+  "notes": "Data for the reproduction of the paper Analytical model for bio-reactive transport in underground methanation reactors published in Springers Transport in Porous Media. The repository contains the relevant source code to reproduce the results and the comparison of the analytical solution and the numerical simulation in DuMux.",
+  "num_resources": 0,
+  "num_tags": 1,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2024",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2024",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Replication data for: analytical model for bio-reactive transport in underground methanation reactors",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/TUCQ4C",
+  "authors": [
+    {
+      "author": "Hagemann, Birger",
+      "familyName": "Hagemann",
+      "givenName": "Birger",
+      "orcid": ""
+    },
+    {
+      "author": "Hogeweg, Sebastian",
+      "familyName": "Hogeweg",
+      "givenName": "Sebastian",
+      "orcid": ""
+    },
+    {
+      "author": "Strobel, Gion",
+      "familyName": "Strobel",
+      "givenName": "Gion",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Engineering"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Engineering",
+      "id": "af5dd902-e834-43c9-a886-14de57bbdf27",
+      "name": "Engineering",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

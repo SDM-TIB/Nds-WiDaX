@@ -1,0 +1,88 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/KSIU6U",
+  "doi_date_published": "2025",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "c77e7235-a6a0-41b9-a87a-3e0997bafefc",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-07-21T12:51:27.117071",
+  "metadata_modified": "2026-08-19T09:01:05.266680",
+  "name": "goe-doi-10-25625-ksiu6u",
+  "notes": "Replication data for an extraction artefact comprising a page-level dataset, an automated evaluation pipeline, model and text-preprocessing comparisons, and iterative prompt and few-shot refinement. Pages from sustainability reports can be processed directly by VLMs to preserve visual–textual structure.",
+  "num_resources": 0,
+  "num_tags": 1,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GRO.data (Göttingen University)",
+    "type": "organization",
+    "description": "As one of Germany’s oldest and most research-intensive universities, the **[University of Göttingen](https://uni-goettingen.de/)** is a major center for scientific excellence across natural sciences, mathematics, medicine, and the humanities. With a long-standing tradition of innovation and discovery, the university hosts numerous nationally and internationally funded research projects. It actively supports data stewardship, open science, and the long-term preservation of research data in compliance with FAIR principles.\r\n\r\n**[Göttingen Research Online Data (GRO.data)](https://data.goettingen-research-online.de/dataverse/gro)** is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the [Göttingen eResearch Alliance](https://www.eresearch.uni-goettingen.de/), a joint group of [SUB](https://www.sub.uni-goettingen.de/) and [GWDG](https://www.gwdg.de/).",
+    "image_url": "2026-11-04-125521.168375goettingen-logo.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2025",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "source_metadata_created": "2025",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Replication data for: \"enhancing the extraction of ghg emission-reduction targets from sustainability reports using vision language models\"",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/KSIU6U",
+  "authors": [
+    {
+      "author": "Wilhelmi, Lars",
+      "familyName": "Wilhelmi",
+      "givenName": "Lars",
+      "orcid": ""
+    },
+    {
+      "author": "Bruns, Christian",
+      "familyName": "Bruns",
+      "givenName": "Christian",
+      "orcid": ""
+    },
+    {
+      "author": "Schumann, Matthias",
+      "familyName": "Schumann",
+      "givenName": "Matthias",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Business and Management"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Business and Management",
+      "id": "dc8f55d1-fb63-4bb7-91dc-e15fa85a3da6",
+      "name": "Business and Management",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": [],
+  "services_used_list": ""
+}

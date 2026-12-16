@@ -1,0 +1,145 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202610291024-0",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "59e33f98-a060-4a1d-8944-4cee2a041213",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:35:37.123475",
+  "metadata_modified": "2026-11-04T12:35:37.123481",
+  "name": "leo-doi-10-24355-dbbs-084-202610291024-0",
+  "notes": "This dataset supports a feasibility assessment of conveyor-based additive-subtractive production for segmental precast concrete building components. It contains MATLAB planning and simulation code, archived scheduling results for a main run and nine scenarios, a preliminary component workbook, CSV exports, published-table transcriptions and supporting process illustrations. The model represents component routing, production operations and scheduling for a six-storey building. The results are planning simulations based on deterministic inputs and stochastic sequence optimisation, rather than measured factory performance. Documentation identifies differences between archived and published results, model settings and limitations affecting historical reproducibility. Python tools support inspection, export and preparation of code copies for new simulation runs.",
+  "num_resources": 0,
+  "num_tags": 9,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Dataset supporting “feasibility assessment of a conveyor-based additive-subtractive production workflow for segmental precast concrete building components”",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202610291024-0",
+  "authors": [
+    {
+      "author": "Baghdadi, Abtin",
+      "familyName": "Baghdadi",
+      "givenName": "Abtin",
+      "orcid": "0000-0003-1259-6174"
+    },
+    {
+      "author": "Seedorf, M.",
+      "familyName": "Seedorf",
+      "givenName": "M.",
+      "orcid": ""
+    },
+    {
+      "author": "Kloft, Harald",
+      "familyName": "Kloft",
+      "givenName": "Harald",
+      "orcid": "0000-0003-4891-869X"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00080373?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "624 Civil engineering"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "624 Bauingenieurwesen",
+      "id": "705bac9e-dbe2-4579-9feb-7a819551b254",
+      "name": "624 Bauingenieurwesen",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Additivesubtractive fabrication",
+      "id": "9e4f282a-28e7-4f03-a38d-6bd2aa654769",
+      "name": "Additivesubtractive fabrication",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "CNC refinement",
+      "id": "d1a4e8ce-fc35-4a0f-a6a3-db3b8f721628",
+      "name": "CNC refinement",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Concrete additive manufacturing",
+      "id": "41792cfe-1c21-4267-bd83-999cdebf21cd",
+      "name": "Concrete additive manufacturing",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Discrete-event simulation",
+      "id": "76c3f7a4-3642-4857-8b19-15711be5d038",
+      "name": "Discrete-event simulation",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Ingenieurbauten",
+      "id": "f919e6bc-7139-4283-9831-3356aafaf109",
+      "name": "Ingenieurbauten",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Precast concrete",
+      "id": "5f8630a0-e265-4a5f-98a7-8c5f1bfbea75",
+      "name": "Precast concrete",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Production-line scheduling",
+      "id": "46d4ff74-cd4d-4bca-8a7b-ad25ababe6bc",
+      "name": "Production-line scheduling",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Shotcrete 3D printing",
+      "id": "9b82d2b3-c0dc-489b-bdcb-318da6e2d751",
+      "name": "Shotcrete 3D printing",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

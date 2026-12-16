@@ -1,0 +1,138 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/2HOMI3",
+  "doi_date_published": "2022",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "cde9b8da-6536-456f-aa3e-6ee147a9724c",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:05:49.290842",
+  "metadata_modified": "2026-08-19T09:05:49.290849",
+  "name": "goe-doi-10-25625-2homi3",
+  "notes": "This repository contains the raw data of the MIET-SMLM measurements presented the manuscript 'Isotropic Three-Dimensional Dual-Color Super-Resolution Microscopy with Metal-Induced Energy Transfer'. A preprint including a detailed method section can be found on bioRxiv: https://doi.org/10.1101/2021.12.20.473473 The following datasets are included: single color alpha-tubulin AF647 in U2OS single color alpha-tubulin CF680 in U2OS single color alpha-tubulin Cy5B in U2OS dual color alpha-tubulin AF647 and clathrin CF680 in U2OS For each dataset, the raw data (PTU file) and the results file (TNT.mat file) containing the localization data are provided. Both types of files can be opened with the included version version of TrackNTrace. Updated versions of TrackNTrace might be available on github: https://github.com/scstein/TrackNTrace",
+  "num_resources": 0,
+  "num_tags": 1,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2022",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2022",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Replication data for: isotropic three-dimensional dual-color super-resolution microscopy with metal-induced energy transfer",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/2HOMI3",
+  "authors": [
+    {
+      "author": "Thiele, Jan Christoph",
+      "familyName": "Thiele",
+      "givenName": "Jan Christoph",
+      "orcid": ""
+    },
+    {
+      "author": "Jungblut, Marvin",
+      "familyName": "Jungblut",
+      "givenName": "Marvin",
+      "orcid": ""
+    },
+    {
+      "author": "Helmerich, Dominic A.",
+      "familyName": "Helmerich",
+      "givenName": "Dominic A.",
+      "orcid": ""
+    },
+    {
+      "author": "Tsukanov, Roman",
+      "familyName": "Tsukanov",
+      "givenName": "Roman",
+      "orcid": ""
+    },
+    {
+      "author": "Chizhik, Anna",
+      "familyName": "Chizhik",
+      "givenName": "Anna",
+      "orcid": ""
+    },
+    {
+      "author": "Chizhik, Alexey I.",
+      "familyName": "Chizhik",
+      "givenName": "Alexey I.",
+      "orcid": ""
+    },
+    {
+      "author": "Schnermann, Martin",
+      "familyName": "Schnermann",
+      "givenName": "Martin",
+      "orcid": ""
+    },
+    {
+      "author": "Sauer, Markus",
+      "familyName": "Sauer",
+      "givenName": "Markus",
+      "orcid": ""
+    },
+    {
+      "author": "Nevskyi, Oleksii",
+      "familyName": "Nevskyi",
+      "givenName": "Oleksii",
+      "orcid": ""
+    },
+    {
+      "author": "Enderlein, Jörg",
+      "familyName": "Enderlein",
+      "givenName": "Jörg",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://www.biorxiv.org/content/10.1101/2021.12.20.473473v2",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": "Isotropic Three-Dimensional Dual-Color Super-Resolution Microscopy with Metal-Induced Energy Transfer, Jan Christoph Thiele, Marvin Jungblut, Dominic A. Helmerich, Roman Tsukanov, Anna Chizhik, Alexey I. Chizhik, Martin Schnermann, Markus Sauer, Oleksii Nevskyi, Jörg Enderlein, bioRxiv 2021.12.20.473473"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Physics"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Physics",
+      "id": "afd53c77-80de-4b48-8db9-2eb5c09495e8",
+      "name": "Physics",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

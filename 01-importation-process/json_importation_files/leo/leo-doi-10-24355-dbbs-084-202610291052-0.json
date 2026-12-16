@@ -1,0 +1,139 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202610291052-0",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "16dfde21-d315-4029-98e7-de73864e2e92",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:35:36.514085",
+  "metadata_modified": "2026-11-04T12:35:36.514091",
+  "name": "leo-doi-10-24355-dbbs-084-202610291052-0",
+  "notes": "This dataset supports a comparative assessment of concrete construction at the member and building-system levels. It contains member-efficiency ratios for 54 scenarios combining nine section families and six concrete grades, section definitions, selected ranking results, and published building-response indicators for seven systems labelled A–G. Two original Rhino geometry models, supporting images, source-table fragments and Python validation and plotting utilities are also provided. Archived ETABS tables for systems A–F are retained separately from the final published building summaries. Documentation explains units, identifiers, source relationships and interpretation limits. The package provides supporting data and geometry rather than a complete structural-analysis project; the included utilities inspect and plot existing results without performing structural analysis.",
+  "num_resources": 0,
+  "num_tags": 9,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Dataset supporting “a two-level comparative assessment of concrete building systems and member typologies”",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202610291052-0",
+  "authors": [
+    {
+      "author": "Baghdadi, Abtin",
+      "familyName": "Baghdadi",
+      "givenName": "Abtin",
+      "orcid": "0000-0003-1259-6174"
+    },
+    {
+      "author": "Kloft, Harald",
+      "familyName": "Kloft",
+      "givenName": "Harald",
+      "orcid": "0000-0003-4891-869X"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00080377?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "624 Civil engineering"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "624 Bauingenieurwesen",
+      "id": "705bac9e-dbe2-4579-9feb-7a819551b254",
+      "name": "624 Bauingenieurwesen",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "ETABS",
+      "id": "d1edf57d-ad9d-4c06-ba8f-0072a6c0eea8",
+      "name": "ETABS",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Ingenieurbauten",
+      "id": "f919e6bc-7139-4283-9831-3356aafaf109",
+      "name": "Ingenieurbauten",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "composite section",
+      "id": "17d6c2f7-267f-4362-9502-cba21b1291f6",
+      "name": "composite section",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "concrete building",
+      "id": "2a6262ef-ec66-483b-ac37-122076c52fd0",
+      "name": "concrete building",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "parametric study",
+      "id": "27fec5dd-8be7-4dc5-9ca3-42e4d6378c4b",
+      "name": "parametric study",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "serviceability",
+      "id": "283eebdb-55e9-4786-8976-9e4aefa5826a",
+      "name": "serviceability",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "structural response",
+      "id": "59351ede-28f5-48a5-85e9-d161cf2e3327",
+      "name": "structural response",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "voided member",
+      "id": "c1c707a8-64b3-4d39-80ec-9cdc2caef790",
+      "name": "voided member",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

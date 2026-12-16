@@ -1,0 +1,152 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202210281217-0",
+  "doi_date_published": "2022",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "d6e5d660-e811-4fb5-a24e-24fd833d90fa",
+  "isopen": false,
+  "license_id": "CC-BY-SA-4.0",
+  "license_title": "CC-BY-SA-4.0",
+  "metadata_created": "2026-11-04T12:36:12.056251",
+  "metadata_modified": "2026-11-04T12:36:12.056260",
+  "name": "leo-doi-10-24355-dbbs-084-202210281217-0",
+  "notes": "The data publication contains seven datasets with road users’ positions extracted from video recordings in five different shared space schemes in Germany. Two of these schemes were recorded twice, with and without the presence of a local farmers’ market. Positions of different road users, namely pedestrians, cyclists, and motor vehicles, are included. Therefore, movement trajectories with corresponding speeds and accelerations can be derived. The original study is part of a doctoral dissertation about road users’ behaviour, regarding speed and desired paths, in different shared space schemes.",
+  "num_resources": 0,
+  "num_tags": 10,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2022",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2022",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Road users' trajectories in different shared space schemes",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202210281217-0",
+  "authors": [
+    {
+      "author": "Batista, Mariana",
+      "familyName": "Batista",
+      "givenName": "Mariana",
+      "orcid": "0000-0002-5407-4385"
+    },
+    {
+      "author": "Trifunović, Aleksandar",
+      "familyName": "Trifunović",
+      "givenName": "Aleksandar",
+      "orcid": "0000-0003-0278-0488"
+    },
+    {
+      "author": "Friedrich, Bernhard",
+      "familyName": "Friedrich",
+      "givenName": "Bernhard",
+      "orcid": "0000-0003-4290-3614"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00071535?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "388 Transportation; ground transportation"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "388 Verkehr",
+      "id": "4af5614e-5465-4772-bb6d-d875320cb2dd",
+      "name": "388 Verkehr",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Fugnger",
+      "id": "48a6f1b8-cda3-402f-8f34-15927cfb9658",
+      "name": "Fugnger",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Kraftfahrzeug",
+      "id": "4e5191a9-01af-4e8d-aef9-231b8a83bfb6",
+      "name": "Kraftfahrzeug",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Radfahrer",
+      "id": "a8a89d76-efbf-4207-b0ff-6da693f3f7d9",
+      "name": "Radfahrer",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Straenverkehr",
+      "id": "e7827ccd-1e78-4806-b2a4-19e90e2d235b",
+      "name": "Straenverkehr",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "cyclists",
+      "id": "7becd564-fa86-48f3-95d2-670efc6250c4",
+      "name": "cyclists",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "encounter zone",
+      "id": "01aaf80f-5cbb-44fd-a428-9b46db92039e",
+      "name": "encounter zone",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "motor vehicles",
+      "id": "1ed4d234-9b82-4b0e-bf85-e962424722c5",
+      "name": "motor vehicles",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "pedestrians",
+      "id": "4c35352c-1007-456f-b18f-b38114c28a7a",
+      "name": "pedestrians",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "shared urban street",
+      "id": "3850dd31-e249-4a3a-b554-38544049df94",
+      "name": "shared urban street",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

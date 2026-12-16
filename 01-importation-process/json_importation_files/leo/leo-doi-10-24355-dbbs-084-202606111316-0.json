@@ -1,0 +1,176 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202606111316-0",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "c90b18d5-0f44-4172-b3d1-3abec2b58ef8",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:35:39.437800",
+  "metadata_modified": "2026-11-04T12:35:39.437806",
+  "name": "leo-doi-10-24355-dbbs-084-202606111316-0",
+  "notes": "This dataset contains time-resolved path gain measurements of line-of-sight (LOS) wireless communication links at 60 GHz and 300 GHz. The measurements capture the temporal evolution of the channel while a moving person intermittently obstructs the direct propagation path, causing shadowing and blockage effects. The recorded data provide insight into the dynamics of human-induced attenuation and channel variations in millimeter-wave and sub-THz frequency bands. These measurements can be used to analyze blockage characteristics, evaluate channel models, and support the design and performance assessment of future high-frequency wireless communication systems.",
+  "num_resources": 0,
+  "num_tags": 11,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Calibrated time-varying path gain at 60 ghz and 300 ghz in the presence of human motion",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202606111316-0",
+  "authors": [
+    {
+      "author": "Doeker, Tobias",
+      "familyName": "Doeker",
+      "givenName": "Tobias",
+      "orcid": "0000-0002-6655-5004"
+    },
+    {
+      "author": "Eggers, Malte",
+      "familyName": "Eggers",
+      "givenName": "Malte",
+      "orcid": "0009-0001-8179-218X"
+    },
+    {
+      "author": "Reinhardt, Carla E.",
+      "familyName": "Reinhardt",
+      "givenName": "Carla",
+      "orcid": "0009-0000-9062-7963"
+    },
+    {
+      "author": "Mittleman, Daniel M.",
+      "familyName": "Mittleman",
+      "givenName": "Daniel",
+      "orcid": "0000-0003-4277-7419"
+    },
+    {
+      "author": "Kürner, Thomas",
+      "familyName": "Kürner",
+      "givenName": "Thomas",
+      "orcid": "0000-0002-5914-0783"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00080074?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    },
+    {
+      "identifier": "10.1109/ACCESS.2025.3573681",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "621.3 "
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "621.3 Elekto-",
+      "id": "5ecf9aea-a09c-496f-87cc-83e7ad38cf66",
+      "name": "621.3 Elekto-",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Beleuchtung",
+      "id": "d33fa5c7-a3df-439b-a645-4d18eef8b886",
+      "name": "Beleuchtung",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Elektronik",
+      "id": "ce630379-d73e-4c53-99dd-36bc0664582c",
+      "name": "Elektronik",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Human blockage",
+      "id": "6500b0ee-8b24-4c4a-b89b-9df5067d93c2",
+      "name": "Human blockage",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Kommunikations- und Computertechnik",
+      "id": "aae5ffc7-a245-4901-847a-c0ad84f60646",
+      "name": "Kommunikations- und Computertechnik",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Path gain",
+      "id": "8e7ff358-d206-4013-8a31-e3f397a973e9",
+      "name": "Path gain",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Shadowing",
+      "id": "acd1d14b-472e-4ab6-9667-7dcf8db1dabd",
+      "name": "Shadowing",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Terahertz communications",
+      "id": "2134c2b1-10cf-4748-9e06-caa9634a94a6",
+      "name": "Terahertz communications",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Wireless communication",
+      "id": "aed38a2e-c249-4415-b530-e8173a128c49",
+      "name": "Wireless communication",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "magnetische",
+      "id": "1af09e72-a74d-4425-a2d8-98637beb7721",
+      "name": "magnetische",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "optische",
+      "id": "77e0f48c-661c-48c1-88dc-9d3dc5ad9640",
+      "name": "optische",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

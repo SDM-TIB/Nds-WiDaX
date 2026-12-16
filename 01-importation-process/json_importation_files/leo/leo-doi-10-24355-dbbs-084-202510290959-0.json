@@ -1,0 +1,104 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202510290959-0",
+  "doi_date_published": "2025",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "68b86333-f978-4f9a-9050-0b847c57a961",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:35:42.676848",
+  "metadata_modified": "2026-11-04T12:35:42.676854",
+  "name": "leo-doi-10-24355-dbbs-084-202510290959-0",
+  "notes": "This study explores efficient fabrication strategies for producing geometrically diverse dry connections in concrete, addressing challenges related to cost, production time, and geometric precision. The research focuses on developing rebar-free dry joints using two complementary processes: stamping and green-state CNC milling. Each method is systematically evaluated in terms of dimensional accuracy, tool wear, and energy consumption. In the stamping investigation, a design-of-experiments (DOE) framework was applied to assess the effects of water content, concrete age, stamping load, and operational variables (vibration and formwork type) across four geometries: cone, truncated cone, truncated pyramid, and pyramid. Results indicate an optimal working window between 90 and 120 minutes after mixing, with the most favorable performance typically around 90–105 minutes. Specific deviations—such as ~68 minutes for the truncated cone and ~130 minutes for the pyramid—were attributed to geometry–age interactions rather than outliers. Among the parameters tested, water content most strongly affected lateral dimensional deviation (diameter/width), while age primarily governed vertical accuracy. For green-state milling, both extrusion-printed and shotcrete-printed specimens were machined at 90 minutes, 1 day, and 1 week. Results show that tool abrasion and energy consumption increase with curing time, and that extrusion-printed stock required slightly higher energy than shotcrete at equivalent ages. Two engagement modes—side (flank) milling and end-face (head) milling—were analyzed independently. The end-face mode caused markedly higher tool wear, accounting for tolerance drift in the final joint geometries. In addition, a soil-based forming approach was demonstrated, in which a stamp was pressed into oil-treated fine sand to create a reversible mold. This method achieved high-fidelity replicas with smooth release surfaces, offering a practical alternative when friction or demolding limitations restrict direct stamping. This study explores efficient fabrication strategies for producing geometrically diverse dry connections in concrete, addressing challenges related to cost, production time, and geometric precision. The research focuses on developing rebar-free dry joints using two complementary processes: stamping and green-state CNC milling. Each method is systematically evaluated in terms of dimensional accuracy, tool wear, and energy consumption. In the stamping investigation, a design-of-experiments (DOE) framework was applied to assess the effects of water content, concrete age, stamping load, and operational variables (vibration and formwork type) across four geometries: cone, truncated cone, truncated pyramid, and pyramid. Results indicate an optimal working window between 90 and 120 minutes after mixing, with the most favorable performance typically around 90–105 minutes. Specific deviations—such as ~68 minutes for the truncated cone and ~130 minutes for the pyramid—were attributed to geometry–age interactions rather than outliers. Among the parameters tested, water content most strongly affected lateral dimensional deviation (diameter/width), while age primarily governed vertical accuracy. For green-state milling, both extrusion-printed and shotcrete-printed specimens were machined at 90 minutes, 1 day, and 1 week. Results show that tool abrasion and energy consumption increase with curing time, and that extrusion-printed stock required slightly higher energy than shotcrete at equivalent ages. Two engagement modes—side (flank) milling and end-face (head) milling—were analyzed independently. The end-face mode caused markedly higher tool wear, accounting for tolerance drift in the final joint geometries. In addition, a soil-based forming approach was demonstrated, in which a stamp was pressed into oil-treated fine sand to create a reversible mold. This method achieved high-fidelity replicas with smooth release surfaces, offering a practical alternative when friction or demolding limitations restrict direct stamping.",
+  "num_resources": 0,
+  "num_tags": 4,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2025",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2025",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Fabrication of dry connection through stamping and milling of green-state concrete",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202510290959-0",
+  "authors": [
+    {
+      "author": "Baghdadi, Abtin",
+      "familyName": "Baghdadi",
+      "givenName": "Abtin",
+      "orcid": "0000-0003-1259-6174"
+    },
+    {
+      "author": "Kloft, Harald",
+      "familyName": "Kloft",
+      "givenName": "Harald",
+      "orcid": "0000-0003-4891-869X"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00079377?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "624 Civil engineering"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "624 Bauingenieurwesen",
+      "id": "705bac9e-dbe2-4579-9feb-7a819551b254",
+      "name": "624 Bauingenieurwesen",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Ingenieurbauten",
+      "id": "f919e6bc-7139-4283-9831-3356aafaf109",
+      "name": "Ingenieurbauten",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "concrete",
+      "id": "dc394d67-7ea8-48f3-8947-f4c6523f7983",
+      "name": "concrete",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "dry connection",
+      "id": "08e1d464-e2ed-4e42-a8d8-bfb07d8382aa",
+      "name": "dry connection",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

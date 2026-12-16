@@ -1,0 +1,159 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/M1NKCJ",
+  "doi_date_published": "2024",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "7914bb09-ac64-4101-b278-ec28e20d4dac",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-07-21T12:29:43.998312",
+  "metadata_modified": "2026-08-19T09:00:59.710757",
+  "name": "goe-doi-10-25625-m1nkcj",
+  "notes": "We provide the raw optical absorption spectra of a congruent LiNbO3 sample, recorded near the absorption edge during heating in air (in-situ mode). These measurements were taken using a Perkin Elmer Lambda900 spectrometer at Clausthal University of Technology. The spectra are provided in the form of the absorption coefficient α(E) (in cm⁻¹) as a function of phonon energy (in eV) at temperatures ranging from room temperature up to 1200°C, in 200K increments. For details please refer to the article: “ P. Gaczyński, Y. Suhak, S. Ganschow, S. Sanna, H. Fritze, K.-D. Becker; High-Temperature Optical Spectroscopy Study of the Fundamental Absorption Edge in the LiNbO3-LiTaO3 Solid Solution, Physica Status Solidi A (2024) 2300972; https://doi.org/10.1002/pssa.202300972\"",
+  "num_resources": 0,
+  "num_tags": 8,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GRO.data (Göttingen University)",
+    "type": "organization",
+    "description": "As one of Germany’s oldest and most research-intensive universities, the **[University of Göttingen](https://uni-goettingen.de/)** is a major center for scientific excellence across natural sciences, mathematics, medicine, and the humanities. With a long-standing tradition of innovation and discovery, the university hosts numerous nationally and internationally funded research projects. It actively supports data stewardship, open science, and the long-term preservation of research data in compliance with FAIR principles.\r\n\r\n**[Göttingen Research Online Data (GRO.data)](https://data.goettingen-research-online.de/dataverse/gro)** is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the [Göttingen eResearch Alliance](https://www.eresearch.uni-goettingen.de/), a joint group of [SUB](https://www.sub.uni-goettingen.de/) and [GWDG](https://www.gwdg.de/).",
+    "image_url": "2026-11-04-125521.168375goettingen-logo.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2024",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "source_metadata_created": "2024",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Optical abosrption spectra of congruent linbo3 crystal, recorded in the vicinity of the absorption edge during heating in air",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/M1NKCJ",
+  "authors": [
+    {
+      "author": "Gaczynski, Piotr",
+      "familyName": "Gaczynski",
+      "givenName": "Piotr",
+      "orcid": ""
+    },
+    {
+      "author": "Suhak, Yuriy",
+      "familyName": "Suhak",
+      "givenName": "Yuriy",
+      "orcid": ""
+    },
+    {
+      "author": "Ganschow, Steffen",
+      "familyName": "Ganschow",
+      "givenName": "Steffen",
+      "orcid": ""
+    },
+    {
+      "author": "Sanna, Simone",
+      "familyName": "Sanna",
+      "givenName": "Simone",
+      "orcid": ""
+    },
+    {
+      "author": "Fritze, Holger",
+      "familyName": "Fritze",
+      "givenName": "Holger",
+      "orcid": ""
+    },
+    {
+      "author": "Becker, Klaus-Dieter",
+      "familyName": "Becker",
+      "givenName": "Klaus-Dieter",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Chemistry"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Physics"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Chemistry",
+      "id": "4b0af288-a727-469d-b9f1-1f54c5ccc30e",
+      "name": "Chemistry",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Physics",
+      "id": "afd53c77-80de-4b48-8db9-2eb5c09495e8",
+      "name": "Physics",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "absorption edge",
+      "id": "c1a8ab34-cb90-4945-a2a2-685912f8e416",
+      "name": "absorption edge",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "bandgaps",
+      "id": "5f383a85-799f-449f-addb-f52a00590a69",
+      "name": "bandgaps",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "high temperature",
+      "id": "dbb077b6-1755-419c-a23c-ff5487294e86",
+      "name": "high temperature",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "lithium niobate-tantalate",
+      "id": "40fb68b9-cef3-440a-ae33-e3658a9b120c",
+      "name": "lithium niobate-tantalate",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "optical spectroscopy",
+      "id": "e6fc0a16-2721-4f8c-98bb-135cca78dbc1",
+      "name": "optical spectroscopy",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "phase transition",
+      "id": "a25d1a5f-526a-4efe-b92a-64950f3ceb6d",
+      "name": "phase transition",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": [],
+  "services_used_list": ""
+}

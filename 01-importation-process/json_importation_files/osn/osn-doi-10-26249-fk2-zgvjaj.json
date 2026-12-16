@@ -1,0 +1,160 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.26249/FK2/ZGVJAJ",
+  "doi_date_published": "2022",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "67752db0-1141-485d-8c23-34cb19f330af",
+  "isopen": false,
+  "license_id": "CC0",
+  "license_title": "CC0",
+  "metadata_created": "2026-11-04T11:33:54.876430",
+  "metadata_modified": "2026-11-04T11:33:54.876438",
+  "name": "osn-doi-10-26249-fk2-zgvjaj",
+  "notes": "This dataset was created as part of the TAPIR project to identify internal ORCID coverage at TIB – Leibniz Information Centre for Science and Technology Hannover — and to investigate external ORCID Coverage/Intersection in selected external open data sources (FREYA, ORCID, OpenAlex).\nOnly researchers employed at TIB in June 2021 are considered (93 persons in total). Personal data was anonymized for further processing via an internally resolvable identifier (primary key).\nThe present dataset is the result of mapping and anonymized aggregation of the internally compiled list and externally queried lists from FREYA, ORCID, and OpenAlex generated via the query tool \"pidgraph-notebooks\" (https://doi.org/10.5281/zenodo.6373245). The context of the data collection and analysis is described in more detail in the related publication.",
+  "num_resources": 0,
+  "num_tags": 8,
+  "organization": {
+    "id": "b37e15bb-c685-427a-81d7-0def68b039f8",
+    "name": "osnadata",
+    "title": "osnaData (The Research Data Repository of the Osnabrück University)",
+    "type": "organization",
+    "description": "The Research Data Repository of the Osnabrück University.",
+    "image_url": "logo-osnaData.png",
+    "created": "2026-11-04T11:33:41.097753",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "b37e15bb-c685-427a-81d7-0def68b039f8",
+  "private": false,
+  "publication_year": "2022",
+  "repository_name": "osnaData (The Research Data Repository of the Osnabrück University)",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2022",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Tapir - dataset for identifying internal and external orcid coverage for leibniz information centre for science and technology hannover",
+  "type": "dataset",
+  "url": "https://doi.org/10.26249/FK2/ZGVJAJ",
+  "authors": [
+    {
+      "author": "Schnieders, Kathrin",
+      "familyName": "Schnieders",
+      "givenName": "Kathrin",
+      "orcid": "0000-0002-1149-9623"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Computer and Information Science"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "(Semi-)automated research reporting"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "linked open metadata"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Current Research Information System (CRIS)"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Persistent Identifier (PID)"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "ORCID"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "FREYA"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "ROR"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "OpenAlex"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "020 - Library & information science"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "350 - Public administration"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Current Research Information System CRIS",
+      "id": "4bd82987-78f5-480e-ad96-bb86dc848463",
+      "name": "Current Research Information System CRIS",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "FREYA",
+      "id": "3c64d264-a51c-4f76-bb7e-cbe4b9cbfe5d",
+      "name": "FREYA",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "ORCID",
+      "id": "ca1493e1-07c7-4924-981f-7fd33257f599",
+      "name": "ORCID",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "OpenAlex",
+      "id": "a9157779-e6ad-45b3-9864-86350234122c",
+      "name": "OpenAlex",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Persistent Identifier PID",
+      "id": "76de72ab-a069-41fb-b607-ce1f3d889936",
+      "name": "Persistent Identifier PID",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "ROR",
+      "id": "1ebc7f1f-a828-4aa0-8ee1-4aa94c19ea8d",
+      "name": "ROR",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Semi-automated research reporting",
+      "id": "91b8f546-4d16-465a-b77d-b51ccfdc8109",
+      "name": "Semi-automated research reporting",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "linked open metadata",
+      "id": "e8e76889-ebeb-4e48-bd1d-14e35ca8d743",
+      "name": "linked open metadata",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

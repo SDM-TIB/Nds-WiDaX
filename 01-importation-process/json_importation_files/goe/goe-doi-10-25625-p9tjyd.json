@@ -1,0 +1,139 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/P9TJYD",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "a9c1d8ec-dac9-4940-8216-1bb60afeef97",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:05:29.419736",
+  "metadata_modified": "2026-08-19T09:05:29.419743",
+  "name": "goe-doi-10-25625-p9tjyd",
+  "notes": "This dataset accompanies a study quantifying stand-level water use of European beech (Fagus sylvatica), Norway spruce (Picea abies), and Douglas fir (Pseudotsuga menziesii) in pure and mixed stands under contrasting climatic conditions. Using sap flux systems, we monitored tree and stand transpiration on deep sandy soil during one wet and one dry year to assess how species identity, mixing, and interannual variation in water availability affect total forest water consumption. The dataset provides detailed sap flux, transpiration, and climatic data useful for modelling forest water fluxes and evaluating the hydrological consequences of species composition and drought. It contributes to understanding how species mixing can modulate stand-level water consumption and supports management strategies for climate-resilient forests in Central Europe.",
+  "num_resources": 0,
+  "num_tags": 10,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Sap flow measurements of beech, spruce and douglas fir in pure and mixed stands in a wet and a dry year in a sandy soil",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/P9TJYD",
+  "authors": [
+    {
+      "author": "Paligi, Sharath",
+      "familyName": "Paligi",
+      "givenName": "Sharath",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Agricultural Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Agricultural Sciences",
+      "id": "59bd2991-1433-4205-8489-ab50dc6b5af5",
+      "name": "Agricultural Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Douglas fir",
+      "id": "c4e81010-2522-4ad4-9b72-4b9261d5a425",
+      "name": "Douglas fir",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "European beech",
+      "id": "55033b8c-53a6-4fe2-89d3-48f3c175e50c",
+      "name": "European beech",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Norway spruce",
+      "id": "412019df-f6c7-4566-9ee7-d976bac2cb43",
+      "name": "Norway spruce",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "drought",
+      "id": "db1b6331-d293-4845-8686-7c20da4920c6",
+      "name": "drought",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "mixed stands",
+      "id": "9e14102e-8fab-4af4-87e4-9ad2ca13f6d5",
+      "name": "mixed stands",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "sap flow",
+      "id": "8bf59703-ccba-4919-9235-b655f0812450",
+      "name": "sap flow",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "sap flux",
+      "id": "1ec7d7a0-4073-4d87-b476-205901c481f1",
+      "name": "sap flux",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "sap velocity",
+      "id": "da8544d8-63f6-4cb5-8390-4e0727bd2941",
+      "name": "sap velocity",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "transpiration",
+      "id": "4845c084-9e6d-41e8-98e4-32481f60898b",
+      "name": "transpiration",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

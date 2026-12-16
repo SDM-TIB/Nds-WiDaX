@@ -1,0 +1,108 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/8FQZZF",
+  "doi_date_published": "2025",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "f5048fcc-7950-4d69-a7c1-5a7c3d05e3da",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:05:46.834757",
+  "metadata_modified": "2026-08-19T09:05:46.834764",
+  "name": "goe-doi-10-25625-8fqzzf",
+  "notes": "Dataset for track-to-track association in a collective perception scenario with central road side unit (RSU). The dataset was created using the artery simulator (https://artery.v2x-research.eu/).",
+  "num_resources": 0,
+  "num_tags": 1,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2025",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2025",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Track-to-track association in collective perception",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/8FQZZF",
+  "authors": [
+    {
+      "author": "Wolf, Laura M.",
+      "familyName": "Wolf",
+      "givenName": "Laura M.",
+      "orcid": ""
+    },
+    {
+      "author": "Wolff, Vincent Albert",
+      "familyName": "Wolff",
+      "givenName": "Vincent Albert",
+      "orcid": ""
+    },
+    {
+      "author": "Steuernagel, Simon",
+      "familyName": "Steuernagel",
+      "givenName": "Simon",
+      "orcid": ""
+    },
+    {
+      "author": "Thormann, Kolja",
+      "familyName": "Thormann",
+      "givenName": "Kolja",
+      "orcid": ""
+    },
+    {
+      "author": "Baum, Marcus",
+      "familyName": "Baum",
+      "givenName": "Marcus",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://arxiv.org/abs/2510.21278",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": "Wolf, Laura M., et al. \"Track-to-Track Association for Collective Perception based on Stochastic Optimization.\" arXiv preprint arXiv:2510.21278 (2025)."
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Computer and Information Science"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Computer and Information Science",
+      "id": "d580482c-dc93-4ec2-bc93-d3ce8966a984",
+      "name": "Computer and Information Science",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

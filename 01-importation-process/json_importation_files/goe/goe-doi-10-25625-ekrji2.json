@@ -1,0 +1,116 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/EKRJI2",
+  "doi_date_published": "2022",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "9cbfb42b-bfa5-4d8a-b6e8-c3f397c18364",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/licenses/by/4.0",
+  "license_title": "http://creativecommons.org/licenses/by/4.0",
+  "metadata_created": "2026-08-19T09:05:36.207479",
+  "metadata_modified": "2026-08-19T09:05:36.207486",
+  "name": "goe-doi-10-25625-ekrji2",
+  "notes": "Shapefile of extent of the airborne remote sensing data acquisitions in 2020. These acquisition consist of LiDAR and hyperspectral data as well as high-resolution true-color orthophotos.",
+  "num_resources": 0,
+  "num_tags": 5,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2022",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2022",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Airborne acquisition extent 2020",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/EKRJI2",
+  "authors": [
+    {
+      "author": "Schlund, Michael",
+      "familyName": "Schlund",
+      "givenName": "Michael",
+      "orcid": ""
+    },
+    {
+      "author": "Erasmi, Stefan",
+      "familyName": "Erasmi",
+      "givenName": "Stefan",
+      "orcid": ""
+    },
+    {
+      "author": "Knohl, Alexander",
+      "familyName": "Knohl",
+      "givenName": "Alexander",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Earth and Environmental Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Airborne",
+      "id": "8c8a0bc2-79e6-4574-bb22-098f051bc02c",
+      "name": "Airborne",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Earth and Environmental Sciences",
+      "id": "04cbafce-78ee-40e6-9129-38ff6c9068df",
+      "name": "Earth and Environmental Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Hyperspectral",
+      "id": "3dcc0d75-d8c8-4992-b90c-d25ffe228930",
+      "name": "Hyperspectral",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "LiDAR",
+      "id": "033ec03c-b36e-4062-9fab-8f3d1e67b570",
+      "name": "LiDAR",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Orthophoto",
+      "id": "df3bd880-51e7-424f-84f5-59e9c9424547",
+      "name": "Orthophoto",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

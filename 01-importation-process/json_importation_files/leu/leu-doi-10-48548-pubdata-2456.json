@@ -1,0 +1,353 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.48548/pubdata-2456",
+  "doi_date_published": "",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "1d378c37-d48a-499b-8e95-f8406b0c574b",
+  "isopen": false,
+  "license_id": "https://creativecommons.org/licenses/by/4.0/legalcode",
+  "license_title": "https://creativecommons.org/licenses/by/4.0/legalcode",
+  "metadata_created": "2026-11-04T12:37:41.254501",
+  "metadata_modified": "2026-11-04T12:37:41.254509",
+  "name": "leu-doi-10-48548-pubdata-2456",
+  "notes": "The wowma dataset compiles contemporary and historical information on all of the world’s tropical and subtropical island jurisdictions for years between 1804 and 2024 to enable analyses of the factors driving tax haven emergence in this geographical and temporal context. the variables so far included are described in the accompanying codebook.",
+  "num_resources": 0,
+  "num_tags": 33,
+  "organization": {
+    "id": "3de71f52-f8ab-4cfa-b9f8-3f72f46f77a2",
+    "name": "leuphana",
+    "title": "PubData (Research data repository of Leuphana University Lüneburg)",
+    "type": "organization",
+    "description": "PubData is the insti­tutional repo­sitory of Leuphana Uni­versity Lüneburg providing services for the archiving and publishing of results, objects and datasets generated during all research, study and teaching activities in the scientific spectrum of the Leuphana with the aim to share, disseminate and reuse research and teaching objects and resources. This includes literature, research data and contextual materials and other publication formats, called “alternative“ in the PubData context, e.g. audio recordings, web resources like blogs or websites as well as cartographic materials or open educational resources and many more.",
+    "image_url": "logo-leuphana.png",
+    "created": "2026-11-04T12:37:10.574380",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "3de71f52-f8ab-4cfa-b9f8-3f72f46f77a2",
+  "private": false,
+  "publication_year": "2025",
+  "repository_name": "PubData (Research data repository of Leuphana University Lüneburg)",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "The wowma dataset on tax haven emergence version 0.2",
+  "type": "dataset",
+  "url": "https://doi.org/10.48548/pubdata-2456",
+  "authors": [
+    {
+      "author": "Hakelberg, Lukas",
+      "familyName": "Hakelberg",
+      "givenName": "Lukas",
+      "orcid": "0000-0002-2245-5474"
+    },
+    {
+      "author": "Ahrens, Leo",
+      "familyName": "Ahrens",
+      "givenName": "Leo",
+      "orcid": "0000-0003-2029-9145"
+    },
+    {
+      "author": "Crasnic, Loriana",
+      "familyName": "Crasnic",
+      "givenName": "Loriana",
+      "orcid": "0000-0002-5978-3316"
+    },
+    {
+      "author": "Carneiro da Silva, Everton",
+      "familyName": "Carneiro da Silva",
+      "givenName": "Everton",
+      "orcid": ""
+    },
+    {
+      "author": "Hubert, Leonie",
+      "familyName": "Hubert",
+      "givenName": "Leonie",
+      "orcid": ""
+    },
+    {
+      "author": "Kvaratskhelia, Guram",
+      "familyName": "Kvaratskhelia",
+      "givenName": "Guram",
+      "orcid": ""
+    },
+    {
+      "author": "Schumm, Paula",
+      "familyName": "Schumm",
+      "givenName": "Paula",
+      "orcid": ""
+    },
+    {
+      "author": "Soares Povill de Souza, Fernanda",
+      "familyName": "Soares Povill de Souza",
+      "givenName": "Fernanda",
+      "orcid": ""
+    },
+    {
+      "author": "Spatzl, Nadja",
+      "familyName": "Spatzl",
+      "givenName": "Nadja",
+      "orcid": ""
+    },
+    {
+      "author": "Wazir, Rizwan",
+      "familyName": "Wazir",
+      "givenName": "Rizwan",
+      "orcid": "0000-0003-3573-7830"
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "Medien- und Informationszentrum, Leuphana Universität Lüneburg"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "Politische Ökonomie"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Colonialism",
+      "id": "3abc05d1-8d33-4701-b923-34d06ee9ad35",
+      "name": "Colonialism",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Decolonisation",
+      "id": "7f557367-c6ad-447c-bcc8-0062aa1d1e0d",
+      "name": "Decolonisation",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Dekolonisierung",
+      "id": "d6188131-2b22-4950-b4bb-486f2c1a21f3",
+      "name": "Dekolonisierung",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Democratisation",
+      "id": "2926c5bc-3e63-4388-9399-2bdda1477f16",
+      "name": "Democratisation",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Demokratisierung",
+      "id": "0abcf8b3-fd12-4edf-a3f1-65e460b3a793",
+      "name": "Demokratisierung",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Economic Policy",
+      "id": "b786cdef-ac07-4db3-903e-b3f0674120c0",
+      "name": "Economic Policy",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Economy",
+      "id": "6f5e69ce-4552-46b9-8c83-362800edd1dd",
+      "name": "Economy",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Einkommenssteuer",
+      "id": "da3b087c-af56-4275-83d4-b4ea3ac5be4a",
+      "name": "Einkommenssteuer",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Fiscal Policy",
+      "id": "d5f9660d-f69a-439a-b342-8b1c4053d073",
+      "name": "Fiscal Policy",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Fiskalpolitik",
+      "id": "e4a7f159-79f3-4f6c-97bf-940fa0f0a5b3",
+      "name": "Fiskalpolitik",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Governance",
+      "id": "32d5e6bc-1ad5-4b3a-a3fa-5f94bffc776f",
+      "name": "Governance",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Historical Legacy",
+      "id": "a583968b-7dfe-47f7-b14e-4ce6cabf17c1",
+      "name": "Historical Legacy",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Historisches Erbe",
+      "id": "61e654fa-0415-4dc5-94cf-f3c38796c118",
+      "name": "Historisches Erbe",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Income Taxation",
+      "id": "8b3b73b2-3f9a-4493-876f-d7fd1272b178",
+      "name": "Income Taxation",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Institution",
+      "id": "c40c8655-c85e-47aa-9683-d3e160c48688",
+      "name": "Institution",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Investition",
+      "id": "5feedd04-fcb1-4e12-8390-0f31b525f33e",
+      "name": "Investition",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Investment",
+      "id": "26f5d862-d7a3-41f8-a09d-5041747a6cb9",
+      "name": "Investment",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Kolonialismus",
+      "id": "48c4f418-b9ba-4e2d-946f-8aa89a50135e",
+      "name": "Kolonialismus",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Microstates",
+      "id": "bd692f2e-1a45-4272-bd1c-74df0fac93c3",
+      "name": "Microstates",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Mikrostaaten",
+      "id": "f77c5b99-e138-4f2f-958c-f78ba5b69392",
+      "name": "Mikrostaaten",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Political Actors",
+      "id": "2af207af-e46b-44db-bfd4-ecb3c484216f",
+      "name": "Political Actors",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Political Stability",
+      "id": "4c062a2e-0dd9-445f-b663-7571e416217f",
+      "name": "Political Stability",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Politics",
+      "id": "a949d9e9-fe13-40f0-8d55-9d9fcd641358",
+      "name": "Politics",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Politik",
+      "id": "b379cdb4-f80e-4692-b4e1-34376688f9e0",
+      "name": "Politik",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Politische Akteure",
+      "id": "7a846097-b9f1-422a-88c9-90e90fbebed5",
+      "name": "Politische Akteure",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Politische Stabilität",
+      "id": "4af216df-2fb3-4dde-bcb5-94e0d008a74d",
+      "name": "Politische Stabilität",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Staatenbildung",
+      "id": "33615b06-fb6b-468b-a1ba-e8ac05d02573",
+      "name": "Staatenbildung",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "State-building",
+      "id": "eb3824b4-cd94-41b4-a69b-859f71669666",
+      "name": "State-building",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Steueroase",
+      "id": "7f152d39-603c-4588-8444-18a9b92808c9",
+      "name": "Steueroase",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Steuerungsprozesse",
+      "id": "ccbf72b1-bfe5-4318-9ecd-e116a1ef877a",
+      "name": "Steuerungsprozesse",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Tax Haven",
+      "id": "2518d1d5-f1ec-4632-8880-fe4bb964e7a4",
+      "name": "Tax Haven",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Wirtschaftspolitik",
+      "id": "0df9d398-efaa-4c86-b55b-dacbfb55399f",
+      "name": "Wirtschaftspolitik",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Ökonomie",
+      "id": "290701cf-1bae-43e7-ab4d-2972a7672542",
+      "name": "Ökonomie",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

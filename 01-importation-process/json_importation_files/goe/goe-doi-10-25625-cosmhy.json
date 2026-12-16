@@ -1,0 +1,89 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/COSMHY",
+  "doi_date_published": "2023",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "87aef99c-7ba9-4c16-909f-45d450d4303c",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-07-21T11:19:56.740493",
+  "metadata_modified": "2026-08-19T08:59:03.057757",
+  "name": "goe-doi-10-25625-cosmhy",
+  "notes": "The first excel file: Correlation between ommatidia number and CS -Tibia length is about the Correlation between the ommatidia number and the CS, ommatidia number and tibia length. It shows the R2 values per strain. GWAS result Ommatidia corrected by CS: this file contains the GWAS results from ommatidia number corrected by CS values for a pvalue threshold of 1E-4 (results from Dgrpool https://dgrpool.epfl.ch/ ) GWAS result Ommatidia corrected by tibia length: this file contains the GWAS results from ommatidia number corrected by tibia length values for a pvalue threshold of 1E-4 (results from DGRP website tool) GWAS result PC1 corrected by CS: this file contains the GWAS results from wing shape (mean PC1) corrected by wing size (CS) values for a pvalue threshold of 1E-4 (results from Dgrpool https://dgrpool.epfl.ch/ ) GWAS result PC2 corrected by CS: this file contains the GWAS results from wing shape (mean PC2) corrected by wing size (CS) values for a pvalue threshold of 1E-4 (results from Dgrpool https://dgrpool.epfl.ch/ ) GWAS result- wing shape PC1: this file contains the GWAS results from wing shape (mean of PC1) for a pvalue threshold of 1E-4 (results from DGRP website tool) GWAS result-wing shape PC2: this file contains the GWAS results from wing shape (mean of PC2) for a pvalue threshold of 1E-4 (results from DGRP website tool) GWAS results-Tibia length: this file contains the GWAS results from leg size (tibia length) for a pvalue threshold of 1E-4 (results from DGRP website tool) GWAS result- ommatidia number: this file contains the GWAS results from ommatidia number for a pvalue threshold of 1E-4 (results from DGRP website tool) Ommatidia number data_162strains: phenotypic data of ommatidia number in 162 strains Tibia length -162 strains: phenotypic data of tibia length in 162 strains",
+  "num_resources": 0,
+  "num_tags": 2,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GRO.data (Göttingen University)",
+    "type": "organization",
+    "description": "As one of Germany’s oldest and most research-intensive universities, the **[University of Göttingen](https://uni-goettingen.de/)** is a major center for scientific excellence across natural sciences, mathematics, medicine, and the humanities. With a long-standing tradition of innovation and discovery, the university hosts numerous nationally and internationally funded research projects. It actively supports data stewardship, open science, and the long-term preservation of research data in compliance with FAIR principles.\r\n\r\n**[Göttingen Research Online Data (GRO.data)](https://data.goettingen-research-online.de/dataverse/gro)** is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the [Göttingen eResearch Alliance](https://www.eresearch.uni-goettingen.de/), a joint group of [SUB](https://www.sub.uni-goettingen.de/) and [GWDG](https://www.gwdg.de/).",
+    "image_url": "2026-11-04-125521.168375goettingen-logo.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2023",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "source_metadata_created": "2023",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Supplementary files and tables",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/COSMHY",
+  "authors": [
+    {
+      "author": "Posnien, Nico",
+      "familyName": "Posnien",
+      "givenName": "Nico",
+      "orcid": ""
+    },
+    {
+      "author": "Chtioui, Amel",
+      "familyName": "Chtioui",
+      "givenName": "Amel",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Medicine, Health and Life Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Health and Life Sciences",
+      "id": "ce910145-7c67-457e-8ea9-19de404c9eae",
+      "name": "Health and Life Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Medicine",
+      "id": "6ddf2cb3-ea3c-41ba-9d26-2fb4479fbc7c",
+      "name": "Medicine",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": [],
+  "services_used_list": ""
+}

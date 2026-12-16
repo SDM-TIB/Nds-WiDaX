@@ -1,0 +1,104 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/RTFPMU",
+  "doi_date_published": "2025",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "9ff952cd-1e64-45e5-97e0-8f0432ac393b",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-07-21T13:01:53.725205",
+  "metadata_modified": "2026-08-19T09:01:07.420517",
+  "name": "goe-doi-10-25625-rtfpmu",
+  "notes": "This dataset compiles the collected data from various corpus studies on null and overt objects in medieval French and medieval Italian. The bilingual data (French - Italian) is accompanied by English annotations on a number of variables (animacy, specificity, person, number, gender, as well as context variables).",
+  "num_resources": 0,
+  "num_tags": 5,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GRO.data (Göttingen University)",
+    "type": "organization",
+    "description": "As one of Germany’s oldest and most research-intensive universities, the **[University of Göttingen](https://uni-goettingen.de/)** is a major center for scientific excellence across natural sciences, mathematics, medicine, and the humanities. With a long-standing tradition of innovation and discovery, the university hosts numerous nationally and internationally funded research projects. It actively supports data stewardship, open science, and the long-term preservation of research data in compliance with FAIR principles.\r\n\r\n**[Göttingen Research Online Data (GRO.data)](https://data.goettingen-research-online.de/dataverse/gro)** is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the [Göttingen eResearch Alliance](https://www.eresearch.uni-goettingen.de/), a joint group of [SUB](https://www.sub.uni-goettingen.de/) and [GWDG](https://www.gwdg.de/).",
+    "image_url": "2026-11-04-125521.168375goettingen-logo.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2025",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "source_metadata_created": "2025",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Data - null objects in medieval romance",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/RTFPMU",
+  "authors": [
+    {
+      "author": "Pontbriand, Prudence",
+      "familyName": "Pontbriand",
+      "givenName": "Prudence",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Arts and Humanities"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Anaphoric Null Objects",
+      "id": "ced52233-903d-40dd-93d0-5a3812758605",
+      "name": "Anaphoric Null Objects",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Arts and Humanities",
+      "id": "54652921-523d-413f-b627-e3bd0306da33",
+      "name": "Arts and Humanities",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Linguistics",
+      "id": "f87df908-69d5-492a-a58c-e2f943569fc8",
+      "name": "Linguistics",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Romance languages",
+      "id": "c1661a21-a5b1-4f41-b164-14488aba49f2",
+      "name": "Romance languages",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Syntax",
+      "id": "6faa1fe6-d34c-47a9-9965-ee2313700173",
+      "name": "Syntax",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": [],
+  "services_used_list": ""
+}

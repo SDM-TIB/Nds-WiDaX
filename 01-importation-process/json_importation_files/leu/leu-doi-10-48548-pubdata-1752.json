@@ -1,0 +1,234 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.48548/pubdata-1752",
+  "doi_date_published": "",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "f29d7e1c-0774-4d53-a2f4-3634bef9e6d0",
+  "isopen": false,
+  "license_id": "https://creativecommons.org/licenses/by/4.0/legalcode",
+  "license_title": "https://creativecommons.org/licenses/by/4.0/legalcode",
+  "metadata_created": "2026-11-04T12:37:43.369731",
+  "metadata_modified": "2026-11-04T12:37:43.369738",
+  "name": "leu-doi-10-48548-pubdata-1752",
+  "notes": "This dataset comprises data on the accessibility measures of 167 biosphere reserves in 18 countries in europe and north america. it refers to the paper \"disabling barriers - coping with accessibility of nature in biosphere reserves\" by the same authors.",
+  "num_resources": 0,
+  "num_tags": 22,
+  "organization": {
+    "id": "3de71f52-f8ab-4cfa-b9f8-3f72f46f77a2",
+    "name": "leuphana",
+    "title": "PubData (Research data repository of Leuphana University Lüneburg)",
+    "type": "organization",
+    "description": "PubData is the insti­tutional repo­sitory of Leuphana Uni­versity Lüneburg providing services for the archiving and publishing of results, objects and datasets generated during all research, study and teaching activities in the scientific spectrum of the Leuphana with the aim to share, disseminate and reuse research and teaching objects and resources. This includes literature, research data and contextual materials and other publication formats, called “alternative“ in the PubData context, e.g. audio recordings, web resources like blogs or websites as well as cartographic materials or open educational resources and many more.",
+    "image_url": "logo-leuphana.png",
+    "created": "2026-11-04T12:37:10.574380",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "3de71f52-f8ab-4cfa-b9f8-3f72f46f77a2",
+  "private": false,
+  "publication_year": "2025",
+  "repository_name": "PubData (Research data repository of Leuphana University Lüneburg)",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Data of the paper entitled \"disabling barriers - coping with accessibility of nature in biosphere reserves\"",
+  "type": "dataset",
+  "url": "https://doi.org/10.48548/pubdata-1752",
+  "authors": [
+    {
+      "author": "Winkler, Klara Johanna",
+      "familyName": "Winkler",
+      "givenName": "Klara Johanna",
+      "orcid": "0000-0001-7086-5585"
+    },
+    {
+      "author": "Kosanic, Aleksandra",
+      "familyName": "Kosanic",
+      "givenName": "Aleksandra",
+      "orcid": "0000-0002-6403-7801"
+    },
+    {
+      "author": "Martín-López, Berta",
+      "familyName": "Martín-López",
+      "givenName": "Berta",
+      "orcid": "0000-0003-2622-0135"
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "Medien- und Informationszentrum, Leuphana Universität Lüneburg"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "Nachhaltige Transformation"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Access",
+      "id": "5e8451f0-5ee6-4c7f-8660-513fd34214ae",
+      "name": "Access",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Accessibility",
+      "id": "dcd0b240-510c-4e35-b270-ebbfc4ffa5e0",
+      "name": "Accessibility",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Behinderte Menschen",
+      "id": "78f16717-8062-42ee-a20c-7587816ddfb3",
+      "name": "Behinderte Menschen",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Behindertengerecht",
+      "id": "695ecd86-e835-4c25-9367-0d4f3eceedc7",
+      "name": "Behindertengerecht",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Behinderung",
+      "id": "a7221e7c-3c87-421b-9ece-91066906c84a",
+      "name": "Behinderung",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Biosphere Reserve",
+      "id": "0f0e8a92-af5a-4dae-9ce9-f5bb3deac63d",
+      "name": "Biosphere Reserve",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Biosphärenreservat",
+      "id": "455b588c-5dc3-4ad1-8f05-c566c5b53e56",
+      "name": "Biosphärenreservat",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Dienstleistung",
+      "id": "3cb5fd53-b851-494c-adf1-def6cff66275",
+      "name": "Dienstleistung",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Disability",
+      "id": "6c5112f8-6f17-40d4-af5a-b876feae0a18",
+      "name": "Disability",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Disabled People",
+      "id": "8ed88f72-1952-4c4c-9038-e2b1b3e71a44",
+      "name": "Disabled People",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Handicapped Accessible",
+      "id": "a368b3d6-81f2-4390-ae5d-8cfa81ba6fb5",
+      "name": "Handicapped Accessible",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Mobility",
+      "id": "406ba153-5cc7-4ded-a6de-030e4fa7cacb",
+      "name": "Mobility",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Mobilität",
+      "id": "db81ee86-7958-4fdb-bcbb-7a1c0b3e0cfe",
+      "name": "Mobilität",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Naturschutzgebiet",
+      "id": "3bf9255b-2f1a-4005-a2e5-a2c87469c642",
+      "name": "Naturschutzgebiet",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Protected Area",
+      "id": "393f226f-6003-479b-9fe1-e965b69863ed",
+      "name": "Protected Area",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Service Provision",
+      "id": "41672759-b8cc-4871-a797-74a5b3a00988",
+      "name": "Service Provision",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Social-ecological System",
+      "id": "51f0a3ce-8e16-4157-893a-d9f7152c5219",
+      "name": "Social-ecological System",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Sozial-ökologisches System",
+      "id": "e9e755ec-f55f-436f-87cd-2bd67e7dd2d6",
+      "name": "Sozial-ökologisches System",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Tourism",
+      "id": "ea14fc16-8591-4821-93fa-4e4c1c27b407",
+      "name": "Tourism",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Tourismus",
+      "id": "de6c1c32-878f-4505-8974-30673f564e6f",
+      "name": "Tourismus",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Zugang",
+      "id": "f4fc2128-f1c9-430d-b8c9-651fdaa60180",
+      "name": "Zugang",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Zugänglichkeit",
+      "id": "7102f216-ee7a-4b69-83bc-e38804320674",
+      "name": "Zugänglichkeit",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

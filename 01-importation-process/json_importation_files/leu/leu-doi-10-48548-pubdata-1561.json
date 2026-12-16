@@ -1,0 +1,200 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.48548/pubdata-1561",
+  "doi_date_published": "",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "c4b76182-2cc4-45de-bde2-cb9dd4bb8be5",
+  "isopen": false,
+  "license_id": "https://creativecommons.org/licenses/by/4.0/legalcode",
+  "license_title": "https://creativecommons.org/licenses/by/4.0/legalcode",
+  "metadata_created": "2026-11-04T12:37:42.677785",
+  "metadata_modified": "2026-11-04T12:37:42.677792",
+  "name": "leu-doi-10-48548-pubdata-1561",
+  "notes": "Der datensatz beinhaltet umfrageergebnisse samt zugehörigem fragebogen und codebook des \"kommunalen nachhaltigkeitsbarometer niedersachsen 2024\" (knbn), einer standardisierten online-befragung von niedersächsischen landkreisen, städten und (samt-)gemeinden. ziel dieser umfrage war es, einen überblick über den stand der umsetzung von nachhaltigkeit und klimaschutz in den kommunen des landes niedersachsen aus perspektive der zuständigen verwaltungsmitarbeitenden (z.b. hauptverwaltungsbeamten und -beamtinnen sowie klimaschutzmanagerinnen und -managern) zu erhalten. die daten wurden im frühjahr 2024 in kooperation mit dem niedersächsischen ministerium für umwelt, energie und klimaschutz und den kommunalen spitzenverbänden (nlt, nst und nsgb) erhoben und statistisch ausgewertet. das methodische vorgehen und die ergebnisse der auswertung können im begleitenden bericht \"kommunalen nachhaltigkeitsbarometer niedersachsen 2024\" eingesehen werden.",
+  "num_resources": 0,
+  "num_tags": 18,
+  "organization": {
+    "id": "3de71f52-f8ab-4cfa-b9f8-3f72f46f77a2",
+    "name": "leuphana",
+    "title": "PubData (Research data repository of Leuphana University Lüneburg)",
+    "type": "organization",
+    "description": "PubData is the insti­tutional repo­sitory of Leuphana Uni­versity Lüneburg providing services for the archiving and publishing of results, objects and datasets generated during all research, study and teaching activities in the scientific spectrum of the Leuphana with the aim to share, disseminate and reuse research and teaching objects and resources. This includes literature, research data and contextual materials and other publication formats, called “alternative“ in the PubData context, e.g. audio recordings, web resources like blogs or websites as well as cartographic materials or open educational resources and many more.",
+    "image_url": "logo-leuphana.png",
+    "created": "2026-11-04T12:37:10.574380",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "3de71f52-f8ab-4cfa-b9f8-3f72f46f77a2",
+  "private": false,
+  "publication_year": "2025",
+  "repository_name": "PubData (Research data repository of Leuphana University Lüneburg)",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Knbn 2024: kommunaler datensatz",
+  "type": "dataset",
+  "url": "https://doi.org/10.48548/pubdata-1561",
+  "authors": [
+    {
+      "author": "Redenius, Pia",
+      "familyName": "Redenius",
+      "givenName": "Pia",
+      "orcid": "0009-0003-9113-9998"
+    },
+    {
+      "author": "Heinrichs, Harald",
+      "familyName": "Heinrichs",
+      "givenName": "Harald",
+      "orcid": "0000-0003-1529-4235"
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "Medien- und Informationszentrum, Leuphana Universität Lüneburg"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "Nachhaltige Transformation"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Climate Adaptation",
+      "id": "c843f638-42d5-4415-b40d-38e44de4a729",
+      "name": "Climate Adaptation",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Climate Protection",
+      "id": "47972340-59df-4a91-b095-a5ac492e2e00",
+      "name": "Climate Protection",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Klimaanpassung",
+      "id": "9afe675a-6c78-46c4-bb2c-90a814bd0518",
+      "name": "Klimaanpassung",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Klimaschutz",
+      "id": "2f63830d-e718-4c1b-8e46-b372ea5f5707",
+      "name": "Klimaschutz",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Kommunalpolitik",
+      "id": "30ef68ec-c545-43a8-9dc2-084031b623db",
+      "name": "Kommunalpolitik",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Kommunalverwaltung",
+      "id": "bbbc7609-deba-4b23-a2fd-0f4609c25de0",
+      "name": "Kommunalverwaltung",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Kommune",
+      "id": "4099a48d-1871-4389-bb78-34644942392e",
+      "name": "Kommune",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Local Administration",
+      "id": "54e53ecc-5232-4a11-964e-d845f0f9856c",
+      "name": "Local Administration",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Local Sustainability",
+      "id": "98bb5fb9-273a-4690-918a-a9076faf00ce",
+      "name": "Local Sustainability",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Lower Saxony",
+      "id": "ad8bc125-bf8b-4a3a-9412-45477b3f1d55",
+      "name": "Lower Saxony",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Municipal Policy",
+      "id": "7038eade-cf64-4acf-830a-2c6d2df93cbd",
+      "name": "Municipal Policy",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Municipality",
+      "id": "6245746a-3a32-40a3-b834-acae56f85bdb",
+      "name": "Municipality",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Nachhaltigkeit",
+      "id": "705baa50-f739-4a6b-91af-2da043fc1c66",
+      "name": "Nachhaltigkeit",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Nachhaltigkeitsmanagement",
+      "id": "60f85d0f-cd79-40d1-a3a2-c36223f99c18",
+      "name": "Nachhaltigkeitsmanagement",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Niedersachsen",
+      "id": "ccf124f8-d6d0-41c3-8beb-ab3a158529f9",
+      "name": "Niedersachsen",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Sustainability",
+      "id": "a3ef538d-5a24-481a-bd74-2165e5d5d458",
+      "name": "Sustainability",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Sustainability Management",
+      "id": "ae904095-c52a-4edb-b72e-3ebac9e6e431",
+      "name": "Sustainability Management",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Transformation",
+      "id": "96d7d4ac-79ea-49f9-bf2e-42a1b0f99bba",
+      "name": "Transformation",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

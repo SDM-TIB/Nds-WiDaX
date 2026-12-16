@@ -1,0 +1,133 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202610291030-0",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "0525469f-7605-47fb-82a2-42e71244775f",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:35:36.969028",
+  "metadata_modified": "2026-11-04T12:35:36.969034",
+  "name": "leo-doi-10-24355-dbbs-084-202610291030-0",
+  "notes": "This dataset supports a synthesis study on connections between additively manufactured concrete elements and their influence on construction systems. It brings together material from earlier studies on machining, shear-compression behaviour, green-state processing, and inventory and distribution planning. The package contains an original Abaqus CAE database, reused tables, MATLAB code, workbooks, photographs and supporting figures. Published backlog values and separately identified derived calculations are also included. Source-publication lists and documentation link the files to the underlying studies and explain their scope and limitations. The dataset does not represent a new independent experimental campaign. The Abaqus database is supplied as an archived model; its correspondence to final published cases has not been verified.",
+  "num_resources": 0,
+  "num_tags": 9,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Dataset supporting “connections in additively manufactured concrete elements and their impact on the construction system”",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202610291030-0",
+  "authors": [
+    {
+      "author": "Baghdadi, Abtin",
+      "familyName": "Baghdadi",
+      "givenName": "Abtin",
+      "orcid": "0000-0003-1259-6174"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00080374?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "624 Civil engineering"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "624 Bauingenieurwesen",
+      "id": "705bac9e-dbe2-4579-9feb-7a819551b254",
+      "name": "624 Bauingenieurwesen",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Additive Manufacturing",
+      "id": "dcfff5af-52bc-48a3-a8a9-b7260f78ffe2",
+      "name": "Additive Manufacturing",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Concrete",
+      "id": "de911282-4753-4744-9688-068e2fa9f8bf",
+      "name": "Concrete",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Connection Geometry",
+      "id": "77d0d138-1ca3-4e72-a0e4-f08fa3e345e0",
+      "name": "Connection Geometry",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Dry Connection",
+      "id": "2df6f18f-0bf6-44cf-b135-a44c8241f010",
+      "name": "Dry Connection",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Ingenieurbauten",
+      "id": "f919e6bc-7139-4283-9831-3356aafaf109",
+      "name": "Ingenieurbauten",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Modular Construction",
+      "id": "ef293a79-c4e0-4c43-9f42-b3542b52fe5a",
+      "name": "Modular Construction",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Rapid Prototyping Fertigung",
+      "id": "16b8472b-5eca-4555-b393-ae513ac16c21",
+      "name": "Rapid Prototyping Fertigung",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Segmentierung",
+      "id": "8d7b2b5b-0752-4605-b7df-85e874d09421",
+      "name": "Segmentierung",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

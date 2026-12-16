@@ -1,0 +1,115 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202408301329-0",
+  "doi_date_published": "2024",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "c347ef0d-7d2c-40b0-bb45-c6f245116cd5",
+  "isopen": false,
+  "license_id": "CC-BY-SA-4.0",
+  "license_title": "CC-BY-SA-4.0",
+  "metadata_created": "2026-11-04T12:35:50.490337",
+  "metadata_modified": "2026-11-04T12:35:50.490346",
+  "name": "leo-doi-10-24355-dbbs-084-202408301329-0",
+  "notes": "Dataset on the publication \"High fidelity numerical modelling of European brushwood groyne fluid-structure-interaction: Parametrization through Darcy-Forchheimer, reflection and transmission coefficients\" (https://doi.org/10.1016/j.coastaleng.2024.104659) containing all analysed water surface elevations, post-processed quantities and REEF3D software code applied in the publication.",
+  "num_resources": 0,
+  "num_tags": 3,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2024",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2024",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Simulation setups, results and software for the publication high fidelity numerical modelling of european brushwood groyne fluid-structure-interaction: parametrization through darcy-forchheimer, reflection and transmission coefficients",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202408301329-0",
+  "authors": [
+    {
+      "author": "Spröer, Felix",
+      "familyName": "Spröer",
+      "givenName": "Felix",
+      "orcid": "0000-0003-2298-9780"
+    },
+    {
+      "author": "Lojek, Oliver",
+      "familyName": "Lojek",
+      "givenName": "Oliver",
+      "orcid": "0000-0003-1135-0105"
+    },
+    {
+      "author": "Bihs, Hans",
+      "familyName": "Bihs",
+      "givenName": "Hans",
+      "orcid": "0000-0002-8726-1283"
+    },
+    {
+      "author": "Goseberg, Nils",
+      "familyName": "Goseberg",
+      "givenName": "Nils",
+      "orcid": "0000-0002-1550-3001"
+    },
+    {
+      "author": "Spröer, Felix",
+      "familyName": "Spröer",
+      "givenName": "Felix",
+      "orcid": "0000-0003-2298-9780"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00077952?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "551 Geology, hydrology & meteorology"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "551 Geologie",
+      "id": "0475753b-0908-4d43-a1c9-8db05f76dbde",
+      "name": "551 Geologie",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Hydrologie",
+      "id": "d297260d-7442-4c6d-9ce8-918ce8b32104",
+      "name": "Hydrologie",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Meteorologie",
+      "id": "42fa9642-80fc-449f-b2bc-e25db925e223",
+      "name": "Meteorologie",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

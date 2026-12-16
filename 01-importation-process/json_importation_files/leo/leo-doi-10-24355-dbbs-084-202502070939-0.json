@@ -1,0 +1,166 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202502070939-0",
+  "doi_date_published": "2025",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "9f77ef48-157a-4aac-9200-4f24848d7943",
+  "isopen": false,
+  "license_id": "CC-BY-NC-4.0",
+  "license_title": "CC-BY-NC-4.0",
+  "metadata_created": "2026-11-04T12:35:47.979852",
+  "metadata_modified": "2026-11-04T12:35:47.979860",
+  "name": "leo-doi-10-24355-dbbs-084-202502070939-0",
+  "notes": "The bioinvasion of the Pacific oyster (Magallana gigas) in the Wadden Sea has led to a system shift of the biogenic structures. Formerly predominant native blue mussel (Mytilus edulis) beds have almost entirely transformed into oyster reefs formed by the Pacific oyster. This ecological shift has substantial implications for topographic roughness and wave-biogenic structure interactions. This dataset provides experimental data on the interactions of surrogate models of mussel beds and oyster reefs with waves, offering critical insights into the mechanisms of wave attenuation induced by these biogenic structures. The data were collected from controlled laboratory experiments in a 2D wave flume, where surrogate models of both biogenic structures were subjected to regular, non-breaking waves. The surrogate models, fabricated using particle bed 3D printing with Selective Cement Activation, replicate natural roughness at a geometric scale of 1:3. The experimental program included varying water depths (d = 0.40; 0.50; 0.60; 0.70; 0.80 m), mean incoming wave heights (Hm,in = 0.05; 0.10; 0.15; 0.20 m), and mean wave periods (Tm = 1.5; 2.0; 2.5; 3.0 s), reflecting realistic conditions in the Wadden Sea considering Froude similitude with a length scaling of 1:3. The dataset comprises time-histories of the water surface elevations, η, and near-bed instantaneous velocity components, ui,, vi, and wi, in x, y, and z directions, respectively, measured along the surrogate models and simultaneously collected reference measurements over a flat surface. This dataset is intended to support further research into the hyrodynamic-biogenic structure interactions and to inform the design of nature-based solutions for coastal protection.",
+  "num_resources": 0,
+  "num_tags": 10,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2025",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2025",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Water surface elevations and near-bed velocity measurements over surrogates of mussel bed and oyster reef surfaces subjected to regular waves",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202502070939-0",
+  "authors": [
+    {
+      "author": "Hitzegrad, Jan",
+      "familyName": "Hitzegrad",
+      "givenName": "Jan",
+      "orcid": "0000-0003-2895-6103"
+    },
+    {
+      "author": "Windt, Christian",
+      "familyName": "Windt",
+      "givenName": "Christian",
+      "orcid": "0000-0001-5301-6653"
+    },
+    {
+      "author": "Goseberg, Nils",
+      "familyName": "Goseberg",
+      "givenName": "Nils",
+      "orcid": "0000-0002-1550-3001"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00078430?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    },
+    {
+      "identifier": "10.1016/j.coastaleng.2025.104763",
+      "identifier_type": "DOI",
+      "relation_type": "IsReferencedBy"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "532 Fluid mechanics; liquid mechanics"
+    },
+    {
+      "subject_area_name": "594 Mollusks & molluscoids"
+    },
+    {
+      "subject_area_name": "627 Hydraulic engineering"
+    },
+    {
+      "subject_area_name": "5 "
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "500 Naturwissenschaften und Mathematik",
+      "id": "ea76ce45-78f8-4ce5-84d5-31076ed6df0a",
+      "name": "500 Naturwissenschaften und Mathematik",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "532 Strmungsmechanik",
+      "id": "13b24424-6b85-4d26-8412-cdeeba35d4b0",
+      "name": "532 Strmungsmechanik",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "594 Weichtiere und Weichtierartige Mollusca und Molluscoidea",
+      "id": "78bd8a49-00ec-4d35-bd21-70c1ea50eea8",
+      "name": "594 Weichtiere und Weichtierartige Mollusca und Molluscoidea",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "627 Wasserbau",
+      "id": "a70445fd-ba9c-4d2c-a073-5c244b9cd1d8",
+      "name": "627 Wasserbau",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Bed Roughness",
+      "id": "15e04099-c314-4447-b7c1-27ac8d593739",
+      "name": "Bed Roughness",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Ecosystem Engineer",
+      "id": "7f6f47ed-683f-40ae-b8f9-5df1c4140621",
+      "name": "Ecosystem Engineer",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Hydromechanik",
+      "id": "b2819600-cd0a-4d4d-9a2d-ca9841257d3f",
+      "name": "Hydromechanik",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Near-Bed Turbulence",
+      "id": "e4d44b4b-cbba-46f6-8283-4071abfe46c6",
+      "name": "Near-Bed Turbulence",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Oyster Reef",
+      "id": "a989f92d-6839-408a-ab63-25b91f830b72",
+      "name": "Oyster Reef",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Wave Attenuation",
+      "id": "96385ca2-c26e-4b53-a0bf-c6351e56b958",
+      "name": "Wave Attenuation",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

@@ -1,0 +1,100 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/KYVGYQ",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "00c0aaca-b9b0-4978-8746-107a851109be",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:06:06.001354",
+  "metadata_modified": "2026-08-19T09:06:06.001383",
+  "name": "goe-doi-10-25625-kyvgyq",
+  "notes": "This repository contains interaction experimental data from optical trapping measurements. The dataset includes results for single vimentin filaments under various pulling velocity conditions. See supplementary material for the details of the experiments. The files are placed in designated figure folder, with an accompanying readme.txt to guide through the contents for each folder.",
+  "num_resources": 0,
+  "num_tags": 1,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Data for \"bayesian inference of bond parameters from single-filament interactions\"",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/KYVGYQ",
+  "authors": [
+    {
+      "author": "Pajanonot, Kristian A. T.",
+      "familyName": "Pajanonot",
+      "givenName": "Kristian A. T.",
+      "orcid": ""
+    },
+    {
+      "author": "Lambert, Sascha",
+      "familyName": "Lambert",
+      "givenName": "Sascha",
+      "orcid": ""
+    },
+    {
+      "author": "Kumari, Pallavi",
+      "familyName": "Kumari",
+      "givenName": "Pallavi",
+      "orcid": ""
+    },
+    {
+      "author": "Köster, Sarah",
+      "familyName": "Köster",
+      "givenName": "Sarah",
+      "orcid": ""
+    },
+    {
+      "author": "Klumpp, Stefan",
+      "familyName": "Klumpp",
+      "givenName": "Stefan",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Physics"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Physics",
+      "id": "afd53c77-80de-4b48-8db9-2eb5c09495e8",
+      "name": "Physics",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

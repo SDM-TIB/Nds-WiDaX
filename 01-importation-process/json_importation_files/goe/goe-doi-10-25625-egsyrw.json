@@ -1,0 +1,131 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/EGSYRW",
+  "doi_date_published": "2018",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "fb40f38c-fa44-4c53-a95a-016e03100fce",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-07-21T12:22:27.064004",
+  "metadata_modified": "2026-08-19T09:00:58.243538",
+  "name": "goe-doi-10-25625-egsyrw",
+  "notes": "For centuries, the research process in biomedicine is documented in paperbased laboratory notebooks. As nowadays more and more data are collected in digital form however, a growing number of researchers is considering the use of electronic laboratory notebooks (ELNs). ELNs offer the chance to foster active research data management, as they facilitate collecting, documenting and sharing data with the corresponding metadata, such as experimental parameters. Therefore, many universities and other research institutions are currently developing support services for ELNs. The aim of this course is to provide participants with basic knowledge on ELNs as an emerging technology. Following a presentation of three different approaches to establish ELN services, participants will explore and discuss possibilities of supporting the use of ELNs at their institution. In addition, there will be the possibility to try different ELNs hands-on.",
+  "num_resources": 0,
+  "num_tags": 6,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GRO.data (Göttingen University)",
+    "type": "organization",
+    "description": "As one of Germany’s oldest and most research-intensive universities, the **[University of Göttingen](https://uni-goettingen.de/)** is a major center for scientific excellence across natural sciences, mathematics, medicine, and the humanities. With a long-standing tradition of innovation and discovery, the university hosts numerous nationally and internationally funded research projects. It actively supports data stewardship, open science, and the long-term preservation of research data in compliance with FAIR principles.\r\n\r\n**[Göttingen Research Online Data (GRO.data)](https://data.goettingen-research-online.de/dataverse/gro)** is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the [Göttingen eResearch Alliance](https://www.eresearch.uni-goettingen.de/), a joint group of [SUB](https://www.sub.uni-goettingen.de/) and [GWDG](https://www.gwdg.de/).",
+    "image_url": "2026-11-04-125521.168375goettingen-logo.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2018",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "source_metadata_created": "2018",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Material presented at eahil 2018 (cardiff, uk) in session cec 7 (electronic laboratory notebooks)",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/EGSYRW",
+  "authors": [
+    {
+      "author": "Krause, Evamaria",
+      "familyName": "Krause",
+      "givenName": "Evamaria",
+      "orcid": ""
+    },
+    {
+      "author": "Kusch, Harald",
+      "familyName": "Kusch",
+      "givenName": "Harald",
+      "orcid": ""
+    },
+    {
+      "author": "Tate, Dominic",
+      "familyName": "Tate",
+      "givenName": "Dominic",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://eahilcardiff2018.files.wordpress.com/2018/07/eahil-2018-programme1.pdf",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": "Conference program"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Medicine, Health and Life Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Basic research",
+      "id": "aa87a5ab-faef-470a-a491-d62ef71e2375",
+      "name": "Basic research",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Biomedical data",
+      "id": "9798ea91-f575-4943-af5a-8ffce21df7e6",
+      "name": "Biomedical data",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Electronic laboratory notebook",
+      "id": "1580acfc-3c6c-4750-b5f4-d05681a845a0",
+      "name": "Electronic laboratory notebook",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Health and Life Sciences",
+      "id": "ce910145-7c67-457e-8ea9-19de404c9eae",
+      "name": "Health and Life Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Medicine",
+      "id": "6ddf2cb3-ea3c-41ba-9d26-2fb4479fbc7c",
+      "name": "Medicine",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Research Data Management",
+      "id": "5f6eeb05-8e78-4b1e-9eb0-40472a754ed0",
+      "name": "Research Data Management",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": [],
+  "services_used_list": ""
+}

@@ -1,0 +1,107 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202303170918-0",
+  "doi_date_published": "2023",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "e7632e99-cad2-4828-bb4b-42086966887c",
+  "isopen": false,
+  "license_id": "CC-BY-SA-4.0",
+  "license_title": "CC-BY-SA-4.0",
+  "metadata_created": "2026-11-04T12:36:10.570985",
+  "metadata_modified": "2026-11-04T12:36:10.570999",
+  "name": "leo-doi-10-24355-dbbs-084-202303170918-0",
+  "notes": "Mass spectral libraries of EI-mass spectra are an important tool in the structure elucidation of unknown natural products by GC/MS. Unfortunately, published spectra of many compounds are usually only available as figures, making it almost impossible to integrate them into local user libraries. We therefore publish here a library of high-quality downloadable mass spectra in text format that can be integrated into local spectral databases of interested researchers. The spectra originate from publications, referenced in the entries, and are mostly not found in the common commercial databases NIST 17 at the time of publication. Compounds will only be integrated if the spectra are from synthetic or isolated material or are otherwise unequivocally proven, including their derivatives. Entries are checked for validity before integration into the database. The compound list will continuously be extended with spectra submitted by the community. Submission of additional spectra is encouraged via email. Publication of the data will make use of revisions, released irregularly. The focus of the spectra is on compounds useful in Chemical Ecology, microbial volatiles and non-polar lipid research, but the spectra may be helpful also in related areas such as food chemistry or metabolomics. The content is a focussed add-on library of high-quality mass spectral data for use in GC/MS.",
+  "num_resources": 0,
+  "num_tags": 3,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2023",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2023",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Mace - mass spectra for chemical ecology (release 4)",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202303170918-0",
+  "authors": [
+    {
+      "author": "Schulz, Stefan",
+      "familyName": "Schulz",
+      "givenName": "Stefan",
+      "orcid": "0000-0002-4810-324X"
+    },
+    {
+      "author": "Möllerke, Anton",
+      "familyName": "Möllerke",
+      "givenName": "Anton",
+      "orcid": ""
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00072461?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    },
+    {
+      "identifier": "10.24355/dbbs.084-202208010650-0",
+      "identifier_type": "DOI",
+      "relation_type": "IsNewVersionOf"
+    },
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00071049",
+      "identifier_type": "URL",
+      "relation_type": "IsNewVersionOf"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "540 Chemistry"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "540 Chemie",
+      "id": "22327fd7-c7b4-4826-8992-6f83cb34e846",
+      "name": "540 Chemie",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Electron impact EI mass spectra",
+      "id": "39726dfe-5483-4a60-8653-4111bf9a4533",
+      "name": "Electron impact EI mass spectra",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Mass spectral libraries",
+      "id": "6120d8a2-e481-4024-83ea-04cddc080f75",
+      "name": "Mass spectral libraries",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

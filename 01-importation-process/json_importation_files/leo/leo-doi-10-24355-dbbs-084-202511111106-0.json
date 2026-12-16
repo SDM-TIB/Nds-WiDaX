@@ -1,0 +1,114 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202511111106-0",
+  "doi_date_published": "2025",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "6bd35103-234a-471e-b8b4-91f7f85877a9",
+  "isopen": false,
+  "license_id": "CC-BY-SA-4.0",
+  "license_title": "CC-BY-SA-4.0",
+  "metadata_created": "2026-11-04T12:35:42.537725",
+  "metadata_modified": "2026-11-04T12:35:42.537731",
+  "name": "leo-doi-10-24355-dbbs-084-202511111106-0",
+  "notes": "Dataset on the publication \"Fluid-Structure Interaction of European Brushwood Groynes in Waves and Tides: Simulating Natural Decay\" (https://doi.org/10.1016/j.coastaleng.2025.104912) containing all experimental data from the laboratory experiments and the numerical simulation setups.",
+  "num_resources": 0,
+  "num_tags": 3,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2025",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2025",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Dataset for the publication fluid-structure interaction of european brushwood groynes in waves and tides: simulating natural decay",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202511111106-0",
+  "authors": [
+    {
+      "author": "Spröer, Felix",
+      "familyName": "Spröer",
+      "givenName": "Felix",
+      "orcid": "0000-0003-2298-9780"
+    },
+    {
+      "author": "Paulsen, Jan Malte",
+      "familyName": "Paulsen",
+      "givenName": "Jan Malte",
+      "orcid": ""
+    },
+    {
+      "author": "Lojek, Oliver",
+      "familyName": "Lojek",
+      "givenName": "Oliver",
+      "orcid": "0000-0003-1135-0105"
+    },
+    {
+      "author": "Goseberg, Nils",
+      "familyName": "Goseberg",
+      "givenName": "Nils",
+      "orcid": "0000-0002-1550-3001"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00079390?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/j.coastaleng.2025.104912",
+      "identifier_type": "DOI",
+      "relation_type": "IsReferencedBy"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "627 Hydraulic engineering"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "627 Wasserbau",
+      "id": "a70445fd-ba9c-4d2c-a073-5c244b9cd1d8",
+      "name": "627 Wasserbau",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "brushwood groyne",
+      "id": "b24d3165-2d3b-4f3b-a9a9-78f4046af9a3",
+      "name": "brushwood groyne",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "ecohydraulics",
+      "id": "91a1b407-12b8-4514-9c58-7f5aa26e5bfb",
+      "name": "ecohydraulics",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

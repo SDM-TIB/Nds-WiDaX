@@ -1,0 +1,132 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202610291007-0",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "53154959-d25d-4c75-8ec3-61837809981f",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:35:37.596855",
+  "metadata_modified": "2026-11-04T12:35:37.596861",
+  "name": "leo-doi-10-24355-dbbs-084-202610291007-0",
+  "notes": "This dataset supports the study of a robotic conveyor line for precast-concrete building production, linking processing times, factory layout, conveyor routing and parallel production capacity. It contains MATLAB code for Particle Swarm Optimisation of the factory layout and a parallel-stage scheduling model with a simulated-annealing driver. CSV tables describe eight component families comprising 1,122 elements, layout dimensions and flows, processing and transport times, stage capacities and default parameters. Supporting figures illustrate the building, robotic cells, production layout and simulation results. Documentation explains the variables, software requirements and differences between the supplied code and the publication. Native CAD and robot-simulation models are not included. نویسندگان — هرکدام یک ردیف:",
+  "num_resources": 0,
+  "num_tags": 8,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Dataset supporting “robotic conveyor line for precast-concrete building production: units, layout optimisation, and parallel scheduling”",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202610291007-0",
+  "authors": [
+    {
+      "author": "Baghdadi, Abtin",
+      "familyName": "Baghdadi",
+      "givenName": "Abtin",
+      "orcid": "0000-0003-1259-6174"
+    },
+    {
+      "author": "Kloft, Harald",
+      "familyName": "Kloft",
+      "givenName": "Harald",
+      "orcid": "0000-0003-4891-869X"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00080370?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "624 Civil engineering"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "624 Bauingenieurwesen",
+      "id": "705bac9e-dbe2-4579-9feb-7a819551b254",
+      "name": "624 Bauingenieurwesen",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Industrial and Production Engineering",
+      "id": "91083cd2-975f-47af-9093-5a64e90da852",
+      "name": "Industrial and Production Engineering",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Ingenieurbauten",
+      "id": "f919e6bc-7139-4283-9831-3356aafaf109",
+      "name": "Ingenieurbauten",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Logistics",
+      "id": "26997db3-41a2-444a-aded-873a43da3f95",
+      "name": "Logistics",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Optimization Techniques in Assembly Line Systems",
+      "id": "a6a3d5cf-56ec-42e3-86fb-50524f0f3dd2",
+      "name": "Optimization Techniques in Assembly Line Systems",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Produktionsprozess",
+      "id": "cd37c105-5ae9-4cfd-9856-a72bfcaad4d9",
+      "name": "Produktionsprozess",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Robotic Engineering",
+      "id": "3a79e3ff-a18d-4f08-abe8-07209fbf5cfa",
+      "name": "Robotic Engineering",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Robotik",
+      "id": "8790f3a0-f0c5-4c61-b856-00f2cbeebc4f",
+      "name": "Robotik",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

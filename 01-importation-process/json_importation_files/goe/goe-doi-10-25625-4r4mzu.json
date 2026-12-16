@@ -1,0 +1,132 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/4R4MZU",
+  "doi_date_published": "2025",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "4272597d-c37f-4741-95ad-b32cca3269ee",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:05:47.777027",
+  "metadata_modified": "2026-08-19T09:05:47.777035",
+  "name": "goe-doi-10-25625-4r4mzu",
+  "notes": "This dataset contains raw data for replication of our published results of \"A neural circuit for context-dependent multimodal signaling in Drosophila\". We provide a fundamental Jupyter Notebook 'raw_data_loading.ipynb' which illustrates how to load the raw data alongside a 'xb.yml' to create a conda environment containing the packages to run the Notebook. A table 'experiments_overview.xlsx' gives an overview of the experimental conditions for each experiment. Raw data need to be split into /dat and /res folders which contain folders for every single experiment (see example structure in 'raw_data_loading.ipynb'). In /dat lie traces of LED stimulation *_.daq.h5 as well as meta data *_daq.log and *_timestamps.h5. In /res lie all other files, i.e. manual annotations of Drosophila courtship signals *_annotations.csv and pose tracking data of flies *_sleap.h5 or *_poses_dpk.zarr and *_tracks.h5.",
+  "num_resources": 0,
+  "num_tags": 7,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2025",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2025",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Replication data for \"a neural circuit for context-dependent multimodal signaling in drosophila\"",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/4R4MZU",
+  "authors": [
+    {
+      "author": "Steinfath, Elsa",
+      "familyName": "Steinfath",
+      "givenName": "Elsa",
+      "orcid": ""
+    },
+    {
+      "author": "Clemens, Jan",
+      "familyName": "Clemens",
+      "givenName": "Jan",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://www.biorxiv.org/content/10.1101/2024.12.04.625245v1",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": "A neural circuit for context-dependent multimodal signaling in Drosophila Elsa Steinfath, Afshin Khalili, Melanie Stenger, Bjarne L. Schultze, Sarath Ravindran Nair, Kimia Alizadeh, Jan Clemens bioRxiv 2024.12.04.625245"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Medicine, Health and Life Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Animal Communication",
+      "id": "a81505db-5bc9-4e58-9ac3-592e3533aeb2",
+      "name": "Animal Communication",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Behavior",
+      "id": "2e750bb7-54fb-41a0-a375-4f43e50a238f",
+      "name": "Behavior",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Courtship",
+      "id": "5940afab-b04a-4c47-a4ad-9c64c6925468",
+      "name": "Courtship",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Drosophila melanogaster",
+      "id": "c94ba514-c5b0-42a9-aa2b-2250e7c25993",
+      "name": "Drosophila melanogaster",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Health and Life Sciences",
+      "id": "ce910145-7c67-457e-8ea9-19de404c9eae",
+      "name": "Health and Life Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Medicine",
+      "id": "6ddf2cb3-ea3c-41ba-9d26-2fb4479fbc7c",
+      "name": "Medicine",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Neurosciences",
+      "id": "01ddac2f-8669-4d70-978f-9610c86fa513",
+      "name": "Neurosciences",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

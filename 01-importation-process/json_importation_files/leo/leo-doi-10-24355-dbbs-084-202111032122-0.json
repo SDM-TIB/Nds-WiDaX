@@ -1,0 +1,185 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202111032122-0",
+  "doi_date_published": "2022",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "2f5f5822-7f1b-42f3-8895-db8c74c62e6a",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:36:15.724376",
+  "metadata_modified": "2026-11-04T12:36:15.724385",
+  "name": "leo-doi-10-24355-dbbs-084-202111032122-0",
+  "notes": "Dieser Datensatz beinhaltet die Simulationsergebnisse der Link-Level-Simulationen der Bitübertragungsschicht eines Kommunikationssystems im niedrigen THz-Bereich. Der Simulator wird über Referenezsimulationen über einen Kanal mit additivem weißen gaußschen Rauschen für verscheidene Modulations- und Codierverfahren validiert. Anschließend wird ein Szenario in einem mit drahtlosen Verbindungen erweiterten Rechenzentrum analysiert. Dafür werden Impulsantworten über strahlenoptische Pfadprädiktionen und die Bitfehlerrate für verschiedene Parameterkonstellationen aus Modulations- und Codierverfahren, Sendepuls und den Bauteileinflüssen der Hochfrequenzbauteile zu Verfügung gestellt.\r\nThis data set contains the simulation data of link level simulation of the physical layer of a communication system operating at low THz frequencies. First, a validation of the link level simulatior was performed via an additive white gaussian noise channel with different modulation and coding schemes. Then, the simulator was applied to a data center use case examining the performance of wireless top-of-rack links in a wirelessly augmented data center. Here, impulse responses simulated via ray tracing are provided. Finally, the bit error rate is examined for different modulation and coding schemes, waveforms, and the effect of specific impairments of radio frequency devices.",
+  "num_resources": 0,
+  "num_tags": 13,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2022",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2022",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Link level simulations of the physical layer for low thz communication systems: validation and analysis of a data center use case",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202111032122-0",
+  "authors": [
+    {
+      "author": "Eckhardt, Johannes M.",
+      "familyName": "Eckhardt",
+      "givenName": "Johannes",
+      "orcid": "0000-0002-9016-9023"
+    },
+    {
+      "author": "Herold, Christoph",
+      "familyName": "Herold",
+      "givenName": "Christoph",
+      "orcid": "0000-0002-3002-4869"
+    },
+    {
+      "author": "Jung, Bo Kum",
+      "familyName": "Jung",
+      "givenName": "Bo",
+      "orcid": "0000-0003-2002-9575"
+    },
+    {
+      "author": "Dreyer, Nils",
+      "familyName": "Dreyer",
+      "givenName": "Nils",
+      "orcid": "0000-0003-3980-8114"
+    },
+    {
+      "author": "Kuerner, Thomas",
+      "familyName": "Kuerner",
+      "givenName": "Thomas",
+      "orcid": "0000-0002-5914-0783"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00069900?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "621.3 "
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "621.3 Elekto-",
+      "id": "5ecf9aea-a09c-496f-87cc-83e7ad38cf66",
+      "name": "621.3 Elekto-",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "6G",
+      "id": "683018b9-c14d-4e74-b9f8-8e9241ea25d5",
+      "name": "6G",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Beleuchtung",
+      "id": "d33fa5c7-a3df-439b-a645-4d18eef8b886",
+      "name": "Beleuchtung",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Bit Error Rate",
+      "id": "daf8d814-af98-4d10-b173-30a4b32d95ae",
+      "name": "Bit Error Rate",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Data Center",
+      "id": "f17d690a-5e72-4af4-9377-d614b11fb7b0",
+      "name": "Data Center",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Elektronik",
+      "id": "ce630379-d73e-4c53-99dd-36bc0664582c",
+      "name": "Elektronik",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Kommunikations- und Computertechnik",
+      "id": "aae5ffc7-a245-4901-847a-c0ad84f60646",
+      "name": "Kommunikations- und Computertechnik",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Physical Layer",
+      "id": "5cd4d883-f2f5-4ddc-bf8f-43649f92cb03",
+      "name": "Physical Layer",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "THz",
+      "id": "39d61a48-ce58-4aaa-9442-7858ddf8855d",
+      "name": "THz",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Waveforms",
+      "id": "e8722a1b-a248-42bf-9924-86a39f7327f7",
+      "name": "Waveforms",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Wireless Communications",
+      "id": "64b062cf-afdd-42cb-a6fd-ca2ae57edb63",
+      "name": "Wireless Communications",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "magnetische",
+      "id": "1af09e72-a74d-4425-a2d8-98637beb7721",
+      "name": "magnetische",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "optische",
+      "id": "77e0f48c-661c-48c1-88dc-9d3dc5ad9640",
+      "name": "optische",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

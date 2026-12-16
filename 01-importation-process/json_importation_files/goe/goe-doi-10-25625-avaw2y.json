@@ -1,0 +1,120 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/AVAW2Y",
+  "doi_date_published": "2022",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "85164a3b-582d-4cf5-87de-53fd3ff647eb",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T08:56:57.742321",
+  "metadata_modified": "2026-08-19T08:56:57.742328",
+  "name": "goe-doi-10-25625-avaw2y",
+  "notes": "Compilation of global major and trace element compositional data for clinopyroxenes from mantle xenoliths from 972 locations worldwide, originally downloaded from the GEOROC database (http://georoc.eu/; accessed 14 July 2020). Each location includes multiple samples and analyses. To exclude unreliable samples, we used only clinopyroxenes with 40–60 wt.% SiO2, <40 wt.% MgO, <30 wt.% FeOT, <26 wt.% CaO, and oxide totals of 98.5–101.5 wt.%. Elements missing from >60% of the entire dataset were not considered. The dataset contains 21,605 observations (rows) corresponding to clinopyroxene major element analyses (SiO2, TiO2, Al2O3, Cr2O3, FeOT, CaO, MgO, MnO, and Na2O), and 2,967 rows of trace element analyses (including Sc, Ti, V, Cr, Ni, Rb, Sr, Y, Zr, Nb, Ba, La, Ce, Pr, Nd, Sm, Eu, Gd, Tb, Dy, Ho, Er, Tm, Yb, Lu, Hf, Ta, Pb, Th, and U). Database as published in Qin et al. (2022).",
+  "num_resources": 0,
+  "num_tags": 1,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2022",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2022",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Global mantle clinopyroxene data (major and trace elements)",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/AVAW2Y",
+  "authors": [
+    {
+      "author": "Qin, Ben",
+      "familyName": "Qin",
+      "givenName": "Ben",
+      "orcid": ""
+    },
+    {
+      "author": "Fang, Huang",
+      "familyName": "Fang",
+      "givenName": "Huang",
+      "orcid": ""
+    },
+    {
+      "author": "Shichun, Huang",
+      "familyName": "Shichun",
+      "givenName": "Huang",
+      "orcid": ""
+    },
+    {
+      "author": "Andre, Python",
+      "familyName": "Andre",
+      "givenName": "Python",
+      "orcid": ""
+    },
+    {
+      "author": "Yunfeng, Chen",
+      "familyName": "Yunfeng",
+      "givenName": "Chen",
+      "orcid": ""
+    },
+    {
+      "author": "J, ZhangZhou",
+      "familyName": "J",
+      "givenName": "ZhangZhou",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.1029/2021JB023614",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": "Qin, B., Huang, F., Huang, S., Python, A., Chen, Y., &amp; ZhangZhou, J. (2022). Machine learning investigation of clinopyroxene compositions to evaluate and predict mantle metasomatism worldwide. Journal of Geophysical Research: Solid Earth, 127, e2021JB023614."
+    },
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.6466993",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": "Ben Qin, Fang Huang, Shichun Huang, Andrew Python, Yunfeng Chen, &amp; J ZhangZhou. (2021). Machine Learning Investigation of Clinopyroxene Compositions to Evaluate and Predict Mantle Metasomatism Worldwide. Zenodo."
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Earth and Environmental Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Earth and Environmental Sciences",
+      "id": "04cbafce-78ee-40e6-9129-38ff6c9068df",
+      "name": "Earth and Environmental Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

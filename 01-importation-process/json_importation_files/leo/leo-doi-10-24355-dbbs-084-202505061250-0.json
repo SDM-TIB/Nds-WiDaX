@@ -1,0 +1,102 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202505061250-0",
+  "doi_date_published": "2025",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "1b151015-01c1-49dd-a2ab-646471ba1cbd",
+  "isopen": false,
+  "license_id": "CC-BY-NC-ND-4.0",
+  "license_title": "CC-BY-NC-ND-4.0",
+  "metadata_created": "2026-11-04T12:35:46.455967",
+  "metadata_modified": "2026-11-04T12:35:46.455976",
+  "name": "leo-doi-10-24355-dbbs-084-202505061250-0",
+  "notes": "Itaconate is an immunomodulatory metabolite that alters mitochondrial metabolism and immune cell function. This organic acid is endogenously synthesized via tricarboxylic acid (TCA) metabolism downstream of TLR signaling. Itaconate-based treatment strategies are being explored to mitigate numerous inflammatory conditions. However, little is known about the turnover rate of itaconate in circulation, the kinetics of its degradation, and the broader consequences on metabolism. By combining mass spectrometry and in vivo 13C itaconate tracing in male mice, we demonstrate that itaconate is rapidly eliminated from plasma, excreted via urine, and fuels TCA cycle metabolism specifically in the liver and kidneys. These studies further revealed that itaconate is converted into acetyl-CoA, mesaconate, and citramalate. Itaconate administration also influenced branched-chain amino acid metabolism and succinate levels, indicating a functional impact on succinate dehydrogenase (SDH) and methylmalonyl-CoA mutase (MUT) activity in male rats and mice. Our findings uncovered a previously unknown aspect of the itaconate metabolism, highlighting its rapid catabolism in vivo that contrasts findings in cultured cells.",
+  "num_resources": 0,
+  "num_tags": 3,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2025",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2025",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "In vivo itaconate tracing reveals degradation pathway and turnover kinetics",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202505061250-0",
+  "authors": [
+    {
+      "author": "Willenbockel, Hanna",
+      "familyName": "Willenbockel",
+      "givenName": "Hanna",
+      "orcid": ""
+    },
+    {
+      "author": "Cordes, Thekla",
+      "familyName": "Cordes",
+      "givenName": "Thekla",
+      "orcid": "0000-0002-8097-191X"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00078682?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    },
+    {
+      "identifier": "https://doi.org/10.1101/2025.01.02.629617",
+      "identifier_type": "DOI",
+      "relation_type": "IsReferencedBy"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "500 Science"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "500 Naturwissenschaften",
+      "id": "55d9030d-199b-4729-9087-2fc8b366a9e0",
+      "name": "500 Naturwissenschaften",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Itaconate",
+      "id": "5cb57c7e-f8e1-43b9-a7cf-e43dcbb09115",
+      "name": "Itaconate",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Stoffwechsel",
+      "id": "1ece9074-b249-44d6-bb7d-2b1ceb4f7f69",
+      "name": "Stoffwechsel",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

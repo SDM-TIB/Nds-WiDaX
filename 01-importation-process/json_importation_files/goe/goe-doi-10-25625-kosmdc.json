@@ -1,0 +1,94 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/KOSMDC",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "39cafebb-e9f1-43b6-b4f9-ba43dedd3654",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/licenses/by/4.0",
+  "license_title": "http://creativecommons.org/licenses/by/4.0",
+  "metadata_created": "2026-08-19T09:06:37.347666",
+  "metadata_modified": "2026-08-19T09:06:37.347674",
+  "name": "goe-doi-10-25625-kosmdc",
+  "notes": "Harmonic predictions using B3LYP-D3BJ/def2-TZVP for the monomers, monohydrates and dihydrates of 12 tertiary amines: trimethylamine (MMMN), N,N -dimethylethylamine (MMEN), N,N -dimethylisopropylamine (MMIN), tert-butyldimethylamine (MMTN), N,N -dimethylcyclohexylamine (MMCN), N -methylpyrrolidine (MN4), N -methylpiperidine (MN5), quinuclidine or 1-azabicycloocatane (N555), 1,2,2,6,6-pentamethylpiperidine (MN5MMMM), triethylamine (EEEN), N,N -diisopropylethylamine (IIEN) and triisopropylamine (IIIN). For each system, xyz.file, output.file, inp.file and hess.file are provided.",
+  "num_resources": 0,
+  "num_tags": 3,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Harmonic predictions for tertiary amines monomers, monohydrates and dihydrates",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/KOSMDC",
+  "authors": [
+    {
+      "author": "Lwin, Eaindra Moh Moh",
+      "familyName": "Lwin",
+      "givenName": "Eaindra Moh Moh",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Chemistry"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Physics"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Chemistry",
+      "id": "4b0af288-a727-469d-b9f1-1f54c5ccc30e",
+      "name": "Chemistry",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "DFT calculations",
+      "id": "4bc3f280-57e4-494e-b3e3-0998655d1a9e",
+      "name": "DFT calculations",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Physics",
+      "id": "afd53c77-80de-4b48-8db9-2eb5c09495e8",
+      "name": "Physics",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

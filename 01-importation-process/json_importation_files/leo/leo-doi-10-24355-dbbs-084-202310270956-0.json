@@ -1,0 +1,114 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202310270956-0",
+  "doi_date_published": "2023",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "31534b88-7595-41dd-a2a4-95b06209ee4d",
+  "isopen": false,
+  "license_id": "CC-BY-SA-4.0",
+  "license_title": "CC-BY-SA-4.0",
+  "metadata_created": "2026-11-04T12:36:08.286031",
+  "metadata_modified": "2026-11-04T12:36:08.286039",
+  "name": "leo-doi-10-24355-dbbs-084-202310270956-0",
+  "notes": "The raw NMR datasets for the natural product sarekensane and synthetic precoursors of interest. These datasets form an addition to the Article \"Cyclopropane Hydrocarbons from the Springtail Vertagopus sarekensis - a New Class of Cuticular Lipids from Arthropods\" in the Journal of Natural Products. The here presented NMR data was crucial for the structure elucidation elaborated in the article and provides evidence for the identity of the synthetic compounds. The original article abstract: The epicuticle of insects is usually coated with a complex mixture of hydrocarbons, primarily straight-chain and methyl-branched alkanes, and alkenes. We were interested in whether springtails (Collembola), a sister class of the insects, also use such compounds. We focused here on Vertagopus sarekensis, an abundant Isotomidae species in European high alpine regions, exhibiting coordinated group behavior and migration. This coordination, suggesting chemical communication, made the species interesting for our study on epicuticular hydrocarbons in springtails with different degrees of group behavior. We isolated a single hydrocarbon from its surface, which is the major epicuticular lipid. The structure was deduced by NMR analysis and GC/MS including derivatization. Total synthesis confirmed the structure as cis,cis-3,4,13,14-bismethylene-24-methyldotriacontane (4, sarekensane). The GC/MS analyses of some other cyclopropane hydrocarbons also synthesized showed the close similarity of both mass spectra and gas chromatographic retention indices of alkenes and cyclopropanes. Therefore, analyses of cuticular alkenes must be performed with appropriate derivatization to distinguish these two types of cuticular hydrocarbons. Sarekensane (4) is the first non-terpenoid cuticular hydrocarbon from Collembola that is biosynthesized via the fatty acid pathway, as are insect hydrocarbons and contains unprecedented cyclopropane rings in the chain, not previously reported from arthropods.",
+  "num_resources": 0,
+  "num_tags": 3,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2023",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2023",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Nmr spectra of sarekensane and synthetic compounds of interest",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202310270956-0",
+  "authors": [
+    {
+      "author": "Schulz, Stefan",
+      "familyName": "Schulz",
+      "givenName": "Stefan",
+      "orcid": "0000-0002-4810-324X"
+    },
+    {
+      "author": "Möllerke, Anton",
+      "familyName": "Möllerke",
+      "givenName": "Anton",
+      "orcid": ""
+    },
+    {
+      "author": "Bello, Jan",
+      "familyName": "Bello",
+      "givenName": "Jan",
+      "orcid": ""
+    },
+    {
+      "author": "Leinaas, Hans Petter",
+      "familyName": "Leinaas",
+      "givenName": "",
+      "orcid": ""
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00074775?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    },
+    {
+      "identifier": "https://doi.org/10.1021/acs.jnatprod.3c00789",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "540 Chemistry"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "540 Chemie",
+      "id": "22327fd7-c7b4-4826-8992-6f83cb34e846",
+      "name": "540 Chemie",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "NMR spectra",
+      "id": "fad36968-f06b-4034-8db0-73402bc98c02",
+      "name": "NMR spectra",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Vertagopus sarekensis",
+      "id": "5268c5c7-afc2-4eef-9bf1-6d94ab5daa54",
+      "name": "Vertagopus sarekensis",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

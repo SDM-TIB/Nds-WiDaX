@@ -1,0 +1,118 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/YVTC1V",
+  "doi_date_published": "2024",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "190b7803-edbb-4236-939f-46560936f5af",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:05:22.455046",
+  "metadata_modified": "2026-08-19T09:05:22.455054",
+  "name": "goe-doi-10-25625-yvtc1v",
+  "notes": "Soil solution volume and chemistry from two depths (5 and 60 cm mineral soil). Data collection by Klara Mrak from Oct 2020 until Oct 2022 (except in Oct, Nov, Dec and Jan 2020, when data collection was done by Estela Foltran). Lysimeters were installed by Estela Foltran in 2019. Suction lysimeteres P20 with ceramic tip, developed by N Lamersdorf and M Bredemeier. Samples were collecting in a glass bottle under negative pressue of -0.5 bar and collected monthly. Samples transported in a cooling box and stored at 4°C until analysis for N min on a SEAL analyser. Description and more about the lysimeter method can be found here: Bredemeier, M.; Lamersdorf, N.; Wiedey, G. A. (1990): A new mobile and easy to handle suction lysimeter for soil water sampling. In Fresenius J Anal Chem 336 (1), pp. 1–4. DOI: 10.1007/BF00348503. See second sheet \"meta\" in the file for varibale description.",
+  "num_resources": 0,
+  "num_tags": 7,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2024",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2024",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Soil solution mineral n content",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/YVTC1V",
+  "authors": [
+    {
+      "author": "Mrak, Klara",
+      "familyName": "Mrak",
+      "givenName": "Klara",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Earth and Environmental Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Douglas fir",
+      "id": "c4e81010-2522-4ad4-9b72-4b9261d5a425",
+      "name": "Douglas fir",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Earth and Environmental Sciences",
+      "id": "04cbafce-78ee-40e6-9129-38ff6c9068df",
+      "name": "Earth and Environmental Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "ammonium",
+      "id": "522d2abe-4bbb-488c-97bd-9659f217f31d",
+      "name": "ammonium",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "forest soil",
+      "id": "bbf8b1b8-5bf5-4c52-9649-6c1ad49058a2",
+      "name": "forest soil",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "nitrate",
+      "id": "a2b77d74-cc0d-41e8-86a6-02b6fbe74f00",
+      "name": "nitrate",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "soil solution",
+      "id": "f6aef182-4fe4-4cf8-9b5c-ca5bd4cad771",
+      "name": "soil solution",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "suction lysimeter",
+      "id": "5767b799-73e4-4f35-9ecc-fae833c21950",
+      "name": "suction lysimeter",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

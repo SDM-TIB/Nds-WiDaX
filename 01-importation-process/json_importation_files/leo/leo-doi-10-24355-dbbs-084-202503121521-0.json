@@ -1,0 +1,97 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202503121521-0",
+  "doi_date_published": "2025",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "5c39d617-06ce-45b5-bd84-7ba3586041e4",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:35:47.636454",
+  "metadata_modified": "2026-11-04T12:35:47.636462",
+  "name": "leo-doi-10-24355-dbbs-084-202503121521-0",
+  "num_resources": 0,
+  "num_tags": 4,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2025",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2025",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Projekt adore-oa: auswertung der umfrage zur ermittlung von bedarfen zur be- und verarbeitung publikationsbezogener daten im rahmen von open-access-förderungen",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202503121521-0",
+  "authors": [
+    {
+      "author": "Elsner, Carsten",
+      "familyName": "Elsner",
+      "givenName": "Carsten",
+      "orcid": "0000-0002-8204-8117"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00078574?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "025 Library operations"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "025 Bibliothekarische Ttigkeiten",
+      "id": "94546793-3a0a-4dc1-a894-1ed2acc8d5bf",
+      "name": "025 Bibliothekarische Ttigkeiten",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Online-Umfrage",
+      "id": "152ae98a-0d73-4bf2-81f0-5f88fb659764",
+      "name": "Online-Umfrage",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Open Access",
+      "id": "4cf57c23-0f9c-40a9-97f5-48fb991b3df5",
+      "name": "Open Access",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Open Source",
+      "id": "4c5979e4-c33c-4fba-acd3-8b6029dcdb2d",
+      "name": "Open Source",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

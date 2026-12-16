@@ -1,0 +1,132 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/S3GI5N",
+  "doi_date_published": "2021",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "7386694c-cd81-47ad-853c-7e96342f0cb0",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:02:57.112656",
+  "metadata_modified": "2026-08-19T09:02:57.112662",
+  "name": "goe-doi-10-25625-s3gi5n",
+  "notes": "High Performance Computing (HPC) is a practice of aggregating computing power such that it delivers high performance in order to solve large scale problems, typically in science or engineering. The classical approach that facilitates solving these complex problems by scientists and engineers does not scale very well due to the manual executions of jobs. Our work facilitate such use cases and works with GitLab (a web based DevOps life-cycle tool), Continuous Integration(CI) pipeline and CI runners to automate parameterized jobs execution over the HPC system for different use cases such as compile, build, analyse and HPC-enabled workflows. Our envisioned architecture accepts jobs as part of a workflow using our RESTful API for GitLab’s CI pipeline and schedules the jobs over the HPC system using our Cron Job while ensuring no unauthorized extraction and modification of personal or research data as well as no abuse of HPC resources by injecting jobs from API or Cron Job by building a security model on top. The final thesis was submitted in partial fulfilment of the requirements for the course “Internet Technologies and Information Systems”, supervised by Prof. Ramin Yahyapour and Dr. Sven Bingert.",
+  "num_resources": 0,
+  "num_tags": 9,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2021",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2021",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Design and implementation of an api to ease the use of hpc systems",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/S3GI5N",
+  "authors": [
+    {
+      "author": "Alamgir, Waqar",
+      "familyName": "Alamgir",
+      "givenName": "Waqar",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Computer and Information Science"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Computer and Information Science",
+      "id": "d580482c-dc93-4ec2-bc93-d3ce8966a984",
+      "name": "Computer and Information Science",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Continuous Integration",
+      "id": "ef68e9d4-b37a-4402-bd8c-d31819198cfc",
+      "name": "Continuous Integration",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Cron Job",
+      "id": "07a0fa43-7c61-42b3-b328-454439b1aa9f",
+      "name": "Cron Job",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Flowable",
+      "id": "9cd3fa43-aba6-4f6f-bed4-1947611d0104",
+      "name": "Flowable",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "GitLab",
+      "id": "5f00fd85-78cf-48ab-85ab-f92591afe09f",
+      "name": "GitLab",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "HPC",
+      "id": "2e3600fa-fc5b-424f-9a06-8f06d92873b1",
+      "name": "HPC",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Job Automation",
+      "id": "c0c80d42-18bf-49a2-b5b8-86dc225bd1b5",
+      "name": "Job Automation",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Job Scheduling",
+      "id": "18401f32-3545-4369-90e2-414c6580e3dd",
+      "name": "Job Scheduling",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "RESTful API",
+      "id": "0f15f28a-6f08-4700-81b0-6318598563da",
+      "name": "RESTful API",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

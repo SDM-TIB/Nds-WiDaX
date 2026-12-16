@@ -1,0 +1,105 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/H4NFIZ",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "c3e129f3-fbba-4509-9a21-9dfaf6ace930",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/licenses/by/4.0",
+  "license_title": "http://creativecommons.org/licenses/by/4.0",
+  "metadata_created": "2026-08-19T09:06:00.101238",
+  "metadata_modified": "2026-08-19T09:06:00.101245",
+  "name": "goe-doi-10-25625-h4nfiz",
+  "notes": "Das Zusatzmaterial enthält einen beispielhaften Seminarplan für die im Beitrag vorgestellte Seminarkonzeption sowie Arbeitsaufträge, Lösungsvorschläge und Materiallisten.",
+  "num_resources": 0,
+  "num_tags": 4,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Zusatzmaterial: verknüpfung von computational thinking und modellieren für den naturwissenschaftlichen unterricht",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/H4NFIZ",
+  "authors": [
+    {
+      "author": "Kärcher, Kevin",
+      "familyName": "Kärcher",
+      "givenName": "Kevin",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.18442/hibsu-s-4",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": "Kevin Kärcher (2026): Verknüpfung von Computational Thinking und Modellieren für den naturwissenschaftlichen Unterricht. In: Lehren und Lernen in den Naturwissenschaften digital unterstützen – Beiträge aus Forschung, Schule und Hochschullehre. Hildesheimer Beiträge zur Schul- und Unterrichtsforschung, Sonderheft 4."
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Social Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Computational Thinking",
+      "id": "e0de9fa2-ac06-4112-9175-869cf95125a1",
+      "name": "Computational Thinking",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Modeling and Simulation",
+      "id": "8adaa8c0-f026-4b9b-a28b-7ae600214bd9",
+      "name": "Modeling and Simulation",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Science Education",
+      "id": "cc44e681-8d4d-4ef3-bdbe-8c647c64e2d3",
+      "name": "Science Education",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Social Sciences",
+      "id": "80ab7d13-2d93-4ca8-aa1d-e954596d63da",
+      "name": "Social Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

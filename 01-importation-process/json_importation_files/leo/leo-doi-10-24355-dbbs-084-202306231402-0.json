@@ -1,0 +1,109 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202306231402-0",
+  "doi_date_published": "2023",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "260b72f0-bf97-449b-9201-735145d7fa0d",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:36:09.572604",
+  "metadata_modified": "2026-11-04T12:36:09.572612",
+  "name": "leo-doi-10-24355-dbbs-084-202306231402-0",
+  "notes": "RNA-seq data sets of various plant species were retrieved from the Sequence Read Archive. Gene expression was analyzed in all species via kallisto v0.44 based on annotated coding sequences.",
+  "num_resources": 0,
+  "num_tags": 4,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2023",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2023",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Gene expression data sets of selected plant species",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202306231402-0",
+  "authors": [
+    {
+      "author": "Pucker, Boas",
+      "familyName": "Pucker",
+      "givenName": "Boas",
+      "orcid": "0000-0002-3321-7471"
+    },
+    {
+      "author": "Choudhary, Nancy",
+      "familyName": "Choudhary",
+      "givenName": "Nancy",
+      "orcid": "0000-0002-2562-7905"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00073263?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    },
+    {
+      "identifier": "https://doi.org/10.1101/2023.11.05.565693",
+      "identifier_type": "DOI",
+      "relation_type": "IsReferencedBy"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "572 Biochemistry"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "572 Biochemie",
+      "id": "8b54a09e-ee29-48ee-9310-f1f5228897c6",
+      "name": "572 Biochemie",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Gene expression",
+      "id": "2ee476eb-00d8-4718-ab49-b7e2240b84d7",
+      "name": "Gene expression",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Plant genetics",
+      "id": "3fba96b8-5210-4bfb-bc63-1392232ec875",
+      "name": "Plant genetics",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "RNA-Seq",
+      "id": "176083ff-48da-41db-9b05-b488fca9278a",
+      "name": "RNA-Seq",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

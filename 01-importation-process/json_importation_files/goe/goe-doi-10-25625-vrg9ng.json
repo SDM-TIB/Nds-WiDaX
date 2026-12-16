@@ -1,0 +1,118 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/VRG9NG",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "f354afa2-7257-4d46-bacc-3f5fd073a261",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/licenses/by-nc/4.0",
+  "license_title": "http://creativecommons.org/licenses/by-nc/4.0",
+  "metadata_created": "2026-08-19T09:06:09.444675",
+  "metadata_modified": "2026-08-19T09:06:09.444681",
+  "name": "goe-doi-10-25625-vrg9ng",
+  "notes": "This data set contains - GLMM outputs - Data files for cherry flowering, apple flowering, cherry fruit set and apple fruit set - R scripts used for data analysis",
+  "num_resources": 0,
+  "num_tags": 7,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Using ethephon for bloom delay in frost-sensitive tree crops",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/VRG9NG",
+  "authors": [
+    {
+      "author": "Kämper, Wiebke",
+      "familyName": "Kämper",
+      "givenName": "Wiebke",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Agricultural Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Agricultural Sciences",
+      "id": "59bd2991-1433-4205-8489-ab50dc6b5af5",
+      "name": "Agricultural Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Malus domestica",
+      "id": "e623ca15-a278-4726-9749-986471e8b901",
+      "name": "Malus domestica",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Phenolgy",
+      "id": "c2dd0108-7ee8-48c0-9839-d3d8169393b1",
+      "name": "Phenolgy",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Prunus avium",
+      "id": "f3711d33-8b9c-4482-b093-203b095a1cc5",
+      "name": "Prunus avium",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "ethylene",
+      "id": "deb9fe1b-d0d0-4daf-b728-060f85b5d9b6",
+      "name": "ethylene",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "frost damage",
+      "id": "cb88474e-a5ed-4222-9893-ddc4057c10da",
+      "name": "frost damage",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "spring frost",
+      "id": "e2a51ed1-ef1f-4899-90ab-f64bf11ec24d",
+      "name": "spring frost",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

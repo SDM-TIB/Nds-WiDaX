@@ -1,0 +1,136 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/VTIF6U",
+  "doi_date_published": "2025",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "3911ccde-d55f-4c8b-a3e7-5412a8e03ca6",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T08:56:48.385690",
+  "metadata_modified": "2026-08-19T08:56:48.385699",
+  "name": "goe-doi-10-25625-vtif6u",
+  "notes": "This dataset contains the replication code for the article: Rosero, G., Salguero, J., & Brümmer, B. (2025). Firm-level Innovation, Productivity, and Efficiency in Riskful Business Environments: A Case Study of Agribusiness in El Salvador, European Review of Agricultural Economics. The replication archive includes all R scripts used to clean the data, construct variables, estimate the Crépon–Duguet–Mairesse (CDM) model, implement matching and balance diagnostics, estimate selectivity-corrected stochastic frontier models, compute the stochastic metafrontier, and generate all tables and figures reported in the article and its appendix. The empirical analysis in this article uses microdata from the World Bank Enterprise Surveys (ES) for El Salvador (2010 and 2016). Users can access the ES 2010 and ES 2016 microdata for El Salvador directly at https://www.enterprisesurveys.org after registering.",
+  "num_resources": 0,
+  "num_tags": 9,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2025",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2025",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Replication code for: firm-level innovation, productivity, and efficiency in riskful business environments: a case study of agribusiness in el salvador",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/VTIF6U",
+  "authors": [
+    {
+      "author": "Rosero, Gabriel",
+      "familyName": "Rosero",
+      "givenName": "Gabriel",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Agricultural Sciences"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Social Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Agribusiness",
+      "id": "da118a74-f064-4a04-810c-fc000ff39545",
+      "name": "Agribusiness",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Agricultural Sciences",
+      "id": "59bd2991-1433-4205-8489-ab50dc6b5af5",
+      "name": "Agricultural Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "CrponDuguetMairesse CDM model",
+      "id": "1a81b8eb-20af-45fd-b0ce-ced86c006935",
+      "name": "CrponDuguetMairesse CDM model",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "El Salvador",
+      "id": "d572796c-6b8e-4c08-a859-5c6eae4ea643",
+      "name": "El Salvador",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Firm-level innovation",
+      "id": "bbce632b-8acf-4e0c-80fd-962ad0556b3d",
+      "name": "Firm-level innovation",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Productivity",
+      "id": "b1045b18-4ccb-4ad6-8fdf-250cf10561be",
+      "name": "Productivity",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "SFA",
+      "id": "9c392371-fa26-46a4-bff4-0eed3a33b33e",
+      "name": "SFA",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Social Sciences",
+      "id": "80ab7d13-2d93-4ca8-aa1d-e954596d63da",
+      "name": "Social Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Technical Efficiency",
+      "id": "dac20a08-caaf-4e68-987b-707a262b912a",
+      "name": "Technical Efficiency",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

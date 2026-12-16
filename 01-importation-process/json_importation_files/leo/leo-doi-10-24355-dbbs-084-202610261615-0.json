@@ -1,0 +1,228 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202610261615-0",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "0047de1a-be4f-440c-bd8d-870d05616b9c",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:35:38.032840",
+  "metadata_modified": "2026-11-04T12:35:38.032846",
+  "name": "leo-doi-10-24355-dbbs-084-202610261615-0",
+  "notes": "Distributed feedback (DFB) lasers provide single-longitudinal-mode emission with narrow linewidth and high spectral stability, making them indispensable for optical communication, sensing, and spectroscopy. Recently, these narrow linewidths have become particularly interesting for applications in quantum technology in general, and for ion-trap quantum processors in particular, where wavelengths in the blue spectral range are often required. First commercial GaN-based DFB laser diodes relying on dielectric gratings have recently emerged, but a metal-grating approach has not been demonstrated to date. Here, we report a GaN-based complex-coupled DFB laser diode incorporating a 5th-order absorptive metal grating. To our knowledge, this is the first GaN-based DFB laser diode whose single-mode feedback is provided predominantly by a metallic absorption grating rather than by index modulation. The grating is fabricated by electron-beam lithography, metal evaporation and lift-off, resulting in chromium stripes oriented perpendicular to the ridge. Under pulsed operation with a pulse width of 10 µs at a repetition rate of 1 kHz, the device exhibits a threshold current of 205 mA. The acquired spectrum shows a sharp emission peak at 454.9 nm with a full width at half maximum (FWHM) of 69 pm and a side-mode suppression ratio (SMSR) of 24.2 dB. Temperature-dependent spectral measurements show a temperature tuning coefficient of 13.3 pm/K.",
+  "num_resources": 0,
+  "num_tags": 21,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Data for: complex-coupled gan-based blue dfb laser diode with a lateral chromium grating under pulsed operation",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202610261615-0",
+  "authors": [
+    {
+      "author": "Kassmann, Julian",
+      "familyName": "Kassmann",
+      "givenName": "Julian",
+      "orcid": "0000-0001-8405-8338"
+    },
+    {
+      "author": "Kassmann, Julian",
+      "familyName": "Kassmann",
+      "givenName": "Julian",
+      "orcid": "0000-0001-8405-8338"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00080356?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    },
+    {
+      "identifier": "submitted to AIP Advances",
+      "identifier_type": "DOI",
+      "relation_type": "IsReferencedBy"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "621.3 "
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "621.3 Elekto-",
+      "id": "5ecf9aea-a09c-496f-87cc-83e7ad38cf66",
+      "name": "621.3 Elekto-",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Beleuchtung",
+      "id": "d33fa5c7-a3df-439b-a645-4d18eef8b886",
+      "name": "Beleuchtung",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Chrom",
+      "id": "c1ece61f-35fb-49ef-82ba-3536501beaac",
+      "name": "Chrom",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "DFB-Laser",
+      "id": "ed393eaf-bb48-49f1-98bf-507814220419",
+      "name": "DFB-Laser",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Einmodenlaser",
+      "id": "449ba790-a247-4f68-ae21-dbb31df9146c",
+      "name": "Einmodenlaser",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Elektronik",
+      "id": "ce630379-d73e-4c53-99dd-36bc0664582c",
+      "name": "Elektronik",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Galliumnitrid",
+      "id": "a21d4c4a-9a75-49a0-b916-5d280b6c38ab",
+      "name": "Galliumnitrid",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Halbleiterlaser",
+      "id": "be8c9421-15d2-45a9-9feb-88417841368e",
+      "name": "Halbleiterlaser",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Ionenfalle",
+      "id": "b73b50bc-eaf6-4920-9da2-037866729c76",
+      "name": "Ionenfalle",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Kantenemittierender Halbleiterlaser",
+      "id": "51b790c3-0558-429d-9241-b7e236851c74",
+      "name": "Kantenemittierender Halbleiterlaser",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Kommunikations- und Computertechnik",
+      "id": "aae5ffc7-a245-4901-847a-c0ad84f60646",
+      "name": "Kommunikations- und Computertechnik",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Laserdiode",
+      "id": "8e2b843b-231a-4672-a56f-3bc96ed4fd18",
+      "name": "Laserdiode",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Lichtabsorption",
+      "id": "270fc33e-2ddf-4c77-baa2-d0e67fe7b8f6",
+      "name": "Lichtabsorption",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Optische Absorption",
+      "id": "a7334769-9de7-4965-b4a0-40e8178e13db",
+      "name": "Optische Absorption",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Optisches Gitter Quantenoptik",
+      "id": "9df40558-e5ce-4420-a2f4-4ce8140e38db",
+      "name": "Optisches Gitter Quantenoptik",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Paul-Falle",
+      "id": "5b2783d9-1833-4eeb-875d-2a71f43776ac",
+      "name": "Paul-Falle",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Quantenwell-Laser",
+      "id": "06282d1b-905e-40fa-b0d2-867b7667a30e",
+      "name": "Quantenwell-Laser",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Selektive Absorption",
+      "id": "d23dad71-2702-46d3-a60d-8d021588deea",
+      "name": "Selektive Absorption",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Streifenlaser",
+      "id": "5f649a76-c2e2-4e50-b2a5-398b1b890bce",
+      "name": "Streifenlaser",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "magnetische",
+      "id": "1af09e72-a74d-4425-a2d8-98637beb7721",
+      "name": "magnetische",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "optische",
+      "id": "77e0f48c-661c-48c1-88dc-9d3dc5ad9640",
+      "name": "optische",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

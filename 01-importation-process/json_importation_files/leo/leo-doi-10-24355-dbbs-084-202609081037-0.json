@@ -1,0 +1,133 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202609081037-0",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "23da7124-99fe-4631-8f8a-c744f12efe1f",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:35:38.413205",
+  "metadata_modified": "2026-11-04T12:35:38.413211",
+  "name": "leo-doi-10-24355-dbbs-084-202609081037-0",
+  "notes": "This package contains the daily calibration parameters described in the following publication: Grimmich et al., Daily Calibration of the Fluxgate Magnetometer Onboard the Cluster Spacecraft, J. Geophys. Res., doi:10.1029/2026JA035236, 2026. This work was financially supported by Deutsches Zentrum für Luft‐und Raumfahrt under contract 50 OC 2401.",
+  "num_resources": 0,
+  "num_tags": 4,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Daily calibration of the fluxgate magnetometer onboard the cluster spacecraft: daily calibration parameters",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202609081037-0",
+  "authors": [
+    {
+      "author": "Grimmich, Niklas",
+      "familyName": "Grimmich",
+      "givenName": "Niklas",
+      "orcid": "0000-0003-2185-6249"
+    },
+    {
+      "author": "Constantinescu, Ovidiu Dragoş",
+      "familyName": "Constantinescu",
+      "givenName": "Dragoș",
+      "orcid": "0000-0002-8983-6415"
+    },
+    {
+      "author": "Auster, Hans-Ulrich",
+      "familyName": "Auster",
+      "givenName": "Hans-Ulrich",
+      "orcid": ""
+    },
+    {
+      "author": "Fornaçon, Karl-Heinz",
+      "familyName": "Fornaçon",
+      "givenName": "Karl-Heinz",
+      "orcid": ""
+    },
+    {
+      "author": "Glassmeier, Karl-Heinz",
+      "familyName": "Glassmeier",
+      "givenName": "Karl-Heinz",
+      "orcid": "0000-0003-4327-5576"
+    },
+    {
+      "author": "Plaschke, Ferdinand",
+      "familyName": "Plaschke",
+      "givenName": "Ferdinand",
+      "orcid": "0000-0002-5104-6282"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00080238?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    },
+    {
+      "identifier": "10.1029/2026JA035236",
+      "identifier_type": "DOI",
+      "relation_type": "IsReferencedBy"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "538 Magnetism"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "538 Magnetismus",
+      "id": "35175b7e-cd26-414e-826e-c2fc1c7adfad",
+      "name": "538 Magnetismus",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Magnetometer",
+      "id": "c4afa07f-648b-418f-9649-b37004ce9c47",
+      "name": "Magnetometer",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "calibration",
+      "id": "a1ef18c5-369b-4a6c-9e3f-19e9c7c8e825",
+      "name": "calibration",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "magnetic field",
+      "id": "a2620046-9d02-481b-a34e-de939c180285",
+      "name": "magnetic field",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

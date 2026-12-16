@@ -1,0 +1,109 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/ENGDYL",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "23693a66-d53e-4f31-b274-4ff9a84cc655",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+  "license_title": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+  "metadata_created": "2026-08-19T09:02:58.579126",
+  "metadata_modified": "2026-08-19T09:02:58.579133",
+  "name": "goe-doi-10-25625-engdyl",
+  "notes": "The dataset comprises structured behavioral data obtained from two preregistered developmental studies with preschool children. It includes trial-level performance measures from a novel task assessing children’s understanding of subjective intentions, with discrete response outcomes indicating whether children judged an agent’s actions as intentional under simplified task demands. The dataset includes individual accuracy measures across trials, age in months, and condition labels for task variations designed to minimize linguistic processing demands. Participant demographic information (age group, gender), task sequencing metadata, trial identifiers, and complete metadata on experimental design, stimulus materials, and scoring procedures are provided. Data were collected under standardized developmental testing protocols administered in controlled settings with young children and enable reproducible analyses of age-related differences in the acquisition of advanced Theory of Mind capacities regarding subjective intention understanding.",
+  "num_resources": 0,
+  "num_tags": 2,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Children’s understanding of the subjectivity of intentions - masked by linguistic task demands?",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/ENGDYL",
+  "authors": [
+    {
+      "author": "Blomberg, Isa",
+      "familyName": "Blomberg",
+      "givenName": "Isa",
+      "orcid": ""
+    },
+    {
+      "author": "Lonquich, Joana",
+      "familyName": "Lonquich",
+      "givenName": "Joana",
+      "orcid": ""
+    },
+    {
+      "author": "Proft, Marina",
+      "familyName": "Proft",
+      "givenName": "Marina",
+      "orcid": ""
+    },
+    {
+      "author": "Rakoczy, Hannes",
+      "familyName": "Rakoczy",
+      "givenName": "Hannes",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.1016/j.cogdev.2025.101579",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": "Blomberg, Isa, Joana Lonquich, Marina Proft, and Hannes Rakoczy. \"Children’s understanding of the subjectivity of intentions - masked by linguistic task demands?.\" ​Cognitive Development 74 (2025): 101579. ​https://doi.org/10.1016/j.cogdev.2025.101579."
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Medicine, Health and Life Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Health and Life Sciences",
+      "id": "ce910145-7c67-457e-8ea9-19de404c9eae",
+      "name": "Health and Life Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Medicine",
+      "id": "6ddf2cb3-ea3c-41ba-9d26-2fb4479fbc7c",
+      "name": "Medicine",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

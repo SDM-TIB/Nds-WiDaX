@@ -1,0 +1,183 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202607231151-0",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "2aaf100f-c5ea-4550-8453-e461f0026f2c",
+  "isopen": false,
+  "license_id": "CC-BY-NC-4.0",
+  "license_title": "CC-BY-NC-4.0",
+  "metadata_created": "2026-11-04T12:35:39.000790",
+  "metadata_modified": "2026-11-04T12:35:39.000797",
+  "name": "leo-doi-10-24355-dbbs-084-202607231151-0",
+  "notes": "This dataset includes benchmark data of a tension-leg-platform-type floating offshore wind turbine with integrated artificial reef structures (ARS) and a technical report with a brief description of the experimental campaign. The experimental campaign was carried out at the Coastal and Ocean Basin (COB) in Oostende, Belgium as part of Task 4.5 of the INF4INiTY project. The dataset includes the platform motions, accelerations at the nacelle and tensions in the mooring lines under regular, irregular and focused wave conditions, with and without currents, and for multiple ARS configurations at a 1:62.5 model scale. In addition to the dataset, the technical report includes a complete description of the scale model, the experimental set-up, the testing procedure, the instrumentation and data acquisition systems employed, and the postprocessing techniques. The aim of this dataset is two-fold. On the one hand, it provides a first characterisation of the INF4INiTY nature-inclusive design solutions and their impact on the hydrodynamic behaviour of floating platforms. On the other hand, the dataset provides researchers, technology developers and industry with benchmarking data for numerical validation of hydrodynamic models, as well as insights into how of ARS affect the floating platform response.",
+  "num_resources": 0,
+  "num_tags": 5,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig)",
+    "type": "organization",
+    "description": "**[Technische Universität Braunschweig](https://www.tu-braunschweig.de/)** is a leading research university in Germany with a strong focus on engineering, natural sciences, computer science, and technology-driven innovation. As a member of the German Universities Excellence Initiative and a key player in the German Aerospace Center (DLR) and Helmholtz Association networks, TU Braunschweig conducts cutting-edge research in areas such as mobility systems, energy technologies, robotics, and digitalization. The university is committed to open science, data integrity, and sustainable research practices, actively supporting the FAIR (Findable, Accessible, Interoperable, Reusable) principles through comprehensive data management and long-term preservation in its research data repository **[LeoPARD](https://leopard.tu-braunschweig.de)**.",
+    "image_url": "2026-11-04-125753.265016logo-leopard.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Hydrodynamic benchmark dataset of a tension-leg-platform floating offshore wind turbine with integrated artificial reef structures",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202607231151-0",
+  "authors": [
+    {
+      "author": "Gallardo Rivera, Álvaro",
+      "familyName": "Gallardo Rivera",
+      "givenName": "Álvaro",
+      "orcid": "0009-0004-0579-2892"
+    },
+    {
+      "author": "Streicher, Maximilian",
+      "familyName": "Streicher",
+      "givenName": "Maximilian",
+      "orcid": "0000-0002-6695-4347"
+    },
+    {
+      "author": "Baines-Maitland, Annelie",
+      "familyName": "Baines-Maitland",
+      "givenName": "Annelie",
+      "orcid": "0000-0001-5197-3054"
+    },
+    {
+      "author": "Troch, Peter",
+      "familyName": "Troch",
+      "givenName": "Peter",
+      "orcid": "0000-0003-3274-0874"
+    },
+    {
+      "author": "Windt, Christian",
+      "familyName": "Windt",
+      "givenName": "Christian",
+      "orcid": "0000-0001-5301-6653"
+    },
+    {
+      "author": "Verao Fernandez, Gael",
+      "familyName": "Verao Fernandez",
+      "givenName": "Gael",
+      "orcid": "0000-0003-3329-2495"
+    },
+    {
+      "author": "Busch, Henri",
+      "familyName": "Busch",
+      "givenName": "Henri",
+      "orcid": "0009-0004-3543-4762"
+    },
+    {
+      "author": "Schimmels, Stefan",
+      "familyName": "Schimmels",
+      "givenName": "Stefan",
+      "orcid": "0000-0002-2173-1772"
+    },
+    {
+      "author": "Lie, Halvor",
+      "familyName": "Lie",
+      "givenName": "Halvor",
+      "orcid": ""
+    },
+    {
+      "author": "Andersson, Björn",
+      "familyName": "Andersson",
+      "givenName": "Björn",
+      "orcid": ""
+    },
+    {
+      "author": "Vanjakula, Vinay",
+      "familyName": "Vanjakula",
+      "givenName": "Vinay",
+      "orcid": "0009-0008-7810-0606"
+    },
+    {
+      "author": "Penalba, Markel",
+      "familyName": "Penalba",
+      "givenName": "Markel",
+      "orcid": "0000-0002-8396-7334"
+    },
+    {
+      "author": "Kirca, Ozgur",
+      "familyName": "Kirca",
+      "givenName": "Ozgur",
+      "orcid": "0000-0003-1374-5039"
+    },
+    {
+      "author": "Damgaard, Erik",
+      "familyName": "Damgaard",
+      "givenName": "Erik",
+      "orcid": "0000-0002-5225-5828"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00080171?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "627 Hydraulic engineering"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "627 Wasserbau",
+      "id": "a70445fd-ba9c-4d2c-a073-5c244b9cd1d8",
+      "name": "627 Wasserbau",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Artificial reef structures",
+      "id": "4c647f45-ce46-47e3-a139-608a3d0c1d73",
+      "name": "Artificial reef structures",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Floating offshore wind turbine",
+      "id": "666d2c43-c983-4847-9631-48e970bbf403",
+      "name": "Floating offshore wind turbine",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Tension-leg platform",
+      "id": "eb5bf4cd-402f-48b6-8e45-ffed22c68ebf",
+      "name": "Tension-leg platform",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Wave conditions",
+      "id": "75ba6b78-81d9-4b79-beb3-bf67faa5b92c",
+      "name": "Wave conditions",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": [],
+  "services_used_list": ""
+}

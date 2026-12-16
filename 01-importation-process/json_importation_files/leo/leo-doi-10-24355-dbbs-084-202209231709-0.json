@@ -1,0 +1,118 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202209231709-0",
+  "doi_date_published": "2022",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "bc67b741-b65c-4cba-acd1-9ae1f93ef038",
+  "isopen": false,
+  "license_id": "CC-BY-NC-SA-4.0",
+  "license_title": "CC-BY-NC-SA-4.0",
+  "metadata_created": "2026-11-04T12:36:12.398788",
+  "metadata_modified": "2026-11-04T12:36:12.398797",
+  "name": "leo-doi-10-24355-dbbs-084-202209231709-0",
+  "notes": "The publication contains the dataset which is a supplemental material for the paper \"Quantum spin spiral ground state of the ferrimagnetic sawtooth chain\" (arXiv preprint arXiv:2207.08273). It includes the ground-state energies and correlation functions of the quantum Heisenberg model on the ferrimagnetic sawtooth chain geometry. This model describes frustrated quantum magnetism in a one-dimensional magnetic cuprate compound. In addition, the scripts for reproducing the figures of the paper are included.",
+  "num_resources": 0,
+  "num_tags": 6,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2022",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2022",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Quantum spin spiral ground state of the ferrimagnetic sawtooth chain",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202209231709-0",
+  "authors": [
+    {
+      "author": "Rausch, Roman",
+      "familyName": "Rausch",
+      "givenName": "Roman",
+      "orcid": "0000-0002-0427-3634"
+    },
+    {
+      "author": "Rausch, Roman",
+      "familyName": "Rausch",
+      "givenName": "Roman",
+      "orcid": ""
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00071296?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "530.1 "
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "530.1 Theorien und mathematische Physik",
+      "id": "e9b6121e-d83b-4f19-bd94-b4b4511c02c6",
+      "name": "530.1 Theorien und mathematische Physik",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "DMRG",
+      "id": "8e45af13-b19e-42b1-beda-25b7be05023c",
+      "name": "DMRG",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "delta chain",
+      "id": "a2f44624-5ec7-4086-802c-a9dc2a936c8b",
+      "name": "delta chain",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "frustrated magnetism",
+      "id": "2ceee20a-6778-43a2-888f-44fb73478442",
+      "name": "frustrated magnetism",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "quantum magnetism",
+      "id": "4c5e1483-0615-4e9e-97cf-c6c696a4dc96",
+      "name": "quantum magnetism",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "sawtooth chain",
+      "id": "a2f5ae2d-2d58-41ea-a525-f8be2ee57425",
+      "name": "sawtooth chain",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

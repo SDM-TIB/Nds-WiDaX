@@ -1,0 +1,221 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.48548/pubdata-4589",
+  "doi_date_published": "",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "0c5d3b8c-1fcc-47f5-83f7-1c24e42e04e6",
+  "isopen": false,
+  "license_id": "https://creativecommons.org/licenses/by/4.0/legalcode",
+  "license_title": "https://creativecommons.org/licenses/by/4.0/legalcode",
+  "metadata_created": "2026-11-04T12:37:28.557758",
+  "metadata_modified": "2026-11-04T12:37:28.557766",
+  "name": "leu-doi-10-48548-pubdata-4589",
+  "notes": "This dataset includes a survey experiment assessing local climate officers' reactions to attribution results with precise, imprecise, conflicting and lacking evidence. participants received attribution results about the change of the probability of a heatwave in germany in 2019. participants were randomly allocated to one of five experimental conditions. in the experimental conditions participants received the attribution results with either precise, imprecise, conflicting 1 (lower estimate based on climate models), conflicting 2 (lower estimate based on weather data) or lacking evidence. after receving the attribution result of their experimental condition, participants provided an estimate of how much the probability of the heatwave changed. they also evaluated the understandability and credibility of the attribution result that they received. they also indicated whether they would use information like the attribution results that they received for different purposes. the dataset also includes information on the sector and thematic area, in which participants work as well as information on participant's previous experience with attribution studies. the data was collected from august to october 2026 in germany. participants were identified via desk research and invited by email to participate in the survey. the questionnaire and the codebook are included.",
+  "num_resources": 0,
+  "num_tags": 21,
+  "organization": {
+    "id": "3de71f52-f8ab-4cfa-b9f8-3f72f46f77a2",
+    "name": "leuphana",
+    "title": "PubData (Research data repository of Leuphana University Lüneburg)",
+    "type": "organization",
+    "description": "PubData is the insti­tutional repo­sitory of Leuphana Uni­versity Lüneburg providing services for the archiving and publishing of results, objects and datasets generated during all research, study and teaching activities in the scientific spectrum of the Leuphana with the aim to share, disseminate and reuse research and teaching objects and resources. This includes literature, research data and contextual materials and other publication formats, called “alternative“ in the PubData context, e.g. audio recordings, web resources like blogs or websites as well as cartographic materials or open educational resources and many more.",
+    "image_url": "logo-leuphana.png",
+    "created": "2026-11-04T12:37:10.574380",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "3de71f52-f8ab-4cfa-b9f8-3f72f46f77a2",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "PubData (Research data repository of Leuphana University Lüneburg)",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Local climate officer's reaction to uncertain attribution results",
+  "type": "dataset",
+  "url": "https://doi.org/10.48548/pubdata-4589",
+  "authors": [
+    {
+      "author": "Ulrich, Jonathan",
+      "familyName": "Ulrich",
+      "givenName": "Jonathan",
+      "orcid": "0009-0002-1221-2329"
+    },
+    {
+      "author": "Kause, Astrid",
+      "familyName": "Kause",
+      "givenName": "Astrid",
+      "orcid": "0000-0002-0121-2406"
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "Medien- und Informationszentrum, Leuphana Universität Lüneburg"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "Nachhaltigkeitspsychologie"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Attribution",
+      "id": "aec2cba8-74f8-47ca-9a6f-d975151f5151",
+      "name": "Attribution",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Climate Adaptation",
+      "id": "c843f638-42d5-4415-b40d-38e44de4a729",
+      "name": "Climate Adaptation",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Climate Change",
+      "id": "a771ecef-cc3f-40d7-9b2b-1f6d7af689de",
+      "name": "Climate Change",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Climate Information",
+      "id": "dd7fa833-2f26-4b79-bd40-ed00c9eb814c",
+      "name": "Climate Information",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Climate Officer",
+      "id": "39d2217c-676a-4f84-9ee5-a758eacce9ed",
+      "name": "Climate Officer",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Extreme Weather Event",
+      "id": "2891fd9e-43c4-483c-a2b4-7c3bd8256ac1",
+      "name": "Extreme Weather Event",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Extremwetterereignis",
+      "id": "e19edf49-e0dd-4183-9e72-45a39ce1340b",
+      "name": "Extremwetterereignis",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Heatwave",
+      "id": "b81f6f26-c514-43cc-b14b-8d81188d3468",
+      "name": "Heatwave",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Hitzewelle",
+      "id": "01609160-fa1c-4268-a4fd-629eabea73fa",
+      "name": "Hitzewelle",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Klimaanpassung",
+      "id": "9afe675a-6c78-46c4-bb2c-90a814bd0518",
+      "name": "Klimaanpassung",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Klimainformation",
+      "id": "af466ebc-49e8-4491-87db-f2916e812b8e",
+      "name": "Klimainformation",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Klimaschutzbeauftragte",
+      "id": "e0c61b56-2b25-4c59-aec8-68fb422e151e",
+      "name": "Klimaschutzbeauftragte",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Klimawandel",
+      "id": "86dc4b0d-06ba-4ad3-b362-e04f9ead6a58",
+      "name": "Klimawandel",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Probability",
+      "id": "ccc6654b-7dbd-40ff-9001-dd6eabd1d2ea",
+      "name": "Probability",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Reaction",
+      "id": "e83cd882-f9cb-48a9-9925-240649a592ba",
+      "name": "Reaction",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Reaktion",
+      "id": "50e97fc9-e7db-4b60-ab78-75a53b507737",
+      "name": "Reaktion",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Science Communication",
+      "id": "4fe345e1-5dbe-452b-a099-226c5d10e121",
+      "name": "Science Communication",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Uncertainty",
+      "id": "990bad39-6f2f-45d2-b8c0-2e6faed347e8",
+      "name": "Uncertainty",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Unsicherheit",
+      "id": "ac2d74a6-815f-4a98-88f2-28833df03d13",
+      "name": "Unsicherheit",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Wahrscheinlichkeit",
+      "id": "92aeef4c-32ee-4191-a569-cd9a1b1d55ba",
+      "name": "Wahrscheinlichkeit",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Wissenschaftskommunikation",
+      "id": "d935d5f0-0ac4-4e83-b1cc-b7279e290b08",
+      "name": "Wissenschaftskommunikation",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

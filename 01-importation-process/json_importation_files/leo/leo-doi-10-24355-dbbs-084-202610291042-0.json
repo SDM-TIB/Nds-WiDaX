@@ -1,0 +1,132 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202610291042-0",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "e9817fe0-f4ad-4843-bd6c-9f2e09558cc1",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:35:36.822475",
+  "metadata_modified": "2026-11-04T12:35:36.822481",
+  "name": "leo-doi-10-24355-dbbs-084-202610291042-0",
+  "notes": "This dataset supports the investigation of dry concrete joints under combined shear and axial precompression, considering different concrete printing techniques and joint geometries. It contains six original measurement-and-analysis workbooks, a consolidated research-data workbook, and three PDFs presenting archived curves, joint geometry, test photographs and qualitative finite-element visualisations. The original workbooks contain 54 named data blocks, of which 52 include numeric time–force series, totalling 337,413 paired sample rows. The consolidated workbook provides individual evaluation records, a measurement-series index, 36 published group-mean results, and material-test and machining information. Source references, missing records and differences between archived labels and published results are documented. The available measurements cover selected archived tests rather than a complete verified register of all published tests. Native finite-element models and solver result files are not included.",
+  "num_resources": 0,
+  "num_tags": 8,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Dataset supporting “influence of concrete printing techniques and geometry on shear-compressive capacity of dry concrete joints”",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202610291042-0",
+  "authors": [
+    {
+      "author": "Baghdadi, Abtin",
+      "familyName": "Baghdadi",
+      "givenName": "Abtin",
+      "orcid": "0000-0003-1259-6174"
+    },
+    {
+      "author": "Kloft, Harald",
+      "familyName": "Kloft",
+      "givenName": "Harald",
+      "orcid": "0000-0003-4891-869X"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00080375?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "624 Civil engineering"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "3D concrete printing",
+      "id": "9f7deee4-f090-4792-a449-d46c8e5abc15",
+      "name": "3D concrete printing",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "624 Bauingenieurwesen",
+      "id": "705bac9e-dbe2-4579-9feb-7a819551b254",
+      "name": "624 Bauingenieurwesen",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "CNC milling",
+      "id": "cbe993d0-c3da-4f16-83e3-78c34bd9d462",
+      "name": "CNC milling",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Dry joint",
+      "id": "db97feb7-9c04-4a5d-9d10-66b9a796f629",
+      "name": "Dry joint",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Hybrid additivesubtractive manufacturing",
+      "id": "0dfa0d7a-97ca-4fe8-97b6-798a8a935af0",
+      "name": "Hybrid additivesubtractive manufacturing",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Ingenieurbauten",
+      "id": "f919e6bc-7139-4283-9831-3356aafaf109",
+      "name": "Ingenieurbauten",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Segmental construction",
+      "id": "156ae1fa-35a4-48a3-b03f-f526e0c1a910",
+      "name": "Segmental construction",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Shearcompression",
+      "id": "f84aff03-7131-4828-8638-cf48e630f2b0",
+      "name": "Shearcompression",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

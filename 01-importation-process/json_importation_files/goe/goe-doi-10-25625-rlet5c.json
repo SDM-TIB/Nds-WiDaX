@@ -1,0 +1,90 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/RLET5C",
+  "doi_date_published": "2021",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "39acefa9-c13d-4870-950b-96ab03e800ee",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-08-19T09:02:57.251316",
+  "metadata_modified": "2026-08-19T09:02:57.251322",
+  "name": "goe-doi-10-25625-rlet5c",
+  "notes": "The sensor.community project, as the official website puts it, “is a contributors driven global sensor network that creates Open Environmental Data.”1. The primary focus of the project is particulates sensor data although many different kinds of sensors participate. They collect measurements like fine dust concentration, temperature, and humidity. Anyone, including organisations, schools, institutions and private individuals, can acquire a sensor station and start contributing data to the project. It is a citizen science project empowering laypeople to participate freely in an open scientific project of incredibly large scale. The contributed data is made publicly available for any use under the Open Database License2. That in turn enables subsequent research based on the data further increasing their utility. The thesis was submitted in partial fulfillment of the requirements for the course “Internet Technologies and Information Systems” and was supervised by Prof. Dr. Ramin Yahyapour and Dr. Sven Bingert.",
+  "num_resources": 0,
+  "num_tags": 3,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2021",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2021",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Extending and continuously deploying projects regarding the sensor.community citizen science pro ject",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/RLET5C",
+  "authors": [
+    {
+      "author": "Hördt, Jakob Leonard",
+      "familyName": "Hördt",
+      "givenName": "Jakob Leonard",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Computer and Information Science"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Computer and Information Science",
+      "id": "d580482c-dc93-4ec2-bc93-d3ce8966a984",
+      "name": "Computer and Information Science",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "citizen science",
+      "id": "e4baabfc-0d44-4e20-b70d-6e687425a7d6",
+      "name": "citizen science",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "open forecast",
+      "id": "dd55c10d-4afe-4a77-9e74-c9b6001a2d31",
+      "name": "open forecast",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

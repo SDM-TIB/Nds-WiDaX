@@ -1,0 +1,155 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202601160853-0",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "b38355be-b88e-4015-9368-37f6a38ab01b",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:35:41.355124",
+  "metadata_modified": "2026-11-04T12:35:41.355131",
+  "name": "leo-doi-10-24355-dbbs-084-202601160853-0",
+  "notes": "Industrial environments are promising deployment scenarios for future wireless communication systems operating at low terahertz frequencies. To support channel characterization in such scenarios, this dataset provides azimuth-resolved channel sounding measurements conducted at both the transmitter and receiver in an industrial-like environment. Measurements were conducted for three distinct scenarios, i.e., transmitter-receiver position pairs. For each scenario, measurements were conducted for three cases: without RIS, with the TERRAMETA RIS prototype, and with the TIMES RIS prototype, resulting in a total of nine angle-resolved measurements. All data were acquired at a carrier frequency of 300 GHz and are fully calibrated to enable reproducible analysis and model validation.",
+  "num_resources": 0,
+  "num_tags": 9,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Calibrated azimuth-resolved channel impulse responses at 300 ghz in an industrial-like environment",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202601160853-0",
+  "authors": [
+    {
+      "author": "Loeser, Lorenz H. W.",
+      "familyName": "Loeser",
+      "givenName": "Lorenz H. W.",
+      "orcid": "0009-0002-4011-0792"
+    },
+    {
+      "author": "Elesina, Varvara",
+      "familyName": "Elesina",
+      "givenName": "Varvara",
+      "orcid": "0009-0007-2577-1142"
+    },
+    {
+      "author": "Kürner, Thomas",
+      "familyName": "Kürner",
+      "givenName": "Thomas",
+      "orcid": "0000-0002-5914-0783"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00079622?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    },
+    {
+      "identifier": "10.1109/MVT.2025.3582403",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1109/TTHZ.2025.3539501",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "621.3 "
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "621.3 Elekto-",
+      "id": "5ecf9aea-a09c-496f-87cc-83e7ad38cf66",
+      "name": "621.3 Elekto-",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Beleuchtung",
+      "id": "d33fa5c7-a3df-439b-a645-4d18eef8b886",
+      "name": "Beleuchtung",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Channel characterization",
+      "id": "3e33608d-71d8-4bdd-9bd7-966cb628d383",
+      "name": "Channel characterization",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Elektronik",
+      "id": "ce630379-d73e-4c53-99dd-36bc0664582c",
+      "name": "Elektronik",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Kommunikations- und Computertechnik",
+      "id": "aae5ffc7-a245-4901-847a-c0ad84f60646",
+      "name": "Kommunikations- und Computertechnik",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Terahertz communications",
+      "id": "2134c2b1-10cf-4748-9e06-caa9634a94a6",
+      "name": "Terahertz communications",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Wireless communications",
+      "id": "51755ba0-2e3d-425c-bc93-969116fd4d65",
+      "name": "Wireless communications",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "magnetische",
+      "id": "1af09e72-a74d-4425-a2d8-98637beb7721",
+      "name": "magnetische",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "optische",
+      "id": "77e0f48c-661c-48c1-88dc-9d3dc5ad9640",
+      "name": "optische",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

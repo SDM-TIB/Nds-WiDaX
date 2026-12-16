@@ -1,0 +1,162 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202305261242-0",
+  "doi_date_published": "2023",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "b40a0706-9e61-4927-b857-a76f84e016c3",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:36:10.106826",
+  "metadata_modified": "2026-11-04T12:36:10.106835",
+  "name": "leo-doi-10-24355-dbbs-084-202305261242-0",
+  "notes": "Serial construction methods played an important role in the second half of the period of high modernism. This idea of serial production has been applied in various areas of everyday social and economic life. This research data publication deals with the listing of serially manufactured steel system halls and picks up the available attributes, which are essential for distinguishing between them. With this distinguishability, this dataset can be used for a variety of applications such as classifying existing buildings and identifying specific building types. However, electronic and automated processing methods are also conceivable. The dataset contains basic information, such as the trade name and the manufacturer's name, and each hall type has received a unique ID to establish an exact reference during further processing. In addition to geometric dimensions such as the span width and regular truss spacing, the roof pitch was also included. In the literature, the roof pitch is given as a percentage or degree, which is indicated by the corresponding data in the dataset. The radius of curvature of the roof is provided for arched roofs. Other important attributes, such as the hall height or standard materials used, were also included. For each hall type, the corresponding references are provided in the dataset, which can be found in the associated text file. All system halls were included in the dataset, which were found in German literature. Occasional systems from other countries were also included in this study. Countries were indicated as far as possible. The core years of system hall construction in steel construction ranged from the early 1950s to the mid-1970s. Precise indication of the developmental period or years of production is occasionally available. Data that are not available have been marked \"not available\" and data that is not precisely defined has been marked \"not specified\".",
+  "num_resources": 0,
+  "num_tags": 8,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2023",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2023",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Dataset of german steel system halls from the period of high modernism",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202305261242-0",
+  "authors": [
+    {
+      "author": "Wesche, Leonhard",
+      "familyName": "Wesche",
+      "givenName": "Leonhard",
+      "orcid": "0009-0002-5237-1383"
+    },
+    {
+      "author": "Achanccaray Diaz, Pedro Marco",
+      "familyName": "Achanccaray Diaz",
+      "givenName": "Pedro",
+      "orcid": "0000-0002-7324-9611"
+    },
+    {
+      "author": "Hoyer, Sebastian",
+      "familyName": "Hoyer",
+      "givenName": "Sebastian",
+      "orcid": "0009-0003-3028-6230"
+    },
+    {
+      "author": "Knufinke, Ulrich",
+      "familyName": "Knufinke",
+      "givenName": "Ulrich",
+      "orcid": ""
+    },
+    {
+      "author": "Gerke, Markus",
+      "familyName": "Gerke",
+      "givenName": "Markus",
+      "orcid": "0000-0002-2221-6182"
+    },
+    {
+      "author": "Krafczyk, Christina",
+      "familyName": "Krafczyk",
+      "givenName": "Christina",
+      "orcid": ""
+    },
+    {
+      "author": "Thiele, Klaus",
+      "familyName": "Thiele",
+      "givenName": "Klaus",
+      "orcid": "0000-0002-5367-5840"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00072870?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "690 Building & construction"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "690 Hausbau",
+      "id": "90a1c4a4-ed33-4a1a-8f43-074c0998a335",
+      "name": "690 Hausbau",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Bauhandwerk",
+      "id": "fe11cbd3-bce3-421b-8d0e-a413e764318b",
+      "name": "Bauhandwerk",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "building types",
+      "id": "3658b71c-f775-42cd-9a75-f445b714b0ed",
+      "name": "building types",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "high modernism",
+      "id": "fbb94b07-e5dd-4220-a724-2bef69972760",
+      "name": "high modernism",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "steel construction",
+      "id": "ece0698a-211e-4762-8d51-17350f14829b",
+      "name": "steel construction",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "steel system hall types",
+      "id": "5fa83417-633b-4b27-8d54-872e90443345",
+      "name": "steel system hall types",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "system halls",
+      "id": "c2d84bf4-dc70-49c2-92a4-dd1f6a012e3d",
+      "name": "system halls",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "system types",
+      "id": "de76df3d-13ad-47fe-86e8-fd84af3964ac",
+      "name": "system types",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

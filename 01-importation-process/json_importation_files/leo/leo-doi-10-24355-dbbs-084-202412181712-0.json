@@ -1,0 +1,132 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202412181712-0",
+  "doi_date_published": "2025",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "0fdbcb53-ef20-4d9a-8d79-a4b22f2d7157",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:35:48.592464",
+  "metadata_modified": "2026-11-04T12:35:48.592471",
+  "name": "leo-doi-10-24355-dbbs-084-202412181712-0",
+  "notes": "Hydraulic data recorded at the Leichtweiß-Institute for Hydraulic Engineering and Water Resources contra rotating reversible pump turbine (CR-RPT) test rig. The test rig consist of two open surface water tanks, connected by a pipe in which the CR-RPT is installed. The gross head difference is constant and 7.8 m. The CR-RPT includes two runners with a diameter of 276 mm, each powered by different electric machines. The data was recorded from pressure transducers (pressures), flowmeter (flow rate), torque transducers (torque) and enconders (rotational speed). The test rig aims to simulate the working conditions of a low-head pumped hydro energy storage station.",
+  "num_resources": 0,
+  "num_tags": 8,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2025",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2025",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Experimental data for a low-head contra-rotating reversible pump-turbine",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202412181712-0",
+  "authors": [
+    {
+      "author": "Ansorena Ruiz, Ruben",
+      "familyName": "Ansorena Ruiz",
+      "givenName": "Ruben",
+      "orcid": "0000-0003-4286-8003"
+    },
+    {
+      "author": "Ansorena Ruiz, Ruben",
+      "familyName": "Ansorena Ruiz",
+      "givenName": "Ruben",
+      "orcid": "0000-0003-4286-8003"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00078309?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "551 Geology, hydrology & meteorology"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "551 Geologie",
+      "id": "0475753b-0908-4d43-a1c9-8db05f76dbde",
+      "name": "551 Geologie",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Hydrologie",
+      "id": "d297260d-7442-4c6d-9ce8-918ce8b32104",
+      "name": "Hydrologie",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Meteorologie",
+      "id": "42fa9642-80fc-449f-b2bc-e25db925e223",
+      "name": "Meteorologie",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "energy storage",
+      "id": "6dce7992-3aa8-431a-8388-040317eb4d58",
+      "name": "energy storage",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "experimental data",
+      "id": "67d8d7c7-8846-4485-92d0-48a71fdacbdd",
+      "name": "experimental data",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "hydropower",
+      "id": "fccaf7bd-c47e-44a3-9764-e20857fc2685",
+      "name": "hydropower",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "pump-turbine",
+      "id": "e3da108f-db9d-4713-83c8-f744ee3317f6",
+      "name": "pump-turbine",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "renewable energy",
+      "id": "5325db3d-bdd1-491a-a5b0-12554d3d71a8",
+      "name": "renewable energy",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

@@ -1,0 +1,261 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.48548/pubdata-2614",
+  "doi_date_published": "",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "5192fcc6-3642-4f5c-b8b5-872b15186614",
+  "isopen": false,
+  "license_id": "https://creativecommons.org/licenses/by/4.0/legalcode",
+  "license_title": "https://creativecommons.org/licenses/by/4.0/legalcode",
+  "metadata_created": "2026-11-04T12:37:13.311348",
+  "metadata_modified": "2026-11-04T12:37:13.311355",
+  "name": "leu-doi-10-48548-pubdata-2614",
+  "notes": "This dataset contains the supplementary materials for the paper \"improving the representation of smallholder farmers’ adaptive behaviour in agent-based models: learning-by-doing and social learning\". it consists of the odd+d protocol of agent-based model extension, additional details of parameters and settings used for the simulations described in the associated publication, and the results of sensitivity analyses.",
+  "num_resources": 0,
+  "num_tags": 25,
+  "organization": {
+    "id": "3de71f52-f8ab-4cfa-b9f8-3f72f46f77a2",
+    "name": "leuphana",
+    "title": "PubData (Research data repository of Leuphana University Lüneburg)",
+    "type": "organization",
+    "description": "PubData is the insti­tutional repo­sitory of Leuphana Uni­versity Lüneburg providing services for the archiving and publishing of results, objects and datasets generated during all research, study and teaching activities in the scientific spectrum of the Leuphana with the aim to share, disseminate and reuse research and teaching objects and resources. This includes literature, research data and contextual materials and other publication formats, called “alternative“ in the PubData context, e.g. audio recordings, web resources like blogs or websites as well as cartographic materials or open educational resources and many more.",
+    "image_url": "logo-leuphana.png",
+    "created": "2026-11-04T12:37:10.574380",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "3de71f52-f8ab-4cfa-b9f8-3f72f46f77a2",
+  "private": false,
+  "publication_year": "2024",
+  "repository_name": "PubData (Research data repository of Leuphana University Lüneburg)",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Electronic supplementary material for apetrei et al. 2024 \"improving the representation of smallholder farmers’ adaptive behaviour in agent-based models: learning-by-doing and social learning\"",
+  "type": "dataset",
+  "url": "https://doi.org/10.48548/pubdata-2614",
+  "authors": [
+    {
+      "author": "Apetrei, Cristina I.",
+      "familyName": "Apetrei",
+      "givenName": "Cristina I.",
+      "orcid": "0000-0003-2109-6470"
+    },
+    {
+      "author": "Strelkovskii, Nikita",
+      "familyName": "Strelkovskii",
+      "givenName": "Nikita",
+      "orcid": "0000-0001-6862-1768"
+    },
+    {
+      "author": "Khabarov, Nikolay",
+      "familyName": "Khabarov",
+      "givenName": "Nikolay",
+      "orcid": "0000-0001-5372-4668"
+    },
+    {
+      "author": "Javalera Rincón, Valeria",
+      "familyName": "Javalera Rincón",
+      "givenName": "Valeria",
+      "orcid": "0000-0001-8743-9777"
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "Medien- und Informationszentrum, Leuphana Universität Lüneburg"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "Nachhaltige Transformation"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Adaptive Learning",
+      "id": "20e33bb9-c3e5-4559-b2ad-79a6a01365c3",
+      "name": "Adaptive Learning",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Adaptives Lernen",
+      "id": "acac4230-92f9-4ef4-8c4d-29d4e54d389b",
+      "name": "Adaptives Lernen",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Behavior",
+      "id": "2e750bb7-54fb-41a0-a375-4f43e50a238f",
+      "name": "Behavior",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Decision Making",
+      "id": "fa613f86-e987-4753-96f2-cd5cc8f026e0",
+      "name": "Decision Making",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Entscheidungsfindung",
+      "id": "37ac805b-a0a0-4c8c-8b86-0f35f7aea0d8",
+      "name": "Entscheidungsfindung",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Farmer",
+      "id": "d66a329e-dcae-42e2-9353-6b65fd5cd76d",
+      "name": "Farmer",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Kleinbäuerliche Strukturen",
+      "id": "515c8bc7-658c-4dc2-92e7-6b05891d557c",
+      "name": "Kleinbäuerliche Strukturen",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Landwirt",
+      "id": "df168ff0-c87b-4023-9a96-a8b50188be6a",
+      "name": "Landwirt",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Learning",
+      "id": "5f8547f5-6e96-49da-9bed-44af03779e69",
+      "name": "Learning",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Learning Process",
+      "id": "ed3b439b-41e4-44aa-b424-8a54e99b5d4e",
+      "name": "Learning Process",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Learning by Doing",
+      "id": "7d734ce5-7ba0-4e12-830c-bf5a5ff11e4d",
+      "name": "Learning by Doing",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Lernen",
+      "id": "628507a3-b541-4f46-b29f-525467418ed1",
+      "name": "Lernen",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Lernprozess",
+      "id": "30b59a0d-a171-4c7a-a7b1-05249f59bd52",
+      "name": "Lernprozess",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Modeling",
+      "id": "f0b0950f-edfb-45b6-98e3-f4fcd238abc2",
+      "name": "Modeling",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Modellierung",
+      "id": "2010186a-a4a6-4f3a-8ffb-3e6cde65274a",
+      "name": "Modellierung",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Nachhaltigkeit",
+      "id": "705baa50-f739-4a6b-91af-2da043fc1c66",
+      "name": "Nachhaltigkeit",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Praxislernen",
+      "id": "886d2e51-6912-4192-9632-851672f37c0e",
+      "name": "Praxislernen",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Smallholder Structures",
+      "id": "996245fc-651d-47c8-a325-f45b4beb56cc",
+      "name": "Smallholder Structures",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Social Learning",
+      "id": "d8d7dfe2-f024-4f6c-94d1-7197c81b8eac",
+      "name": "Social Learning",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Social-ecological System",
+      "id": "51f0a3ce-8e16-4157-893a-d9f7152c5219",
+      "name": "Social-ecological System",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Sozial-ökologisches System",
+      "id": "e9e755ec-f55f-436f-87cd-2bd67e7dd2d6",
+      "name": "Sozial-ökologisches System",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Soziales Lernen",
+      "id": "f1f7956a-77ba-4672-8dfd-1184fbb4b1bc",
+      "name": "Soziales Lernen",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Sustainability",
+      "id": "a3ef538d-5a24-481a-bd74-2165e5d5d458",
+      "name": "Sustainability",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Transformation",
+      "id": "96d7d4ac-79ea-49f9-bf2e-42a1b0f99bba",
+      "name": "Transformation",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Verhalten",
+      "id": "898bd0cd-e847-4203-a094-34294c3fdb9d",
+      "name": "Verhalten",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

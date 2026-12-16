@@ -1,0 +1,161 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/FV59S0",
+  "doi_date_published": "2024",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "e085921e-bd4a-4e9a-bcd2-e87db56dfc54",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/licenses/by/4.0",
+  "license_title": "http://creativecommons.org/licenses/by/4.0",
+  "metadata_created": "2026-07-21T13:00:46.796568",
+  "metadata_modified": "2026-08-19T09:01:07.201668",
+  "name": "goe-doi-10-25625-fv59s0",
+  "notes": "This dataset will include specis lists, data tables and R scripts used for the statistical analysis of the article: Kirsch, F., Haß, A. L., Alfert, A. and Westphal, C. (2024): “Landscape diversity, habitat connectivity, age and size determine the conservation value of limestone quarries for diverse wild bee communities” (Journal of Applied Ecology).",
+  "num_resources": 0,
+  "num_tags": 10,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GRO.data (Göttingen University)",
+    "type": "organization",
+    "description": "As one of Germany’s oldest and most research-intensive universities, the **[University of Göttingen](https://uni-goettingen.de/)** is a major center for scientific excellence across natural sciences, mathematics, medicine, and the humanities. With a long-standing tradition of innovation and discovery, the university hosts numerous nationally and internationally funded research projects. It actively supports data stewardship, open science, and the long-term preservation of research data in compliance with FAIR principles.\r\n\r\n**[Göttingen Research Online Data (GRO.data)](https://data.goettingen-research-online.de/dataverse/gro)** is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the [Göttingen eResearch Alliance](https://www.eresearch.uni-goettingen.de/), a joint group of [SUB](https://www.sub.uni-goettingen.de/) and [GWDG](https://www.gwdg.de/).",
+    "image_url": "2026-11-04-125521.168375goettingen-logo.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2024",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "source_metadata_created": "2024",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Landscape diversity, habitat connectivity, age and size determine the conservation value of limestone quarries for diverse wild bee communities",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/FV59S0",
+  "authors": [
+    {
+      "author": "Kirsch, Felix",
+      "familyName": "Kirsch",
+      "givenName": "Felix",
+      "orcid": ""
+    },
+    {
+      "author": "Annika L. Haß",
+      "familyName": "L. Haß",
+      "givenName": "Annika",
+      "orcid": ""
+    },
+    {
+      "author": "Thomas Alfert",
+      "familyName": "Alfert",
+      "givenName": "Thomas",
+      "orcid": ""
+    },
+    {
+      "author": "Catrin Westphal",
+      "familyName": "Westphal",
+      "givenName": "Catrin",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Agricultural Sciences"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Earth and Environmental Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Agricultural Sciences",
+      "id": "59bd2991-1433-4205-8489-ab50dc6b5af5",
+      "name": "Agricultural Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Calcareous grassland",
+      "id": "7f28d59c-d06e-48f8-8281-216e43d9275a",
+      "name": "Calcareous grassland",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Earth and Environmental Sciences",
+      "id": "04cbafce-78ee-40e6-9129-38ff6c9068df",
+      "name": "Earth and Environmental Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Landscape heterogeneity",
+      "id": "a7049fad-7c5c-4f86-994e-c0a89f19dd29",
+      "name": "Landscape heterogeneity",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Mining",
+      "id": "66b049fd-df28-44c1-8c3e-217e53d057d3",
+      "name": "Mining",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Pollinator",
+      "id": "3f91f4d4-cf4e-408e-ab3c-7dfba975ab4a",
+      "name": "Pollinator",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Red List of threatened species",
+      "id": "d419be70-bd1b-461e-81e2-b269a96d0098",
+      "name": "Red List of threatened species",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Restoration",
+      "id": "8a91cf00-fdb4-4e50-8a0b-827866d93375",
+      "name": "Restoration",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Semi-natural habitat",
+      "id": "7ff6326e-822b-4591-a4e8-2a044ae803da",
+      "name": "Semi-natural habitat",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Succession",
+      "id": "4458d853-82df-4bc9-84b6-11ed4c81b37e",
+      "name": "Succession",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": [],
+  "services_used_list": ""
+}

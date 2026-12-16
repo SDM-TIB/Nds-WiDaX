@@ -1,0 +1,160 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.24355/dbbs.084-202312071717-0",
+  "doi_date_published": "2025",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "fc24fc02-82e5-401f-96be-f4f7f81e5399",
+  "isopen": false,
+  "license_id": "CC-BY-4.0",
+  "license_title": "CC-BY-4.0",
+  "metadata_created": "2026-11-04T12:36:07.181017",
+  "metadata_modified": "2026-11-04T12:36:07.181025",
+  "name": "leo-doi-10-24355-dbbs-084-202312071717-0",
+  "notes": "Untreated NEO and AD Monocytes (each n = 3) were cultivated in U-[13C]-glucose tracer medium and isotopic enrichment determined after 24h using GC–MS.",
+  "num_resources": 0,
+  "num_tags": 12,
+  "organization": {
+    "id": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+    "name": "leopard",
+    "title": "leoPARD (TU Braunschweig Publications And Research Data)",
+    "type": "organization",
+    "description": "Technische Universität Braunschweig - Universitätsbibliothek Braunschweig.",
+    "image_url": "logo-leopard-white.png",
+    "created": "2026-11-04T12:35:36.278325",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "481d403e-36cd-46a7-b74f-bfdff848d63e",
+  "private": false,
+  "publication_year": "2025",
+  "repository_name": "LeoPARD (TU Braunschweig Publications And Research Data)",
+  "resource_type": "Dataset - research_data",
+  "services_used_list": "",
+  "source_metadata_created": "2025",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Gc-ms datasets",
+  "type": "dataset",
+  "url": "https://doi.org/10.24355/dbbs.084-202312071717-0",
+  "authors": [
+    {
+      "author": "Heinz, Alexander",
+      "familyName": "Heinz",
+      "givenName": "Alexander",
+      "orcid": ""
+    },
+    {
+      "author": "Hiller, Karsten",
+      "familyName": "Hiller",
+      "givenName": "Karsten",
+      "orcid": "0000-0001-9322-5820"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://leopard.tu-braunschweig.de/receive/dbbs_mods_00075500?XSL.Transformer=mods",
+      "identifier_type": "URL",
+      "relation_type": "HasMetadata"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "570 Life sciences; biology"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "570 Biowissenschaften",
+      "id": "905739e5-1d0b-434c-8144-4bcb41870122",
+      "name": "570 Biowissenschaften",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Biologie",
+      "id": "265840f0-32e4-4f5b-82cb-bd4bc5ac1d8e",
+      "name": "Biologie",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "E2F1",
+      "id": "423ab6a2-50b3-4b0d-bdce-0b2ddf6ae968",
+      "name": "E2F1",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "FLI1",
+      "id": "2345ddb8-5ecb-42dd-8e57-c71d230d141d",
+      "name": "FLI1",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Myb",
+      "id": "7e28e0ce-1ebc-4f59-8947-fb55dc7ac4cc",
+      "name": "Myb",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "OXPHOS",
+      "id": "5f6238e4-500b-434c-83a1-dc82d0fd8c9c",
+      "name": "OXPHOS",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "STAT1",
+      "id": "3057ee52-6cb3-481c-880e-be27a701444a",
+      "name": "STAT1",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "glycolysis",
+      "id": "2147d86e-2567-4236-b463-72130ce4b3e7",
+      "name": "glycolysis",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "ketogenic diet",
+      "id": "0beceb05-95ad-4480-bf11-a6f5ba5f799e",
+      "name": "ketogenic diet",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "monocytes",
+      "id": "c8c41bd5-7afc-406f-a175-ffbcdbebc09d",
+      "name": "monocytes",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "myeloid differentiation",
+      "id": "124ce146-d7c8-499b-b84a-61be6364e45e",
+      "name": "myeloid differentiation",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "ontogeny",
+      "id": "621af389-4459-44ca-b958-825ac8189ef2",
+      "name": "ontogeny",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

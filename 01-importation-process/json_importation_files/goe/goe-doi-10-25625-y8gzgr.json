@@ -1,0 +1,104 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/Y8GZGR",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "9adc5999-d69a-4b71-970a-52f13aa21719",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/licenses/by-sa/4.0",
+  "license_title": "http://creativecommons.org/licenses/by-sa/4.0",
+  "metadata_created": "2026-08-19T09:06:35.094003",
+  "metadata_modified": "2026-08-19T09:06:35.094011",
+  "name": "goe-doi-10-25625-y8gzgr",
+  "notes": "Replication data for the journal article \"A benchmark dataset for ground-state protonic densities and energies\" The dataset contains: 0_geometry_optimizations Gaussian log-files for the geometry optimizations. 1_geometries Optimized and aligned structures in XYZ-format. 2_alignment_sampling Output files of the script performing the Hessian calculations, alignment procedure and sampling grid determination. 3_raw_rel_energies Displacement coordinates and calculated relative energies on the sampled grid for all systems. 4_potential_fits Output files of the NucVib fitting program that generates analytical polynomial potentials from the raw relative energies. The fitted potentials are provided as a FORTRAN program in potentials_program.tar 5_variational_calculations Output files of the NucVib variational program that generates vibrational wavefunctions from the analytical polynomial potentials. Individual subdirectories are provided for 1H, 2H, 3H 6_density_cubes Density cube-Files generated with NucVib. Individual subdirectories are provided for 1H, 2H, 3H 7_density_fits Output of the least-squares fitting program to optimize linear combinations of Gaussian-type functions to best reproduce a reference density. These files contain the overlaps of distributions discussed in the main manuscript. Individual subdirectories are provided for 1H, 2H, 3H isotopologues and for 2H and 3H results with scaled and unscaled exponents are provided. 8_benchmarks Raw data of benchmark calculations for the comparison of NuSol and NucVib as well as calculations at the CCSD(T)/aug-cc-pVTZ level of theory. 9_energy_calculations Raw data of DF-NEO-HF and DF-NEO-DFT calculations with different basis sets.",
+  "num_resources": 0,
+  "num_tags": 5,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Replication data for: a benchmark dataset for ground-state protonic densities and energies",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/Y8GZGR",
+  "authors": [
+    {
+      "author": "Mata, Ricardo",
+      "familyName": "Mata",
+      "givenName": "Ricardo",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Chemistry"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Chemistry",
+      "id": "4b0af288-a727-469d-b9f1-1f54c5ccc30e",
+      "name": "Chemistry",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Potential energy surface",
+      "id": "630f70f8-46e1-4d2b-a58b-60087d8fadb0",
+      "name": "Potential energy surface",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Quantum chemistry",
+      "id": "63c98590-e404-4dab-a3fa-47aef54400c2",
+      "name": "Quantum chemistry",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Quantum chemistry composite methods",
+      "id": "6f82c60e-a616-48e1-94c1-df8390fd04ab",
+      "name": "Quantum chemistry composite methods",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "hydron",
+      "id": "0b0b72fe-5d98-4603-be2d-be6a5b46db8e",
+      "name": "hydron",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

@@ -1,0 +1,248 @@
+{
+  "author": null,
+  "author_email": "",
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.48548/pubdata-69.3",
+  "doi_date_published": "",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "554a714d-ea3f-45a0-a064-c160231c3e94",
+  "isopen": false,
+  "license_id": "https://creativecommons.org/licenses/by/4.0/legalcode",
+  "license_title": "https://creativecommons.org/licenses/by/4.0/legalcode",
+  "metadata_created": "2026-11-04T12:37:14.571383",
+  "metadata_modified": "2026-11-04T12:37:14.571392",
+  "name": "leu-doi-10-48548-pubdata-69-3",
+  "notes": "This dataset is a register of documents included in an analysis of digital health platform governance sorted in two lists: the first list shows documents regarding apple health. the second list focuses on documents from (2) telematics infrastructure with a special view on german healthcare. the register provides author, year, title and referring link to every single document and includes various types of web resources such as laws, statements, guidelines, workflows, reports, articles, etc.",
+  "num_resources": 0,
+  "num_tags": 24,
+  "organization": {
+    "id": "3de71f52-f8ab-4cfa-b9f8-3f72f46f77a2",
+    "name": "leuphana",
+    "title": "PubData (Research data repository of Leuphana University Lüneburg)",
+    "type": "organization",
+    "description": "PubData is the insti­tutional repo­sitory of Leuphana Uni­versity Lüneburg providing services for the archiving and publishing of results, objects and datasets generated during all research, study and teaching activities in the scientific spectrum of the Leuphana with the aim to share, disseminate and reuse research and teaching objects and resources. This includes literature, research data and contextual materials and other publication formats, called “alternative“ in the PubData context, e.g. audio recordings, web resources like blogs or websites as well as cartographic materials or open educational resources and many more.",
+    "image_url": "logo-leuphana.png",
+    "created": "2026-11-04T12:37:10.574380",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "3de71f52-f8ab-4cfa-b9f8-3f72f46f77a2",
+  "private": false,
+  "publication_year": "2023",
+  "repository_name": "PubData (Research data repository of Leuphana University Lüneburg)",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Digital health platform governance document register",
+  "type": "dataset",
+  "url": "https://doi.org/10.48548/pubdata-69.3",
+  "authors": [
+    {
+      "author": "Maschewski, Jan",
+      "familyName": "Maschewski",
+      "givenName": "Jan",
+      "orcid": ""
+    },
+    {
+      "author": "Richter, Kenneth",
+      "familyName": "Richter",
+      "givenName": "Kenneth",
+      "orcid": ""
+    },
+    {
+      "author": "Zimmer, Markus Philipp",
+      "familyName": "Zimmer",
+      "givenName": "Markus Philipp",
+      "orcid": "0000-0003-1499-5427"
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "Medien- und Informationszentrum, Leuphana Universität Lüneburg"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_name": "Digital Health"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Data Security",
+      "id": "c9d56aed-a5a5-4d93-b44c-16405c6e1080",
+      "name": "Data Security",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Data Transmission",
+      "id": "3f7efdf0-13d6-40c4-88e8-7f29f9e9bcc7",
+      "name": "Data Transmission",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Datenschutz",
+      "id": "701da779-6685-48eb-9c73-992ced405220",
+      "name": "Datenschutz",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Datensicherheit",
+      "id": "3dadd677-41b8-418c-81d1-dd9158282fab",
+      "name": "Datensicherheit",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Datenübertragung",
+      "id": "23d787aa-d7ab-4ee7-a765-852200a5820d",
+      "name": "Datenübertragung",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Digital Health",
+      "id": "af498450-7629-4a7a-96c4-c6c4fda38eb9",
+      "name": "Digital Health",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Digital Technologies",
+      "id": "694e4a03-1f52-4608-a954-eeda8da1b1d4",
+      "name": "Digital Technologies",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Digitale Gesundheit",
+      "id": "fee96ca6-5441-4954-b987-b0db5dc22c5f",
+      "name": "Digitale Gesundheit",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Digitale Technologien",
+      "id": "3366adf5-9247-42b3-9191-58463a7faf1f",
+      "name": "Digitale Technologien",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Document Analysis",
+      "id": "5a22abb2-c6bf-4a69-921e-2f45ceadf240",
+      "name": "Document Analysis",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Dokumentenanalyse",
+      "id": "9f1e2af6-9ada-4ba2-9c60-514c502f32c5",
+      "name": "Dokumentenanalyse",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Gesundheitsdaten",
+      "id": "1c1256fd-e4be-4f26-98f4-f17df5a3412b",
+      "name": "Gesundheitsdaten",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Gesundheitswesen",
+      "id": "7c1c9dbf-a0f6-43dd-b1a7-c798bb327d1e",
+      "name": "Gesundheitswesen",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Governance",
+      "id": "32d5e6bc-1ad5-4b3a-a3fa-5f94bffc776f",
+      "name": "Governance",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Health Data",
+      "id": "c1f7a398-f8f8-43f8-b8a3-09205b6f9f0b",
+      "name": "Health Data",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Healthcare",
+      "id": "5ec2e0db-f7a8-42da-8a1d-0060ed7ab480",
+      "name": "Healthcare",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Implementation",
+      "id": "e2ef2ae2-49a0-4e85-892b-a4cbfd418cf7",
+      "name": "Implementation",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Implementierung",
+      "id": "ca91ceaa-a61e-40cf-a831-12a99e37654a",
+      "name": "Implementierung",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Privacy",
+      "id": "bbeb9233-5fa2-4529-bc42-dfeaf57e222c",
+      "name": "Privacy",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Procedure",
+      "id": "1323025c-f2e8-4ad7-a095-a9b9a7e643a3",
+      "name": "Procedure",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Steuerungsprozesse",
+      "id": "ccbf72b1-bfe5-4318-9ecd-e116a1ef877a",
+      "name": "Steuerungsprozesse",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Thematic Analysis",
+      "id": "150ce96b-16f1-43bc-8c42-37692a93eca0",
+      "name": "Thematic Analysis",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Thematische Analyse",
+      "id": "a3a6c5a5-d456-47fb-ade6-83f2e9c59834",
+      "name": "Thematische Analyse",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Verfahrensweise",
+      "id": "597d8b23-f17c-4b17-96bb-73666f80f70a",
+      "name": "Verfahrensweise",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

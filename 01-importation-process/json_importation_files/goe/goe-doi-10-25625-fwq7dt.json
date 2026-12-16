@@ -1,0 +1,84 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/FWQ7DT",
+  "doi_date_published": "2022",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "50426524-f902-4626-859c-e46b2b3ea10c",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/licenses/by-nc/4.0",
+  "license_title": "http://creativecommons.org/licenses/by-nc/4.0",
+  "metadata_created": "2026-08-19T09:01:26.318426",
+  "metadata_modified": "2026-08-19T09:01:26.318438",
+  "name": "goe-doi-10-25625-fwq7dt",
+  "notes": "This database contains a compilation of published zircon geochronology, chemistry and isotope data. The database was created through automated web scraping of the Figshare data repository. Data included U-Pb and Pb-Pb dating, Lu-Hf isotopes, trace element and rare earth element chemistry and isotopes. Where available, metadata on the analytical method, lithology, sample description and sampling coordinates are included. All analyses include a citation and doi link to the original data hosted on Figshare. See metadata table for descriptions of table headers. See associated manuscript for web scraping code.",
+  "num_resources": 0,
+  "num_tags": 1,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2022",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2022",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Geoscrape zircon database",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/FWQ7DT",
+  "authors": [
+    {
+      "author": "Martin, Erin L.",
+      "familyName": "Martin",
+      "givenName": "Erin L.",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.1038/s41597-022-01730-7",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": "Martin, E. L., Barrote, V. R., &amp; Cawood, P.A. (2022). A resource for automated search and collation of geochemical datasets from journal supplements. Scientific Data 9, 724."
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Earth and Environmental Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Earth and Environmental Sciences",
+      "id": "04cbafce-78ee-40e6-9129-38ff6c9068df",
+      "name": "Earth and Environmental Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

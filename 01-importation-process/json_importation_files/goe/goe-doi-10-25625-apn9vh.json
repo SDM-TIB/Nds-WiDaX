@@ -1,0 +1,118 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/APN9VH",
+  "doi_date_published": "2025",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "46225cd9-b22c-4541-9091-8b5156ecc9a0",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/licenses/by-nc/4.0",
+  "license_title": "http://creativecommons.org/licenses/by-nc/4.0",
+  "metadata_created": "2026-08-19T09:06:06.401643",
+  "metadata_modified": "2026-08-19T09:06:06.401649",
+  "name": "goe-doi-10-25625-apn9vh",
+  "notes": "Im Verlauf des 19. Jahrhunderts etabliert sich die Vermittlung von Literatur im deutschsprachigen Unterricht an höheren Schulen. Seitdem gehört Literatur zum integralen Bestandteil des Fachs Deutsch an weiterführenden Schulen und zu ihren kanonischen Unterrichtsgegenständen.\nDas Vorhaben untersucht den Diskurs dieser Entwicklung zwischen 1796 und 1890 mit einem Schwerpunkt auf Preußen vor dem Hintergrund zweier Leitfragen: Inwiefern wird die Fachlichkeit der schulischen Literaturvermittlung durch das Verhältnis von Begriffen, intendierten Unterrichtspraktiken und Vermittlungszielen formiert? In was für Bezügen steht diese Fachlichkeit zur Ästhetik der Sattelzeit (1750–1850)?\nGrundlegend hierfür sind das digitale Korpus Fachlichkeit des Deutschunterrichts: Literaturvermittlung 1782-1891 (FaDe:Live) sowie die methodologische Verschränkung einer qualitativen strukturalen Textanalyse mit einer quantitativen korpus- und computerlinguistischen Frequenzanalyse.\nDas Korpus berücksichtigt alle zum jetzigen Zeitpunkt digitalisierten Monographien, Zeitschriftenartikel und staatlichen Lehrpläne zur Literaturvermittlung im Rahmen des Untersuchungsfokus. Es setzt sich aus klassischen Quellen der Bildungsgeschichte, Literaturwissenschaft und Deutschdidaktik sowie zu einem Großteil aus bisher nicht beachteten Quellen zusammen. In dem Umfang beansprucht das Korpus, den öffentlich-schriftlichen Diskurs der Literaturvermittlung an höheren Schulen im 19. Jahrhundert zu repräsentieren. Damit stehen das Korpus und der methodische Zugang exemplarisch für eine integrative und interdisziplinäre Geschichte der Fachlichkeit.\nDas Dataset umfasst die strukturierte und reproduzierbare Version des ersten Experiments (fadelive_exp_v1.zip) sowie die Darstellung der Methode (FaDeLive_Poster_1.pdf, FaDeLive_Poster_2.pdf).",
+  "num_resources": 0,
+  "num_tags": 7,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2025",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2025",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "„lesen heißt diese übung“ – und dann? begriffe und intendierte praktiken der vermittlung deutschsprachiger literatur an höheren schulen 1796–1890",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/APN9VH",
+  "authors": [
+    {
+      "author": "Heimböckel, Hendrick",
+      "familyName": "Heimböckel",
+      "givenName": "Hendrick",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Arts and Humanities"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Arts and Humanities",
+      "id": "54652921-523d-413f-b627-e3bd0306da33",
+      "name": "Arts and Humanities",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Didactics",
+      "id": "e87db01d-1cbc-48ed-b09c-2bc1e2fc564f",
+      "name": "Didactics",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Digital Humanities",
+      "id": "b56587f6-4ef8-4f4a-a54e-be77a5533da3",
+      "name": "Digital Humanities",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Historical Semantics",
+      "id": "a0fe6192-ad52-43c3-9292-1177ba4fdcd5",
+      "name": "Historical Semantics",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "History of Concepts",
+      "id": "5f4449c4-2aee-40b2-8052-272dd5335b0b",
+      "name": "History of Concepts",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "NLP",
+      "id": "88ab6694-ae6f-43a2-9f83-0d07cacaba6c",
+      "name": "NLP",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Pedagogy",
+      "id": "682a1feb-4c9e-48a5-b9ef-ae687ed0c199",
+      "name": "Pedagogy",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

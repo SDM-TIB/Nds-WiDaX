@@ -1,0 +1,76 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/NH2T9Y",
+  "doi_date_published": "2024",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "9d3c6e14-1450-40a9-86b3-8fa6e8b85e6a",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-06-04T01:25:49.586963",
+  "metadata_modified": "2026-08-19T08:56:41.207555",
+  "name": "goe-doi-10-25625-nh2t9y",
+  "notes": "Virtual Reality (VR) allows users to experience and interact with digital environments in an immersive way and, therewith, can provide a more intuitive way of interacting with computers using more natural human-machine interaction paradigms. Additionally, virtual environments can provide various advantages for data visualization, as the digital space is not constrained by real-world physical limitations. Furthermore, leveraging the third dimension and the spatial features, VR can be a viable alternative to traditional visualization. The goal of this thesis is the interaction and visualization paradigms to the realm of data centers by creating a server room as a digital twin using the Unity game engine. By integrating the live utilization metrics of a real High-Performance Computing (HPC) cluster into the virtual world, the VR server room can be used to analyze the current data and reason about its implications. This integration is done by incorporating the data into several places in the virtual environment. Following the creation of this digital twin, the application was evaluated against traditional, web-based data dashboards by conducting a user acceptance study. The results imply that the VR alternative improved the user experience and reduced the analysis complexity compared to the web version, concluding that VR can be a valuable addition to traditional metric visualization for the application of data center monitoring.",
+  "num_resources": 0,
+  "num_tags": 1,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GRO.data (Göttingen University)",
+    "type": "organization",
+    "description": "As one of Germany’s oldest and most research-intensive universities, the **[University of Göttingen](https://uni-goettingen.de/)** is a major center for scientific excellence across natural sciences, mathematics, medicine, and the humanities. With a long-standing tradition of innovation and discovery, the university hosts numerous nationally and internationally funded research projects. It actively supports data stewardship, open science, and the long-term preservation of research data in compliance with FAIR principles.\r\n\r\n**[Göttingen Research Online Data (GRO.data)](https://data.goettingen-research-online.de/dataverse/gro)** is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the [Göttingen eResearch Alliance](https://www.eresearch.uni-goettingen.de/), a joint group of [SUB](https://www.sub.uni-goettingen.de/) and [GWDG](https://www.gwdg.de/).",
+    "image_url": "2026-11-04-125521.168375goettingen-logo.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2024",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "source_metadata_created": "2024",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Interactive data center digital twin using virtual reality",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/NH2T9Y",
+  "authors": [
+    {
+      "author": "Quentin, Lars",
+      "familyName": "Quentin",
+      "givenName": "Lars",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Computer and Information Science"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Computer and Information Science",
+      "id": "d580482c-dc93-4ec2-bc93-d3ce8966a984",
+      "name": "Computer and Information Science",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": [],
+  "services_used_list": ""
+}

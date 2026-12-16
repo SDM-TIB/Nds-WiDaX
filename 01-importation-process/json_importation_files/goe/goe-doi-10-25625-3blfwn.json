@@ -1,0 +1,119 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/3BLFWN",
+  "doi_date_published": "2025",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "62fbd348-11af-4fc4-8022-ee079241149b",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+  "license_title": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+  "metadata_created": "2026-08-19T09:05:29.557219",
+  "metadata_modified": "2026-08-19T09:05:29.557227",
+  "name": "goe-doi-10-25625-3blfwn",
+  "notes": "Data for replication of analyses in the manuscript (O'Hearn et al. 2025. iScience)",
+  "num_resources": 0,
+  "num_tags": 6,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GöttingenResearchOnline",
+    "type": "organization",
+    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+    "image_url": "logo-goettingen.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2025",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2025",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Replication data for \"meat transfer patterns reflect the multi-level social system of guinea baboons\"",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/3BLFWN",
+  "authors": [
+    {
+      "author": "O'Hearn, William",
+      "familyName": "O'Hearn",
+      "givenName": "William",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://www.cell.com/iscience/fulltext/S2589-0042(25)01880-2",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": "O’Hearn, William J., et al. \"Meat transfer patterns reflect the multi-level social system of Guinea baboons.\" iScience 28.11 (2025)."
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Medicine, Health and Life Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Animal behavior",
+      "id": "67eeef34-db1e-446b-9e66-13884594efbb",
+      "name": "Animal behavior",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Behavioral ecology",
+      "id": "abfca341-01cb-4986-9951-f521d7572c57",
+      "name": "Behavioral ecology",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Evolutionary biology",
+      "id": "29132dba-d9ae-43d1-9343-818b2c7abc9e",
+      "name": "Evolutionary biology",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Health and Life Sciences",
+      "id": "ce910145-7c67-457e-8ea9-19de404c9eae",
+      "name": "Health and Life Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Meat sharing",
+      "id": "8501d3da-e7f6-4007-95a1-63436d8dd8a1",
+      "name": "Meat sharing",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Medicine",
+      "id": "6ddf2cb3-ea3c-41ba-9d26-2fb4479fbc7c",
+      "name": "Medicine",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}
