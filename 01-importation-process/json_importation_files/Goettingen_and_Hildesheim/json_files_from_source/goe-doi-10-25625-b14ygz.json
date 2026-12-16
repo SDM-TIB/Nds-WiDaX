@@ -1,0 +1,85 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/B14YGZ",
+    "identifier": "https://doi.org/10.25625/B14YGZ",
+    "name": "Can crop residues sustain mixed crop-ruminant farms? Insights from Northern Ghana",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Elizabeth",
+            "familyName": "Yeboah",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "University of Kassel, Germany"
+            },
+            "sameAs": "https://orcid.org/0000-0002-9643-6807",
+            "@id": "https://orcid.org/0000-0002-9643-6807",
+            "identifier": "https://orcid.org/0000-0002-9643-6807",
+            "name": "Yeboah, Elizabeth"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Elizabeth",
+            "familyName": "Yeboah",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "University of Kassel, Germany"
+            },
+            "sameAs": "https://orcid.org/0000-0002-9643-6807",
+            "@id": "https://orcid.org/0000-0002-9643-6807",
+            "identifier": "https://orcid.org/0000-0002-9643-6807",
+            "name": "Yeboah, Elizabeth"
+        }
+    ],
+    "datePublished": "2026-12-09",
+    "dateModified": "2026-12-09",
+    "version": "1",
+    "description": "This interview-based dataset provides information on dry season feed availability on mixed crop-ruminant (MCR) farms in Ghana\u2019s Savannah and Northern regions, together with demographic and agricultural information. Overall, data is provided for 134 MCR farms, thereof 84 in the Savannah region and 50 in the Northern region.",
+    "keywords": [
+        "Agricultural Sciences",
+        "Feed gap, Guinea Savannah zone, metabolizable energy supply"
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "Feed data.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 77029,
+            "description": "this is the anonymized interview data set",
+            "@id": "https://doi.org/10.25625/B14YGZ/NNM9FK",
+            "identifier": "https://doi.org/10.25625/B14YGZ/NNM9FK",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/273225"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Metadata.xlsx",
+            "encodingFormat": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+            "contentSize": 12144,
+            "description": "This is the file explaining each of the variables in the feed data set",
+            "@id": "https://doi.org/10.25625/B14YGZ/OOHQ8B",
+            "identifier": "https://doi.org/10.25625/B14YGZ/OOHQ8B",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/273229"
+        }
+    ],
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Agricultural Sciences"
+    ]
+}

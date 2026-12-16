@@ -1,0 +1,131 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/YQJOPT",
+    "identifier": "https://doi.org/10.25625/YQJOPT",
+    "name": "calvados_all_tails_sim",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Maxim",
+            "familyName": "Igaev",
+            "name": "Igaev, Maxim"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Maxim",
+            "familyName": "Igaev",
+            "name": "Igaev, Maxim"
+        }
+    ],
+    "datePublished": "2026-09-22",
+    "dateModified": "2026-09-22",
+    "version": "1",
+    "description": "This folder contains the initial structure of the ring--MT complex ('initial.pdb') with all tails included. The simulation is ready-to-go and starts from a pre-equilibrated structure 'output/equilib_final.pdb' (unpack 'output.tar.gz' first to access it). Install CALVADOS package with CUDA support as described here: https://github.com/KULL-Centre/CALVADOS Simpy execute: 'python sim.py' To run a simulation with some or all of the tails truncated, remove them manually from 'initial.pdb', regenerate the elastic network using 'write_enm.py', and re-equilibrate the truncated structure before production. The ring's MSD and diffusion coefficient can be calculated using 'compute_diffusion.py'.",
+    "keywords": [
+        "Physics"
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "compute_diffusion.py",
+            "encodingFormat": "text/x-python-script",
+            "contentSize": 3886,
+            "@id": "https://doi.org/10.25625/YQJOPT/KQCR1P",
+            "identifier": "https://doi.org/10.25625/YQJOPT/KQCR1P",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/257915"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "enm_bonds.txt",
+            "encodingFormat": "text/plain",
+            "contentSize": 26525778,
+            "@id": "https://doi.org/10.25625/YQJOPT/LRRFP2",
+            "identifier": "https://doi.org/10.25625/YQJOPT/LRRFP2",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/257913"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "functions.py",
+            "encodingFormat": "text/x-python-script",
+            "contentSize": 6215,
+            "@id": "https://doi.org/10.25625/YQJOPT/1Z9QWV",
+            "identifier": "https://doi.org/10.25625/YQJOPT/1Z9QWV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/257920"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "initial.pdb",
+            "encodingFormat": "application/vnd.palm",
+            "contentSize": 10587926,
+            "@id": "https://doi.org/10.25625/YQJOPT/G42Z80",
+            "identifier": "https://doi.org/10.25625/YQJOPT/G42Z80",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/257917"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "output.tar.gz",
+            "encodingFormat": "application/x-gzip",
+            "contentSize": 19335755,
+            "@id": "https://doi.org/10.25625/YQJOPT/GRF9XG",
+            "identifier": "https://doi.org/10.25625/YQJOPT/GRF9XG",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/257919"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "README.txt",
+            "encodingFormat": "text/plain",
+            "contentSize": 655,
+            "@id": "https://doi.org/10.25625/YQJOPT/T65D38",
+            "identifier": "https://doi.org/10.25625/YQJOPT/T65D38",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/257918"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "residues_CALVADOS3.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 970,
+            "@id": "https://doi.org/10.25625/YQJOPT/QYYX53",
+            "identifier": "https://doi.org/10.25625/YQJOPT/QYYX53",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/257916"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "sim.py",
+            "encodingFormat": "text/x-python-script",
+            "contentSize": 4494,
+            "@id": "https://doi.org/10.25625/YQJOPT/1YTGMA",
+            "identifier": "https://doi.org/10.25625/YQJOPT/1YTGMA",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/257912"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "write_enm.py",
+            "encodingFormat": "text/x-python-script",
+            "contentSize": 9523,
+            "@id": "https://doi.org/10.25625/YQJOPT/PZDKIO",
+            "identifier": "https://doi.org/10.25625/YQJOPT/PZDKIO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/257914"
+        }
+    ],
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Physics"
+    ]
+}

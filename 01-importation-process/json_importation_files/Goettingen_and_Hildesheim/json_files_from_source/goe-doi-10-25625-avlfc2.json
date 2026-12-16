@@ -1,0 +1,117 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/AVLFC2",
+    "identifier": "https://doi.org/10.25625/AVLFC2",
+    "name": "GEOROC Compilation: Ocean Basin Flood Basalts",
+    "creator": [
+        {
+            "@type": "Organization",
+            "parentOrganization": {
+                "@type": "Organization",
+                "name": "G\u00f6ttingen University, G\u00f6ttingen, Germany"
+            },
+            "name": "DIGIS Team"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Organization",
+            "parentOrganization": {
+                "@type": "Organization",
+                "name": "G\u00f6ttingen University, G\u00f6ttingen, Germany"
+            },
+            "name": "DIGIS Team"
+        }
+    ],
+    "datePublished": "2021-12-08",
+    "dateModified": "2026-12-16",
+    "version": "14",
+    "description": "Compilation of geochemical and isotopic rock compositions from ocean basin flood basalts held in the GEOROC database. Results are grouped by oceanic basin. Files were generated from the GEOROC database on 2026-12-01.",
+    "keywords": [
+        "Earth and Environmental Sciences"
+    ],
+    "license": "http://creativecommons.org/licenses/by-sa/4.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "funder": [
+        {
+            "@type": "Organization",
+            "name": "Deutsche Forschungsgemeinschaft (DFG)"
+        }
+    ],
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-AVLFC2_ARGO_ABYSSAL_PLAIN_INDIAN_OCEAN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 35520,
+            "@id": "https://doi.org/10.25625/AVLFC2/XT2C3N",
+            "identifier": "https://doi.org/10.25625/AVLFC2/XT2C3N",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274335"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-AVLFC2_EAST_MARIANA_BASIN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 88492,
+            "@id": "https://doi.org/10.25625/AVLFC2/JQMCCF",
+            "identifier": "https://doi.org/10.25625/AVLFC2/JQMCCF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274333"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-AVLFC2_NAURU_BASIN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 281486,
+            "@id": "https://doi.org/10.25625/AVLFC2/NE3UIW",
+            "identifier": "https://doi.org/10.25625/AVLFC2/NE3UIW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274336"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-AVLFC2_PANAMA_BASIN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 13659,
+            "@id": "https://doi.org/10.25625/AVLFC2/GSKLNY",
+            "identifier": "https://doi.org/10.25625/AVLFC2/GSKLNY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274338"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-AVLFC2_PIGAFETTA_BASIN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 359970,
+            "@id": "https://doi.org/10.25625/AVLFC2/ZPBQ0V",
+            "identifier": "https://doi.org/10.25625/AVLFC2/ZPBQ0V",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274337"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-AVLFC2_WHARTON_BASIN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 77419,
+            "@id": "https://doi.org/10.25625/AVLFC2/0SENGT",
+            "identifier": "https://doi.org/10.25625/AVLFC2/0SENGT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274334"
+        }
+    ],
+    "license_title": "Creative Commons Attribution-ShareAlike 4.0 International",
+    "subjects": [
+        "Earth and Environmental Sciences"
+    ],
+    "publications": [
+        {}
+    ]
+}

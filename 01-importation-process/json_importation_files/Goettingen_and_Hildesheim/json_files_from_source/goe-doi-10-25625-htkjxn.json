@@ -1,0 +1,200 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/HTKJXN",
+    "identifier": "https://doi.org/10.25625/HTKJXN",
+    "name": "xyz structure files of the most stable monomers of TEMPONE-H and TEMPO-H and the dimers of TEMPONE-H+TEMPONE and TEMPO-H+TEMPO",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Elisabeth",
+            "familyName": "Sennert",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institut f\u00fcr Physikalische Chemie, Georg-August Universit\u00e4t G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0002-1466-4647",
+            "@id": "https://orcid.org/0000-0002-1466-4647",
+            "identifier": "https://orcid.org/0000-0002-1466-4647",
+            "name": "Sennert, Elisabeth"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Martin A.",
+            "familyName": "Suhm",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institut f\u00fcr Physikalische Chemie, Georg-August Universit\u00e4t G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0001-8841-7705",
+            "@id": "https://orcid.org/0000-0001-8841-7705",
+            "identifier": "https://orcid.org/0000-0001-8841-7705",
+            "name": "Suhm, Martin A."
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Elisabeth",
+            "familyName": "Sennert",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institut f\u00fcr Physikalische Chemie, Georg-August Universit\u00e4t G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0002-1466-4647",
+            "@id": "https://orcid.org/0000-0002-1466-4647",
+            "identifier": "https://orcid.org/0000-0002-1466-4647",
+            "name": "Sennert, Elisabeth"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Martin A.",
+            "familyName": "Suhm",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institut f\u00fcr Physikalische Chemie, Georg-August Universit\u00e4t G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0001-8841-7705",
+            "@id": "https://orcid.org/0000-0001-8841-7705",
+            "identifier": "https://orcid.org/0000-0001-8841-7705",
+            "name": "Suhm, Martin A."
+        }
+    ],
+    "datePublished": "2026-09-08",
+    "dateModified": "2026-09-08",
+    "version": "1",
+    "description": "Provided are the xyz structure files at B3LYP-D3(BJ,abc)/def2-QZVP level for the most stable monomers of - TEMPONE-H (OTH) - TEMPO-H (TH) Also provided are the xyz structure files at B3LYP-D3(BJ,abc)/def2-QZVP level for the following dimers: - TEMPONE-H + TEMPONE (OTH-OT): OTH-C-OT, OTH-N-OT, OTH-N-OT-a, OTH-N-OT-b - TEMPO-H + TEMPO (TH-T): THo-To, THo-Tp, THo-Tt, THo-Tp-a",
+    "keywords": [
+        "Chemistry",
+        "Physics",
+        "quantum chemistry",
+        "density functional theory",
+        "B3LYP",
+        "conformations",
+        "radicals"
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "funder": [
+        {
+            "@type": "Organization",
+            "name": "Deutsche Forschungsgemeinschaft (DFG, German Research Foundation)"
+        },
+        {
+            "@type": "Organization",
+            "name": "Deutsche Forschungsgemeinschaft (DFG, German Research Foundation)"
+        }
+    ],
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "OTH-C-OT_m1p5.xyz",
+            "encodingFormat": "chemical/x-xyz",
+            "contentSize": 3964,
+            "@id": "https://doi.org/10.25625/HTKJXN/7VJPWN",
+            "identifier": "https://doi.org/10.25625/HTKJXN/7VJPWN",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/188209"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "OTH-N-OT-a_1p4.xyz",
+            "encodingFormat": "chemical/x-xyz",
+            "contentSize": 3960,
+            "@id": "https://doi.org/10.25625/HTKJXN/2UQLNJ",
+            "identifier": "https://doi.org/10.25625/HTKJXN/2UQLNJ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/188211"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "OTH-N-OT-b_1p9.xyz",
+            "encodingFormat": "chemical/x-xyz",
+            "contentSize": 3960,
+            "@id": "https://doi.org/10.25625/HTKJXN/YPPY5H",
+            "identifier": "https://doi.org/10.25625/HTKJXN/YPPY5H",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/188207"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "OTH-N-OT_0p0.xyz",
+            "encodingFormat": "chemical/x-xyz",
+            "contentSize": 3960,
+            "@id": "https://doi.org/10.25625/HTKJXN/QXIBSA",
+            "identifier": "https://doi.org/10.25625/HTKJXN/QXIBSA",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/188213"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "THo-To_0p0.xyz",
+            "encodingFormat": "chemical/x-xyz",
+            "contentSize": 4087,
+            "@id": "https://doi.org/10.25625/HTKJXN/79VLJQ",
+            "identifier": "https://doi.org/10.25625/HTKJXN/79VLJQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/188206"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "THo-Tp-a_2p0.xyz",
+            "encodingFormat": "chemical/x-xyz",
+            "contentSize": 4086,
+            "@id": "https://doi.org/10.25625/HTKJXN/FACJKY",
+            "identifier": "https://doi.org/10.25625/HTKJXN/FACJKY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/188210"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "THo-Tp_0p3.xyz",
+            "encodingFormat": "chemical/x-xyz",
+            "contentSize": 4086,
+            "@id": "https://doi.org/10.25625/HTKJXN/6QE3GT",
+            "identifier": "https://doi.org/10.25625/HTKJXN/6QE3GT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/188208"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "THo-Tt_0p6.xyz",
+            "encodingFormat": "chemical/x-xyz",
+            "contentSize": 4085,
+            "@id": "https://doi.org/10.25625/HTKJXN/TRKTVC",
+            "identifier": "https://doi.org/10.25625/HTKJXN/TRKTVC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/188205"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "TEMPO-H_THo.xyz",
+            "encodingFormat": "chemical/x-xyz",
+            "contentSize": 2097,
+            "@id": "https://doi.org/10.25625/HTKJXN/AKLXKE",
+            "identifier": "https://doi.org/10.25625/HTKJXN/AKLXKE",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/188212"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "TEMPONE-H_OTH.xyz",
+            "encodingFormat": "chemical/x-xyz",
+            "contentSize": 2038,
+            "@id": "https://doi.org/10.25625/HTKJXN/FDKY7Y",
+            "identifier": "https://doi.org/10.25625/HTKJXN/FDKY7Y",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/188214"
+        }
+    ],
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Chemistry",
+        "Physics"
+    ],
+    "publications": [
+        {}
+    ]
+}

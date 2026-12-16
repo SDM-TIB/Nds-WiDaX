@@ -1,0 +1,2548 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/3A5DFL",
+    "identifier": "https://doi.org/10.25625/3A5DFL",
+    "name": "Pillar 1_EL",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Ziling",
+            "familyName": "Zhu",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "University of G\u00f6ttingen"
+            },
+            "name": "Zhu, Ziling"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Setayesh",
+            "familyName": "Dashti",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "University of G\u00f6ttingen"
+            },
+            "name": "Dashti, Setayesh"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Ziling",
+            "familyName": "Zhu",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "University of G\u00f6ttingen"
+            },
+            "name": "Zhu, Ziling"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Setayesh",
+            "familyName": "Dashti",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "University of G\u00f6ttingen"
+            },
+            "name": "Dashti, Setayesh"
+        }
+    ],
+    "datePublished": "2025-08-06",
+    "dateModified": "2026-11-02",
+    "version": "7",
+    "description": "Pillar 1 Ease of Learning study stimuli, surveys, and results.",
+    "keywords": [
+        "Arts and Humanities",
+        "Experiment"
+    ],
+    "license": "http://creativecommons.org/licenses/by/4.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "p1el-a-testing.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 203266,
+            "@id": "https://doi.org/10.25625/3A5DFL/YPRXYY",
+            "identifier": "https://doi.org/10.25625/3A5DFL/YPRXYY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270364"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "p1el-a-training2.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 162039,
+            "@id": "https://doi.org/10.25625/3A5DFL/7WQWPR",
+            "identifier": "https://doi.org/10.25625/3A5DFL/7WQWPR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270420"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "p1el-a.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 2125721,
+            "@id": "https://doi.org/10.25625/3A5DFL/GC1APU",
+            "identifier": "https://doi.org/10.25625/3A5DFL/GC1APU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270427"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "p1el-b-testing.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 254020,
+            "@id": "https://doi.org/10.25625/3A5DFL/LSK5PV",
+            "identifier": "https://doi.org/10.25625/3A5DFL/LSK5PV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270314"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "p1el-b-training2.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 272822,
+            "@id": "https://doi.org/10.25625/3A5DFL/ZOXDQH",
+            "identifier": "https://doi.org/10.25625/3A5DFL/ZOXDQH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270408"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "p1el-b.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 2683515,
+            "@id": "https://doi.org/10.25625/3A5DFL/D4VG41",
+            "identifier": "https://doi.org/10.25625/3A5DFL/D4VG41",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270409"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "p1el-c-testing.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 279424,
+            "@id": "https://doi.org/10.25625/3A5DFL/ZX38FA",
+            "identifier": "https://doi.org/10.25625/3A5DFL/ZX38FA",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270359"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "p1el-c-training2.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 300086,
+            "@id": "https://doi.org/10.25625/3A5DFL/3FXKTA",
+            "identifier": "https://doi.org/10.25625/3A5DFL/3FXKTA",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270429"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "p1el-c.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 2923564,
+            "@id": "https://doi.org/10.25625/3A5DFL/G5FTSG",
+            "identifier": "https://doi.org/10.25625/3A5DFL/G5FTSG",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270415"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "p1el-d-testing.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 444664,
+            "@id": "https://doi.org/10.25625/3A5DFL/OVGMU0",
+            "identifier": "https://doi.org/10.25625/3A5DFL/OVGMU0",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270418"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "p1el-d-training2.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 477662,
+            "@id": "https://doi.org/10.25625/3A5DFL/JEBWDE",
+            "identifier": "https://doi.org/10.25625/3A5DFL/JEBWDE",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270341"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "p1el-d.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 4788254,
+            "@id": "https://doi.org/10.25625/3A5DFL/AXI5GY",
+            "identifier": "https://doi.org/10.25625/3A5DFL/AXI5GY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270312"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "p1el-demographics.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 5730,
+            "@id": "https://doi.org/10.25625/3A5DFL/IOJIVU",
+            "identifier": "https://doi.org/10.25625/3A5DFL/IOJIVU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270345"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "p1el-survey.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 36870,
+            "@id": "https://doi.org/10.25625/3A5DFL/QDTF12",
+            "identifier": "https://doi.org/10.25625/3A5DFL/QDTF12",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270384"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "p1el-testing.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 1226014,
+            "@id": "https://doi.org/10.25625/3A5DFL/MOW2DA",
+            "identifier": "https://doi.org/10.25625/3A5DFL/MOW2DA",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270430"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "p1el-training2.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 2052336,
+            "@id": "https://doi.org/10.25625/3A5DFL/ENRYFX",
+            "identifier": "https://doi.org/10.25625/3A5DFL/ENRYFX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270406"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "demo.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 52680,
+            "@id": "https://doi.org/10.25625/3A5DFL/F1CPLE",
+            "identifier": "https://doi.org/10.25625/3A5DFL/F1CPLE",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270431"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_a_mc_PARTICIPANT_SESSION_2026-05-20_09h28.22.923.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13977,
+            "@id": "https://doi.org/10.25625/3A5DFL/HGHRQQ",
+            "identifier": "https://doi.org/10.25625/3A5DFL/HGHRQQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270386"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_a_mc_PARTICIPANT_SESSION_2026-05-20_09h33.56.606.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13963,
+            "@id": "https://doi.org/10.25625/3A5DFL/PYFXSZ",
+            "identifier": "https://doi.org/10.25625/3A5DFL/PYFXSZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270337"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_a_mc_PARTICIPANT_SESSION_2026-05-20_09h39.39.247.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 14028,
+            "@id": "https://doi.org/10.25625/3A5DFL/MHLNSD",
+            "identifier": "https://doi.org/10.25625/3A5DFL/MHLNSD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270336"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_a_mc_PARTICIPANT_SESSION_2026-05-20_09h42.00.574.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13922,
+            "@id": "https://doi.org/10.25625/3A5DFL/QWPBBD",
+            "identifier": "https://doi.org/10.25625/3A5DFL/QWPBBD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270440"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_a_mc_PARTICIPANT_SESSION_2026-05-20_09h46.13.499.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13941,
+            "@id": "https://doi.org/10.25625/3A5DFL/HMO6TS",
+            "identifier": "https://doi.org/10.25625/3A5DFL/HMO6TS",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270334"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_a_mc_PARTICIPANT_SESSION_2026-05-20_14h16.48.172.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13952,
+            "@id": "https://doi.org/10.25625/3A5DFL/KRZYLI",
+            "identifier": "https://doi.org/10.25625/3A5DFL/KRZYLI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270388"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_a_mc_PARTICIPANT_SESSION_2026-05-20_15h04.07.446.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 14250,
+            "@id": "https://doi.org/10.25625/3A5DFL/WMEDPL",
+            "identifier": "https://doi.org/10.25625/3A5DFL/WMEDPL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270412"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_a_mc_PARTICIPANT_SESSION_2026-05-20_15h39.11.446.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13425,
+            "@id": "https://doi.org/10.25625/3A5DFL/ZT65B8",
+            "identifier": "https://doi.org/10.25625/3A5DFL/ZT65B8",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270422"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_a_mc_PARTICIPANT_SESSION_2026-05-20_15h52.38.414.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13944,
+            "@id": "https://doi.org/10.25625/3A5DFL/5IEUDW",
+            "identifier": "https://doi.org/10.25625/3A5DFL/5IEUDW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270453"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_a_mc_PARTICIPANT_SESSION_2026-05-20_21h19.23.706.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13953,
+            "@id": "https://doi.org/10.25625/3A5DFL/P7TENW",
+            "identifier": "https://doi.org/10.25625/3A5DFL/P7TENW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270370"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_a_mc_PARTICIPANT_SESSION_2026-05-20_21h36.56.144.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 14049,
+            "@id": "https://doi.org/10.25625/3A5DFL/A7FHQS",
+            "identifier": "https://doi.org/10.25625/3A5DFL/A7FHQS",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270332"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_a_mc_PARTICIPANT_SESSION_2026-05-20_23h42.37.97.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 14046,
+            "@id": "https://doi.org/10.25625/3A5DFL/FCEPS4",
+            "identifier": "https://doi.org/10.25625/3A5DFL/FCEPS4",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270365"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_a_mc_PARTICIPANT_SESSION_2026-06-23_04h41.02.312.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13989,
+            "@id": "https://doi.org/10.25625/3A5DFL/PEDZFG",
+            "identifier": "https://doi.org/10.25625/3A5DFL/PEDZFG",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270450"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_a_mc_PARTICIPANT_SESSION_2026-06-23_09h44.41.758.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13923,
+            "@id": "https://doi.org/10.25625/3A5DFL/PXW7W9",
+            "identifier": "https://doi.org/10.25625/3A5DFL/PXW7W9",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270326"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_a_mc_PARTICIPANT_SESSION_2026-06-23_09h50.47.931.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13934,
+            "@id": "https://doi.org/10.25625/3A5DFL/GCM6WQ",
+            "identifier": "https://doi.org/10.25625/3A5DFL/GCM6WQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270376"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_a_mc_PARTICIPANT_SESSION_2026-06-23_10h57.24.699.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13973,
+            "@id": "https://doi.org/10.25625/3A5DFL/NUYHZP",
+            "identifier": "https://doi.org/10.25625/3A5DFL/NUYHZP",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270398"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_a_mc_PARTICIPANT_SESSION_2026-06-23_11h06.40.274.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 14853,
+            "@id": "https://doi.org/10.25625/3A5DFL/856QQ1",
+            "identifier": "https://doi.org/10.25625/3A5DFL/856QQ1",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270399"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_a_mc_PARTICIPANT_SESSION_2026-06-23_11h40.42.33.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13337,
+            "@id": "https://doi.org/10.25625/3A5DFL/K8LVCK",
+            "identifier": "https://doi.org/10.25625/3A5DFL/K8LVCK",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270416"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_a_mc_PARTICIPANT_SESSION_2026-06-23_11h44.16.291.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13992,
+            "@id": "https://doi.org/10.25625/3A5DFL/BQ95ST",
+            "identifier": "https://doi.org/10.25625/3A5DFL/BQ95ST",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270372"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_a_mc_PARTICIPANT_SESSION_2026-06-23_17h51.49.14.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13907,
+            "@id": "https://doi.org/10.25625/3A5DFL/WPI7ZS",
+            "identifier": "https://doi.org/10.25625/3A5DFL/WPI7ZS",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270383"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_a_mc_PARTICIPANT_SESSION_2026-07-31_09h37.54.582.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13939,
+            "@id": "https://doi.org/10.25625/3A5DFL/B7OWD5",
+            "identifier": "https://doi.org/10.25625/3A5DFL/B7OWD5",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270447"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_a_mc_PARTICIPANT_SESSION_2026-07-31_09h42.55.142.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 14150,
+            "@id": "https://doi.org/10.25625/3A5DFL/XKEBEH",
+            "identifier": "https://doi.org/10.25625/3A5DFL/XKEBEH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270435"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_a_mc_PARTICIPANT_SESSION_2026-07-31_14h35.05.777.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 12929,
+            "@id": "https://doi.org/10.25625/3A5DFL/L3BGYN",
+            "identifier": "https://doi.org/10.25625/3A5DFL/L3BGYN",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270424"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_a_mc_PARTICIPANT_SESSION_2026-07-31_15h34.29.98.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13973,
+            "@id": "https://doi.org/10.25625/3A5DFL/WF0MXC",
+            "identifier": "https://doi.org/10.25625/3A5DFL/WF0MXC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270455"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_a_mc_PARTICIPANT_SESSION_2026-07-31_15h38.32.177.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13941,
+            "@id": "https://doi.org/10.25625/3A5DFL/N2L15Q",
+            "identifier": "https://doi.org/10.25625/3A5DFL/N2L15Q",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270433"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_a_mc_PARTICIPANT_SESSION_2026-07-31_15h54.55.624.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13628,
+            "@id": "https://doi.org/10.25625/3A5DFL/WDTRZL",
+            "identifier": "https://doi.org/10.25625/3A5DFL/WDTRZL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270401"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_a_mc_PARTICIPANT_SESSION_2026-07-31_22h36.22.778.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13438,
+            "@id": "https://doi.org/10.25625/3A5DFL/YAYDZ5",
+            "identifier": "https://doi.org/10.25625/3A5DFL/YAYDZ5",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270318"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_a_mc_PARTICIPANT_SESSION_2026-07-31_22h43.01.887.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13971,
+            "@id": "https://doi.org/10.25625/3A5DFL/BPSJUH",
+            "identifier": "https://doi.org/10.25625/3A5DFL/BPSJUH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270344"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_a_mc_PARTICIPANT_SESSION_2026-08-13_09h19.57.826.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 14093,
+            "@id": "https://doi.org/10.25625/3A5DFL/IX3WBR",
+            "identifier": "https://doi.org/10.25625/3A5DFL/IX3WBR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270340"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_a_mc_PARTICIPANT_SESSION_2026-08-13_13h34.26.0.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13966,
+            "@id": "https://doi.org/10.25625/3A5DFL/I4BLCF",
+            "identifier": "https://doi.org/10.25625/3A5DFL/I4BLCF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270391"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_a_mc_PARTICIPANT_SESSION_2026-08-13_17h06.45.951.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13089,
+            "@id": "https://doi.org/10.25625/3A5DFL/K8IKSL",
+            "identifier": "https://doi.org/10.25625/3A5DFL/K8IKSL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270362"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_a_mc_PARTICIPANT_SESSION_2026-08-13_21h59.04.432.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13449,
+            "@id": "https://doi.org/10.25625/3A5DFL/JTC5VK",
+            "identifier": "https://doi.org/10.25625/3A5DFL/JTC5VK",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270371"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_b_mc_PARTICIPANT_SESSION_2026-08-13_06h12.22.687.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13954,
+            "@id": "https://doi.org/10.25625/3A5DFL/GTXNPX",
+            "identifier": "https://doi.org/10.25625/3A5DFL/GTXNPX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270445"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_b_mc_PARTICIPANT_SESSION_2026-08-13_08h56.22.654.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13595,
+            "@id": "https://doi.org/10.25625/3A5DFL/ECMP8Z",
+            "identifier": "https://doi.org/10.25625/3A5DFL/ECMP8Z",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270325"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_b_mc_PARTICIPANT_SESSION_2026-08-13_09h00.35.518.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13951,
+            "@id": "https://doi.org/10.25625/3A5DFL/ZBFIN9",
+            "identifier": "https://doi.org/10.25625/3A5DFL/ZBFIN9",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270335"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_b_mc_PARTICIPANT_SESSION_2026-08-13_09h06.33.79.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 14031,
+            "@id": "https://doi.org/10.25625/3A5DFL/CGILVO",
+            "identifier": "https://doi.org/10.25625/3A5DFL/CGILVO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270351"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_b_mc_PARTICIPANT_SESSION_2026-08-13_09h22.28.469.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13908,
+            "@id": "https://doi.org/10.25625/3A5DFL/D21JKI",
+            "identifier": "https://doi.org/10.25625/3A5DFL/D21JKI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270317"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_b_mc_PARTICIPANT_SESSION_2026-08-13_09h52.24.849.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13421,
+            "@id": "https://doi.org/10.25625/3A5DFL/VZJMLI",
+            "identifier": "https://doi.org/10.25625/3A5DFL/VZJMLI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270449"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_b_mc_PARTICIPANT_SESSION_2026-08-13_10h10.54.653.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 14270,
+            "@id": "https://doi.org/10.25625/3A5DFL/1LIBNY",
+            "identifier": "https://doi.org/10.25625/3A5DFL/1LIBNY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270381"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_b_mc_PARTICIPANT_SESSION_2026-08-13_11h13.06.651.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 12921,
+            "@id": "https://doi.org/10.25625/3A5DFL/OH3N4E",
+            "identifier": "https://doi.org/10.25625/3A5DFL/OH3N4E",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270387"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_b_mc_PARTICIPANT_SESSION_2026-08-13_11h19.17.103.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13945,
+            "@id": "https://doi.org/10.25625/3A5DFL/UAXEFU",
+            "identifier": "https://doi.org/10.25625/3A5DFL/UAXEFU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270313"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_b_mc_PARTICIPANT_SESSION_2026-08-13_13h41.52.434.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13937,
+            "@id": "https://doi.org/10.25625/3A5DFL/JJOBB0",
+            "identifier": "https://doi.org/10.25625/3A5DFL/JJOBB0",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270377"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_b_mc_PARTICIPANT_SESSION_2026-08-13_14h03.21.712.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13958,
+            "@id": "https://doi.org/10.25625/3A5DFL/KYRXWD",
+            "identifier": "https://doi.org/10.25625/3A5DFL/KYRXWD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270402"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_b_mc_PARTICIPANT_SESSION_2026-08-13_14h06.53.967.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 14036,
+            "@id": "https://doi.org/10.25625/3A5DFL/AVTMNP",
+            "identifier": "https://doi.org/10.25625/3A5DFL/AVTMNP",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270342"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_b_mc_PARTICIPANT_SESSION_2026-08-13_14h59.56.574.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13957,
+            "@id": "https://doi.org/10.25625/3A5DFL/QDRFL2",
+            "identifier": "https://doi.org/10.25625/3A5DFL/QDRFL2",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270417"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_b_mc_PARTICIPANT_SESSION_2026-08-13_15h05.07.107.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 14007,
+            "@id": "https://doi.org/10.25625/3A5DFL/WVWZTC",
+            "identifier": "https://doi.org/10.25625/3A5DFL/WVWZTC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270458"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_b_mc_PARTICIPANT_SESSION_2026-08-13_15h08.14.738.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13461,
+            "@id": "https://doi.org/10.25625/3A5DFL/DVUDD8",
+            "identifier": "https://doi.org/10.25625/3A5DFL/DVUDD8",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270366"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_b_mc_PARTICIPANT_SESSION_2026-08-13_15h59.25.337.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 14016,
+            "@id": "https://doi.org/10.25625/3A5DFL/JEAEV3",
+            "identifier": "https://doi.org/10.25625/3A5DFL/JEAEV3",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270441"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_b_mc_PARTICIPANT_SESSION_2026-08-13_16h13.48.343.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13988,
+            "@id": "https://doi.org/10.25625/3A5DFL/FNBDIC",
+            "identifier": "https://doi.org/10.25625/3A5DFL/FNBDIC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270321"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_b_mc_PARTICIPANT_SESSION_2026-08-13_22h47.46.5.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13941,
+            "@id": "https://doi.org/10.25625/3A5DFL/4JUFYF",
+            "identifier": "https://doi.org/10.25625/3A5DFL/4JUFYF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270393"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_b_mc_PARTICIPANT_SESSION_2026-08-13_23h01.08.7.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13976,
+            "@id": "https://doi.org/10.25625/3A5DFL/VBXEW7",
+            "identifier": "https://doi.org/10.25625/3A5DFL/VBXEW7",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270456"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_b_mc_PARTICIPANT_SESSION_2026-08-13_23h06.21.780.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 14031,
+            "@id": "https://doi.org/10.25625/3A5DFL/YOJSH0",
+            "identifier": "https://doi.org/10.25625/3A5DFL/YOJSH0",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270439"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_b_mc_PARTICIPANT_SESSION_2026-08-13_23h09.02.714.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13295,
+            "@id": "https://doi.org/10.25625/3A5DFL/3EUH3L",
+            "identifier": "https://doi.org/10.25625/3A5DFL/3EUH3L",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270311"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_b_mc_PARTICIPANT_SESSION_2026-08-13_23h56.49.436.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13952,
+            "@id": "https://doi.org/10.25625/3A5DFL/J24BZO",
+            "identifier": "https://doi.org/10.25625/3A5DFL/J24BZO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270400"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_b_mc_PARTICIPANT_SESSION_2026-08-19_11h49.15.611.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13437,
+            "@id": "https://doi.org/10.25625/3A5DFL/MLG2EN",
+            "identifier": "https://doi.org/10.25625/3A5DFL/MLG2EN",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270329"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_b_mc_PARTICIPANT_SESSION_2026-08-20_00h01.16.365.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13638,
+            "@id": "https://doi.org/10.25625/3A5DFL/B0MX05",
+            "identifier": "https://doi.org/10.25625/3A5DFL/B0MX05",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270333"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_c_mc_PARTICIPANT_SESSION_2026-08-19_11h19.09.521.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 14006,
+            "@id": "https://doi.org/10.25625/3A5DFL/E5PGOL",
+            "identifier": "https://doi.org/10.25625/3A5DFL/E5PGOL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270410"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_c_mc_PARTICIPANT_SESSION_2026-08-19_12h47.31.322.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13958,
+            "@id": "https://doi.org/10.25625/3A5DFL/JUIZ5V",
+            "identifier": "https://doi.org/10.25625/3A5DFL/JUIZ5V",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270323"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_c_mc_PARTICIPANT_SESSION_2026-08-19_12h56.56.8.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13997,
+            "@id": "https://doi.org/10.25625/3A5DFL/CR1SFX",
+            "identifier": "https://doi.org/10.25625/3A5DFL/CR1SFX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270343"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_c_mc_PARTICIPANT_SESSION_2026-08-19_13h44.32.599.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13979,
+            "@id": "https://doi.org/10.25625/3A5DFL/ZDJLHC",
+            "identifier": "https://doi.org/10.25625/3A5DFL/ZDJLHC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270452"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_c_mc_PARTICIPANT_SESSION_2026-08-19_15h18.19.658.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 14006,
+            "@id": "https://doi.org/10.25625/3A5DFL/HEA9XY",
+            "identifier": "https://doi.org/10.25625/3A5DFL/HEA9XY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270360"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_c_mc_PARTICIPANT_SESSION_2026-08-19_15h43.40.337.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13908,
+            "@id": "https://doi.org/10.25625/3A5DFL/O564O2",
+            "identifier": "https://doi.org/10.25625/3A5DFL/O564O2",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270375"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_c_mc_PARTICIPANT_SESSION_2026-08-19_16h10.18.442.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13964,
+            "@id": "https://doi.org/10.25625/3A5DFL/01NSVT",
+            "identifier": "https://doi.org/10.25625/3A5DFL/01NSVT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270395"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_c_mc_PARTICIPANT_SESSION_2026-08-19_16h40.08.802.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13993,
+            "@id": "https://doi.org/10.25625/3A5DFL/VCDZM9",
+            "identifier": "https://doi.org/10.25625/3A5DFL/VCDZM9",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270338"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_c_mc_PARTICIPANT_SESSION_2026-08-19_16h44.54.22.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 14070,
+            "@id": "https://doi.org/10.25625/3A5DFL/OBLMLL",
+            "identifier": "https://doi.org/10.25625/3A5DFL/OBLMLL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270397"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_c_mc_PARTICIPANT_SESSION_2026-08-19_19h46.27.365.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13939,
+            "@id": "https://doi.org/10.25625/3A5DFL/JJO9G1",
+            "identifier": "https://doi.org/10.25625/3A5DFL/JJO9G1",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270356"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_c_mc_PARTICIPANT_SESSION_2026-08-19_22h01.18.774.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13943,
+            "@id": "https://doi.org/10.25625/3A5DFL/O6N2G3",
+            "identifier": "https://doi.org/10.25625/3A5DFL/O6N2G3",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270437"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_c_mc_PARTICIPANT_SESSION_2026-08-19_22h25.58.309.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 14025,
+            "@id": "https://doi.org/10.25625/3A5DFL/UCD7RZ",
+            "identifier": "https://doi.org/10.25625/3A5DFL/UCD7RZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270446"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_c_mc_PARTICIPANT_SESSION_2026-08-20_10h49.17.613.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13936,
+            "@id": "https://doi.org/10.25625/3A5DFL/X2FNXZ",
+            "identifier": "https://doi.org/10.25625/3A5DFL/X2FNXZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270392"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_c_mc_PARTICIPANT_SESSION_2026-08-20_15h57.15.340.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 14086,
+            "@id": "https://doi.org/10.25625/3A5DFL/FEUSZM",
+            "identifier": "https://doi.org/10.25625/3A5DFL/FEUSZM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270353"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_c_mc_PARTICIPANT_SESSION_2026-08-20_16h59.38.99.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13956,
+            "@id": "https://doi.org/10.25625/3A5DFL/1GPGBE",
+            "identifier": "https://doi.org/10.25625/3A5DFL/1GPGBE",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270442"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_c_mc_PARTICIPANT_SESSION_2026-08-20_19h26.04.817.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13956,
+            "@id": "https://doi.org/10.25625/3A5DFL/ZILTBG",
+            "identifier": "https://doi.org/10.25625/3A5DFL/ZILTBG",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270457"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_c_mc_PARTICIPANT_SESSION_2026-08-20_20h56.12.471.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13970,
+            "@id": "https://doi.org/10.25625/3A5DFL/DOKFED",
+            "identifier": "https://doi.org/10.25625/3A5DFL/DOKFED",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270347"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_c_mc_PARTICIPANT_SESSION_2026-08-21_00h38.08.731.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13962,
+            "@id": "https://doi.org/10.25625/3A5DFL/KTREUT",
+            "identifier": "https://doi.org/10.25625/3A5DFL/KTREUT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270448"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_c_mc_PARTICIPANT_SESSION_2026-08-21_01h58.05.989.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 14003,
+            "@id": "https://doi.org/10.25625/3A5DFL/ZOTEMW",
+            "identifier": "https://doi.org/10.25625/3A5DFL/ZOTEMW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270348"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_c_mc_PARTICIPANT_SESSION_2026-08-21_09h41.12.616.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13506,
+            "@id": "https://doi.org/10.25625/3A5DFL/SBSVIZ",
+            "identifier": "https://doi.org/10.25625/3A5DFL/SBSVIZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270436"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_c_mc_PARTICIPANT_SESSION_2026-08-21_10h58.54.126.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13931,
+            "@id": "https://doi.org/10.25625/3A5DFL/IL1WBW",
+            "identifier": "https://doi.org/10.25625/3A5DFL/IL1WBW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270358"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_c_mc_PARTICIPANT_SESSION_2026-08-21_11h43.02.578.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13987,
+            "@id": "https://doi.org/10.25625/3A5DFL/MOGNMZ",
+            "identifier": "https://doi.org/10.25625/3A5DFL/MOGNMZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270394"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_c_mc_PARTICIPANT_SESSION_2026-08-21_12h26.33.933.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13981,
+            "@id": "https://doi.org/10.25625/3A5DFL/56TYO2",
+            "identifier": "https://doi.org/10.25625/3A5DFL/56TYO2",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270405"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_c_mc_PARTICIPANT_SESSION_2026-08-21_12h44.30.684.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13953,
+            "@id": "https://doi.org/10.25625/3A5DFL/YPOZRB",
+            "identifier": "https://doi.org/10.25625/3A5DFL/YPOZRB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270322"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_c_mc_PARTICIPANT_SESSION_2026-08-21_13h05.00.786.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 14192,
+            "@id": "https://doi.org/10.25625/3A5DFL/NJ6VL2",
+            "identifier": "https://doi.org/10.25625/3A5DFL/NJ6VL2",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270339"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_c_mc_PARTICIPANT_SESSION_2026-08-21_21h48.16.885.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13936,
+            "@id": "https://doi.org/10.25625/3A5DFL/P8KJHF",
+            "identifier": "https://doi.org/10.25625/3A5DFL/P8KJHF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270454"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_c_mc_PARTICIPANT_SESSION_2026-08-21_22h04.49.431.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13953,
+            "@id": "https://doi.org/10.25625/3A5DFL/IGERIB",
+            "identifier": "https://doi.org/10.25625/3A5DFL/IGERIB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270438"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_c_mc_PARTICIPANT_SESSION_2026-08-21_22h11.12.449.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13934,
+            "@id": "https://doi.org/10.25625/3A5DFL/ZH2ZSO",
+            "identifier": "https://doi.org/10.25625/3A5DFL/ZH2ZSO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270379"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_c_mc_PARTICIPANT_SESSION_2026-08-22_11h00.56.115.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13953,
+            "@id": "https://doi.org/10.25625/3A5DFL/NU4NZ9",
+            "identifier": "https://doi.org/10.25625/3A5DFL/NU4NZ9",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270357"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_c_mc_PARTICIPANT_SESSION_2026-08-22_11h02.22.708.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13990,
+            "@id": "https://doi.org/10.25625/3A5DFL/NRV8TY",
+            "identifier": "https://doi.org/10.25625/3A5DFL/NRV8TY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270361"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_c_mc_PARTICIPANT_SESSION_2026-08-22_13h20.48.647.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13148,
+            "@id": "https://doi.org/10.25625/3A5DFL/XZAAHL",
+            "identifier": "https://doi.org/10.25625/3A5DFL/XZAAHL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270324"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_c_mc_PARTICIPANT_SESSION_2026-08-22_21h20.41.167.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13611,
+            "@id": "https://doi.org/10.25625/3A5DFL/SG5JIJ",
+            "identifier": "https://doi.org/10.25625/3A5DFL/SG5JIJ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270378"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_c_mc_PARTICIPANT_SESSION_2026-08-22_22h09.40.130.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13986,
+            "@id": "https://doi.org/10.25625/3A5DFL/XLCYAB",
+            "identifier": "https://doi.org/10.25625/3A5DFL/XLCYAB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270382"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_c_mc_PARTICIPANT_SESSION_2026-08-24_09h47.14.636.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 14011,
+            "@id": "https://doi.org/10.25625/3A5DFL/ONEMWA",
+            "identifier": "https://doi.org/10.25625/3A5DFL/ONEMWA",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270432"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_c_mc_PARTICIPANT_SESSION_2026-08-24_13h29.11.609.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13948,
+            "@id": "https://doi.org/10.25625/3A5DFL/J4HD9A",
+            "identifier": "https://doi.org/10.25625/3A5DFL/J4HD9A",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270389"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_c_mc_PARTICIPANT_SESSION_2026-08-24_15h20.47.661.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13969,
+            "@id": "https://doi.org/10.25625/3A5DFL/WZEAAG",
+            "identifier": "https://doi.org/10.25625/3A5DFL/WZEAAG",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270403"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_c_mc_PARTICIPANT_SESSION_2026-08-24_18h59.27.780.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13948,
+            "@id": "https://doi.org/10.25625/3A5DFL/JJAYAK",
+            "identifier": "https://doi.org/10.25625/3A5DFL/JJAYAK",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270331"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_d_mc_PARTICIPANT_SESSION_2026-08-24_08h46.18.123.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13909,
+            "@id": "https://doi.org/10.25625/3A5DFL/WNGVDY",
+            "identifier": "https://doi.org/10.25625/3A5DFL/WNGVDY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270363"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_d_mc_PARTICIPANT_SESSION_2026-08-24_08h57.57.688.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13432,
+            "@id": "https://doi.org/10.25625/3A5DFL/NIPFHM",
+            "identifier": "https://doi.org/10.25625/3A5DFL/NIPFHM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270419"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_d_mc_PARTICIPANT_SESSION_2026-08-24_09h23.28.782.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13944,
+            "@id": "https://doi.org/10.25625/3A5DFL/FXZDPT",
+            "identifier": "https://doi.org/10.25625/3A5DFL/FXZDPT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270396"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_d_mc_PARTICIPANT_SESSION_2026-08-24_12h33.57.134.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 14097,
+            "@id": "https://doi.org/10.25625/3A5DFL/GUXXVT",
+            "identifier": "https://doi.org/10.25625/3A5DFL/GUXXVT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270444"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_d_mc_PARTICIPANT_SESSION_2026-08-24_12h34.44.727.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 15195,
+            "@id": "https://doi.org/10.25625/3A5DFL/GW6Q6V",
+            "identifier": "https://doi.org/10.25625/3A5DFL/GW6Q6V",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270328"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_d_mc_PARTICIPANT_SESSION_2026-08-24_12h44.15.867.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13939,
+            "@id": "https://doi.org/10.25625/3A5DFL/M6NOCO",
+            "identifier": "https://doi.org/10.25625/3A5DFL/M6NOCO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270425"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_d_mc_PARTICIPANT_SESSION_2026-08-24_12h49.24.937.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 14002,
+            "@id": "https://doi.org/10.25625/3A5DFL/1IVVUV",
+            "identifier": "https://doi.org/10.25625/3A5DFL/1IVVUV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270367"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_d_mc_PARTICIPANT_SESSION_2026-08-24_14h41.29.75.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13974,
+            "@id": "https://doi.org/10.25625/3A5DFL/XKI1IO",
+            "identifier": "https://doi.org/10.25625/3A5DFL/XKI1IO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270316"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_d_mc_PARTICIPANT_SESSION_2026-08-24_18h36.25.695.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13965,
+            "@id": "https://doi.org/10.25625/3A5DFL/EJADEV",
+            "identifier": "https://doi.org/10.25625/3A5DFL/EJADEV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270352"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_d_mc_PARTICIPANT_SESSION_2026-08-24_18h37.56.326.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 14041,
+            "@id": "https://doi.org/10.25625/3A5DFL/HAY7BX",
+            "identifier": "https://doi.org/10.25625/3A5DFL/HAY7BX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270451"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_d_mc_PARTICIPANT_SESSION_2026-08-24_19h13.20.875.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 14130,
+            "@id": "https://doi.org/10.25625/3A5DFL/TH8MQ6",
+            "identifier": "https://doi.org/10.25625/3A5DFL/TH8MQ6",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270421"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_d_mc_PARTICIPANT_SESSION_2026-08-24_20h50.44.369.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13971,
+            "@id": "https://doi.org/10.25625/3A5DFL/VDRHYP",
+            "identifier": "https://doi.org/10.25625/3A5DFL/VDRHYP",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270411"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_d_mc_PARTICIPANT_SESSION_2026-08-24_23h19.45.232.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13984,
+            "@id": "https://doi.org/10.25625/3A5DFL/PIVZIC",
+            "identifier": "https://doi.org/10.25625/3A5DFL/PIVZIC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270330"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_d_mc_PARTICIPANT_SESSION_2026-08-24_23h20.05.502.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13955,
+            "@id": "https://doi.org/10.25625/3A5DFL/ZTNJND",
+            "identifier": "https://doi.org/10.25625/3A5DFL/ZTNJND",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270349"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_d_mc_PARTICIPANT_SESSION_2026-08-25_01h07.51.678.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13974,
+            "@id": "https://doi.org/10.25625/3A5DFL/NTD6K0",
+            "identifier": "https://doi.org/10.25625/3A5DFL/NTD6K0",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270434"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_d_mc_PARTICIPANT_SESSION_2026-08-25_01h47.38.7.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13959,
+            "@id": "https://doi.org/10.25625/3A5DFL/NFQM5U",
+            "identifier": "https://doi.org/10.25625/3A5DFL/NFQM5U",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270373"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_d_mc_PARTICIPANT_SESSION_2026-08-25_02h52.37.727.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13424,
+            "@id": "https://doi.org/10.25625/3A5DFL/ZT85VM",
+            "identifier": "https://doi.org/10.25625/3A5DFL/ZT85VM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270390"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_d_mc_PARTICIPANT_SESSION_2026-08-25_13h19.12.175.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13990,
+            "@id": "https://doi.org/10.25625/3A5DFL/VQPHMI",
+            "identifier": "https://doi.org/10.25625/3A5DFL/VQPHMI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270443"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_d_mc_PARTICIPANT_SESSION_2026-08-25_13h49.27.597.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13969,
+            "@id": "https://doi.org/10.25625/3A5DFL/4UMIKX",
+            "identifier": "https://doi.org/10.25625/3A5DFL/4UMIKX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270350"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_d_mc_PARTICIPANT_SESSION_2026-08-25_13h51.14.120.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13910,
+            "@id": "https://doi.org/10.25625/3A5DFL/LXPQNA",
+            "identifier": "https://doi.org/10.25625/3A5DFL/LXPQNA",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270414"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_d_mc_PARTICIPANT_SESSION_2026-08-25_15h18.08.805.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 14020,
+            "@id": "https://doi.org/10.25625/3A5DFL/5ER0NF",
+            "identifier": "https://doi.org/10.25625/3A5DFL/5ER0NF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270423"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_d_mc_PARTICIPANT_SESSION_2026-08-25_16h34.31.848.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13961,
+            "@id": "https://doi.org/10.25625/3A5DFL/E5RTLT",
+            "identifier": "https://doi.org/10.25625/3A5DFL/E5RTLT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270355"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_d_mc_PARTICIPANT_SESSION_2026-08-25_18h11.57.248.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13953,
+            "@id": "https://doi.org/10.25625/3A5DFL/SHSSUC",
+            "identifier": "https://doi.org/10.25625/3A5DFL/SHSSUC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270368"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_d_mc_PARTICIPANT_SESSION_2026-08-25_20h03.05.937.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 14007,
+            "@id": "https://doi.org/10.25625/3A5DFL/N0DAB5",
+            "identifier": "https://doi.org/10.25625/3A5DFL/N0DAB5",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270380"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_d_mc_PARTICIPANT_SESSION_2026-08-26_05h12.57.556.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13965,
+            "@id": "https://doi.org/10.25625/3A5DFL/BD7IIV",
+            "identifier": "https://doi.org/10.25625/3A5DFL/BD7IIV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270315"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_d_mc_PARTICIPANT_SESSION_2026-08-26_06h52.08.999.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13994,
+            "@id": "https://doi.org/10.25625/3A5DFL/C9UHPJ",
+            "identifier": "https://doi.org/10.25625/3A5DFL/C9UHPJ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270404"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_d_mc_PARTICIPANT_SESSION_2026-08-26_10h15.45.269.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 14119,
+            "@id": "https://doi.org/10.25625/3A5DFL/S8RGG0",
+            "identifier": "https://doi.org/10.25625/3A5DFL/S8RGG0",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270407"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_d_mc_PARTICIPANT_SESSION_2026-08-26_10h16.46.308.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13941,
+            "@id": "https://doi.org/10.25625/3A5DFL/JNQJVI",
+            "identifier": "https://doi.org/10.25625/3A5DFL/JNQJVI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270374"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_d_mc_PARTICIPANT_SESSION_2026-08-26_18h12.08.881.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13992,
+            "@id": "https://doi.org/10.25625/3A5DFL/CO0S9J",
+            "identifier": "https://doi.org/10.25625/3A5DFL/CO0S9J",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270426"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_d_mc_PARTICIPANT_SESSION_2026-08-26_21h38.19.780.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13937,
+            "@id": "https://doi.org/10.25625/3A5DFL/IJZJCU",
+            "identifier": "https://doi.org/10.25625/3A5DFL/IJZJCU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270327"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_d_mc_PARTICIPANT_SESSION_2026-08-26_22h15.32.194.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 14167,
+            "@id": "https://doi.org/10.25625/3A5DFL/FGHVRE",
+            "identifier": "https://doi.org/10.25625/3A5DFL/FGHVRE",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270346"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_d_mc_PARTICIPANT_SESSION_2026-08-27_21h41.16.188.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13979,
+            "@id": "https://doi.org/10.25625/3A5DFL/ANQCOQ",
+            "identifier": "https://doi.org/10.25625/3A5DFL/ANQCOQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270413"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_d_mc_PARTICIPANT_SESSION_2026-08-28_10h14.44.74.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13943,
+            "@id": "https://doi.org/10.25625/3A5DFL/YTE44R",
+            "identifier": "https://doi.org/10.25625/3A5DFL/YTE44R",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270369"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_d_mc_PARTICIPANT_SESSION_2026-08-28_13h56.55.48.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13948,
+            "@id": "https://doi.org/10.25625/3A5DFL/7ILAIY",
+            "identifier": "https://doi.org/10.25625/3A5DFL/7ILAIY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270320"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_d_mc_PARTICIPANT_SESSION_2026-08-29_17h51.37.819.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13940,
+            "@id": "https://doi.org/10.25625/3A5DFL/YYDAAC",
+            "identifier": "https://doi.org/10.25625/3A5DFL/YYDAAC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270354"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_d_mc_PARTICIPANT_SESSION_2026-08-29_20h02.01.496.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 14026,
+            "@id": "https://doi.org/10.25625/3A5DFL/6OYEB7",
+            "identifier": "https://doi.org/10.25625/3A5DFL/6OYEB7",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270319"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_d_mc_PARTICIPANT_SESSION_2026-08-31_15h10.06.494.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13935,
+            "@id": "https://doi.org/10.25625/3A5DFL/HWXJ5E",
+            "identifier": "https://doi.org/10.25625/3A5DFL/HWXJ5E",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270385"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_d_mc_PARTICIPANT_SESSION_2026-08-31_15h37.17.538.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13950,
+            "@id": "https://doi.org/10.25625/3A5DFL/FGRDFU",
+            "identifier": "https://doi.org/10.25625/3A5DFL/FGRDFU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270428"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v2.0.001.png",
+            "encodingFormat": "image/png",
+            "contentSize": 809870,
+            "@id": "https://doi.org/10.25625/3A5DFL/LS6WE0",
+            "identifier": "https://doi.org/10.25625/3A5DFL/LS6WE0",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/136066"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v2.0.002.png",
+            "encodingFormat": "image/png",
+            "contentSize": 809895,
+            "@id": "https://doi.org/10.25625/3A5DFL/80RMGA",
+            "identifier": "https://doi.org/10.25625/3A5DFL/80RMGA",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/136061"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v2.0.003.png",
+            "encodingFormat": "image/png",
+            "contentSize": 813323,
+            "@id": "https://doi.org/10.25625/3A5DFL/CEUKA8",
+            "identifier": "https://doi.org/10.25625/3A5DFL/CEUKA8",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/136068"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v2.0.004.png",
+            "encodingFormat": "image/png",
+            "contentSize": 815781,
+            "@id": "https://doi.org/10.25625/3A5DFL/XYI5SO",
+            "identifier": "https://doi.org/10.25625/3A5DFL/XYI5SO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/136052"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v2.0.005.png",
+            "encodingFormat": "image/png",
+            "contentSize": 284200,
+            "@id": "https://doi.org/10.25625/3A5DFL/C4CAVZ",
+            "identifier": "https://doi.org/10.25625/3A5DFL/C4CAVZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/136045"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v2.0.006.png",
+            "encodingFormat": "image/png",
+            "contentSize": 330968,
+            "@id": "https://doi.org/10.25625/3A5DFL/ZUNWNF",
+            "identifier": "https://doi.org/10.25625/3A5DFL/ZUNWNF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/136067"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v2.0.007.png",
+            "encodingFormat": "image/png",
+            "contentSize": 315550,
+            "@id": "https://doi.org/10.25625/3A5DFL/RXJZHG",
+            "identifier": "https://doi.org/10.25625/3A5DFL/RXJZHG",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/136046"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v2.0.008.png",
+            "encodingFormat": "image/png",
+            "contentSize": 303184,
+            "@id": "https://doi.org/10.25625/3A5DFL/EJBSGX",
+            "identifier": "https://doi.org/10.25625/3A5DFL/EJBSGX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/136064"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v2.0.009.png",
+            "encodingFormat": "image/png",
+            "contentSize": 705508,
+            "@id": "https://doi.org/10.25625/3A5DFL/NW9SJJ",
+            "identifier": "https://doi.org/10.25625/3A5DFL/NW9SJJ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/136047"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v2.0.010.png",
+            "encodingFormat": "image/png",
+            "contentSize": 734199,
+            "@id": "https://doi.org/10.25625/3A5DFL/SBRGXP",
+            "identifier": "https://doi.org/10.25625/3A5DFL/SBRGXP",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/136043"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v2.0.011.png",
+            "encodingFormat": "image/png",
+            "contentSize": 724625,
+            "@id": "https://doi.org/10.25625/3A5DFL/TSWHFH",
+            "identifier": "https://doi.org/10.25625/3A5DFL/TSWHFH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/136051"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v2.0.012.png",
+            "encodingFormat": "image/png",
+            "contentSize": 694603,
+            "@id": "https://doi.org/10.25625/3A5DFL/D6GDQO",
+            "identifier": "https://doi.org/10.25625/3A5DFL/D6GDQO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/136060"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v2.0.013.png",
+            "encodingFormat": "image/png",
+            "contentSize": 968258,
+            "@id": "https://doi.org/10.25625/3A5DFL/ISNWFK",
+            "identifier": "https://doi.org/10.25625/3A5DFL/ISNWFK",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/136071"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v2.0.014.png",
+            "encodingFormat": "image/png",
+            "contentSize": 973692,
+            "@id": "https://doi.org/10.25625/3A5DFL/ZKJDLZ",
+            "identifier": "https://doi.org/10.25625/3A5DFL/ZKJDLZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/136062"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v2.0.015.png",
+            "encodingFormat": "image/png",
+            "contentSize": 980684,
+            "@id": "https://doi.org/10.25625/3A5DFL/IRD1KM",
+            "identifier": "https://doi.org/10.25625/3A5DFL/IRD1KM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/136044"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v2.0.016.png",
+            "encodingFormat": "image/png",
+            "contentSize": 967838,
+            "@id": "https://doi.org/10.25625/3A5DFL/KOLH6L",
+            "identifier": "https://doi.org/10.25625/3A5DFL/KOLH6L",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/136048"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v2.0.017.png",
+            "encodingFormat": "image/png",
+            "contentSize": 917267,
+            "@id": "https://doi.org/10.25625/3A5DFL/B40EOM",
+            "identifier": "https://doi.org/10.25625/3A5DFL/B40EOM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/136050"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v2.0.018.png",
+            "encodingFormat": "image/png",
+            "contentSize": 911725,
+            "@id": "https://doi.org/10.25625/3A5DFL/SHZTAD",
+            "identifier": "https://doi.org/10.25625/3A5DFL/SHZTAD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/136053"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v2.0.019.png",
+            "encodingFormat": "image/png",
+            "contentSize": 898331,
+            "@id": "https://doi.org/10.25625/3A5DFL/T970GU",
+            "identifier": "https://doi.org/10.25625/3A5DFL/T970GU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/136073"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v2.0.020.png",
+            "encodingFormat": "image/png",
+            "contentSize": 889039,
+            "@id": "https://doi.org/10.25625/3A5DFL/DM4RP5",
+            "identifier": "https://doi.org/10.25625/3A5DFL/DM4RP5",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/136070"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v2.0.021.png",
+            "encodingFormat": "image/png",
+            "contentSize": 364028,
+            "@id": "https://doi.org/10.25625/3A5DFL/HGJRHK",
+            "identifier": "https://doi.org/10.25625/3A5DFL/HGJRHK",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/136063"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v2.0.022.png",
+            "encodingFormat": "image/png",
+            "contentSize": 366635,
+            "@id": "https://doi.org/10.25625/3A5DFL/WWRRBW",
+            "identifier": "https://doi.org/10.25625/3A5DFL/WWRRBW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/136065"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v2.0.023.png",
+            "encodingFormat": "image/png",
+            "contentSize": 370009,
+            "@id": "https://doi.org/10.25625/3A5DFL/DO2MVJ",
+            "identifier": "https://doi.org/10.25625/3A5DFL/DO2MVJ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/136058"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v2.0.024.png",
+            "encodingFormat": "image/png",
+            "contentSize": 378846,
+            "@id": "https://doi.org/10.25625/3A5DFL/ABK6DZ",
+            "identifier": "https://doi.org/10.25625/3A5DFL/ABK6DZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/136059"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v2.0.025.png",
+            "encodingFormat": "image/png",
+            "contentSize": 1517304,
+            "@id": "https://doi.org/10.25625/3A5DFL/IOFXEW",
+            "identifier": "https://doi.org/10.25625/3A5DFL/IOFXEW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/136069"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v2.0.026.png",
+            "encodingFormat": "image/png",
+            "contentSize": 1511446,
+            "@id": "https://doi.org/10.25625/3A5DFL/3YHO2X",
+            "identifier": "https://doi.org/10.25625/3A5DFL/3YHO2X",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/136049"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v2.0.027.png",
+            "encodingFormat": "image/png",
+            "contentSize": 1499948,
+            "@id": "https://doi.org/10.25625/3A5DFL/JELKXB",
+            "identifier": "https://doi.org/10.25625/3A5DFL/JELKXB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/136057"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v2.0.028.png",
+            "encodingFormat": "image/png",
+            "contentSize": 1488679,
+            "@id": "https://doi.org/10.25625/3A5DFL/XVOYBA",
+            "identifier": "https://doi.org/10.25625/3A5DFL/XVOYBA",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/136072"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v2.0.029.png",
+            "encodingFormat": "image/png",
+            "contentSize": 1035113,
+            "@id": "https://doi.org/10.25625/3A5DFL/1PYVDK",
+            "identifier": "https://doi.org/10.25625/3A5DFL/1PYVDK",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/136056"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v2.0.030.png",
+            "encodingFormat": "image/png",
+            "contentSize": 1072850,
+            "@id": "https://doi.org/10.25625/3A5DFL/KHEHYQ",
+            "identifier": "https://doi.org/10.25625/3A5DFL/KHEHYQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/136054"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v2.0.031.png",
+            "encodingFormat": "image/png",
+            "contentSize": 1082336,
+            "@id": "https://doi.org/10.25625/3A5DFL/U2DI8W",
+            "identifier": "https://doi.org/10.25625/3A5DFL/U2DI8W",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/136042"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v2.0.032.png",
+            "encodingFormat": "image/png",
+            "contentSize": 1083515,
+            "@id": "https://doi.org/10.25625/3A5DFL/MCFIXW",
+            "identifier": "https://doi.org/10.25625/3A5DFL/MCFIXW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/136055"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v3.0.001.png",
+            "encodingFormat": "image/png",
+            "contentSize": 838255,
+            "@id": "https://doi.org/10.25625/3A5DFL/DWQV1U",
+            "identifier": "https://doi.org/10.25625/3A5DFL/DWQV1U",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/139080"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v3.0.002.png",
+            "encodingFormat": "image/png",
+            "contentSize": 838028,
+            "@id": "https://doi.org/10.25625/3A5DFL/BA635W",
+            "identifier": "https://doi.org/10.25625/3A5DFL/BA635W",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/139067"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v3.0.003.png",
+            "encodingFormat": "image/png",
+            "contentSize": 837550,
+            "@id": "https://doi.org/10.25625/3A5DFL/MKYDAY",
+            "identifier": "https://doi.org/10.25625/3A5DFL/MKYDAY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/139070"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v3.0.004.png",
+            "encodingFormat": "image/png",
+            "contentSize": 843614,
+            "@id": "https://doi.org/10.25625/3A5DFL/8AJAH0",
+            "identifier": "https://doi.org/10.25625/3A5DFL/8AJAH0",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/139052"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v3.0.005.png",
+            "encodingFormat": "image/png",
+            "contentSize": 284200,
+            "@id": "https://doi.org/10.25625/3A5DFL/86NROK",
+            "identifier": "https://doi.org/10.25625/3A5DFL/86NROK",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/139069"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v3.0.006.png",
+            "encodingFormat": "image/png",
+            "contentSize": 330968,
+            "@id": "https://doi.org/10.25625/3A5DFL/JB9QTK",
+            "identifier": "https://doi.org/10.25625/3A5DFL/JB9QTK",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/139049"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v3.0.007.png",
+            "encodingFormat": "image/png",
+            "contentSize": 315550,
+            "@id": "https://doi.org/10.25625/3A5DFL/TSLPTM",
+            "identifier": "https://doi.org/10.25625/3A5DFL/TSLPTM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/139054"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v3.0.008.png",
+            "encodingFormat": "image/png",
+            "contentSize": 303184,
+            "@id": "https://doi.org/10.25625/3A5DFL/WWGY4Q",
+            "identifier": "https://doi.org/10.25625/3A5DFL/WWGY4Q",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/139077"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v3.0.009.png",
+            "encodingFormat": "image/png",
+            "contentSize": 705508,
+            "@id": "https://doi.org/10.25625/3A5DFL/4AJUR7",
+            "identifier": "https://doi.org/10.25625/3A5DFL/4AJUR7",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/139072"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v3.0.010.png",
+            "encodingFormat": "image/png",
+            "contentSize": 734199,
+            "@id": "https://doi.org/10.25625/3A5DFL/9NHO0E",
+            "identifier": "https://doi.org/10.25625/3A5DFL/9NHO0E",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/139082"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v3.0.011.png",
+            "encodingFormat": "image/png",
+            "contentSize": 724625,
+            "@id": "https://doi.org/10.25625/3A5DFL/M2E2WE",
+            "identifier": "https://doi.org/10.25625/3A5DFL/M2E2WE",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/139056"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v3.0.012.png",
+            "encodingFormat": "image/png",
+            "contentSize": 694603,
+            "@id": "https://doi.org/10.25625/3A5DFL/CBVTZF",
+            "identifier": "https://doi.org/10.25625/3A5DFL/CBVTZF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/139063"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v3.0.013.png",
+            "encodingFormat": "image/png",
+            "contentSize": 954522,
+            "@id": "https://doi.org/10.25625/3A5DFL/EKQHZN",
+            "identifier": "https://doi.org/10.25625/3A5DFL/EKQHZN",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/139068"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v3.0.014.png",
+            "encodingFormat": "image/png",
+            "contentSize": 961427,
+            "@id": "https://doi.org/10.25625/3A5DFL/LGRZJW",
+            "identifier": "https://doi.org/10.25625/3A5DFL/LGRZJW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/139073"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v3.0.015.png",
+            "encodingFormat": "image/png",
+            "contentSize": 964710,
+            "@id": "https://doi.org/10.25625/3A5DFL/2KNUYP",
+            "identifier": "https://doi.org/10.25625/3A5DFL/2KNUYP",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/139064"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v3.0.016.png",
+            "encodingFormat": "image/png",
+            "contentSize": 969180,
+            "@id": "https://doi.org/10.25625/3A5DFL/BL0ZQK",
+            "identifier": "https://doi.org/10.25625/3A5DFL/BL0ZQK",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/139065"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v3.0.017.png",
+            "encodingFormat": "image/png",
+            "contentSize": 917294,
+            "@id": "https://doi.org/10.25625/3A5DFL/IZ9IML",
+            "identifier": "https://doi.org/10.25625/3A5DFL/IZ9IML",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/139079"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v3.0.018.png",
+            "encodingFormat": "image/png",
+            "contentSize": 911725,
+            "@id": "https://doi.org/10.25625/3A5DFL/VJD0PI",
+            "identifier": "https://doi.org/10.25625/3A5DFL/VJD0PI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/139062"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v3.0.019.png",
+            "encodingFormat": "image/png",
+            "contentSize": 898331,
+            "@id": "https://doi.org/10.25625/3A5DFL/3SOWXZ",
+            "identifier": "https://doi.org/10.25625/3A5DFL/3SOWXZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/139078"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v3.0.020.png",
+            "encodingFormat": "image/png",
+            "contentSize": 889039,
+            "@id": "https://doi.org/10.25625/3A5DFL/VGIVCV",
+            "identifier": "https://doi.org/10.25625/3A5DFL/VGIVCV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/139066"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v3.0.021.png",
+            "encodingFormat": "image/png",
+            "contentSize": 364028,
+            "@id": "https://doi.org/10.25625/3A5DFL/4TJX2C",
+            "identifier": "https://doi.org/10.25625/3A5DFL/4TJX2C",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/139076"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v3.0.022.png",
+            "encodingFormat": "image/png",
+            "contentSize": 366645,
+            "@id": "https://doi.org/10.25625/3A5DFL/F0VY7P",
+            "identifier": "https://doi.org/10.25625/3A5DFL/F0VY7P",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/139075"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v3.0.023.png",
+            "encodingFormat": "image/png",
+            "contentSize": 370009,
+            "@id": "https://doi.org/10.25625/3A5DFL/Z09YEF",
+            "identifier": "https://doi.org/10.25625/3A5DFL/Z09YEF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/139071"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v3.0.024.png",
+            "encodingFormat": "image/png",
+            "contentSize": 378846,
+            "@id": "https://doi.org/10.25625/3A5DFL/6IURZT",
+            "identifier": "https://doi.org/10.25625/3A5DFL/6IURZT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/139053"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v3.0.025.png",
+            "encodingFormat": "image/png",
+            "contentSize": 1509224,
+            "@id": "https://doi.org/10.25625/3A5DFL/XRSHUC",
+            "identifier": "https://doi.org/10.25625/3A5DFL/XRSHUC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/139050"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v3.0.026.png",
+            "encodingFormat": "image/png",
+            "contentSize": 1513490,
+            "@id": "https://doi.org/10.25625/3A5DFL/WYYAIU",
+            "identifier": "https://doi.org/10.25625/3A5DFL/WYYAIU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/139059"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v3.0.027.png",
+            "encodingFormat": "image/png",
+            "contentSize": 1501778,
+            "@id": "https://doi.org/10.25625/3A5DFL/UMXE1N",
+            "identifier": "https://doi.org/10.25625/3A5DFL/UMXE1N",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/139051"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v3.0.028.png",
+            "encodingFormat": "image/png",
+            "contentSize": 1467282,
+            "@id": "https://doi.org/10.25625/3A5DFL/DETJTU",
+            "identifier": "https://doi.org/10.25625/3A5DFL/DETJTU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/139083"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v3.0.029.png",
+            "encodingFormat": "image/png",
+            "contentSize": 1035113,
+            "@id": "https://doi.org/10.25625/3A5DFL/SKB8YY",
+            "identifier": "https://doi.org/10.25625/3A5DFL/SKB8YY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/139058"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v3.0.030.png",
+            "encodingFormat": "image/png",
+            "contentSize": 1072850,
+            "@id": "https://doi.org/10.25625/3A5DFL/NZQ5ZM",
+            "identifier": "https://doi.org/10.25625/3A5DFL/NZQ5ZM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/139055"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v3.0.031.png",
+            "encodingFormat": "image/png",
+            "contentSize": 1082336,
+            "@id": "https://doi.org/10.25625/3A5DFL/P044D9",
+            "identifier": "https://doi.org/10.25625/3A5DFL/P044D9",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/139057"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v3.0.032.png",
+            "encodingFormat": "image/png",
+            "contentSize": 1083515,
+            "@id": "https://doi.org/10.25625/3A5DFL/6MLJLD",
+            "identifier": "https://doi.org/10.25625/3A5DFL/6MLJLD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/139061"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v3.0.033.png",
+            "encodingFormat": "image/png",
+            "contentSize": 255024,
+            "@id": "https://doi.org/10.25625/3A5DFL/RJ9EBH",
+            "identifier": "https://doi.org/10.25625/3A5DFL/RJ9EBH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/139074"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v3.0.034.png",
+            "encodingFormat": "image/png",
+            "contentSize": 254574,
+            "@id": "https://doi.org/10.25625/3A5DFL/LX01HR",
+            "identifier": "https://doi.org/10.25625/3A5DFL/LX01HR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/139081"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v3.0.035.png",
+            "encodingFormat": "image/png",
+            "contentSize": 251387,
+            "@id": "https://doi.org/10.25625/3A5DFL/EWIFXV",
+            "identifier": "https://doi.org/10.25625/3A5DFL/EWIFXV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/139060"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v3.0.036.png",
+            "encodingFormat": "image/png",
+            "contentSize": 249279,
+            "@id": "https://doi.org/10.25625/3A5DFL/FLS1MB",
+            "identifier": "https://doi.org/10.25625/3A5DFL/FLS1MB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/159051"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v3.0.037.png",
+            "encodingFormat": "image/png",
+            "contentSize": 248684,
+            "@id": "https://doi.org/10.25625/3A5DFL/VLMZL3",
+            "identifier": "https://doi.org/10.25625/3A5DFL/VLMZL3",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/159052"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL v3.0.038.png",
+            "encodingFormat": "image/png",
+            "contentSize": 245535,
+            "@id": "https://doi.org/10.25625/3A5DFL/KR0ZRR",
+            "identifier": "https://doi.org/10.25625/3A5DFL/KR0ZRR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/159053"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL.001.png",
+            "encodingFormat": "image/png",
+            "contentSize": 970424,
+            "@id": "https://doi.org/10.25625/3A5DFL/UFVVUT",
+            "identifier": "https://doi.org/10.25625/3A5DFL/UFVVUT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/135683"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL.002.png",
+            "encodingFormat": "image/png",
+            "contentSize": 966732,
+            "@id": "https://doi.org/10.25625/3A5DFL/2R8FCV",
+            "identifier": "https://doi.org/10.25625/3A5DFL/2R8FCV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/135681"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL.003.png",
+            "encodingFormat": "image/png",
+            "contentSize": 969557,
+            "@id": "https://doi.org/10.25625/3A5DFL/0W3BFL",
+            "identifier": "https://doi.org/10.25625/3A5DFL/0W3BFL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/135680"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL.004.png",
+            "encodingFormat": "image/png",
+            "contentSize": 973404,
+            "@id": "https://doi.org/10.25625/3A5DFL/KK4HAU",
+            "identifier": "https://doi.org/10.25625/3A5DFL/KK4HAU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/135691"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL.005.png",
+            "encodingFormat": "image/png",
+            "contentSize": 264968,
+            "@id": "https://doi.org/10.25625/3A5DFL/7SSPKR",
+            "identifier": "https://doi.org/10.25625/3A5DFL/7SSPKR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/135690"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL.006.png",
+            "encodingFormat": "image/png",
+            "contentSize": 311284,
+            "@id": "https://doi.org/10.25625/3A5DFL/HLGNX5",
+            "identifier": "https://doi.org/10.25625/3A5DFL/HLGNX5",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/135692"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL.007.png",
+            "encodingFormat": "image/png",
+            "contentSize": 333983,
+            "@id": "https://doi.org/10.25625/3A5DFL/EOLP37",
+            "identifier": "https://doi.org/10.25625/3A5DFL/EOLP37",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/135695"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL.008.png",
+            "encodingFormat": "image/png",
+            "contentSize": 350618,
+            "@id": "https://doi.org/10.25625/3A5DFL/3TTZMG",
+            "identifier": "https://doi.org/10.25625/3A5DFL/3TTZMG",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/135711"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL.009.png",
+            "encodingFormat": "image/png",
+            "contentSize": 727293,
+            "@id": "https://doi.org/10.25625/3A5DFL/ARGHWO",
+            "identifier": "https://doi.org/10.25625/3A5DFL/ARGHWO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/135697"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL.010.png",
+            "encodingFormat": "image/png",
+            "contentSize": 715898,
+            "@id": "https://doi.org/10.25625/3A5DFL/WY9HBA",
+            "identifier": "https://doi.org/10.25625/3A5DFL/WY9HBA",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/135693"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL.011.png",
+            "encodingFormat": "image/png",
+            "contentSize": 712093,
+            "@id": "https://doi.org/10.25625/3A5DFL/W713YS",
+            "identifier": "https://doi.org/10.25625/3A5DFL/W713YS",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/135699"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL.012.png",
+            "encodingFormat": "image/png",
+            "contentSize": 719210,
+            "@id": "https://doi.org/10.25625/3A5DFL/SCRZKU",
+            "identifier": "https://doi.org/10.25625/3A5DFL/SCRZKU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/135678"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL.013.png",
+            "encodingFormat": "image/png",
+            "contentSize": 976598,
+            "@id": "https://doi.org/10.25625/3A5DFL/GPCQCR",
+            "identifier": "https://doi.org/10.25625/3A5DFL/GPCQCR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/135679"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL.014.png",
+            "encodingFormat": "image/png",
+            "contentSize": 992045,
+            "@id": "https://doi.org/10.25625/3A5DFL/6PDGSB",
+            "identifier": "https://doi.org/10.25625/3A5DFL/6PDGSB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/135682"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL.015.png",
+            "encodingFormat": "image/png",
+            "contentSize": 955205,
+            "@id": "https://doi.org/10.25625/3A5DFL/DAXJQC",
+            "identifier": "https://doi.org/10.25625/3A5DFL/DAXJQC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/135684"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL.016.png",
+            "encodingFormat": "image/png",
+            "contentSize": 1093990,
+            "@id": "https://doi.org/10.25625/3A5DFL/F2LS6T",
+            "identifier": "https://doi.org/10.25625/3A5DFL/F2LS6T",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/135709"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL.017.png",
+            "encodingFormat": "image/png",
+            "contentSize": 919067,
+            "@id": "https://doi.org/10.25625/3A5DFL/RXQXPT",
+            "identifier": "https://doi.org/10.25625/3A5DFL/RXQXPT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/135694"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL.018.png",
+            "encodingFormat": "image/png",
+            "contentSize": 914765,
+            "@id": "https://doi.org/10.25625/3A5DFL/VNMXPK",
+            "identifier": "https://doi.org/10.25625/3A5DFL/VNMXPK",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/135689"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL.019.png",
+            "encodingFormat": "image/png",
+            "contentSize": 908104,
+            "@id": "https://doi.org/10.25625/3A5DFL/5ALE7Y",
+            "identifier": "https://doi.org/10.25625/3A5DFL/5ALE7Y",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/135696"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL.020.png",
+            "encodingFormat": "image/png",
+            "contentSize": 902712,
+            "@id": "https://doi.org/10.25625/3A5DFL/TDW8GT",
+            "identifier": "https://doi.org/10.25625/3A5DFL/TDW8GT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/135702"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL.021.png",
+            "encodingFormat": "image/png",
+            "contentSize": 363153,
+            "@id": "https://doi.org/10.25625/3A5DFL/M5ACHQ",
+            "identifier": "https://doi.org/10.25625/3A5DFL/M5ACHQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/135677"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL.022.png",
+            "encodingFormat": "image/png",
+            "contentSize": 369759,
+            "@id": "https://doi.org/10.25625/3A5DFL/GPZ1ZA",
+            "identifier": "https://doi.org/10.25625/3A5DFL/GPZ1ZA",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/135706"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL.023.png",
+            "encodingFormat": "image/png",
+            "contentSize": 373017,
+            "@id": "https://doi.org/10.25625/3A5DFL/XSBP0I",
+            "identifier": "https://doi.org/10.25625/3A5DFL/XSBP0I",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/135701"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL.024.png",
+            "encodingFormat": "image/png",
+            "contentSize": 380868,
+            "@id": "https://doi.org/10.25625/3A5DFL/VGLH4J",
+            "identifier": "https://doi.org/10.25625/3A5DFL/VGLH4J",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/135705"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL.025.png",
+            "encodingFormat": "image/png",
+            "contentSize": 1517304,
+            "@id": "https://doi.org/10.25625/3A5DFL/07ONJC",
+            "identifier": "https://doi.org/10.25625/3A5DFL/07ONJC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/135708"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL.026.png",
+            "encodingFormat": "image/png",
+            "contentSize": 1521285,
+            "@id": "https://doi.org/10.25625/3A5DFL/PJMKKU",
+            "identifier": "https://doi.org/10.25625/3A5DFL/PJMKKU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/135710"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL.027.png",
+            "encodingFormat": "image/png",
+            "contentSize": 1506811,
+            "@id": "https://doi.org/10.25625/3A5DFL/42QPLI",
+            "identifier": "https://doi.org/10.25625/3A5DFL/42QPLI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/135703"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL.028.png",
+            "encodingFormat": "image/png",
+            "contentSize": 1493136,
+            "@id": "https://doi.org/10.25625/3A5DFL/2WRZNY",
+            "identifier": "https://doi.org/10.25625/3A5DFL/2WRZNY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/135688"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL.029.png",
+            "encodingFormat": "image/png",
+            "contentSize": 1050723,
+            "@id": "https://doi.org/10.25625/3A5DFL/BBCHXB",
+            "identifier": "https://doi.org/10.25625/3A5DFL/BBCHXB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/135686"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL.030.png",
+            "encodingFormat": "image/png",
+            "contentSize": 939383,
+            "@id": "https://doi.org/10.25625/3A5DFL/OY7OYM",
+            "identifier": "https://doi.org/10.25625/3A5DFL/OY7OYM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/135685"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL.031.png",
+            "encodingFormat": "image/png",
+            "contentSize": 1074388,
+            "@id": "https://doi.org/10.25625/3A5DFL/Y9R4QQ",
+            "identifier": "https://doi.org/10.25625/3A5DFL/Y9R4QQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/135700"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL.032.png",
+            "encodingFormat": "image/png",
+            "contentSize": 963916,
+            "@id": "https://doi.org/10.25625/3A5DFL/VPIVLM",
+            "identifier": "https://doi.org/10.25625/3A5DFL/VPIVLM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/135698"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL.033.png",
+            "encodingFormat": "image/png",
+            "contentSize": 244357,
+            "@id": "https://doi.org/10.25625/3A5DFL/QAEIVE",
+            "identifier": "https://doi.org/10.25625/3A5DFL/QAEIVE",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/135707"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL.034.png",
+            "encodingFormat": "image/png",
+            "contentSize": 243770,
+            "@id": "https://doi.org/10.25625/3A5DFL/1DFQXO",
+            "identifier": "https://doi.org/10.25625/3A5DFL/1DFQXO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/135687"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL.035.png",
+            "encodingFormat": "image/png",
+            "contentSize": 240684,
+            "@id": "https://doi.org/10.25625/3A5DFL/LEYHZA",
+            "identifier": "https://doi.org/10.25625/3A5DFL/LEYHZA",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/135704"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_MC_a_survey.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 5534,
+            "@id": "https://doi.org/10.25625/3A5DFL/JU1ZOC",
+            "identifier": "https://doi.org/10.25625/3A5DFL/JU1ZOC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270233"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_MC_b_survey.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 2599,
+            "@id": "https://doi.org/10.25625/3A5DFL/OH7Z1M",
+            "identifier": "https://doi.org/10.25625/3A5DFL/OH7Z1M",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270234"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_MC_c_survey.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 4192,
+            "@id": "https://doi.org/10.25625/3A5DFL/ECR6EG",
+            "identifier": "https://doi.org/10.25625/3A5DFL/ECR6EG",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270235"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL4_MC_d_survey.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 5047,
+            "@id": "https://doi.org/10.25625/3A5DFL/FKZTIA",
+            "identifier": "https://doi.org/10.25625/3A5DFL/FKZTIA",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270236"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "p1el_a_mc_testing.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 10561,
+            "@id": "https://doi.org/10.25625/3A5DFL/2PL1OF",
+            "identifier": "https://doi.org/10.25625/3A5DFL/2PL1OF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270304"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "p1el_a_mc_training.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 14421,
+            "@id": "https://doi.org/10.25625/3A5DFL/WWSXH6",
+            "identifier": "https://doi.org/10.25625/3A5DFL/WWSXH6",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270301"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "p1el_b_mc_testing.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 10561,
+            "@id": "https://doi.org/10.25625/3A5DFL/NXN8MR",
+            "identifier": "https://doi.org/10.25625/3A5DFL/NXN8MR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270300"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "p1el_b_mc_training.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 14421,
+            "@id": "https://doi.org/10.25625/3A5DFL/YPRHJB",
+            "identifier": "https://doi.org/10.25625/3A5DFL/YPRHJB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270297"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "p1el_c_mc_testing.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 10561,
+            "@id": "https://doi.org/10.25625/3A5DFL/GHEDNV",
+            "identifier": "https://doi.org/10.25625/3A5DFL/GHEDNV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270309"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "p1el_c_mc_training.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 14421,
+            "@id": "https://doi.org/10.25625/3A5DFL/QXQEMU",
+            "identifier": "https://doi.org/10.25625/3A5DFL/QXQEMU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270298"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "p1el_d_mc_testing.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 10561,
+            "@id": "https://doi.org/10.25625/3A5DFL/PHFPTG",
+            "identifier": "https://doi.org/10.25625/3A5DFL/PHFPTG",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270295"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "p1el_d_mc_training.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 14421,
+            "@id": "https://doi.org/10.25625/3A5DFL/FYPHCZ",
+            "identifier": "https://doi.org/10.25625/3A5DFL/FYPHCZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270307"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL_testing_a.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 10597,
+            "@id": "https://doi.org/10.25625/3A5DFL/MGRFZK",
+            "identifier": "https://doi.org/10.25625/3A5DFL/MGRFZK",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270302"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL_testing_b.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 10597,
+            "@id": "https://doi.org/10.25625/3A5DFL/0VCZQF",
+            "identifier": "https://doi.org/10.25625/3A5DFL/0VCZQF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270303"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL_testing_c.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 10597,
+            "@id": "https://doi.org/10.25625/3A5DFL/4LCCGJ",
+            "identifier": "https://doi.org/10.25625/3A5DFL/4LCCGJ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270296"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL_testing_d.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 10597,
+            "@id": "https://doi.org/10.25625/3A5DFL/HQSUBD",
+            "identifier": "https://doi.org/10.25625/3A5DFL/HQSUBD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270306"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL_training1_a.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 17625,
+            "@id": "https://doi.org/10.25625/3A5DFL/QPDYKO",
+            "identifier": "https://doi.org/10.25625/3A5DFL/QPDYKO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270305"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL_training1_b.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 17625,
+            "@id": "https://doi.org/10.25625/3A5DFL/O7VCHG",
+            "identifier": "https://doi.org/10.25625/3A5DFL/O7VCHG",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270310"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL_training1_c.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 17625,
+            "@id": "https://doi.org/10.25625/3A5DFL/LLGU6V",
+            "identifier": "https://doi.org/10.25625/3A5DFL/LLGU6V",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270299"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1EL_training1_d.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 17625,
+            "@id": "https://doi.org/10.25625/3A5DFL/5G9G9H",
+            "identifier": "https://doi.org/10.25625/3A5DFL/5G9G9H",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270308"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1_EL_Links.txt",
+            "encodingFormat": "text/plain",
+            "contentSize": 428,
+            "@id": "https://doi.org/10.25625/3A5DFL/6DVSX5",
+            "identifier": "https://doi.org/10.25625/3A5DFL/6DVSX5",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270257"
+        }
+    ],
+    "license_title": "Creative Commons Attribution 4.0 International",
+    "subjects": [
+        "Arts and Humanities"
+    ],
+    "publications": [
+        {}
+    ]
+}

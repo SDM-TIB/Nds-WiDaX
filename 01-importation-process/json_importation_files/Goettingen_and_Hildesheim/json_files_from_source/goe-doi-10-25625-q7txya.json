@@ -1,0 +1,138 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/Q7TXYA",
+    "identifier": "https://doi.org/10.25625/Q7TXYA",
+    "name": "Replication package for paper \"Voluntary Sustainability Standards and Economic and Ecological Outcomes - Panel Evidence from Rwanda\u2019s Coffee Sector\"",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Marlene Yu Lilin",
+            "familyName": "W\u00e4tzold",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "University of G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0009-0007-6408-437X",
+            "@id": "https://orcid.org/0009-0007-6408-437X",
+            "identifier": "https://orcid.org/0009-0007-6408-437X",
+            "name": "W\u00e4tzold, Marlene Yu Lilin"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Marlene Yu Lilin",
+            "familyName": "W\u00e4tzold",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "University of G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0009-0007-6408-437X",
+            "@id": "https://orcid.org/0009-0007-6408-437X",
+            "identifier": "https://orcid.org/0009-0007-6408-437X",
+            "name": "W\u00e4tzold, Marlene Yu Lilin"
+        }
+    ],
+    "datePublished": "2026-10-20",
+    "dateModified": "2026-10-20",
+    "version": "1",
+    "description": "This is the replication package to the paper \"Voluntary Sustainability Standards and Economic and Ecological Outcomes - Panel Evidence from Rwanda\u2019s Coffee Sector\" published in World Development DOI: https://doi.org/10.1016/j.worlddev.2026.107602 Voluntary sustainability standards (VSS) promise consumers that certified products are produced under sustainable conditions. While the literature assessing the effects of VSS has expanded considerably, most studies rely on cross-sectional data, thereby providing only a snapshot in time, and focus on single sustainability dimensions, limiting our understanding of whether improvements in one dimension are accompanied by unintended negative effects in another. Moreover, little is known about the extent to which VSS duration influences outcomes, even though sustainability-related improvements may take time to materialize. Our study addresses these gaps using a three-wave panel dataset from Rwanda\u2019s coffee sector to examine how VSS and their duration are associated with economic and ecological outcomes. We distinguish between state and civil-society VSS, which are developed and monitored by organizations such as governments or NGOs, and industry VSS, which include both company-owned standards and multi-stakeholder initiatives with strong industry involvement. We combine household-, buyer-, and plot-level data and draw on a unique dataset of 844 households, 102 plots and 48 coffee buyers. We find that only state and civil-society certification is positively associated with economic outcomes such as coffee yield, prices, profits and returns to land, while longer certification duration under both VSS types is associated with improvements in most economic outcomes. Ecological results are mixed. While state and civil-society certification and its duration are positively associated with shade tree outcomes, we do not observe similar associations for industry VSS. For both schemes, we find no positive associations with animal diversity outcomes. The findings highlight that VSS should be understood as a long-term process in which sustainability improvements materialize gradually. They also point to current limitations in the ability of VSS to achieve environmental objectives, particularly under industry VSS. More broadly, our findings emphasize the importance of considering time dynamics and multiple sustainability dimensions when assessing VSS effectiveness.",
+    "keywords": [
+        "Agricultural Sciences",
+        "Social Sciences"
+    ],
+    "license": "http://creativecommons.org/licenses/by-nc/4.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "ecological_data_10.05.26.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 71125,
+            "@id": "https://doi.org/10.25625/Q7TXYA/GFFTHT",
+            "identifier": "https://doi.org/10.25625/Q7TXYA/GFFTHT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/267364"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "economic_data_10.05.26.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 742811,
+            "@id": "https://doi.org/10.25625/Q7TXYA/66HXI6",
+            "identifier": "https://doi.org/10.25625/Q7TXYA/66HXI6",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/267367"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "fullpanel_with_biprobit_weights_13.08.26.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 1383512,
+            "@id": "https://doi.org/10.25625/Q7TXYA/JAPBP9",
+            "identifier": "https://doi.org/10.25625/Q7TXYA/JAPBP9",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/267365"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Instructions.docx",
+            "encodingFormat": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+            "contentSize": 12871,
+            "@id": "https://doi.org/10.25625/Q7TXYA/DB03ZS",
+            "identifier": "https://doi.org/10.25625/Q7TXYA/DB03ZS",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/267368"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "IPW CRE estimations revised.R",
+            "encodingFormat": "type/x-r-syntax",
+            "contentSize": 14994,
+            "@id": "https://doi.org/10.25625/Q7TXYA/B0ZIR5",
+            "identifier": "https://doi.org/10.25625/Q7TXYA/B0ZIR5",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/267361"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Replication package ecol_final.do",
+            "encodingFormat": "application/x-stata-syntax",
+            "contentSize": 24110,
+            "@id": "https://doi.org/10.25625/Q7TXYA/T2PBET",
+            "identifier": "https://doi.org/10.25625/Q7TXYA/T2PBET",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/267362"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Replication package economic_final.do",
+            "encodingFormat": "application/x-stata-syntax",
+            "contentSize": 41296,
+            "@id": "https://doi.org/10.25625/Q7TXYA/0FZ93F",
+            "identifier": "https://doi.org/10.25625/Q7TXYA/0FZ93F",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/267369"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "weights_sw_biprobit_13.08.26.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 1231337,
+            "@id": "https://doi.org/10.25625/Q7TXYA/DHLZFE",
+            "identifier": "https://doi.org/10.25625/Q7TXYA/DHLZFE",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/267363"
+        }
+    ],
+    "license_title": "Creative Commons Attribution-NonCommercial 4.0 International",
+    "subjects": [
+        "Agricultural Sciences",
+        "Social Sciences"
+    ]
+}

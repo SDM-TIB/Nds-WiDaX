@@ -1,0 +1,288 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/4TXX72",
+    "identifier": "https://doi.org/10.25625/4TXX72",
+    "name": "Xanthium_sect_Xanthium_subsect_Campylorrhyncha",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Eleonora",
+            "familyName": "Manzo",
+            "name": "Manzo, Eleonora"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Eleonora",
+            "familyName": "Manzo",
+            "name": "Manzo, Eleonora"
+        }
+    ],
+    "datePublished": "2026-05-09",
+    "dateModified": "2026-11-15",
+    "version": "2",
+    "description": "Chloroplast fasta alignment of Xanthium orientale and Xanthium cavanillesii",
+    "keywords": [
+        "Earth and Environmental Sciences"
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "bpp.ctl",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 9625,
+            "description": "BPP control file ",
+            "@id": "https://doi.org/10.25625/4TXX72/IKDIRI",
+            "identifier": "https://doi.org/10.25625/4TXX72/IKDIRI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271958"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "californicum_con_campestre.str",
+            "encodingFormat": "application/vnd.pg.format",
+            "contentSize": 81978,
+            "@id": "https://doi.org/10.25625/4TXX72/I9K5NV",
+            "identifier": "https://doi.org/10.25625/4TXX72/I9K5NV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271961"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "californicum_con_campestre.str.geno",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 16160,
+            "@id": "https://doi.org/10.25625/4TXX72/KIN654",
+            "identifier": "https://doi.org/10.25625/4TXX72/KIN654",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271963"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "cav.geno",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 32592,
+            "@id": "https://doi.org/10.25625/4TXX72/S3ZCNF",
+            "identifier": "https://doi.org/10.25625/4TXX72/S3ZCNF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271950"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "cavanillesii.str",
+            "encodingFormat": "application/vnd.pg.format",
+            "contentSize": 64878,
+            "@id": "https://doi.org/10.25625/4TXX72/M5BMYC",
+            "identifier": "https://doi.org/10.25625/4TXX72/M5BMYC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271955"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "chinense.str",
+            "encodingFormat": "application/vnd.pg.format",
+            "contentSize": 176447,
+            "@id": "https://doi.org/10.25625/4TXX72/CSVYSF",
+            "identifier": "https://doi.org/10.25625/4TXX72/CSVYSF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271954"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "chinense.str.geno",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 36952,
+            "@id": "https://doi.org/10.25625/4TXX72/A6YTOB",
+            "identifier": "https://doi.org/10.25625/4TXX72/A6YTOB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271965"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "concatenated_nuclear_alignment.fasta",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 55218747,
+            "@id": "https://doi.org/10.25625/4TXX72/MS8K2N",
+            "identifier": "https://doi.org/10.25625/4TXX72/MS8K2N",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271952"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "cpDNA_alignment.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 20161074,
+            "@id": "https://doi.org/10.25625/4TXX72/OSJXUT",
+            "identifier": "https://doi.org/10.25625/4TXX72/OSJXUT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271959"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Fasta_to_Structure_File_IntegerCodes_iupac.str",
+            "encodingFormat": "application/vnd.pg.format",
+            "contentSize": 649129,
+            "@id": "https://doi.org/10.25625/4TXX72/O9FLXJ",
+            "identifier": "https://doi.org/10.25625/4TXX72/O9FLXJ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271953"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Fasta_to_Structure_File_IntegerCodes_iupac.str.geno",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 57696,
+            "description": "Structure to geno converted file",
+            "@id": "https://doi.org/10.25625/4TXX72/BWH2PZ",
+            "identifier": "https://doi.org/10.25625/4TXX72/BWH2PZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271949"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "gis_data_bioclimatic_variables.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 16672,
+            "@id": "https://doi.org/10.25625/4TXX72/KMYQEH",
+            "identifier": "https://doi.org/10.25625/4TXX72/KMYQEH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271968"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "individual_burs_morphometrics_values.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 48656,
+            "@id": "https://doi.org/10.25625/4TXX72/VTC0L1",
+            "identifier": "https://doi.org/10.25625/4TXX72/VTC0L1",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271969"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Individual_means_morphometry.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 11984,
+            "@id": "https://doi.org/10.25625/4TXX72/E9UIEK",
+            "identifier": "https://doi.org/10.25625/4TXX72/E9UIEK",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271970"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "orientale.str",
+            "encodingFormat": "application/vnd.pg.format",
+            "contentSize": 513783,
+            "@id": "https://doi.org/10.25625/4TXX72/7JMEWX",
+            "identifier": "https://doi.org/10.25625/4TXX72/7JMEWX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271948"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "orientale.str.geno",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 176398,
+            "@id": "https://doi.org/10.25625/4TXX72/GTZIW6",
+            "identifier": "https://doi.org/10.25625/4TXX72/GTZIW6",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271962"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "orientale_californicum_campestre.str",
+            "encodingFormat": "application/vnd.pg.format",
+            "contentSize": 595733,
+            "@id": "https://doi.org/10.25625/4TXX72/Q21DIE",
+            "identifier": "https://doi.org/10.25625/4TXX72/Q21DIE",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271956"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "orientale_californicum_campestre.str.geno",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 227630,
+            "@id": "https://doi.org/10.25625/4TXX72/R2HSCZ",
+            "identifier": "https://doi.org/10.25625/4TXX72/R2HSCZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271951"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "orientale_con_californicum.str",
+            "encodingFormat": "application/vnd.pg.format",
+            "contentSize": 584271,
+            "@id": "https://doi.org/10.25625/4TXX72/1VPYFB",
+            "identifier": "https://doi.org/10.25625/4TXX72/1VPYFB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271957"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "orientale_con_californicum.str.geno",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 221796,
+            "@id": "https://doi.org/10.25625/4TXX72/GWIUJL",
+            "identifier": "https://doi.org/10.25625/4TXX72/GWIUJL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271964"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Paralog_aware_reference_Xanthium_italicum.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 769045,
+            "description": "Xanthium italicum\nParalog-aware reference\n2504 loci",
+            "@id": "https://doi.org/10.25625/4TXX72/ZOVSB9",
+            "identifier": "https://doi.org/10.25625/4TXX72/ZOVSB9",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/167402"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "pops.imap.txt",
+            "encodingFormat": "text/plain",
+            "contentSize": 8550,
+            "description": "BPP Species assignment",
+            "@id": "https://doi.org/10.25625/4TXX72/GPNVTN",
+            "identifier": "https://doi.org/10.25625/4TXX72/GPNVTN",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271960"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_sNMF_script.R",
+            "encodingFormat": "type/x-r-syntax",
+            "contentSize": 13445,
+            "@id": "https://doi.org/10.25625/4TXX72/ZDSDB6",
+            "identifier": "https://doi.org/10.25625/4TXX72/ZDSDB6",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271947"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "snp_clean.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 199278,
+            "@id": "https://doi.org/10.25625/4TXX72/77EM90",
+            "identifier": "https://doi.org/10.25625/4TXX72/77EM90",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271967"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Xori_cavanillesii_X358_fastplast_FULLCP.fsa",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 151445,
+            "@id": "https://doi.org/10.25625/4TXX72/QTBAFI",
+            "identifier": "https://doi.org/10.25625/4TXX72/QTBAFI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/138769"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Xori_orientale_X357_fastplast_FULLCP.fsa",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 151585,
+            "@id": "https://doi.org/10.25625/4TXX72/PKFSMC",
+            "identifier": "https://doi.org/10.25625/4TXX72/PKFSMC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/138768"
+        }
+    ],
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Earth and Environmental Sciences"
+    ]
+}

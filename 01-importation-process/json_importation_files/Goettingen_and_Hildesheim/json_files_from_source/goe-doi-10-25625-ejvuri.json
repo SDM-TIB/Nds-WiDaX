@@ -1,0 +1,119 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/EJVURI",
+    "identifier": "https://doi.org/10.25625/EJVURI",
+    "name": "Data for: SimDyn: A Software Package for Spin Dynamics Simulations of ENDOR Spectra",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Annemarie",
+            "familyName": "Kehl",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Max Planck Institute for Multidisciplinary Sciences"
+            },
+            "sameAs": "https://orcid.org/0000-0002-6105-8252",
+            "@id": "https://orcid.org/0000-0002-6105-8252",
+            "identifier": "https://orcid.org/0000-0002-6105-8252",
+            "name": "Kehl, Annemarie"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Marina",
+            "familyName": "Bennati",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Max Planck Institute for Multidisciplinary Sciences"
+            },
+            "sameAs": "https://orcid.org/0000-0001-6784-7845",
+            "@id": "https://orcid.org/0000-0001-6784-7845",
+            "identifier": "https://orcid.org/0000-0001-6784-7845",
+            "name": "Bennati, Marina"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Annemarie",
+            "familyName": "Kehl",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Max Planck Institute for Multidisciplinary Sciences"
+            },
+            "sameAs": "https://orcid.org/0000-0002-6105-8252",
+            "@id": "https://orcid.org/0000-0002-6105-8252",
+            "identifier": "https://orcid.org/0000-0002-6105-8252",
+            "name": "Kehl, Annemarie"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Marina",
+            "familyName": "Bennati",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Max Planck Institute for Multidisciplinary Sciences"
+            },
+            "sameAs": "https://orcid.org/0000-0001-6784-7845",
+            "@id": "https://orcid.org/0000-0001-6784-7845",
+            "identifier": "https://orcid.org/0000-0001-6784-7845",
+            "name": "Bennati, Marina"
+        }
+    ],
+    "datePublished": "2026-10-17",
+    "dateModified": "2026-10-17",
+    "version": "1",
+    "description": "Data used for the Paper: \"SimDyn: A Software Package for Spin Dynamics Simulations of ENDOR Spectra\"",
+    "keywords": [
+        "Chemistry",
+        "Computer and Information Science",
+        "Physics"
+    ],
+    "citation": [
+        {
+            "@type": "CreativeWork",
+            "name": "\"SimDyn: A software package for spin dynamics simulations of ENDOR spectra\"",
+            "@id": "https://doi.org/10.1016/j.jmr.2026.108180",
+            "identifier": "https://doi.org/10.1016/j.jmr.2026.108180",
+            "url": "https://doi.org/10.1016/j.jmr.2026.108180"
+        }
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "Kehl_et_al_SimDyn_2026.tar",
+            "encodingFormat": "application/x-tar",
+            "contentSize": 2813240,
+            "description": "data used for the publication",
+            "@id": "https://doi.org/10.25625/EJVURI/ERXZHQ",
+            "identifier": "https://doi.org/10.25625/EJVURI/ERXZHQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/267348"
+        }
+    ],
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Chemistry",
+        "Computer and Information Science",
+        "Physics"
+    ],
+    "publications": [
+        {
+            "citation": "\"SimDyn: A software package for spin dynamics simulations of ENDOR spectra\"",
+            "url": "https://doi.org/10.1016/j.jmr.2026.108180"
+        }
+    ]
+}

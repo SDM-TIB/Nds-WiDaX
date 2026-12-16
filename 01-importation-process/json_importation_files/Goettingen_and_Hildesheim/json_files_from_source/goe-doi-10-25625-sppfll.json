@@ -1,0 +1,86 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/SPPFLL",
+    "identifier": "https://doi.org/10.25625/SPPFLL",
+    "name": "Minimal data set for \"Learning dispositions as a lens for teaching socioscientific issues: Attitudes of university biology students towards animal experimentation\"",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Jacqueline",
+            "familyName": "Dischereit",
+            "name": "Dischereit, Jacqueline"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Susanne",
+            "familyName": "B\u00f6geholz",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Biology Education, Georg-August-University G\u00f6ttingen"
+            },
+            "name": "B\u00f6geholz, Susanne"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Jacqueline",
+            "familyName": "Dischereit",
+            "name": "Dischereit, Jacqueline"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Susanne",
+            "familyName": "B\u00f6geholz",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Biology Education, Georg-August-University G\u00f6ttingen"
+            },
+            "name": "B\u00f6geholz, Susanne"
+        }
+    ],
+    "datePublished": "2026-08-31",
+    "dateModified": "2026-08-31",
+    "version": "1",
+    "description": "Minimal data set for \"Learning dispositions as a lens for teaching socioscientific issues: Attitudes of university biology students towards animal experimentation\" N = 503",
+    "keywords": [
+        "Social Sciences"
+    ],
+    "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "funder": [
+        {
+            "@type": "Organization",
+            "name": "Deutsche Forschungsgemeinschaft DFG"
+        }
+    ],
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "minimal_dataset_PLOS_ONE_attitudes.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 2476,
+            "description": "This is the minimal dataset for \"Learning dispositions as a lens for teaching socioscientific issues: Attitudes of university biology students towards animal experimentation\"",
+            "@id": "https://doi.org/10.25625/SPPFLL/PPRADY",
+            "identifier": "https://doi.org/10.25625/SPPFLL/PPRADY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218414"
+        }
+    ],
+    "license_title": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International",
+    "subjects": [
+        "Social Sciences"
+    ]
+}

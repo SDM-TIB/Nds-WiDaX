@@ -1,0 +1,207 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/OQTX9W",
+    "identifier": "https://doi.org/10.25625/OQTX9W",
+    "name": "Replication Data for: Assessing the Robustness of ALS-Derived Forest Structural Metrics: Effects of leaf condition and Point Density in a Central European Temperate Forest",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Svenja",
+            "familyName": "Dobelmann",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "University of Applied Sciences and Arts Hildesheim/Holzminden/G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0009-0001-1362-4555",
+            "@id": "https://orcid.org/0009-0001-1362-4555",
+            "identifier": "https://orcid.org/0009-0001-1362-4555",
+            "name": "Dobelmann, Svenja"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Florian",
+            "familyName": "Franz",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Nordwestdeutsche Forstliche Versuchsanstalt"
+            },
+            "sameAs": "https://orcid.org/0009-0001-3186-507X",
+            "@id": "https://orcid.org/0009-0001-3186-507X",
+            "identifier": "https://orcid.org/0009-0001-3186-507X",
+            "name": "Florian Franz"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Jens",
+            "familyName": "Wiesehahn",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Nordwestdeutsche Forstliche Versuchsanstalt"
+            },
+            "sameAs": "https://orcid.org/0000-0002-4482-3012",
+            "@id": "https://orcid.org/0000-0002-4482-3012",
+            "identifier": "https://orcid.org/0000-0002-4482-3012",
+            "name": "Jens Wiesehahn"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Phillip",
+            "familyName": "lip Becksch\u00e4fer",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Nordwestdeutsche Forstliche Versuchsanstalt"
+            },
+            "sameAs": "https://orcid.org/0000-0003-1728-724X",
+            "@id": "https://orcid.org/0000-0003-1728-724X",
+            "identifier": "https://orcid.org/0000-0003-1728-724X",
+            "name": "Dr. Phillip Becksch\u00e4fer"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Paul",
+            "familyName": " Dr. Paul Magdon",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "University of Applied Sciences and Arts Hildesheim/Holzminden/G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0003-3777-5478",
+            "@id": "https://orcid.org/0000-0003-3777-5478",
+            "identifier": "https://orcid.org/0000-0003-3777-5478",
+            "name": "Prof. Dr. Paul Magdon"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Svenja",
+            "familyName": "Dobelmann",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "University of Applied Sciences and Arts Hildesheim/Holzminden/G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0009-0001-1362-4555",
+            "@id": "https://orcid.org/0009-0001-1362-4555",
+            "identifier": "https://orcid.org/0009-0001-1362-4555",
+            "name": "Dobelmann, Svenja"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Florian",
+            "familyName": "Franz",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Nordwestdeutsche Forstliche Versuchsanstalt"
+            },
+            "sameAs": "https://orcid.org/0009-0001-3186-507X",
+            "@id": "https://orcid.org/0009-0001-3186-507X",
+            "identifier": "https://orcid.org/0009-0001-3186-507X",
+            "name": "Florian Franz"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Jens",
+            "familyName": "Wiesehahn",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Nordwestdeutsche Forstliche Versuchsanstalt"
+            },
+            "sameAs": "https://orcid.org/0000-0002-4482-3012",
+            "@id": "https://orcid.org/0000-0002-4482-3012",
+            "identifier": "https://orcid.org/0000-0002-4482-3012",
+            "name": "Jens Wiesehahn"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Phillip",
+            "familyName": "lip Becksch\u00e4fer",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Nordwestdeutsche Forstliche Versuchsanstalt"
+            },
+            "sameAs": "https://orcid.org/0000-0003-1728-724X",
+            "@id": "https://orcid.org/0000-0003-1728-724X",
+            "identifier": "https://orcid.org/0000-0003-1728-724X",
+            "name": "Dr. Phillip Becksch\u00e4fer"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Paul",
+            "familyName": " Dr. Paul Magdon",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "University of Applied Sciences and Arts Hildesheim/Holzminden/G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0003-3777-5478",
+            "@id": "https://orcid.org/0000-0003-3777-5478",
+            "identifier": "https://orcid.org/0000-0003-3777-5478",
+            "name": "Prof. Dr. Paul Magdon"
+        }
+    ],
+    "datePublished": "2026-10-21",
+    "dateModified": "2026-10-21",
+    "version": "1",
+    "description": "dataset for the publication \"Assessing the Robustness of ALS-Derived Forest Structural Metrics: Effects of leaf condition and Point Density in a Central European Temperate Forest\". Contains the calculated ABA Metrics for leaf-on and leaf-off conditions for three pulse densities (20, 10, 4 pls/m^2) and the necessary metadata to run the analysis: sample selection and tree species raster layer. See github repository: https://github.com/GISLAB-HAWK/LeafOn_vs_LeafOff_ALS_Metrics",
+    "keywords": [
+        "Earth and Environmental Sciences"
+    ],
+    "citation": [
+        {
+            "@type": "CreativeWork",
+            "name": "TBA"
+        }
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "metadata.tar",
+            "encodingFormat": "application/x-tar",
+            "contentSize": 170496,
+            "description": "Metadata including dominant leaf-type information from Copernicus Land Monitoring Service and a list with the selection of sampled raster pixels. ",
+            "@id": "https://doi.org/10.25625/OQTX9W/IVIHV7",
+            "identifier": "https://doi.org/10.25625/OQTX9W/IVIHV7",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/267378"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "metrics_leafoff_2024.tar",
+            "encodingFormat": "application/x-tar",
+            "contentSize": 153227776,
+            "@id": "https://doi.org/10.25625/OQTX9W/O09D5B",
+            "identifier": "https://doi.org/10.25625/OQTX9W/O09D5B",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/192034"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "metrics_leafon_2023.tar",
+            "encodingFormat": "application/x-tar",
+            "contentSize": 234856960,
+            "@id": "https://doi.org/10.25625/OQTX9W/WFE5OM",
+            "identifier": "https://doi.org/10.25625/OQTX9W/WFE5OM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/192033"
+        }
+    ],
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Earth and Environmental Sciences"
+    ],
+    "publications": [
+        {
+            "citation": "TBA"
+        }
+    ]
+}

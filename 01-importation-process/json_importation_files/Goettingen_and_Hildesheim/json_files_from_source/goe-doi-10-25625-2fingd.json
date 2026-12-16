@@ -1,0 +1,68 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/2FINGD",
+    "identifier": "https://doi.org/10.25625/2FINGD",
+    "name": "aa_models_cdmd_refined",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Maxim",
+            "familyName": "Igaev",
+            "name": "Igaev, Maxim"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Maxim",
+            "familyName": "Igaev",
+            "name": "Igaev, Maxim"
+        }
+    ],
+    "datePublished": "2026-09-22",
+    "dateModified": "2026-09-22",
+    "version": "1",
+    "description": "Initial all-atom coordinates of the microtubule lattice and the Dam1c ring.",
+    "keywords": [
+        "Physics"
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "aa_model_cdmd_refined_dam1c_ring.pdb",
+            "encodingFormat": "application/vnd.palm",
+            "contentSize": 13291035,
+            "@id": "https://doi.org/10.25625/2FINGD/CCUQLR",
+            "identifier": "https://doi.org/10.25625/2FINGD/CCUQLR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/257906"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "aa_model_cdmd_refined_gdp_mt_13pf.pdb",
+            "encodingFormat": "application/vnd.palm",
+            "contentSize": 42537206,
+            "@id": "https://doi.org/10.25625/2FINGD/TQDO10",
+            "identifier": "https://doi.org/10.25625/2FINGD/TQDO10",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/257907"
+        }
+    ],
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Physics"
+    ]
+}

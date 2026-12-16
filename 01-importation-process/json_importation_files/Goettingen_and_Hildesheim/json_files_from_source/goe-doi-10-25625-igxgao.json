@@ -1,0 +1,165 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/IGXGAO",
+    "identifier": "https://doi.org/10.25625/IGXGAO",
+    "name": "Experimental Pickett Fits of 2,4-dichlorobenzyl alcohol and 2,4-difluorobenzyl alcohol",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Jannes N.",
+            "familyName": "Hasselhorn",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institut f\u00fcr Physikalische Chemie, Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0009-0008-6060-7505",
+            "@id": "https://orcid.org/0009-0008-6060-7505",
+            "identifier": "https://orcid.org/0009-0008-6060-7505",
+            "name": "Hasselhorn, Jannes N."
+        },
+        {
+            "@type": "Person",
+            "givenName": "Elisabeth",
+            "familyName": "Sennert",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institut f\u00fcr Physikalische Chemie, Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0002-1466-4647",
+            "@id": "https://orcid.org/0000-0002-1466-4647",
+            "identifier": "https://orcid.org/0000-0002-1466-4647",
+            "name": "Sennert, Elisabeth"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Martin A.",
+            "familyName": "Suhm",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institut f\u00fcr Physikalische Chemie, Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0001-8841-7705",
+            "@id": "https://orcid.org/0000-0001-8841-7705",
+            "identifier": "https://orcid.org/0000-0001-8841-7705",
+            "name": "Suhm, Martin A."
+        },
+        {
+            "@type": "Person",
+            "givenName": "Daniel A.",
+            "familyName": "Obenchain",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institut f\u00fcr Physikalische Chemie, Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0001-5533-1163",
+            "@id": "https://orcid.org/0000-0001-5533-1163",
+            "identifier": "https://orcid.org/0000-0001-5533-1163",
+            "name": "Obenchain, Daniel A."
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Jannes N.",
+            "familyName": "Hasselhorn",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institut f\u00fcr Physikalische Chemie, Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0009-0008-6060-7505",
+            "@id": "https://orcid.org/0009-0008-6060-7505",
+            "identifier": "https://orcid.org/0009-0008-6060-7505",
+            "name": "Hasselhorn, Jannes N."
+        },
+        {
+            "@type": "Person",
+            "givenName": "Elisabeth",
+            "familyName": "Sennert",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institut f\u00fcr Physikalische Chemie, Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0002-1466-4647",
+            "@id": "https://orcid.org/0000-0002-1466-4647",
+            "identifier": "https://orcid.org/0000-0002-1466-4647",
+            "name": "Sennert, Elisabeth"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Martin A.",
+            "familyName": "Suhm",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institut f\u00fcr Physikalische Chemie, Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0001-8841-7705",
+            "@id": "https://orcid.org/0000-0001-8841-7705",
+            "identifier": "https://orcid.org/0000-0001-8841-7705",
+            "name": "Suhm, Martin A."
+        },
+        {
+            "@type": "Person",
+            "givenName": "Daniel A.",
+            "familyName": "Obenchain",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institut f\u00fcr Physikalische Chemie, Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0001-5533-1163",
+            "@id": "https://orcid.org/0000-0001-5533-1163",
+            "identifier": "https://orcid.org/0000-0001-5533-1163",
+            "name": "Obenchain, Daniel A."
+        }
+    ],
+    "datePublished": "2026-11-04",
+    "dateModified": "2026-11-04",
+    "version": "1",
+    "description": "We provide the experimental fit files for 2,4-dichlorobenzyl alcohol and 2,4-difluorobenzyl alcohol, obtained with Pickett\u2019s SPFIT/SPCAT (32-bit version) programs with Kisiel\u2019s graphical interface AABS. PIFORM (version 31.XII.2016) was used for reformatting the fit output file. In all cases the Watson S reduction of the Hamiltonian in the Ir representation was employed.",
+    "keywords": [
+        "Chemistry",
+        "Physics",
+        "Rotational spectroscopy",
+        "Microwave spectroscopy",
+        "Pickett"
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "24ClBA.zip",
+            "encodingFormat": "application/zip",
+            "contentSize": 30375,
+            "@id": "https://doi.org/10.25625/IGXGAO/KXTOVX",
+            "identifier": "https://doi.org/10.25625/IGXGAO/KXTOVX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218412"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "24FBA.zip",
+            "encodingFormat": "application/zip",
+            "contentSize": 12384,
+            "@id": "https://doi.org/10.25625/IGXGAO/TMHFAI",
+            "identifier": "https://doi.org/10.25625/IGXGAO/TMHFAI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218411"
+        }
+    ],
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Chemistry",
+        "Physics"
+    ]
+}

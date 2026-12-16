@@ -1,0 +1,59 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/3NNM1U",
+    "identifier": "https://doi.org/10.25625/3NNM1U",
+    "name": "PREPRINT: From (Data) Standards to Interoperability: Empirical insights into good health data modeling",
+    "creator": [
+        {
+            "@type": "Person",
+            "name": "Zukunftslabor Gesundheit"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "name": "Zukunftslabor Gesundheit"
+        }
+    ],
+    "datePublished": "2026-09-18",
+    "dateModified": "2026-09-18",
+    "version": "1",
+    "description": "PREPRINT",
+    "keywords": [
+        "Computer and Information Science",
+        "Medicine, Health and Life Sciences",
+        "MIBE"
+    ],
+    "license": "http://creativecommons.org/licenses/by/4.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "preprint_mibe_from_data_standards_to_interoperability.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 2179800,
+            "description": "PREPRINT",
+            "@id": "https://doi.org/10.25625/3NNM1U/IIEACT",
+            "identifier": "https://doi.org/10.25625/3NNM1U/IIEACT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/252023"
+        }
+    ],
+    "license_title": "Creative Commons Attribution 4.0 International",
+    "subjects": [
+        "Computer and Information Science",
+        "Medicine, Health and Life Sciences"
+    ]
+}

@@ -1,0 +1,1033 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/RSRYJB",
+    "identifier": "https://doi.org/10.25625/RSRYJB",
+    "name": "Data and Supporting Information for publication \"From hydrothermal upwelling to groundwater and runoff discharge: hydrological evolution of the Ries impact crater lake\" by Zeng L. et al., Science Advances",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Lingqi",
+            "familyName": "Zeng",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August-University G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0003-2676-4415",
+            "@id": "https://orcid.org/0000-0003-2676-4415",
+            "identifier": "https://orcid.org/0000-0003-2676-4415",
+            "name": "Zeng, Lingqi"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Stefan",
+            "familyName": "H\u00f6lzl",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Ries Crater Museum, Bavarian Natural History Collections"
+            },
+            "sameAs": "https://orcid.org/0000-0002-1274-992X",
+            "@id": "https://orcid.org/0000-0002-1274-992X",
+            "identifier": "https://orcid.org/0000-0002-1274-992X",
+            "name": "Stefan H\u00f6lzl"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Andreas",
+            "familyName": "Reimer",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August-University G\u00f6ttingen"
+            },
+            "name": "Andreas Reimer"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Volker",
+            "familyName": "Karius",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August-University G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0002-6396-0792",
+            "@id": "https://orcid.org/0000-0002-6396-0792",
+            "identifier": "https://orcid.org/0000-0002-6396-0792",
+            "name": "Volker Karius"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Dietmar",
+            "familyName": "Jung",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Geological Survey, Bavarian Environment Agency"
+            },
+            "name": "Dietmar Jung"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Briony",
+            "familyName": "Horgan",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Purdue University, West Lafayette"
+            },
+            "sameAs": "https://orcid.org/0000-0001-6314-9724",
+            "@id": "https://orcid.org/0000-0001-6314-9724",
+            "identifier": "https://orcid.org/0000-0001-6314-9724",
+            "name": "Briony Horgan"
+        },
+        {
+            "@type": "Person",
+            "givenName": "James",
+            "familyName": "Head",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Brown University, Providence"
+            },
+            "sameAs": "https://orcid.org/0000-0003-2013-560X",
+            "@id": "https://orcid.org/0000-0003-2013-560X",
+            "identifier": "https://orcid.org/0000-0003-2013-560X",
+            "name": "James Head"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Gernot",
+            "familyName": "Arp",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August-University G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0002-0968-7916",
+            "@id": "https://orcid.org/0000-0002-0968-7916",
+            "identifier": "https://orcid.org/0000-0002-0968-7916",
+            "name": "Arp, Gernot"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Lingqi",
+            "familyName": "Zeng",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August-University G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0003-2676-4415",
+            "@id": "https://orcid.org/0000-0003-2676-4415",
+            "identifier": "https://orcid.org/0000-0003-2676-4415",
+            "name": "Zeng, Lingqi"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Stefan",
+            "familyName": "H\u00f6lzl",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Ries Crater Museum, Bavarian Natural History Collections"
+            },
+            "sameAs": "https://orcid.org/0000-0002-1274-992X",
+            "@id": "https://orcid.org/0000-0002-1274-992X",
+            "identifier": "https://orcid.org/0000-0002-1274-992X",
+            "name": "Stefan H\u00f6lzl"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Andreas",
+            "familyName": "Reimer",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August-University G\u00f6ttingen"
+            },
+            "name": "Andreas Reimer"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Volker",
+            "familyName": "Karius",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August-University G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0002-6396-0792",
+            "@id": "https://orcid.org/0000-0002-6396-0792",
+            "identifier": "https://orcid.org/0000-0002-6396-0792",
+            "name": "Volker Karius"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Dietmar",
+            "familyName": "Jung",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Geological Survey, Bavarian Environment Agency"
+            },
+            "name": "Dietmar Jung"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Briony",
+            "familyName": "Horgan",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Purdue University, West Lafayette"
+            },
+            "sameAs": "https://orcid.org/0000-0001-6314-9724",
+            "@id": "https://orcid.org/0000-0001-6314-9724",
+            "identifier": "https://orcid.org/0000-0001-6314-9724",
+            "name": "Briony Horgan"
+        },
+        {
+            "@type": "Person",
+            "givenName": "James",
+            "familyName": "Head",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Brown University, Providence"
+            },
+            "sameAs": "https://orcid.org/0000-0003-2013-560X",
+            "@id": "https://orcid.org/0000-0003-2013-560X",
+            "identifier": "https://orcid.org/0000-0003-2013-560X",
+            "name": "James Head"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Gernot",
+            "familyName": "Arp",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August-University G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0002-0968-7916",
+            "@id": "https://orcid.org/0000-0002-0968-7916",
+            "identifier": "https://orcid.org/0000-0002-0968-7916",
+            "name": "Arp, Gernot"
+        }
+    ],
+    "datePublished": "2026-09-10",
+    "dateModified": "2026-09-10",
+    "version": "1",
+    "description": "Supplementary text with 3 Figures, 12 Supplementary Tables of sedimentological and geochemical data of rocks (N\u00f6rdlinger Ries \"NR 1003\" drill core description, Strontium isotopes, hydrochemistry and modelling), 60 PHREEQC modelling files, and 5 Figures of main text (location map, target stratigraphy, drill core log, lake evolution, hydrochemical modeling).",
+    "keywords": [
+        "Earth and Environmental Sciences",
+        "N\u00f6rdlinger Ries",
+        "impact crater",
+        "Miocene",
+        "Southern Germany",
+        "hydrothermal",
+        "lacustrine",
+        "Hydrology",
+        "Mars"
+    ],
+    "citation": [
+        {
+            "@type": "CreativeWork",
+            "name": "Lingqi Zeng, Stefan H\u00f6lzl, Andreas Reimer, Volker Karius, Dietmar Jung, Briony Horgan, James Head, Gernot Arp (ms submitted): From hydrothermal upwelling to groundwater and runoff discharge: hydrological evolution of the Ries impact crater lake. Science Advances; Washington."
+        }
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "aea6465_Data S10_L682_Impact_parameters.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 2704,
+            "description": "Dataset S10. Crater parameters used in the calculation of ejecta volumes.",
+            "@id": "https://doi.org/10.25625/RSRYJB/JPA6ZI",
+            "identifier": "https://doi.org/10.25625/RSRYJB/JPA6ZI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220916"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "aea6465_Data S11_L771_analog_lakes.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 8421,
+            "description": "Dataset S11. Key arguments for the selection of analogue lakes for each of the Ries impact crater lake evolutionary steps.",
+            "@id": "https://doi.org/10.25625/RSRYJB/9REON1",
+            "identifier": "https://doi.org/10.25625/RSRYJB/9REON1",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220921"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "aea6465_Data S12_hydrochemical_modeling_concept.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 9917,
+            "description": "Dataset S12. Concept of Ries crater lake hydrochemical model.",
+            "@id": "https://doi.org/10.25625/RSRYJB/ENC8LA",
+            "identifier": "https://doi.org/10.25625/RSRYJB/ENC8LA",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220913"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "aea6465_Data S1_L121_NR1003_core_description.xlsx",
+            "encodingFormat": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+            "contentSize": 42514,
+            "description": "Dataset S1. Sedimentary structures related to deformation and turbation in 5 catagories, including slumping, microfaults, weak turbation, bioturbation and pedogenic structures. The thickness of the affected beds was recorded every meter. *weak distortion: undulating to wrinkled laminae without folds, or diffuse desintegration of laminae.weak distortion: undulating to wrinkled laminae without folds, or diffuse desintegration of laminae.",
+            "@id": "https://doi.org/10.25625/RSRYJB/UJELC9",
+            "identifier": "https://doi.org/10.25625/RSRYJB/UJELC9",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220915"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "aea6465_Data S2_L122_Target_cores_description_mXRF.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 17291,
+            "description": "Dataset S2. Bulk geochemistry data of the leaching materials of the pre-impact formations from drill cores and outcrop samples. mXRF data: major elements as oxides and trace elements as element concentration.",
+            "@id": "https://doi.org/10.25625/RSRYJB/7WDYH3",
+            "identifier": "https://doi.org/10.25625/RSRYJB/7WDYH3",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220923"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "aea6465_Data S3_L142_Sr_isotope_carb.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 20518,
+            "description": "Table S3. Strontium isotope results of the Ries lacustrine carbonates. The stable oxygen and carbon isotopes are reported in Zeng et al. (2023).",
+            "@id": "https://doi.org/10.25625/RSRYJB/KUWXIH",
+            "identifier": "https://doi.org/10.25625/RSRYJB/KUWXIH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220924"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "aea6465_Data S4_L151_Hydrochemistry_Sr_isotope_leachates.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 97527,
+            "description": "Dataset S4. Hydrochemistry analysis and Sr isotope ratios of leachate samples.",
+            "@id": "https://doi.org/10.25625/RSRYJB/OO33LV",
+            "identifier": "https://doi.org/10.25625/RSRYJB/OO33LV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220919"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "aea6465_Data S5_L151_Hydrochemistry_Ries_present_waters.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 7291,
+            "description": "Table S5. Hydrochemistry analysis of Ries present day waters.",
+            "@id": "https://doi.org/10.25625/RSRYJB/WLIL6S",
+            "identifier": "https://doi.org/10.25625/RSRYJB/WLIL6S",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220917"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "aea6465_Data S6_L157_Impactite_composition_Sr_isotope_calculation.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 38092,
+            "description": "Table S6. Model calculation of ejecta volumes & Bunte Breccia 87Sr/86Sr leachate average composition.",
+            "@id": "https://doi.org/10.25625/RSRYJB/LNHDZZ",
+            "identifier": "https://doi.org/10.25625/RSRYJB/LNHDZZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220914"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "aea6465_Data S7_L160_hydrochemical_modeling_result.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 92294,
+            "description": "Dataset S7. Hydrochemical modeling.",
+            "@id": "https://doi.org/10.25625/RSRYJB/YZEKSH",
+            "identifier": "https://doi.org/10.25625/RSRYJB/YZEKSH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220922"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "aea6465_Data S8_L198_Reference_rock_Sr_isotope_published.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13181,
+            "description": "Dataset S6. Published strontium isotope ratios of crystalline rocks and impactites of the Ries impact structure.",
+            "@id": "https://doi.org/10.25625/RSRYJB/RZ9PUE",
+            "identifier": "https://doi.org/10.25625/RSRYJB/RZ9PUE",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220918"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "aea6465_Data S9_L198_crystalline_basement_Sr_Isotope.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 4553,
+            "description": "Dataset S9. Whole rock 86Sr/86Sr ratios of Variscan basement rocks (Moldanubian) in Southern Germany.",
+            "@id": "https://doi.org/10.25625/RSRYJB/FPY5HY",
+            "identifier": "https://doi.org/10.25625/RSRYJB/FPY5HY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220920"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "aea6465_Fig-1-location (R1).jpg",
+            "encodingFormat": "image/jpeg",
+            "contentSize": 1233181,
+            "description": "Fig. 1. Location and geological context of the Miocene Ries Crater (modified from (55). The distribution of impactite formations (35) and the location of the studied drill core (NR1003) are shown. The detail information of the drill cores is provided in Supplementary Information.",
+            "@id": "https://doi.org/10.25625/RSRYJB/F1SWVD",
+            "identifier": "https://doi.org/10.25625/RSRYJB/F1SWVD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220909"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "aea6465_Fig-2-target-stratigraphy (R1).jpg",
+            "encodingFormat": "image/jpeg",
+            "contentSize": 637118,
+            "description": "Fig. 2. Lithologic log of the pre-impact sedimentary formations and crystalline basement (35), 87Sr/86Sr and Sr concentration of the leachates from the target rocks. L. J.: Lower Jurassic. See Supplementary Information for detailed references.",
+            "@id": "https://doi.org/10.25625/RSRYJB/AQBKRW",
+            "identifier": "https://doi.org/10.25625/RSRYJB/AQBKRW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220911"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "aea6465_Fig-3-sedimentary-column (R1).jpg",
+            "encodingFormat": "image/jpeg",
+            "contentSize": 2087439,
+            "description": "Fig. 3. Lithological log, relative abundance of sedimentary structure and carbonate 87Sr/86Sr of the Miocene Ries lacustrine deposits. The relative abundance of sedimentary structures related to syn-sedimentary turbation was noted in 5 categories for every meter of the core (Dataset S1). The right side displays the nitrogen isotope data (48), approximating pH evolution (46, 48). \u201cfes\u201d: fluid escape structures (see Fig S1)",
+            "@id": "https://doi.org/10.25625/RSRYJB/NNNS1R",
+            "identifier": "https://doi.org/10.25625/RSRYJB/NNNS1R",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220912"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "aea6465_Fig-4-hydrology (R1).jpg",
+            "encodingFormat": "image/jpeg",
+            "contentSize": 1644343,
+            "description": "Fig. 4. Schematic evolutionary model of the post-impact Ries crater lake (not to scale). Lake chemical step 1 (basal member): deep hydrothermal groundwater upwelled and migrated through the fractured crystalline rocks, then discharged with minor runoff draining on suevite into the lake. Lake chemical steps 2 to 3 (clinoptilolite to analcime submember): as crater floor cooling proceeded, spring water initially discharged from megablocks, then runoff and shallow groundwater increased to leach Bunte Breccia. Hydrological stage 1 comprises chemical steps 1 to 3. From chemical step 3 to 6 (analcime submember to dolomite-marl submember), i.e., hydrological stage 2, the level of lake surface rose but the water depth decreased due to intensified net evaporation resulting from increasing surface area and base level rise. Lake chemical step 7-9 (i.e. hydrological stage 3; clay member): new tributary from the S-rich Opalinuston Formation outside the crater rim. See Supplementary Information for detailed explanation. BB: Bunte Breccia; sv: suevite; ju: upper Jurassic; jl + jm: lower and middle Jurassic; k: Triassic Keuper Group.",
+            "@id": "https://doi.org/10.25625/RSRYJB/G4N1TN",
+            "identifier": "https://doi.org/10.25625/RSRYJB/G4N1TN",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220910"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "aea6465_Fig-5-hydrochemical-model-Ries-crater-basin (R1).jpg",
+            "encodingFormat": "image/jpeg",
+            "contentSize": 4347033,
+            "description": "Fig. 5. Results of hydrochemical modeling (Dataset S7). Note that \u201cclinoptilolite\u201d and \u201canalcime\u201d refer to authigenic silicates indicating high alkalinities in the corresponding lake stages. The \u201cillite\u201d in the column of K+ indicates three illitic zones detected in the N\u00f6rdlingen 1973 drilling (63): uppermost zone (21-25 m depth) corresponding to 7.5-11.5 m depth in NR1003; middle zone (54-76 m depth) corresponding to 40-62 m depth in NR1003; lower zone (195-244 m depth) corresponding to 169.5-226 m depth in NR1003. \u201cSr-rich dolomites\u201d: Ca-rich dolomites precipitated during the marl member deposition contain high Sr (>2000 ppm (55)). MSR: microbial sulfate reduction. For details of biogeochemical processes in the Ries paleolake readers are referred to (55).",
+            "@id": "https://doi.org/10.25625/RSRYJB/Z6JTRS",
+            "identifier": "https://doi.org/10.25625/RSRYJB/Z6JTRS",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220908"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "aea6465_Supplementary-Text-with-figures.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 1237680,
+            "description": "Supplementary Text to \"From hydrothermal upwelling to groundwater and runoff discharge: hydrological evolution of the Ries impact crater lake\", including Supplementary Figs. S1 to S3 and References (77 to 104).",
+            "@id": "https://doi.org/10.25625/RSRYJB/94P5QU",
+            "identifier": "https://doi.org/10.25625/RSRYJB/94P5QU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220907"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "AnalcSmbr-25\u00b0BB+Keuper.pqi",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 1534,
+            "description": "Hydrochemical modelling Phreeqc input file: Ries crater lake \"chemical step 3\" (middle analcime submember)",
+            "@id": "https://doi.org/10.25625/RSRYJB/LWCR5K",
+            "identifier": "https://doi.org/10.25625/RSRYJB/LWCR5K",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220376"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "AnalcSmbr-25\u00b0BB+Keuper.pqo",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 48098,
+            "description": "Hydrochemical modelling Phreeqc output file: Ries crater lake \"chemical step 3\" (middle analcime submember)",
+            "@id": "https://doi.org/10.25625/RSRYJB/DWMJJH",
+            "identifier": "https://doi.org/10.25625/RSRYJB/DWMJJH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220377"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "AnalcSmbr-25\u00b0Doos.pqi",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 1504,
+            "description": "Hydrochemical modelling Phreeqc input file: Ries crater lake \"chemical step 3\" (middle analcime submember)",
+            "@id": "https://doi.org/10.25625/RSRYJB/DZJPDS",
+            "identifier": "https://doi.org/10.25625/RSRYJB/DZJPDS",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220411"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "AnalcSmbr-25\u00b0Doos.pqo",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 48163,
+            "description": "Hydrochemical modelling Phreeqc output file: Ries crater lake \"chemical step 3\" (middle analcime submember)",
+            "@id": "https://doi.org/10.25625/RSRYJB/MAAOL2",
+            "identifier": "https://doi.org/10.25625/RSRYJB/MAAOL2",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220443"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "AnalcSmbr-25\u00b0svBB.pqi",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 1546,
+            "description": "Hydrochemical modelling Phreeqc input file: Ries crater lake \"chemical step 3\" (middle analcime submember)",
+            "@id": "https://doi.org/10.25625/RSRYJB/GBWSKT",
+            "identifier": "https://doi.org/10.25625/RSRYJB/GBWSKT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220436"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "AnalcSmbr-25\u00b0svBB.pqo",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 48082,
+            "description": "Hydrochemical modelling Phreeqc output file: Ries crater lake \"chemical step 3\" (middle analcime submember)",
+            "@id": "https://doi.org/10.25625/RSRYJB/4CIDO7",
+            "identifier": "https://doi.org/10.25625/RSRYJB/4CIDO7",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220431"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "basal-mbr-result_evap(graph).pqi",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 2714,
+            "description": "Hydrochemical modelling Phreeqc input file: Ries crater lake \"chemical step 1\" (evaporation basal member)",
+            "@id": "https://doi.org/10.25625/RSRYJB/C5IHAN",
+            "identifier": "https://doi.org/10.25625/RSRYJB/C5IHAN",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220407"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "basal-mbr-result_evap(graph).pqo",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 3112,
+            "description": "Hydrochemical modelling Phreeqc output file: Ries crater lake \"chemical step 1\" (evaporation basal member)",
+            "@id": "https://doi.org/10.25625/RSRYJB/Q5S5JK",
+            "identifier": "https://doi.org/10.25625/RSRYJB/Q5S5JK",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220424"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Basal-mbr-result_evap.pqi",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 697,
+            "description": "Hydrochemical modelling Phreeqc input file: Ries crater lake \"chemical step 1\" (evaporation basal member)",
+            "@id": "https://doi.org/10.25625/RSRYJB/9OK50S",
+            "identifier": "https://doi.org/10.25625/RSRYJB/9OK50S",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220415"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Basal-mbr-result_evap.pqo",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 22661,
+            "description": "Hydrochemical modelling Phreeqc output file: Ries crater lake \"chemical step 1\" (evaporation basal member)",
+            "@id": "https://doi.org/10.25625/RSRYJB/BYQHZS",
+            "identifier": "https://doi.org/10.25625/RSRYJB/BYQHZS",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220417"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "BasalMbr-55 Doos BB.pqi",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 1426,
+            "description": "Hydrochemical modelling Phreeqc input file: Ries crater lake \"chemical step 1\" (top basal member)",
+            "@id": "https://doi.org/10.25625/RSRYJB/X3FK9C",
+            "identifier": "https://doi.org/10.25625/RSRYJB/X3FK9C",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220427"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "BasalMbr-55 Doos BB.pqo",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 48021,
+            "description": "Hydrochemical modelling Phreeqc output file: Ries crater lake \"chemical step 1\" (top basal member)",
+            "@id": "https://doi.org/10.25625/RSRYJB/HXVQU1",
+            "identifier": "https://doi.org/10.25625/RSRYJB/HXVQU1",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220448"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "BasalMbr-55 Doos.pqi",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 1028,
+            "description": "Hydrochemical modelling Phreeqc input file: Ries crater lake \"chemical step 1\" (top basal member)",
+            "@id": "https://doi.org/10.25625/RSRYJB/G3EXQ6",
+            "identifier": "https://doi.org/10.25625/RSRYJB/G3EXQ6",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220429"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "BasalMbr-55 Doos.pqo",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 40603,
+            "description": "Hydrochemical modelling Phreeqc output file: Ries crater lake \"chemical step 1\" (top basal member)",
+            "@id": "https://doi.org/10.25625/RSRYJB/J0FLOH",
+            "identifier": "https://doi.org/10.25625/RSRYJB/J0FLOH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220375"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "BasalMbr-55-Keuper_Sv.pqi",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 1093,
+            "description": "Hydrochemical modelling Phreeqc input file: Ries crater lake \"chemical step 1\" (top basal member)",
+            "@id": "https://doi.org/10.25625/RSRYJB/FAFBBR",
+            "identifier": "https://doi.org/10.25625/RSRYJB/FAFBBR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220906"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "BasalMbr-55-Keuper_Sv.pqo",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 40793,
+            "description": "Hydrochemical modelling Phreeqc output file: Ries crater lake \"chemical step 1\" (top basal member)",
+            "@id": "https://doi.org/10.25625/RSRYJB/BELZ9W",
+            "identifier": "https://doi.org/10.25625/RSRYJB/BELZ9W",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220904"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "BasalMbr-55-Keuper_Sv_evap.pqi",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 1186,
+            "description": "Hydrochemical modelling Phreeqc input file: Ries crater lake \"chemical step 1\" (top basal member)",
+            "@id": "https://doi.org/10.25625/RSRYJB/4IQBUM",
+            "identifier": "https://doi.org/10.25625/RSRYJB/4IQBUM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220905"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "BasalMbr-55-Keuper_Sv_evap.pqo",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 41454,
+            "description": "Hydrochemical modelling Phreeqc output file: Ries crater lake \"chemical step 1\" (top basal member)",
+            "@id": "https://doi.org/10.25625/RSRYJB/IZASN8",
+            "identifier": "https://doi.org/10.25625/RSRYJB/IZASN8",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220903"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "BasalMbr-55\u00b0.pqi",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 1055,
+            "description": "Hydrochemical modelling Phreeqc input file: Ries crater lake \"chemical step 1\" (top basal member)",
+            "@id": "https://doi.org/10.25625/RSRYJB/XFZEVL",
+            "identifier": "https://doi.org/10.25625/RSRYJB/XFZEVL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220418"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "BasalMbr-55\u00b0.pqo",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 40356,
+            "description": "Hydrochemical modelling Phreeqc output file: Ries crater lake \"chemical step 1\" (top basal member)",
+            "@id": "https://doi.org/10.25625/RSRYJB/XW7EBV",
+            "identifier": "https://doi.org/10.25625/RSRYJB/XW7EBV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220403"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "BasalMbr-55\u00b0v2.pqi",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 1126,
+            "description": "Hydrochemical modelling Phreeqc input file: Ries crater lake \"chemical step 1\" (top basal member)",
+            "@id": "https://doi.org/10.25625/RSRYJB/L5WKHW",
+            "identifier": "https://doi.org/10.25625/RSRYJB/L5WKHW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220416"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "BasalMbr-55\u00b0v2.pqo",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 41148,
+            "description": "Hydrochemical modelling Phreeqc output file: Ries crater lake \"chemical step 1\" (top basal member)",
+            "@id": "https://doi.org/10.25625/RSRYJB/J0XR6U",
+            "identifier": "https://doi.org/10.25625/RSRYJB/J0XR6U",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220428"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "BitumSmbr-25\u00b0.pqi",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 1555,
+            "description": "Hydrochemical modelling Phreeqc input file: Ries crater lake \"chemical step 4\" (middle bituminous submember)",
+            "@id": "https://doi.org/10.25625/RSRYJB/HC9F2C",
+            "identifier": "https://doi.org/10.25625/RSRYJB/HC9F2C",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220384"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "BitumSmbr-25\u00b0.pqo",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 48103,
+            "description": "Hydrochemical modelling Phreeqc output file: Ries crater lake \"chemical step 4\" (middle bituminous submember)",
+            "@id": "https://doi.org/10.25625/RSRYJB/NFNDEU",
+            "identifier": "https://doi.org/10.25625/RSRYJB/NFNDEU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220426"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "BitumSmbr-25\u00b0doos.pqi",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 1524,
+            "description": "Hydrochemical modelling Phreeqc input file: Ries crater lake \"chemical step 4\" (middle bituminous submember)",
+            "@id": "https://doi.org/10.25625/RSRYJB/QYLYEY",
+            "identifier": "https://doi.org/10.25625/RSRYJB/QYLYEY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220378"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "BitumSmbr-25\u00b0doos.pqo",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 48043,
+            "description": "Hydrochemical modelling Phreeqc output file: Ries crater lake \"chemical step 4\" (middle bituminous submember)",
+            "@id": "https://doi.org/10.25625/RSRYJB/4J02BI",
+            "identifier": "https://doi.org/10.25625/RSRYJB/4J02BI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220435"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "ClayLowerSmbr-25\u00b0_v1.pqi",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 1536,
+            "description": "Hydrochemical modelling Phreeqc input file: Ries crater lake \"chemical step 7\" (base of clay member)",
+            "@id": "https://doi.org/10.25625/RSRYJB/ONVLAN",
+            "identifier": "https://doi.org/10.25625/RSRYJB/ONVLAN",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220421"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "ClayLowerSmbr-25\u00b0_v1.pqo",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 48087,
+            "description": "Hydrochemical modelling Phreeqc output file: Ries crater lake \"chemical step 7\" (base of clay member)",
+            "@id": "https://doi.org/10.25625/RSRYJB/XH1MC9",
+            "identifier": "https://doi.org/10.25625/RSRYJB/XH1MC9",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220382"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "ClayLowerSmbr-25\u00b0_v2.pqi",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 1560,
+            "description": "Hydrochemical modelling Phreeqc input file: Ries crater lake \"chemical step 7\" (base of clay member)",
+            "@id": "https://doi.org/10.25625/RSRYJB/VRZE0D",
+            "identifier": "https://doi.org/10.25625/RSRYJB/VRZE0D",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220383"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "ClayLowerSmbr-25\u00b0_v2.pqo",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 48188,
+            "description": "Hydrochemical modelling Phreeqc output file: Ries crater lake \"chemical step 7\" (base of clay member)",
+            "@id": "https://doi.org/10.25625/RSRYJB/DCXA8G",
+            "identifier": "https://doi.org/10.25625/RSRYJB/DCXA8G",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220420"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "ClayLowerSmbr-25\u00b0_v3.pqi",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 1592,
+            "description": "Hydrochemical modelling Phreeqc input file: Ries crater lake \"chemical step 7\" (base of clay member)",
+            "@id": "https://doi.org/10.25625/RSRYJB/P3H08X",
+            "identifier": "https://doi.org/10.25625/RSRYJB/P3H08X",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220398"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "ClayLowerSmbr-25\u00b0_v3.pqo",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 48281,
+            "description": "Hydrochemical modelling Phreeqc output file: Ries crater lake \"chemical step 7\" (base of clay member)",
+            "@id": "https://doi.org/10.25625/RSRYJB/CSOZM2",
+            "identifier": "https://doi.org/10.25625/RSRYJB/CSOZM2",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220433"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "ClayLowerSmbr-25\u00b0_v6.pqi",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 1564,
+            "description": "Hydrochemical modelling Phreeqc input file: Ries crater lake \"chemical step 7\" (base of clay member)",
+            "@id": "https://doi.org/10.25625/RSRYJB/PXE3CQ",
+            "identifier": "https://doi.org/10.25625/RSRYJB/PXE3CQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220387"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "ClayLowerSmbr-25\u00b0_v6.pqo",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 48214,
+            "description": "Hydrochemical modelling Phreeqc output file: Ries crater lake \"chemical step 7\" (base of clay member)",
+            "@id": "https://doi.org/10.25625/RSRYJB/TX9W3T",
+            "identifier": "https://doi.org/10.25625/RSRYJB/TX9W3T",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220441"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "ClayMiddleSmbr-25\u00b0_v1.pqi",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 1507,
+            "description": "Hydrochemical modelling Phreeqc input file: Ries crater lake \"chemical step 8\" (middle clay member)",
+            "@id": "https://doi.org/10.25625/RSRYJB/ZPRFJC",
+            "identifier": "https://doi.org/10.25625/RSRYJB/ZPRFJC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220391"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "ClayMiddleSmbr-25\u00b0_v1.pqo",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 47976,
+            "description": "Hydrochemical modelling Phreeqc output file: Ries crater lake \"chemical step 8\" (middle clay member)",
+            "@id": "https://doi.org/10.25625/RSRYJB/XIPPCS",
+            "identifier": "https://doi.org/10.25625/RSRYJB/XIPPCS",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220412"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "ClayMiddleSmbr-25\u00b0_v2.pqi",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 1509,
+            "description": "Hydrochemical modelling Phreeqc input file: Ries crater lake \"chemical step 8\" (middle clay member)",
+            "@id": "https://doi.org/10.25625/RSRYJB/ZWGYN8",
+            "identifier": "https://doi.org/10.25625/RSRYJB/ZWGYN8",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220439"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "ClayMiddleSmbr-25\u00b0_v2.pqo",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 47980,
+            "description": "Hydrochemical modelling Phreeqc output file: Ries crater lake \"chemical step 8\" (middle clay member)",
+            "@id": "https://doi.org/10.25625/RSRYJB/1LEO9Q",
+            "identifier": "https://doi.org/10.25625/RSRYJB/1LEO9Q",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220410"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "ClayMiddleSmbr-25\u00b0_v3.pqi",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 1515,
+            "description": "Hydrochemical modelling Phreeqc input file: Ries crater lake \"chemical step 8\" (middle clay member)",
+            "@id": "https://doi.org/10.25625/RSRYJB/4M4ODO",
+            "identifier": "https://doi.org/10.25625/RSRYJB/4M4ODO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220392"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "ClayMiddleSmbr-25\u00b0_v3.pqo",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 47996,
+            "description": "Hydrochemical modelling Phreeqc output file: Ries crater lake \"chemical step 8\" (middle clay member)",
+            "@id": "https://doi.org/10.25625/RSRYJB/9U6EQO",
+            "identifier": "https://doi.org/10.25625/RSRYJB/9U6EQO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220381"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "ClayUpperSmbr-25\u00b0_v2(pitzer).pqi",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 774,
+            "description": "Hydrochemical modelling Phreeqc input file: Ries crater lake \"chemical step 9\" (upper clay member)",
+            "@id": "https://doi.org/10.25625/RSRYJB/JVGE7X",
+            "identifier": "https://doi.org/10.25625/RSRYJB/JVGE7X",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220409"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "ClayUpperSmbr-25\u00b0_v2(pitzer).pqo",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 29913,
+            "description": "Hydrochemical modelling Phreeqc output file: Ries crater lake \"chemical step 9\" (upper clay member)",
+            "@id": "https://doi.org/10.25625/RSRYJB/L9YCGP",
+            "identifier": "https://doi.org/10.25625/RSRYJB/L9YCGP",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220419"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "ClinoptSmbr-30\u00b0sv.pqi",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 2192,
+            "description": "Hydrochemical modelling Phreeqc input file: Ries crater lake \"chemical step 2\" (top clinoptilolite submember)",
+            "@id": "https://doi.org/10.25625/RSRYJB/GIPRK4",
+            "identifier": "https://doi.org/10.25625/RSRYJB/GIPRK4",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220440"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "ClinoptSmbr-30\u00b0sv.pqo",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 98407,
+            "description": "Hydrochemical modelling Phreeqc output file: Ries crater lake \"chemical step 2\" (top clinoptilolite submember)",
+            "@id": "https://doi.org/10.25625/RSRYJB/ASIL95",
+            "identifier": "https://doi.org/10.25625/RSRYJB/ASIL95",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220437"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "ClinoptSmbr-30\u00b0svBB.pqi",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 2225,
+            "description": "Hydrochemical modelling Phreeqc input file: Ries crater lake \"chemical step 2\" (top clinoptilolite submember)",
+            "@id": "https://doi.org/10.25625/RSRYJB/NHYRLU",
+            "identifier": "https://doi.org/10.25625/RSRYJB/NHYRLU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220393"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "ClinoptSmbr-30\u00b0svBB.pqo",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 98418,
+            "description": "Hydrochemical modelling Phreeqc output file: Ries crater lake \"chemical step 2\" (top clinoptilolite submember)",
+            "@id": "https://doi.org/10.25625/RSRYJB/DOLJDO",
+            "identifier": "https://doi.org/10.25625/RSRYJB/DOLJDO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220408"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "ClinoptSmbr-30\u00b0svBB2.pqi",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 2202,
+            "description": "Hydrochemical modelling Phreeqc input file: Ries crater lake \"chemical step 2\" (top clinoptilolite submember)",
+            "@id": "https://doi.org/10.25625/RSRYJB/OR5PWB",
+            "identifier": "https://doi.org/10.25625/RSRYJB/OR5PWB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220385"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "ClinoptSmbr-30\u00b0svBB2.pqo",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 98319,
+            "description": "Hydrochemical modelling Phreeqc output file: Ries crater lake \"chemical step 2\" (top clinoptilolite submember)",
+            "@id": "https://doi.org/10.25625/RSRYJB/MDGRV9",
+            "identifier": "https://doi.org/10.25625/RSRYJB/MDGRV9",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220422"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "DiatomSmbr-25\u00b0.pqi",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 1545,
+            "description": "Hydrochemical modelling Phreeqc input file: Ries crater lake \"chemical step 5\" (middle diatom submember).",
+            "@id": "https://doi.org/10.25625/RSRYJB/KXHFOM",
+            "identifier": "https://doi.org/10.25625/RSRYJB/KXHFOM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220401"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "DiatomSmbr-25\u00b0.pqo",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 48080,
+            "description": "Hydrochemical modelling Phreeqc output file: Ries crater lake \"chemical step 5\" (middle diatom submember).",
+            "@id": "https://doi.org/10.25625/RSRYJB/VKHAPC",
+            "identifier": "https://doi.org/10.25625/RSRYJB/VKHAPC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220451"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "DiatomSmbr-25\u00b0Doos.pqi",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 1501,
+            "description": "Hydrochemical modelling Phreeqc input file: Ries crater lake \"chemical step 5\" (middle diatom submember).",
+            "@id": "https://doi.org/10.25625/RSRYJB/BYNE22",
+            "identifier": "https://doi.org/10.25625/RSRYJB/BYNE22",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220397"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "DiatomSmbr-25\u00b0Doos.pqo",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 48102,
+            "description": "Hydrochemical modelling Phreeqc output file: Ries crater lake \"chemical step 5\" (middle diatom submember)",
+            "@id": "https://doi.org/10.25625/RSRYJB/07NJ99",
+            "identifier": "https://doi.org/10.25625/RSRYJB/07NJ99",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220399"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "DoloSmbr-25\u00b0.pqi",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 1543,
+            "description": "Hydrochemical modelling Phreeqc input file: Ries crater lake \"chemical step 6\" (dolomite marl submember).",
+            "@id": "https://doi.org/10.25625/RSRYJB/RQW2PZ",
+            "identifier": "https://doi.org/10.25625/RSRYJB/RQW2PZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220425"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "DoloSmbr-25\u00b0.pqo",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 48068,
+            "description": "Hydrochemical modelling Phreeqc output file: Ries crater lake \"chemical step 6\" (dolomite marl submember).",
+            "@id": "https://doi.org/10.25625/RSRYJB/PKLITP",
+            "identifier": "https://doi.org/10.25625/RSRYJB/PKLITP",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220445"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "DoloSmbr-25\u00b0BB+Opa.pqi",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 1551,
+            "description": "Hydrochemical modelling Phreeqc input file: Ries crater lake \"chemical step 6\" (dolomite marl submember).",
+            "@id": "https://doi.org/10.25625/RSRYJB/RA38PH",
+            "identifier": "https://doi.org/10.25625/RSRYJB/RA38PH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220442"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "DoloSmbr-25\u00b0BB+Opa.pqo",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 48099,
+            "description": "Hydrochemical modelling Phreeqc output file: Ries crater lake \"chemical step 6\" (dolomite marl submember).",
+            "@id": "https://doi.org/10.25625/RSRYJB/HMWWCP",
+            "identifier": "https://doi.org/10.25625/RSRYJB/HMWWCP",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220379"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "DoloSmbr-25\u00b0Huq.pqi",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 1510,
+            "description": "Hydrochemical modelling Phreeqc input file: Ries crater lake \"chemical step 6\" (dolomite marl submember).",
+            "@id": "https://doi.org/10.25625/RSRYJB/OVDISV",
+            "identifier": "https://doi.org/10.25625/RSRYJB/OVDISV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220406"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "DoloSmbr-25\u00b0Huq.pqo",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 47948,
+            "description": "Hydrochemical modelling Phreeqc output file: Ries crater lake \"chemical step 6\" (dolomite marl submember).",
+            "@id": "https://doi.org/10.25625/RSRYJB/DKN5HB",
+            "identifier": "https://doi.org/10.25625/RSRYJB/DKN5HB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220404"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "mid-clay-mbr-result_evap(graph).pqi",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 2860,
+            "description": "Hydrochemical modelling Phreeqc input file: Ries crater lake \"chemical step 8\" (middle clay member).",
+            "@id": "https://doi.org/10.25625/RSRYJB/3ETHYY",
+            "identifier": "https://doi.org/10.25625/RSRYJB/3ETHYY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220405"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "mid-clay-mbr-result_evap(graph).pqo",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 3223,
+            "description": "Hydrochemical modelling Phreeqc output file: Ries crater lake \"chemical step 8\" (middle clay member).",
+            "@id": "https://doi.org/10.25625/RSRYJB/MURNBD",
+            "identifier": "https://doi.org/10.25625/RSRYJB/MURNBD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220432"
+        }
+    ],
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Earth and Environmental Sciences"
+    ],
+    "publications": [
+        {
+            "citation": "Lingqi Zeng, Stefan H\u00f6lzl, Andreas Reimer, Volker Karius, Dietmar Jung, Briony Horgan, James Head, Gernot Arp (ms submitted): From hydrothermal upwelling to groundwater and runoff discharge: hydrological evolution of the Ries impact crater lake. Science Advances; Washington."
+        }
+    ]
+}

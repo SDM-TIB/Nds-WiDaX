@@ -1,0 +1,339 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/UNKFX5",
+    "identifier": "https://doi.org/10.25625/UNKFX5",
+    "name": "codes_analyses",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Stefan",
+            "familyName": "Treue",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "German Primate Center"
+            },
+            "name": "Treue, Stefan"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Stefan",
+            "familyName": "Treue",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "German Primate Center"
+            },
+            "name": "Treue, Stefan"
+        }
+    ],
+    "datePublished": "2026-06-03",
+    "dateModified": "2026-11-24",
+    "version": "2",
+    "description": "See ReadMeFiles in Dataset \"Supplemental files - ReadMe\" for instructions.",
+    "keywords": [
+        "Medicine, Health and Life Sciences"
+    ],
+    "citation": [
+        {
+            "@type": "CreativeWork",
+            "name": "Registered Report \"The time course of human perceptual performance - no evidence for rhythmic attention in a highly-powered registered report\", Schoeberl, Hohmann & Treue, Communications Psychology, 2026"
+        }
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "analysisCodeAndVisualizing_FigS4_1.m",
+            "encodingFormat": "text/x-matlab",
+            "contentSize": 7716,
+            "@id": "https://doi.org/10.25625/UNKFX5/SNCETM",
+            "identifier": "https://doi.org/10.25625/UNKFX5/SNCETM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272819"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "analysisCodeAndVisualizing_Figure3_FSKpipeline.m",
+            "encodingFormat": "text/x-matlab",
+            "contentSize": 8195,
+            "@id": "https://doi.org/10.25625/UNKFX5/9MBL6A",
+            "identifier": "https://doi.org/10.25625/UNKFX5/9MBL6A",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272833"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "analysisCodeH2ANDpoulation_preparesforFigS4_and_S3_FSKpipeline.m",
+            "encodingFormat": "text/x-matlab",
+            "contentSize": 6807,
+            "@id": "https://doi.org/10.25625/UNKFX5/RD1WA4",
+            "identifier": "https://doi.org/10.25625/UNKFX5/RD1WA4",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272831"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "analysisCodeH2ANDpoulation_preparesforFig_S4_2.m",
+            "encodingFormat": "text/x-matlab",
+            "contentSize": 6640,
+            "@id": "https://doi.org/10.25625/UNKFX5/ONSW2O",
+            "identifier": "https://doi.org/10.25625/UNKFX5/ONSW2O",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272807"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "BFTest.m",
+            "encodingFormat": "text/x-matlab",
+            "contentSize": 3983,
+            "@id": "https://doi.org/10.25625/UNKFX5/XKZFWJ",
+            "identifier": "https://doi.org/10.25625/UNKFX5/XKZFWJ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272815"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "codeForAnalysisH3.py",
+            "encodingFormat": "text/x-python-script",
+            "contentSize": 2030,
+            "@id": "https://doi.org/10.25625/UNKFX5/GCDLBJ",
+            "identifier": "https://doi.org/10.25625/UNKFX5/GCDLBJ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272806"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "codeHBprocedure_testAR.py",
+            "encodingFormat": "text/x-python-script",
+            "contentSize": 4188,
+            "@id": "https://doi.org/10.25625/UNKFX5/QW9RZB",
+            "identifier": "https://doi.org/10.25625/UNKFX5/QW9RZB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272813"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "crossvalidatedRhythmDetectionTestonePart.m",
+            "encodingFormat": "text/x-matlab",
+            "contentSize": 2438,
+            "@id": "https://doi.org/10.25625/UNKFX5/2WJKZL",
+            "identifier": "https://doi.org/10.25625/UNKFX5/2WJKZL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272816"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "data.mat",
+            "encodingFormat": "application/matlab-mat",
+            "contentSize": 288363,
+            "@id": "https://doi.org/10.25625/UNKFX5/Y49UOI",
+            "identifier": "https://doi.org/10.25625/UNKFX5/Y49UOI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272832"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "determineCritAlpha.m",
+            "encodingFormat": "text/x-matlab",
+            "contentSize": 259,
+            "@id": "https://doi.org/10.25625/UNKFX5/G8PFJB",
+            "identifier": "https://doi.org/10.25625/UNKFX5/G8PFJB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272808"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "devs.mat",
+            "encodingFormat": "application/matlab-mat",
+            "contentSize": 4336,
+            "@id": "https://doi.org/10.25625/UNKFX5/ESQHCQ",
+            "identifier": "https://doi.org/10.25625/UNKFX5/ESQHCQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272828"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "doFFTwithoutDetrending.m",
+            "encodingFormat": "text/x-matlab",
+            "contentSize": 1504,
+            "@id": "https://doi.org/10.25625/UNKFX5/4ROO9N",
+            "identifier": "https://doi.org/10.25625/UNKFX5/4ROO9N",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272824"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "doFFTwithoutDetrendingHanningTaper.m",
+            "encodingFormat": "text/x-matlab",
+            "contentSize": 1421,
+            "@id": "https://doi.org/10.25625/UNKFX5/WORKXU",
+            "identifier": "https://doi.org/10.25625/UNKFX5/WORKXU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272817"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "ForARSurrogate.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 638,
+            "@id": "https://doi.org/10.25625/UNKFX5/I50JOP",
+            "identifier": "https://doi.org/10.25625/UNKFX5/I50JOP",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272829"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "forHBproc.m",
+            "encodingFormat": "text/x-matlab",
+            "contentSize": 2378,
+            "@id": "https://doi.org/10.25625/UNKFX5/IWUGWY",
+            "identifier": "https://doi.org/10.25625/UNKFX5/IWUGWY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272804"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "getBF.m",
+            "encodingFormat": "text/x-matlab",
+            "contentSize": 1007,
+            "@id": "https://doi.org/10.25625/UNKFX5/FIHQ9O",
+            "identifier": "https://doi.org/10.25625/UNKFX5/FIHQ9O",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272809"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "model.mat",
+            "encodingFormat": "application/matlab-mat",
+            "contentSize": 35832,
+            "@id": "https://doi.org/10.25625/UNKFX5/KZLLK9",
+            "identifier": "https://doi.org/10.25625/UNKFX5/KZLLK9",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272825"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "modelFittingTest.m",
+            "encodingFormat": "text/x-matlab",
+            "contentSize": 740,
+            "@id": "https://doi.org/10.25625/UNKFX5/CM7V2R",
+            "identifier": "https://doi.org/10.25625/UNKFX5/CM7V2R",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272810"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "plotFig4.m",
+            "encodingFormat": "text/x-matlab",
+            "contentSize": 5447,
+            "@id": "https://doi.org/10.25625/UNKFX5/SWPF8P",
+            "identifier": "https://doi.org/10.25625/UNKFX5/SWPF8P",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272818"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "plotFig_S4_2.m",
+            "encodingFormat": "text/x-matlab",
+            "contentSize": 901,
+            "@id": "https://doi.org/10.25625/UNKFX5/UIBCMY",
+            "identifier": "https://doi.org/10.25625/UNKFX5/UIBCMY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272820"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "plotHBProc_FigS5.m",
+            "encodingFormat": "text/x-matlab",
+            "contentSize": 431,
+            "@id": "https://doi.org/10.25625/UNKFX5/IKRABR",
+            "identifier": "https://doi.org/10.25625/UNKFX5/IKRABR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272827"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "resultsARsurrogate.mat",
+            "encodingFormat": "application/matlab-mat",
+            "contentSize": 721912,
+            "@id": "https://doi.org/10.25625/UNKFX5/WSEOFW",
+            "identifier": "https://doi.org/10.25625/UNKFX5/WSEOFW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272823"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "resultsForFig4.mat",
+            "encodingFormat": "application/matlab-mat",
+            "contentSize": 12364476,
+            "@id": "https://doi.org/10.25625/UNKFX5/YXDTKF",
+            "identifier": "https://doi.org/10.25625/UNKFX5/YXDTKF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272830"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "resultsForFig_S4_2.mat",
+            "encodingFormat": "application/matlab-mat",
+            "contentSize": 12356545,
+            "@id": "https://doi.org/10.25625/UNKFX5/NK2BBH",
+            "identifier": "https://doi.org/10.25625/UNKFX5/NK2BBH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272821"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "resultssurrogateFSK.mat",
+            "encodingFormat": "application/matlab-mat",
+            "contentSize": 422602,
+            "@id": "https://doi.org/10.25625/UNKFX5/MNZJOP",
+            "identifier": "https://doi.org/10.25625/UNKFX5/MNZJOP",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272814"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "simulateLogLL.m",
+            "encodingFormat": "text/x-matlab",
+            "contentSize": 3888,
+            "@id": "https://doi.org/10.25625/UNKFX5/DVNY4V",
+            "identifier": "https://doi.org/10.25625/UNKFX5/DVNY4V",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272822"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "tcsCondParts.mat",
+            "encodingFormat": "application/matlab-mat",
+            "contentSize": 10070,
+            "@id": "https://doi.org/10.25625/UNKFX5/4QPNYB",
+            "identifier": "https://doi.org/10.25625/UNKFX5/4QPNYB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272811"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "tcsCondParts.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 33487,
+            "@id": "https://doi.org/10.25625/UNKFX5/0EFLNI",
+            "identifier": "https://doi.org/10.25625/UNKFX5/0EFLNI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272805"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "testingForeperiodEffect.m",
+            "encodingFormat": "text/x-matlab",
+            "contentSize": 9295,
+            "@id": "https://doi.org/10.25625/UNKFX5/WYTXK4",
+            "identifier": "https://doi.org/10.25625/UNKFX5/WYTXK4",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272826"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "testingForeperiodEffect_Stage1_pipeline.m",
+            "encodingFormat": "text/x-matlab",
+            "contentSize": 9485,
+            "@id": "https://doi.org/10.25625/UNKFX5/QSJ7XX",
+            "identifier": "https://doi.org/10.25625/UNKFX5/QSJ7XX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272812"
+        }
+    ],
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Medicine, Health and Life Sciences"
+    ],
+    "publications": [
+        {
+            "citation": "Registered Report \"The time course of human perceptual performance - no evidence for rhythmic attention in a highly-powered registered report\", Schoeberl, Hohmann &amp; Treue, Communications Psychology, 2026"
+        }
+    ]
+}

@@ -1,0 +1,145 @@
+{
+    "doi": "10.25625/CCTSBM",
+    "identifier_type": "DOI",
+    "doi_date_published": "2026",
+    "source_metadata_created": "2026",
+    "publication_year": "2026",
+    "title": "Identification limits of discard-age data for product lifetimes: code and derived data (discard-age)",
+    "organization": {
+        "approval_status": "approved",
+        "description": "As one of Germany’s oldest and most research-intensive universities, the **[University of Göttingen](https://uni-goettingen.de/)** is a major center for scientific excellence across natural sciences, mathematics, medicine, and the humanities. With a long-standing tradition of innovation and discovery, the university hosts numerous nationally and internationally funded research projects. It actively supports data stewardship, open science, and the long-term preservation of research data in compliance with FAIR principles.\r\n\r\n**[Göttingen Research Online Data (GRO.data)](https://data.goettingen-research-online.de/dataverse/gro)** is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the [Göttingen eResearch Alliance](https://www.eresearch.uni-goettingen.de/), a joint group of [SUB](https://www.sub.uni-goettingen.de/) and [GWDG](https://www.gwdg.de/).",
+        "display_name": "GöttingenResearchOnline",
+        "image_display_url": "logo-goettingen.png",
+        "image_url": "logo-goettingen.png",
+        "is_organization": true,
+        "name": "goettingen",
+        "state": "active",
+        "title": "GRO.data (Göttingen University)",
+        "type": "organization"
+    },
+    "name": "goe-doi-10-25625-cctsbm",
+    "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+    "license_title": "Creative Commons Zero (CC0)",
+    "notes": "Code and derived data for the manuscript \"What can the age of discarded products tell us about product lifetimes? Identification limits of discard-age data and an extinct-cohort closure, tested on appliance model output and registry data\" (submitted to Waste Management). The scripts test what counts of discarded products by cohort and year identify about product hazards: Poisson models with and without cohort and year effects, catch-curve ratio estimators, the life table with inflows, the demographic extinct-cohort estimator, and a parametric Weibull density with cohort effects. Three test beds with a known hazard are used: dynamic stock model output for six Norwegian household appliances (Krych and Pettersen, 2025), battery storage and PV units in the German market master data register (Lower Saxony, exits 2021–2026), and the Pennsylvania part of the US National Bridge Inventory (1992–2025). Contents: code for cell construction, estimation, assumption checks and figures (code/), cohort-by-year tables of exits and units at risk for the register test beds (data_derived/), all estimates reported in the paper and the data behind each figure (results/), and Figures 1–5 (figures/). Raw MaStR and NBI files and the appliance model matrices are not redistributed; README.md lists the sources and required file names.",
+    "publishers": [
+        {
+            "publisher": "GRO.data"
+        }
+    ],
+    "subject_areas": [
+        {
+            "subject_area_additional": "",
+            "subject_area_name": "Earth and Environmental Sciences"
+        },
+        {
+            "subject_area_additional": "",
+            "subject_area_name": "Engineering"
+        },
+        {
+            "subject_area_additional": "",
+            "subject_area_name": "Mathematical Sciences"
+        }
+    ],
+    "resource_type": "Dataset",
+    "related_identifiers": [],
+    "tags": [
+        {
+            "display_name": "Earth and Environmental Sciences",
+            "name": "Earth and Environmental Sciences",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Engineering",
+            "name": "Engineering",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Mathematical Sciences",
+            "name": "Mathematical Sciences",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "product lifetime",
+            "name": "product lifetime",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "discard age",
+            "name": "discard age",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "identification",
+            "name": "identification",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "extinct-cohort method",
+            "name": "extinct-cohort method",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "age-period-cohort",
+            "name": "age-period-cohort",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "survival analysis",
+            "name": "survival analysis",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "WEEE",
+            "name": "WEEE",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "dynamic material flow analysis",
+            "name": "dynamic material flow analysis",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Marktstammdatenregister",
+            "name": "Marktstammdatenregister",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "National Bridge Inventory",
+            "name": "National Bridge Inventory",
+            "state": "active",
+            "vocabulary_id": null
+        }
+    ],
+    "authors": [
+        {
+            "author": "Potempa, Thomas",
+            "givenName": "Thomas",
+            "familyName": "Potempa",
+            "orcid": ""
+        }
+    ],
+    "citation": [],
+    "doi_status": "True",
+    "owner_org": "goettingen",
+    "isopen": true,
+    "repository_name": "Göttingen Research Online Data",
+    "type": "dataset",
+    "source_metadata_modified": "",
+    "url": "https://doi.org/10.25625/CCTSBM",
+    "doi_publisher": "",
+    "resources": [
+        {}
+    ]
+}

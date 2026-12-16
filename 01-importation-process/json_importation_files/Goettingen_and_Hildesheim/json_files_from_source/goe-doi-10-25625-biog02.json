@@ -1,0 +1,121 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/BIOG02",
+    "identifier": "https://doi.org/10.25625/BIOG02",
+    "name": "Replication Data for: Vanishing winters reshape climate\u2013growth relationships of European beech across its distribution range",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Ernesto Juan",
+            "familyName": "Reiter",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Plant ecology and ecosystems research"
+            },
+            "name": "Reiter, Ernesto Juan"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Ernesto Juan",
+            "familyName": "Reiter",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Plant ecology and ecosystems research"
+            },
+            "name": "Reiter, Ernesto Juan"
+        }
+    ],
+    "datePublished": "2026-10-12",
+    "dateModified": "2026-10-12",
+    "version": "1",
+    "description": "The data set contains the climate\u2013growth correlation dataset and the R code used to reproduce the main figures and statistical models presented in the study. It also contains the complete tree ring series of 40 sites in north-central Europe (see Weigel et al. 2022 and Diers et al. 2023).",
+    "keywords": [
+        "Earth and Environmental Sciences"
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "Banzragch Bat-Enerel_TRW.RData",
+            "encodingFormat": "application/gzip",
+            "contentSize": 83879,
+            "@id": "https://doi.org/10.25625/BIOG02/OHIQ1O",
+            "identifier": "https://doi.org/10.25625/BIOG02/OHIQ1O",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/266298"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Contributor_contact_data.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 11936,
+            "@id": "https://doi.org/10.25625/BIOG02/GMWSM2",
+            "identifier": "https://doi.org/10.25625/BIOG02/GMWSM2",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/266299"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "df_climate_RWI_correlations.Rdata",
+            "encodingFormat": "application/x-rlang-transport",
+            "contentSize": 136683,
+            "@id": "https://doi.org/10.25625/BIOG02/BQOUPF",
+            "identifier": "https://doi.org/10.25625/BIOG02/BQOUPF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/266297"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Marco Diers_tree_ring_data.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 724957,
+            "@id": "https://doi.org/10.25625/BIOG02/XXKRUL",
+            "identifier": "https://doi.org/10.25625/BIOG02/XXKRUL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/266296"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "PCA_RDA_input.RData",
+            "encodingFormat": "application/x-rlang-transport",
+            "contentSize": 82254,
+            "@id": "https://doi.org/10.25625/BIOG02/BUGMQJ",
+            "identifier": "https://doi.org/10.25625/BIOG02/BUGMQJ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/266295"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Rscript_for_corr_coef_models_and_multivariate_analisys.R",
+            "encodingFormat": "type/x-r-syntax",
+            "contentSize": 30882,
+            "@id": "https://doi.org/10.25625/BIOG02/OSRU2J",
+            "identifier": "https://doi.org/10.25625/BIOG02/OSRU2J",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/266300"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "site_metadata.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 137452,
+            "@id": "https://doi.org/10.25625/BIOG02/5JQVC2",
+            "identifier": "https://doi.org/10.25625/BIOG02/5JQVC2",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/266301"
+        }
+    ],
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Earth and Environmental Sciences"
+    ]
+}

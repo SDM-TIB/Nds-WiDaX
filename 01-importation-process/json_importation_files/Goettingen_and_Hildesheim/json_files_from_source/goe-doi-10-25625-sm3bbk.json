@@ -1,0 +1,105 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/SM3BBK",
+    "identifier": "https://doi.org/10.25625/SM3BBK",
+    "name": "Replication Code and Data for: Reconciling interpretability with covariate-dependent shape flexibility in penalized transformation models for distributional regression",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Johannes",
+            "familyName": "Brachem",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "name": "Brachem, Johannes"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Thomas",
+            "familyName": "Kneib",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "name": "Kneib, Thomas"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Johannes",
+            "familyName": "Brachem",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "name": "Brachem, Johannes"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Thomas",
+            "familyName": "Kneib",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "name": "Kneib, Thomas"
+        }
+    ],
+    "datePublished": "2026-09-14",
+    "dateModified": "2026-09-14",
+    "version": "1",
+    "description": "Supplementary code and data accompanying \u201cReconciling Interpretability with Covariate-Dependent Shape Flexibility in Penalized Transformation Models for Distributional Regression\u201d by Johannes Brachem and Thomas Kneib. This deposit contains replication materials for the manuscript and its appendix, including simulation data and fitting workflows, German daily-temperature and Norwegian water-conductivity application data, retained numerical results, and scripts for generating all 25 figures. The included plotting data allow figures to be reproduced without rerunning model fits. Two demonstration notebooks illustrate the use of conditional-shape probabilistic transformation models (CS-PTMs). Archived software packages, Python dependency specifications, and an R environment lockfile document the supported computational environment. Installation and reproduction instructions are provided in README.md and the accompanying workflow documentation. Data sources, processing details, credits, and reuse conditions are documented in ATTACHMENTS.md. Third-party data and software remain subject to their respective terms.",
+    "keywords": [
+        "Mathematical Sciences",
+        "Distributional regression",
+        "Transformation models",
+        "Structured additive regression"
+    ],
+    "citation": [
+        {
+            "@type": "CreativeWork",
+            "name": "Brachem, J., & Kneib, T. (2026). Reconciling interpretability with covariate-dependent shape flexibility in penalized transformation models for distributional regression (Preprint). arXiv. https://doi.org/10.48550/arXiv.2609.02662",
+            "@id": "https://doi.org/10.48550/arXiv.2609.02662",
+            "identifier": "https://doi.org/10.48550/arXiv.2609.02662",
+            "url": "https://doi.org/10.48550/arXiv.2609.02662"
+        }
+    ],
+    "license": "http://creativecommons.org/licenses/by/4.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "code-supplement.tar.gz",
+            "encodingFormat": "application/x-gzip",
+            "contentSize": 316601335,
+            "@id": "https://doi.org/10.25625/SM3BBK/EOJSQD",
+            "identifier": "https://doi.org/10.25625/SM3BBK/EOJSQD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/242222"
+        }
+    ],
+    "license_title": "Creative Commons Attribution 4.0 International",
+    "subjects": [
+        "Mathematical Sciences"
+    ],
+    "publications": [
+        {
+            "citation": "Brachem, J., &amp; Kneib, T. (2026). Reconciling interpretability with covariate-dependent shape flexibility in penalized transformation models for distributional regression (Preprint). arXiv. https://doi.org/10.48550/arXiv.2609.02662",
+            "url": "https://doi.org/10.48550/arXiv.2609.02662"
+        }
+    ]
+}

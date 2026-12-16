@@ -1,0 +1,78 @@
+{
+    "doi": "10.25625/GLHBNM",
+    "identifier_type": "DOI",
+    "doi_date_published": "2025",
+    "source_metadata_created": "2025",
+    "publication_year": "2025",
+    "title": "Data_frontiers(1421716)spatialsocialrelevanceperceptions",
+    "organization": {
+        "approval_status": "approved",
+        "description": "As one of Germany’s oldest and most research-intensive universities, the **[University of Göttingen](https://uni-goettingen.de/)** is a major center for scientific excellence across natural sciences, mathematics, medicine, and the humanities. With a long-standing tradition of innovation and discovery, the university hosts numerous nationally and internationally funded research projects. It actively supports data stewardship, open science, and the long-term preservation of research data in compliance with FAIR principles.\r\n\r\n**[Göttingen Research Online Data (GRO.data)](https://data.goettingen-research-online.de/dataverse/gro)** is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the [Göttingen eResearch Alliance](https://www.eresearch.uni-goettingen.de/), a joint group of [SUB](https://www.sub.uni-goettingen.de/) and [GWDG](https://www.gwdg.de/).",
+        "display_name": "GöttingenResearchOnline",
+        "image_display_url": "logo-goettingen.png",
+        "image_url": "logo-goettingen.png",
+        "is_organization": true,
+        "name": "goettingen",
+        "state": "active",
+        "title": "GRO.data (Göttingen University)",
+        "type": "organization"
+    },
+    "name": "goe-doi-10-25625-glhbnm",
+    "license_id": "http://creativecommons.org/licenses/by/4.0",
+    "license_title": "Creative Commons Attribution 4.0 International",
+    "notes": "• Quantitative (qn) data: responses to Likert-type items of online utility value surveys with a pretest-posttest-follow-up design, adapted utility value items from Hecht et al. (2021) • Qualitatively (ql) data: coded/scored responses to utility value prompts, i.e., a two-part writing reflection task (Beigman Klebanov et al., 2017; Hecht et al., 2021; Hulleman and Harackiewicz, 2021). • Respective R Scripts",
+    "publishers": [
+        {
+            "publisher": "GRO.data"
+        }
+    ],
+    "subject_areas": [
+        {
+            "subject_area_additional": "",
+            "subject_area_name": "Other"
+        }
+    ],
+    "resource_type": "Dataset",
+    "related_identifiers": [
+        {
+            "identifier": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2024.1421716/full",
+            "identifier_type": "URL",
+            "relation_type": "IsPublishedIn",
+            "title": "Matthiesen, F. K., Nolte, G., Rehling, F., Arjana, I. G., Sitompul, L. U., Yelianti, U., &amp; Bögeholz, S. (2025). Spatial and social relevance perceptions by pre-service teachers of learning about oil palm management as a local or nonlocal socioscientific issue. Frontiers in Education, 9, 1421716. https://doi.org/10.3389/feduc.2024.1421716"
+        }
+    ],
+    "tags": [
+        {
+            "display_name": "Other",
+            "name": "Other",
+            "state": "active",
+            "vocabulary_id": null
+        }
+    ],
+    "authors": [
+        {
+            "author": "Matthiesen, Finn Kristen",
+            "givenName": "Finn Kristen",
+            "familyName": "Matthiesen",
+            "orcid": ""
+        },
+        {
+            "author": "Bögeholz, Susanne",
+            "givenName": "Susanne",
+            "familyName": "Bögeholz",
+            "orcid": ""
+        }
+    ],
+    "citation": [],
+    "doi_status": "True",
+    "owner_org": "goettingen",
+    "isopen": true,
+    "repository_name": "Göttingen Research Online Data",
+    "type": "dataset",
+    "source_metadata_modified": "",
+    "url": "https://doi.org/10.25625/GLHBNM",
+    "doi_publisher": "",
+    "resources": [
+        {}
+    ]
+}

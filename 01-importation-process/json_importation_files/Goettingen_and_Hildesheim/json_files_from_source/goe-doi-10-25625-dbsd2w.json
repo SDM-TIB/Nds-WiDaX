@@ -1,0 +1,68 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/DBSD2W",
+    "identifier": "https://doi.org/10.25625/DBSD2W",
+    "name": "CRP Simenti work manual and guides",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Federica",
+            "familyName": "Dal Pesco",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "German Primate Center"
+            },
+            "name": "Dal Pesco, Federica"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Federica",
+            "familyName": "Dal Pesco",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "German Primate Center"
+            },
+            "name": "Dal Pesco, Federica"
+        }
+    ],
+    "datePublished": "2026-09-02",
+    "dateModified": "2026-09-02",
+    "version": "1",
+    "description": "Repository containing work manuals and guides of the CRP Simenti field station, a German Primate Center (DPZ) field station which focuses on the study of wild Guinea baboons in the Niokolo-Koba National Park in Senegal",
+    "keywords": [
+        "Medicine, Health and Life Sciences"
+    ],
+    "license": "http://creativecommons.org/licenses/by-nc-nd/4.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "GB_Work_Manual_Sep2025.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 2499318,
+            "description": "GB Work Manual Version September 2025",
+            "@id": "https://doi.org/10.25625/DBSD2W/TMQDAT",
+            "identifier": "https://doi.org/10.25625/DBSD2W/TMQDAT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218521"
+        }
+    ],
+    "license_title": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International",
+    "subjects": [
+        "Medicine, Health and Life Sciences"
+    ]
+}

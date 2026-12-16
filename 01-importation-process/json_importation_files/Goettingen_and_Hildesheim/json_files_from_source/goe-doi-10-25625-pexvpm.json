@@ -1,0 +1,72 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/PEXVPM",
+    "identifier": "https://doi.org/10.25625/PEXVPM",
+    "name": "Data policy of the RTG 2756 CYTAC",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Anna",
+            "familyName": "Strotseva-Feinschmidt",
+            "name": "Strotseva-Feinschmidt, Anna"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Anna",
+            "familyName": "Strotseva-Feinschmidt",
+            "name": "Strotseva-Feinschmidt, Anna"
+        }
+    ],
+    "datePublished": "2026-10-23",
+    "dateModified": "2026-10-23",
+    "version": "1",
+    "description": "This data set contains the data policy of the RTG 2756 at the University of Goettingen. The data policy describes the rules and processes that govern data management at the RTG.",
+    "keywords": [
+        "Other"
+    ],
+    "citation": [
+        {
+            "@type": "CreativeWork",
+            "@id": "https://www.uni-goettingen.de/de/data/661504.html",
+            "identifier": "https://www.uni-goettingen.de/de/data/661504.html",
+            "url": "https://www.uni-goettingen.de/de/data/661504.html"
+        }
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "DataPolicyRTG2756_20260720.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 240050,
+            "@id": "https://doi.org/10.25625/PEXVPM/3ZBE9Z",
+            "identifier": "https://doi.org/10.25625/PEXVPM/3ZBE9Z",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/267397"
+        }
+    ],
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Other"
+    ],
+    "publications": [
+        {
+            "url": "https://www.uni-goettingen.de/de/data/661504.html"
+        }
+    ]
+}

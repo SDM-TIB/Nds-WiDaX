@@ -1,0 +1,126 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/8HEBVX",
+    "identifier": "https://doi.org/10.25625/8HEBVX",
+    "name": "Replication Code and Data for: Data-Efficient Generative Modeling of Non-Gaussian Global Climate Fields via Scalable Composite Transformations",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Johannes",
+            "familyName": "Brachem",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "name": "Brachem, Johannes"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Paul F. V.",
+            "familyName": "Wiemann",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "The Ohio State University"
+            },
+            "name": "Wiemann, Paul F. V."
+        },
+        {
+            "@type": "Person",
+            "givenName": "Matthias",
+            "familyName": "Katzfuss",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "University of Wisconsin\u2013Madison"
+            },
+            "name": "Katzfuss, Matthias"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Johannes",
+            "familyName": "Brachem",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "name": "Brachem, Johannes"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Paul F. V.",
+            "familyName": "Wiemann",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "The Ohio State University"
+            },
+            "name": "Wiemann, Paul F. V."
+        },
+        {
+            "@type": "Person",
+            "givenName": "Matthias",
+            "familyName": "Katzfuss",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "University of Wisconsin\u2013Madison"
+            },
+            "name": "Katzfuss, Matthias"
+        }
+    ],
+    "datePublished": "2026-09-14",
+    "dateModified": "2026-09-14",
+    "version": "1",
+    "description": "Supplementary code and data accompanying \u201cData-Efficient Generative Modeling of Non-Gaussian Global Climate Fields via Scalable Composite Transformations\u201d by Johannes Brachem, Paul F. V. Wiemann, and Matthias Katzfuss. This deposit contains the replication materials for the article and its appendix, including CESM precipitation data and preparation scripts, code for model fitting and sample generation, retained experimental results and predictive scores, and figure-generation scripts. The retained results allow the submitted figures to be reproduced without rerunning the full experiments. Exact source archives of the software packages and Python and R dependency specifications are included. Installation instructions are provided in README.md, and detailed reproduction instructions are provided in REPRODUCTION.md. The CESM data and bundled third-party software packages are subject to their respective terms.",
+    "keywords": [
+        "Mathematical Sciences",
+        "Spatial statistics",
+        "Generative modeling",
+        "Non-Gaussian spatial fields",
+        "Bayesian transport maps"
+    ],
+    "citation": [
+        {
+            "@type": "CreativeWork",
+            "name": "Brachem, J., Wiemann, P. F. V., & Katzfuss, M. (in press). Data-efficient generative modeling of non-Gaussian global climate fields via scalable composite transformations. The Annals of Applied Statistics. https://arxiv.org/abs/2602.23311",
+            "@id": "https://doi.org/10.48550/arXiv.2602.23311",
+            "identifier": "https://doi.org/10.48550/arXiv.2602.23311",
+            "url": "https://doi.org/10.48550/arXiv.2602.23311"
+        }
+    ],
+    "license": "http://creativecommons.org/licenses/by/4.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "code-supplement.tar.gz",
+            "encodingFormat": "application/x-gzip",
+            "contentSize": 2511446435,
+            "@id": "https://doi.org/10.25625/8HEBVX/ZQVSFJ",
+            "identifier": "https://doi.org/10.25625/8HEBVX/ZQVSFJ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/242221"
+        }
+    ],
+    "license_title": "Creative Commons Attribution 4.0 International",
+    "subjects": [
+        "Mathematical Sciences"
+    ],
+    "publications": [
+        {
+            "citation": "Brachem, J., Wiemann, P. F. V., &amp; Katzfuss, M. (in press). Data-efficient generative modeling of non-Gaussian global climate fields via scalable composite transformations. The Annals of Applied Statistics. https://arxiv.org/abs/2602.23311",
+            "url": "https://doi.org/10.48550/arXiv.2602.23311"
+        }
+    ]
+}

@@ -1,0 +1,138 @@
+{
+    "doi": "10.25625/V943ID",
+    "identifier_type": "DOI",
+    "doi_date_published": "2026",
+    "source_metadata_created": "2026",
+    "publication_year": "2026",
+    "title": "“cohortflow: catch-at-age data and code for catch-curve mortality estimators”",
+    "organization": {
+        "approval_status": "approved",
+        "description": "As one of Germany’s oldest and most research-intensive universities, the **[University of Göttingen](https://uni-goettingen.de/)** is a major center for scientific excellence across natural sciences, mathematics, medicine, and the humanities. With a long-standing tradition of innovation and discovery, the university hosts numerous nationally and internationally funded research projects. It actively supports data stewardship, open science, and the long-term preservation of research data in compliance with FAIR principles.\r\n\r\n**[Göttingen Research Online Data (GRO.data)](https://data.goettingen-research-online.de/dataverse/gro)** is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the [Göttingen eResearch Alliance](https://www.eresearch.uni-goettingen.de/), a joint group of [SUB](https://www.sub.uni-goettingen.de/) and [GWDG](https://www.gwdg.de/).",
+        "display_name": "GöttingenResearchOnline",
+        "image_display_url": "logo-goettingen.png",
+        "image_url": "logo-goettingen.png",
+        "is_organization": true,
+        "name": "goettingen",
+        "state": "active",
+        "title": "GRO.data (Göttingen University)",
+        "type": "organization"
+    },
+    "name": "goe-doi-10-25625-v943id",
+    "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+    "license_title": "Creative Commons Zero (CC0)",
+    "notes": "Python-Paket, elf Catch-at-Age-Serien, RAM-Legacy-Auszüge, Analyseskripte, Referenzergebnisse und Tests. Version-4-Hinweis: Replikationspaket zum Biometrics-Manuskript; Version 3 archiviert die frühere Fassung samt Notebooks und Abbildungsskripten.",
+    "publishers": [
+        {
+            "publisher": "GRO.data"
+        }
+    ],
+    "subject_areas": [
+        {
+            "subject_area_additional": "",
+            "subject_area_name": "Computer and Information Science"
+        },
+        {
+            "subject_area_additional": "",
+            "subject_area_name": "Earth and Environmental Sciences"
+        },
+        {
+            "subject_area_additional": "",
+            "subject_area_name": "Mathematical Sciences"
+        }
+    ],
+    "resource_type": "Dataset",
+    "tags": [
+        {
+            "display_name": "Computer and Information Science",
+            "name": "Computer and Information Science",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Earth and Environmental Sciences",
+            "name": "Earth and Environmental Sciences",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Mathematical Sciences",
+            "name": "Mathematical Sciences",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "catch curve",
+            "name": "catch curve",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "total mortality",
+            "name": "total mortality",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "catch-at-age",
+            "name": "catch-at-age",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "fisheries stock assessment",
+            "name": "fisheries stock assessment",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "extreme-value bias",
+            "name": "extreme-value bias",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "identifiability",
+            "name": "identifiability",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "natural mortality",
+            "name": "natural mortality",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "RAM Legacy",
+            "name": "RAM Legacy",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Python",
+            "name": "Python",
+            "state": "active",
+            "vocabulary_id": null
+        }
+    ],
+    "authors": [
+        {
+            "author": "Potempa, Thomas",
+            "givenName": "Thomas",
+            "familyName": "Potempa",
+            "orcid": ""
+        }
+    ],
+    "citation": [],
+    "doi_status": "True",
+    "owner_org": "goettingen",
+    "isopen": true,
+    "repository_name": "Göttingen Research Online Data",
+    "type": "dataset",
+    "source_metadata_modified": "",
+    "url": "https://doi.org/10.25625/V943ID",
+    "doi_publisher": "",
+    "resources": [
+        {}
+    ]
+}

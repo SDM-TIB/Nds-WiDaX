@@ -1,0 +1,168 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/EWKCNC",
+    "identifier": "https://doi.org/10.25625/EWKCNC",
+    "name": "Replication Data for: X-ray Phase Contrast Tomography of Human Organoids: Instrumentation, Implementation of Multiscale Imaging, and Contrast Enhancement by Staining",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Jette",
+            "familyName": "Alfken",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institut f\u00fcr R\u00f6ntgenphysik, Georg-August Universit\u00e4t G\u00f6ttingen"
+            },
+            "name": "Alfken, Jette"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Jette",
+            "familyName": "Alfken",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institut f\u00fcr R\u00f6ntgenphysik, Georg-August Universit\u00e4t G\u00f6ttingen"
+            },
+            "name": "Alfken, Jette"
+        }
+    ],
+    "datePublished": "2026-11-16",
+    "dateModified": "2026-11-16",
+    "version": "1",
+    "description": "Reconstructed data and segmentation",
+    "keywords": [
+        "Physics"
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "iEHM_4w_H2O_NdAc_0123_seq2_reconstructedSlices_ctf_betadelta10_GaussFilt20px3d_type=single_size=2048x2048x2160.raw",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 36238786560,
+            "description": "",
+            "@id": "https://doi.org/10.25625/EWKCNC/JWANEO",
+            "identifier": "https://doi.org/10.25625/EWKCNC/JWANEO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271797"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "iEHM_4w_H2O_unstained_0117_seq2_reconstructedSlices_ctf_GaussFilt20px3d_betadelta200_type=single_size=2048x2048x2160.raw",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 36238786560,
+            "description": "",
+            "@id": "https://doi.org/10.25625/EWKCNC/GZCZRZ",
+            "identifier": "https://doi.org/10.25625/EWKCNC/GZCZRZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271798"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "iEHM_8w_100EtOH_tomo02b_Seq246_betadelta1000_gaussfilt20px3d_binnedafterStitch222_typesingle_size1026x1030x2620_16bit.raw",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 5537527200,
+            "description": "",
+            "@id": "https://doi.org/10.25625/EWKCNC/W0V08C",
+            "identifier": "https://doi.org/10.25625/EWKCNC/W0V08C",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271799"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "iEHM_8w_H2O_NdAce_timeSeries_0114b_seq2_reconstructedSlices_ctf_GaussFilt20px3d_type=single_size=2048x2048x2160.raw",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 36238786560,
+            "description": "",
+            "@id": "https://doi.org/10.25625/EWKCNC/OAVMYE",
+            "identifier": "https://doi.org/10.25625/EWKCNC/OAVMYE",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271801"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "iEHM_8w_H2O_NdAce_timeSeries_0114_seq2_reconstructedSlices_ctf_GaussFilt20px3d_v2_type=single_size=2048x2048x2160.raw",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 36238786560,
+            "description": "",
+            "@id": "https://doi.org/10.25625/EWKCNC/GCMGSB",
+            "identifier": "https://doi.org/10.25625/EWKCNC/GCMGSB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271800"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "iEHM_d14_B2K5P3_050nm_tomo01_rec_.vol",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 84727037952,
+            "description": "",
+            "@id": "https://doi.org/10.25625/EWKCNC/F9OOSF",
+            "identifier": "https://doi.org/10.25625/EWKCNC/F9OOSF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271804"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "iEHM_d14_B2K5P3_100nm_tomo02_rec_.vol",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 84727037952,
+            "description": "",
+            "@id": "https://doi.org/10.25625/EWKCNC/DA38VL",
+            "identifier": "https://doi.org/10.25625/EWKCNC/DA38VL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271809"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "iEHM_d14_K5B2P3_tomo01_seq2_reconstructedSlices_v2_ctf_type=single_size=2048x2048x2160.raw",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 36238786560,
+            "description": "",
+            "@id": "https://doi.org/10.25625/EWKCNC/CXYWOI",
+            "identifier": "https://doi.org/10.25625/EWKCNC/CXYWOI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271802"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "segmentation.tif",
+            "encodingFormat": "image/tiff",
+            "contentSize": 11079350052,
+            "description": "",
+            "@id": "https://doi.org/10.25625/EWKCNC/PWYL2Q",
+            "identifier": "https://doi.org/10.25625/EWKCNC/PWYL2Q",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271803"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "SlicesY-iEHM_d14_K5B2P1_tomo01.tif",
+            "encodingFormat": "image/tiff",
+            "contentSize": 8545270531,
+            "description": "",
+            "@id": "https://doi.org/10.25625/EWKCNC/8YVNDK",
+            "identifier": "https://doi.org/10.25625/EWKCNC/8YVNDK",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271796"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "tomo_reco.tif",
+            "encodingFormat": "image/tiff",
+            "contentSize": 56518841580,
+            "description": "",
+            "@id": "https://doi.org/10.25625/EWKCNC/83CGLX",
+            "identifier": "https://doi.org/10.25625/EWKCNC/83CGLX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271816"
+        }
+    ],
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Physics"
+    ]
+}

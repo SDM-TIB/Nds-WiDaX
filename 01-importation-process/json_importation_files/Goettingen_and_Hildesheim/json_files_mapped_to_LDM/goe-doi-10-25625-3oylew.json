@@ -1,0 +1,106 @@
+{
+    "doi": "10.25625/3OYLEW",
+    "identifier_type": "DOI",
+    "doi_date_published": "2026",
+    "source_metadata_created": "2026",
+    "publication_year": "2026",
+    "title": "Data repository for paper \"a 3-year rolling-mean trend indicator for beach litter monitoring: evidence from 61 european emodnet beaches\"",
+    "organization": {
+        "approval_status": "approved",
+        "description": "As one of Germany’s oldest and most research-intensive universities, the **[University of Göttingen](https://uni-goettingen.de/)** is a major center for scientific excellence across natural sciences, mathematics, medicine, and the humanities. With a long-standing tradition of innovation and discovery, the university hosts numerous nationally and internationally funded research projects. It actively supports data stewardship, open science, and the long-term preservation of research data in compliance with FAIR principles.\r\n\r\n**[Göttingen Research Online Data (GRO.data)](https://data.goettingen-research-online.de/dataverse/gro)** is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the [Göttingen eResearch Alliance](https://www.eresearch.uni-goettingen.de/), a joint group of [SUB](https://www.sub.uni-goettingen.de/) and [GWDG](https://www.gwdg.de/).",
+        "display_name": "GöttingenResearchOnline",
+        "image_display_url": "logo-goettingen.png",
+        "image_url": "logo-goettingen.png",
+        "is_organization": true,
+        "name": "goettingen",
+        "state": "active",
+        "title": "GRO.data (Göttingen University)",
+        "type": "organization"
+    },
+    "name": "goe-doi-10-25625-3oylew",
+    "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+    "license_title": "Creative Commons Zero (CC0)",
+    "notes": "Beach litter monitoring data show high interannual variability that complicates trend detection. We tested (i) whether changes in annual survey effort confound a year-on-year density ratio (R) and (ii) whether a 3-year rolling mean of litter density reduces the noise in R. Annual densities were derived from the EMODnet harmonized beach litter data (2001–2022) for thirty beaches in twelve countries around the North Sea, Baltic Sea, Mediterranean, Black Sea and Atlantic. Sites were classified by series quality: the seventeen Tier A sites (at least eight years, no gap above three years) formed the main analysis, and 31 further Tier A beaches identified by screening the full database served as independent validation. Effort change did not predict deviations of R from 1 across Tier A sites; the mean absolute correlation (0.21) was within the range expected by chance (permutation test, p = 0.71), although individual validation beaches showed strong correlations (up to r = 0.97). The rolling mean reduced the variance of R by factors of 0.96 to 7.39 (variance-reduction factor, VR), and VR increased with single-year noise (r = 0.52, 95% CI 0.06–0.80, p = 0.032); this was reproduced in the validation set (r = 0.61, p < 0.001). Where inter-survey gaps exceeded three years, the rolling mean could increase rather than reduce noise (VR = 0.96). We propose a three-tier site-quality classification and recommend the 3-year rolling mean as a complement to existing OSPAR and EMODnet trend assessments, with site-level screening for large effort changes.",
+    "publishers": [
+        {
+            "publisher": "GRO.data"
+        }
+    ],
+    "subject_areas": [
+        {
+            "subject_area_additional": "",
+            "subject_area_name": "Earth and Environmental Sciences"
+        }
+    ],
+    "resource_type": "Dataset",
+    "tags": [
+        {
+            "display_name": "Earth and Environmental Sciences",
+            "name": "Earth and Environmental Sciences",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "beach litter",
+            "name": "beach litter",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "trend indicator",
+            "name": "trend indicator",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "rolling mean",
+            "name": "rolling mean",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "OSPAR",
+            "name": "OSPAR",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "EMODnet",
+            "name": "EMODnet",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "monitoring design",
+            "name": "monitoring design",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "data harmonization",
+            "name": "data harmonization",
+            "state": "active",
+            "vocabulary_id": null
+        }
+    ],
+    "authors": [
+        {
+            "author": "Potempa, Thomas",
+            "givenName": "Thomas",
+            "familyName": "Potempa",
+            "orcid": ""
+        }
+    ],
+    "citation": [],
+    "doi_status": "True",
+    "owner_org": "goettingen",
+    "isopen": true,
+    "repository_name": "Göttingen Research Online Data",
+    "type": "dataset",
+    "source_metadata_modified": "",
+    "url": "https://doi.org/10.25625/3OYLEW",
+    "doi_publisher": "",
+    "resources": [
+        {}
+    ]
+}

@@ -1,0 +1,253 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/I326JG",
+    "identifier": "https://doi.org/10.25625/I326JG",
+    "name": "Data for \u201cInteractions between single actin and vimentin filaments\u201d",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Pallavi",
+            "familyName": "Kumari",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institute for X-Ray Physics, University of G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0002-1633-0595",
+            "@id": "https://orcid.org/0000-0002-1633-0595",
+            "identifier": "https://orcid.org/0000-0002-1633-0595",
+            "name": "Kumari, Pallavi"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Sascha",
+            "familyName": "Lambert",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institute for X-Ray Physics, Institute for the Dynamics of Complex Systems University of G\u00f6ttingen"
+            },
+            "name": "Lambert, Sascha"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Komal",
+            "familyName": "Bhattacharyya",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institute for the Dynamics of Complex Systems, University of G\u00f6ttingen"
+            },
+            "name": "Bhattacharyya, Komal"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Kristian A. T.",
+            "familyName": "Pajanonot",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institute for X-Ray Physics, Institute for the Dynamics of Complex Systems, Max Planck School \u201cMatter to Life\u201d, University of G\u00f6ttingen"
+            },
+            "name": "Pajanonot, Kristian A. T."
+        },
+        {
+            "@type": "Person",
+            "givenName": "Stefan",
+            "familyName": "Klumpp",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "nstitute for the Dynamics of Complex Systems, Max Planck School \u201cMatter to Life\u201d, University of G\u00f6ttingen"
+            },
+            "name": "Klumpp, Stefan"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Sarah",
+            "familyName": "K\u00f6ster",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "nstitute for X-Ray Physics, Max Planck School \u201cMatter to Life\u201d, University of G\u00f6ttingen"
+            },
+            "name": "K\u00f6ster, Sarah"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Pallavi",
+            "familyName": "Kumari",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institute for X-Ray Physics, University of G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0002-1633-0595",
+            "@id": "https://orcid.org/0000-0002-1633-0595",
+            "identifier": "https://orcid.org/0000-0002-1633-0595",
+            "name": "Kumari, Pallavi"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Sascha",
+            "familyName": "Lambert",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institute for X-Ray Physics, Institute for the Dynamics of Complex Systems University of G\u00f6ttingen"
+            },
+            "name": "Lambert, Sascha"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Komal",
+            "familyName": "Bhattacharyya",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institute for the Dynamics of Complex Systems, University of G\u00f6ttingen"
+            },
+            "name": "Bhattacharyya, Komal"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Kristian A. T.",
+            "familyName": "Pajanonot",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institute for X-Ray Physics, Institute for the Dynamics of Complex Systems, Max Planck School \u201cMatter to Life\u201d, University of G\u00f6ttingen"
+            },
+            "name": "Pajanonot, Kristian A. T."
+        },
+        {
+            "@type": "Person",
+            "givenName": "Stefan",
+            "familyName": "Klumpp",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "nstitute for the Dynamics of Complex Systems, Max Planck School \u201cMatter to Life\u201d, University of G\u00f6ttingen"
+            },
+            "name": "Klumpp, Stefan"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Sarah",
+            "familyName": "K\u00f6ster",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "nstitute for X-Ray Physics, Max Planck School \u201cMatter to Life\u201d, University of G\u00f6ttingen"
+            },
+            "name": "K\u00f6ster, Sarah"
+        }
+    ],
+    "datePublished": "2026-09-21",
+    "dateModified": "2026-09-21",
+    "version": "1",
+    "description": "This repository contains the experimental data and analysis codes associated with the corresponding publication in Biophysical Journal (2026). Raw data are provided in HDF5 (.h5) format and include the corresponding optical-tweezers metadata. Data are organized by figure. Detailed information about the datasets and files is provided in the README within each figure folder.",
+    "keywords": [
+        "Physics"
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "Fig_2.zip",
+            "encodingFormat": "application/zip",
+            "contentSize": 12258456151,
+            "description": "Contains the raw and processed data underlying the interaction breaking force distributions together with processed data underlying the relative occurrence of experimental outcomes for configurations 1 and 2 shown in Figure 2b,c, and d respectively.\n",
+            "@id": "https://doi.org/10.25625/I326JG/NFQKMA",
+            "identifier": "https://doi.org/10.25625/I326JG/NFQKMA",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/251981"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Fig_3.zip",
+            "encodingFormat": "application/zip",
+            "contentSize": 6212957373,
+            "description": "Contains the raw and processed interaction breaking and actin breaking force data for the plots shown in Figure 3c,d.",
+            "@id": "https://doi.org/10.25625/I326JG/B1JSBR",
+            "identifier": "https://doi.org/10.25625/I326JG/B1JSBR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/252324"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Fig_S2.zip",
+            "encodingFormat": "application/zip",
+            "contentSize": 49886070471,
+            "description": "Contains the raw and processed interaction breaking force data shown in Supplementary Figure S2.",
+            "@id": "https://doi.org/10.25625/I326JG/DYGJL3",
+            "identifier": "https://doi.org/10.25625/I326JG/DYGJL3",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/252392"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Fig_S3.zip",
+            "encodingFormat": "application/zip",
+            "contentSize": 6040,
+            "description": "Contains the data used for the binding rate analysis and the corresponding bootstrap results shown in Supplementary Figure S3.",
+            "@id": "https://doi.org/10.25625/I326JG/8RMLWI",
+            "identifier": "https://doi.org/10.25625/I326JG/8RMLWI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/252394"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Fig_S5.zip",
+            "encodingFormat": "application/zip",
+            "contentSize": 9936420810,
+            "description": "Contains the raw and processed data for individual actin filament stretching measurements and actin breaking events during interaction experiments shown in Supplementary Figure S5.",
+            "@id": "https://doi.org/10.25625/I326JG/DRWDYI",
+            "identifier": "https://doi.org/10.25625/I326JG/DRWDYI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/252412"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Fig_S6.zip",
+            "encodingFormat": "application/zip",
+            "contentSize": 3226978352,
+            "description": "Contains the raw and processed actin breaking force and maximum strain data shown in Supplementary Figure S6.",
+            "@id": "https://doi.org/10.25625/I326JG/PMYYCN",
+            "identifier": "https://doi.org/10.25625/I326JG/PMYYCN",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/252418"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Fig_S7.zip",
+            "encodingFormat": "application/zip",
+            "contentSize": 21803237558,
+            "description": "Contains the raw and processed actin breaking force data shown in Supplementary Figure S7.",
+            "@id": "https://doi.org/10.25625/I326JG/NOASX6",
+            "identifier": "https://doi.org/10.25625/I326JG/NOASX6",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/252721"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Jupyter_Notebook_scripts.zip",
+            "encodingFormat": "application/zip",
+            "contentSize": 273371,
+            "description": "Contains example Jupyter notebooks illustrating the analysis workflow used to identify interaction events and determine interaction breaking forces from the raw C-Trap data.",
+            "@id": "https://doi.org/10.25625/I326JG/PIIOMA",
+            "identifier": "https://doi.org/10.25625/I326JG/PIIOMA",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218391"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "README.txt",
+            "encodingFormat": "text/plain",
+            "contentSize": 2593,
+            "@id": "https://doi.org/10.25625/I326JG/X5E3HH",
+            "identifier": "https://doi.org/10.25625/I326JG/X5E3HH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/252790"
+        }
+    ],
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Physics"
+    ]
+}

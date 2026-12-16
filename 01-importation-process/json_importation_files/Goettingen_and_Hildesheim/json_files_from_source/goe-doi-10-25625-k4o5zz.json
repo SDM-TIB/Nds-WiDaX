@@ -1,0 +1,238 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/K4O5ZZ",
+    "identifier": "https://doi.org/10.25625/K4O5ZZ",
+    "name": "Replication Data for: Effects of a large-scale participatory learning and action programme in women\u2019s groups on health, nutrition, water, sanitation, and hygiene: a cluster-randomised controlled trial in Bihar, India",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Lisa",
+            "familyName": "Bogler",
+            "name": "Bogler, Lisa"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Christian",
+            "familyName": "Bommer",
+            "name": "Bommer, Christian"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Cara",
+            "familyName": "Ebert",
+            "name": "Ebert, Cara"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Abhijeet",
+            "familyName": "Kumar",
+            "name": "Kumar, Abhijeet"
+        },
+        {
+            "@type": "Person",
+            "givenName": "S V",
+            "familyName": "Subramanian",
+            "name": "Subramanian, S V"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Malavika",
+            "familyName": "Subramanyam",
+            "name": "Subramanyam, Malavika"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Sebastian",
+            "familyName": "Vollmer",
+            "name": "Vollmer, Sebastian"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Lisa",
+            "familyName": "Bogler",
+            "name": "Bogler, Lisa"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Christian",
+            "familyName": "Bommer",
+            "name": "Bommer, Christian"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Cara",
+            "familyName": "Ebert",
+            "name": "Ebert, Cara"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Abhijeet",
+            "familyName": "Kumar",
+            "name": "Kumar, Abhijeet"
+        },
+        {
+            "@type": "Person",
+            "givenName": "S V",
+            "familyName": "Subramanian",
+            "name": "Subramanian, S V"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Malavika",
+            "familyName": "Subramanyam",
+            "name": "Subramanyam, Malavika"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Sebastian",
+            "familyName": "Vollmer",
+            "name": "Vollmer, Sebastian"
+        }
+    ],
+    "datePublished": "2026-08-21",
+    "dateModified": "2026-08-21",
+    "version": "1",
+    "description": "This dataset contains replication files for the peer-reviewed journal article \"Effects of a large-scale participatory learning and action programme in women\u2019s groups on health, nutrition, water, sanitation, and hygiene: a cluster-randomised controlled trial in Bihar, India\". The dataset includes raw data, analysis data, and code files to replicate the analysis. Anthropometric data is not included due to identification concerns.",
+    "keywords": [
+        "Social Sciences",
+        "participatory learning and action",
+        "India",
+        "health",
+        "nutrition",
+        "sanitation"
+    ],
+    "citation": [
+        {
+            "@type": "CreativeWork",
+            "name": "Lisa Bogler, Christian Bommer, Cara Ebert, Abhijeet Kumar, S V Subramanian, Malavika A. Subramanyam and Sebastian Vollmer (2024). Effects of a large-scale participatory learning and action programme in women\u2019s groups on health, nutrition, water, sanitation, and hygiene: a cluster-randomised controlled trial in Bihar, India. Journal of Development Effectiveness, 16(2): 246-263."
+        }
+    ],
+    "license": "http://creativecommons.org/licenses/by-sa/4.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "01_GV Main_variables prep.do",
+            "encodingFormat": "application/x-stata-syntax",
+            "contentSize": 10931,
+            "description": "Stata code to prepare analysis data from raw data",
+            "@id": "https://doi.org/10.25625/K4O5ZZ/IMD6O1",
+            "identifier": "https://doi.org/10.25625/K4O5ZZ/IMD6O1",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218212"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "02_GV Main_index prep.do",
+            "encodingFormat": "application/x-stata-syntax",
+            "contentSize": 10304,
+            "description": "Stata code to prepare index variables",
+            "@id": "https://doi.org/10.25625/K4O5ZZ/T6W27N",
+            "identifier": "https://doi.org/10.25625/K4O5ZZ/T6W27N",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218216"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "03_GV Main_sample characteristics_controls.do",
+            "encodingFormat": "application/x-stata-syntax",
+            "contentSize": 12395,
+            "description": "Stata code to prepare table with descriptive statistics from analysis data",
+            "@id": "https://doi.org/10.25625/K4O5ZZ/1TVPNN",
+            "identifier": "https://doi.org/10.25625/K4O5ZZ/1TVPNN",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218214"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "04_GV Main_regressions.do",
+            "encodingFormat": "application/x-stata-syntax",
+            "contentSize": 10758,
+            "description": "Stata code to prepare regression results tables from analysis data",
+            "@id": "https://doi.org/10.25625/K4O5ZZ/K22UMF",
+            "identifier": "https://doi.org/10.25625/K4O5ZZ/K22UMF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218213"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "05_GV Main_sample characteristics_outcomes.do",
+            "encodingFormat": "application/x-stata-syntax",
+            "contentSize": 9532,
+            "description": "Stata code to prepare table with descriptive statistics on outcome variables",
+            "@id": "https://doi.org/10.25625/K4O5ZZ/KQDFIM",
+            "identifier": "https://doi.org/10.25625/K4O5ZZ/KQDFIM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218211"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "06_GV Main_power calculation.do",
+            "encodingFormat": "application/x-stata-syntax",
+            "contentSize": 7163,
+            "description": "Stata code to run power calculation from analysis data",
+            "@id": "https://doi.org/10.25625/K4O5ZZ/RWYDMO",
+            "identifier": "https://doi.org/10.25625/K4O5ZZ/RWYDMO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218210"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "07_GV main_sample characteristics_attrition.do",
+            "encodingFormat": "application/x-stata-syntax",
+            "contentSize": 9169,
+            "description": "Stata code to run attrition checks from analysis data",
+            "@id": "https://doi.org/10.25625/K4O5ZZ/4ER1NM",
+            "identifier": "https://doi.org/10.25625/K4O5ZZ/4ER1NM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218215"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "gv_acchildren_rep.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 697761,
+            "description": "Data file with cleaned but original survey data from other children under five years",
+            "@id": "https://doi.org/10.25625/K4O5ZZ/DH2O32",
+            "identifier": "https://doi.org/10.25625/K4O5ZZ/DH2O32",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218218"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "gv_woman_and_uc_rep.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 4343658,
+            "description": "Data file with cleaned but original survey data from woman and last born child under five ",
+            "@id": "https://doi.org/10.25625/K4O5ZZ/JENNU6",
+            "identifier": "https://doi.org/10.25625/K4O5ZZ/JENNU6",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218217"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Variables.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 7664,
+            "description": "List of variables for analysis, used in Stata code for outcome analysis",
+            "@id": "https://doi.org/10.25625/K4O5ZZ/QMVHXD",
+            "identifier": "https://doi.org/10.25625/K4O5ZZ/QMVHXD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218219"
+        }
+    ],
+    "license_title": "Creative Commons Attribution-ShareAlike 4.0 International",
+    "subjects": [
+        "Social Sciences"
+    ],
+    "publications": [
+        {
+            "citation": "Lisa Bogler, Christian Bommer, Cara Ebert, Abhijeet Kumar, S V Subramanian, Malavika A. Subramanyam and Sebastian Vollmer (2024). Effects of a large-scale participatory learning and action programme in women\u2019s groups on health, nutrition, water, sanitation, and hygiene: a cluster-randomised controlled trial in Bihar, India. Journal of Development Effectiveness, 16(2): 246-263."
+        }
+    ]
+}

@@ -1,0 +1,324 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/1KRR1P",
+    "identifier": "https://doi.org/10.25625/1KRR1P",
+    "name": "GEOROC Compilation: Archaean Cratons",
+    "creator": [
+        {
+            "@type": "Organization",
+            "parentOrganization": {
+                "@type": "Organization",
+                "name": "G\u00f6ttingen University, G\u00f6ttingen, Germany"
+            },
+            "name": "DIGIS Team"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Organization",
+            "parentOrganization": {
+                "@type": "Organization",
+                "name": "G\u00f6ttingen University, G\u00f6ttingen, Germany"
+            },
+            "name": "DIGIS Team"
+        }
+    ],
+    "datePublished": "2021-12-08",
+    "dateModified": "2026-12-16",
+    "version": "14",
+    "description": "Compilation of geochemical and isotopic rock compositions from Archaean cratons held in the GEOROC database. Results are grouped by craton. Files were generated from the GEOROC database on 2026-12-01.",
+    "keywords": [
+        "Earth and Environmental Sciences"
+    ],
+    "license": "http://creativecommons.org/licenses/by-sa/4.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "funder": [
+        {
+            "@type": "Organization",
+            "name": "Deutsche Forschungsgemeinschaft (DFG)"
+        }
+    ],
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-1KRR1P_ALDAN_SHIELD_ARCHEAN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 321080,
+            "@id": "https://doi.org/10.25625/1KRR1P/R2SPIF",
+            "identifier": "https://doi.org/10.25625/1KRR1P/R2SPIF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274259"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-1KRR1P_AMAZONIAN_CRATON.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 959501,
+            "@id": "https://doi.org/10.25625/1KRR1P/VOHZKI",
+            "identifier": "https://doi.org/10.25625/1KRR1P/VOHZKI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274256"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-1KRR1P_ARAVALLI_CRATON.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 5560,
+            "@id": "https://doi.org/10.25625/1KRR1P/WS1MPW",
+            "identifier": "https://doi.org/10.25625/1KRR1P/WS1MPW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274252"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-1KRR1P_BALTIC_SHIELD_ARCHEAN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 4211805,
+            "@id": "https://doi.org/10.25625/1KRR1P/JWZMB3",
+            "identifier": "https://doi.org/10.25625/1KRR1P/JWZMB3",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274280"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-1KRR1P_BASTAR_CRATON.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 164439,
+            "@id": "https://doi.org/10.25625/1KRR1P/W2G52W",
+            "identifier": "https://doi.org/10.25625/1KRR1P/W2G52W",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274270"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-1KRR1P_BUNDELKHAND_CRATON.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 334504,
+            "@id": "https://doi.org/10.25625/1KRR1P/TJGGXF",
+            "identifier": "https://doi.org/10.25625/1KRR1P/TJGGXF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274267"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-1KRR1P_CHURCHILL_PROVINCE_ARCHEAN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 263824,
+            "@id": "https://doi.org/10.25625/1KRR1P/WUD90L",
+            "identifier": "https://doi.org/10.25625/1KRR1P/WUD90L",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274276"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-1KRR1P_CONGO_CRATON.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 367235,
+            "@id": "https://doi.org/10.25625/1KRR1P/PVRUOO",
+            "identifier": "https://doi.org/10.25625/1KRR1P/PVRUOO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274253"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-1KRR1P_DHARWAR_CRATON_ARCHEAN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 2439695,
+            "@id": "https://doi.org/10.25625/1KRR1P/MTZUUB",
+            "identifier": "https://doi.org/10.25625/1KRR1P/MTZUUB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274265"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-1KRR1P_EAST_EUROPEAN_CRATON.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 93085,
+            "@id": "https://doi.org/10.25625/1KRR1P/8ALNJU",
+            "identifier": "https://doi.org/10.25625/1KRR1P/8ALNJU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274273"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-1KRR1P_GAWLER_CRATON.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 72891,
+            "@id": "https://doi.org/10.25625/1KRR1P/IZIIAT",
+            "identifier": "https://doi.org/10.25625/1KRR1P/IZIIAT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274279"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-1KRR1P_KAAPVAAL_CRATON_ARCHEAN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 3346832,
+            "@id": "https://doi.org/10.25625/1KRR1P/SG9OEO",
+            "identifier": "https://doi.org/10.25625/1KRR1P/SG9OEO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274277"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-1KRR1P_LIMPOPO_BELT.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 45706,
+            "@id": "https://doi.org/10.25625/1KRR1P/BOZC3Q",
+            "identifier": "https://doi.org/10.25625/1KRR1P/BOZC3Q",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274260"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-1KRR1P_NORTH_ATLANTIC_CRATON_ARCHEAN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 2471309,
+            "@id": "https://doi.org/10.25625/1KRR1P/QE91ZU",
+            "identifier": "https://doi.org/10.25625/1KRR1P/QE91ZU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274271"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-1KRR1P_NORTH_CHINA_CRATON.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 2567015,
+            "@id": "https://doi.org/10.25625/1KRR1P/2IZSIF",
+            "identifier": "https://doi.org/10.25625/1KRR1P/2IZSIF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274274"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-1KRR1P_OKHOTSK-OMOLON_CRATON.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 6215,
+            "@id": "https://doi.org/10.25625/1KRR1P/ZKLJ7J",
+            "identifier": "https://doi.org/10.25625/1KRR1P/ZKLJ7J",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274254"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-1KRR1P_RAE_CRATON.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 5874,
+            "@id": "https://doi.org/10.25625/1KRR1P/A91NML",
+            "identifier": "https://doi.org/10.25625/1KRR1P/A91NML",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274269"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-1KRR1P_SAO_FRANCISCO_CRATON_ARCHEAN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 784834,
+            "@id": "https://doi.org/10.25625/1KRR1P/SAEJAY",
+            "identifier": "https://doi.org/10.25625/1KRR1P/SAEJAY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274263"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-1KRR1P_SARMATIAN_CRATON.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 120031,
+            "@id": "https://doi.org/10.25625/1KRR1P/TIT6OL",
+            "identifier": "https://doi.org/10.25625/1KRR1P/TIT6OL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274264"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-1KRR1P_SIBERIAN_CRATON_ARCHEAN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 110489,
+            "@id": "https://doi.org/10.25625/1KRR1P/LVZB5B",
+            "identifier": "https://doi.org/10.25625/1KRR1P/LVZB5B",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274266"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-1KRR1P_SINGHBHUM_CRATON_ARCHEAN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 727222,
+            "@id": "https://doi.org/10.25625/1KRR1P/9ME8CG",
+            "identifier": "https://doi.org/10.25625/1KRR1P/9ME8CG",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274258"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-1KRR1P_SLAVE_PROVINCE_ARCHEAN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 350434,
+            "@id": "https://doi.org/10.25625/1KRR1P/TJOLRQ",
+            "identifier": "https://doi.org/10.25625/1KRR1P/TJOLRQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274272"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-1KRR1P_SUPERIOR_PROVINCE_ARCHEAN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 5921449,
+            "@id": "https://doi.org/10.25625/1KRR1P/1WC6AE",
+            "identifier": "https://doi.org/10.25625/1KRR1P/1WC6AE",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274262"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-1KRR1P_TANZANIA_CRATON_ARCHEAN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 348087,
+            "@id": "https://doi.org/10.25625/1KRR1P/8IJJXD",
+            "identifier": "https://doi.org/10.25625/1KRR1P/8IJJXD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274275"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-1KRR1P_WEST_AFRICAN_CRATON.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 53291,
+            "@id": "https://doi.org/10.25625/1KRR1P/ILCBDA",
+            "identifier": "https://doi.org/10.25625/1KRR1P/ILCBDA",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274257"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-1KRR1P_WEST_AUSTRALIAN_CRATON.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 5012458,
+            "@id": "https://doi.org/10.25625/1KRR1P/2DOVZU",
+            "identifier": "https://doi.org/10.25625/1KRR1P/2DOVZU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274278"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-1KRR1P_WYOMING_PROVINCE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 259241,
+            "@id": "https://doi.org/10.25625/1KRR1P/QT0WP5",
+            "identifier": "https://doi.org/10.25625/1KRR1P/QT0WP5",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274268"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-1KRR1P_YANGTZE_BLOCK.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 200350,
+            "@id": "https://doi.org/10.25625/1KRR1P/CJ77NR",
+            "identifier": "https://doi.org/10.25625/1KRR1P/CJ77NR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274261"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-1KRR1P_ZIMBABWE_CRATON_ARCHEAN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 479722,
+            "@id": "https://doi.org/10.25625/1KRR1P/ZY0IA3",
+            "identifier": "https://doi.org/10.25625/1KRR1P/ZY0IA3",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274255"
+        }
+    ],
+    "license_title": "Creative Commons Attribution-ShareAlike 4.0 International",
+    "subjects": [
+        "Earth and Environmental Sciences"
+    ],
+    "publications": [
+        {}
+    ]
+}

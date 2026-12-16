@@ -1,0 +1,145 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/01QSDQ",
+    "identifier": "https://doi.org/10.25625/01QSDQ",
+    "name": "Replication Data for: Central bank announcements news and short portfolio risks",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Helmut",
+            "familyName": "Herwartz",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "University of G\u00f6ttingen"
+            },
+            "name": "Helmut Herwartz"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Shu",
+            "familyName": "Wang",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "University of G\u00f6ttingen"
+            },
+            "name": "Shu Wang"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Huynh Tuan Duy",
+            "familyName": "Bui",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "University of G\u00f6ttingen"
+            },
+            "name": "Huynh Tuan Duy Bui"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Helmut",
+            "familyName": "Herwartz",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "University of G\u00f6ttingen"
+            },
+            "name": "Helmut Herwartz"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Shu",
+            "familyName": "Wang",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "University of G\u00f6ttingen"
+            },
+            "name": "Shu Wang"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Huynh Tuan Duy",
+            "familyName": "Bui",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "University of G\u00f6ttingen"
+            },
+            "name": "Huynh Tuan Duy Bui"
+        }
+    ],
+    "datePublished": "2026-05-28",
+    "dateModified": "2026-10-20",
+    "version": "2",
+    "description": "This repository contains the data, code, and results associated with our paper \u201eCentral bank announcements news and short portfolio risks\u201c.",
+    "keywords": [
+        "Business and Management",
+        "Social Sciences"
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "Code_Script.R",
+            "encodingFormat": "type/x-r-syntax",
+            "contentSize": 66008,
+            "@id": "https://doi.org/10.25625/01QSDQ/GNCBY2",
+            "identifier": "https://doi.org/10.25625/01QSDQ/GNCBY2",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/267371"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Gold.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 103003,
+            "@id": "https://doi.org/10.25625/01QSDQ/BIGFYH",
+            "identifier": "https://doi.org/10.25625/01QSDQ/BIGFYH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/267373"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "RISKSHIFT_DATA.xls",
+            "encodingFormat": "application/vnd.ms-excel",
+            "contentSize": 434176,
+            "@id": "https://doi.org/10.25625/01QSDQ/02WWS2",
+            "identifier": "https://doi.org/10.25625/01QSDQ/02WWS2",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/267375"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "SP500.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 164307,
+            "@id": "https://doi.org/10.25625/01QSDQ/OVXPT5",
+            "identifier": "https://doi.org/10.25625/01QSDQ/OVXPT5",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/267372"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Tnote10y.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 125102,
+            "@id": "https://doi.org/10.25625/01QSDQ/RYFMVZ",
+            "identifier": "https://doi.org/10.25625/01QSDQ/RYFMVZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/267374"
+        }
+    ],
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Business and Management",
+        "Social Sciences"
+    ]
+}

@@ -1,0 +1,143 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/O5MAOA",
+    "identifier": "https://doi.org/10.25625/O5MAOA",
+    "name": "Replication Data for \"German farmers' intentions to adopt modern silvopastoral systems, self-identity, and climate change risk perceptions\"",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Magdalena Sophia",
+            "familyName": "Pallauf",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0009-0008-6943-6722",
+            "@id": "https://orcid.org/0009-0008-6943-6722",
+            "identifier": "https://orcid.org/0009-0008-6943-6722",
+            "name": "Pallauf, Magdalena Sophia"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Magdalena Sophia",
+            "familyName": "Pallauf",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0009-0008-6943-6722",
+            "@id": "https://orcid.org/0009-0008-6943-6722",
+            "identifier": "https://orcid.org/0009-0008-6943-6722",
+            "name": "Pallauf, Magdalena Sophia"
+        }
+    ],
+    "datePublished": "2026-12-10",
+    "dateModified": "2026-12-10",
+    "version": "1",
+    "description": "This dataset includes the replication package for the article \"German farmers' intentions to adopt modern silvopastoral systems, self-identity, and climate change risk perceptions\". The analysis investigates the intention to adopt a modern silvopastoral system among German farmers with cattle on pasture using PLS-SEM. The replication package includes codes, the cleaned dataset including the variables used for analysis and the complete questionnaire in DE (original) and EN. The questionnaire was answered by 204 German farmers with cattle on pasture using a convenience sample. Data was collected over 8 weeks from January to March 2024. For the analysis, 174 observations were retained. Cleaning scripts are available.",
+    "keywords": [
+        "Agricultural Sciences",
+        "Social Sciences"
+    ],
+    "citation": [
+        {
+            "@type": "CreativeWork",
+            "name": "Pallauf, M.S., von Cramon-Taubadel, S., and H\u00fcttel, S. (2026). German farmers' intentions to adopt modern silvopastoral systems, self-identity, and climate change risk perceptions. Ecological Economics. In press."
+        }
+    ],
+    "license": "http://creativecommons.org/licenses/by-nc/4.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "01_Silvopasture_data_preparation.do",
+            "encodingFormat": "application/x-stata-syntax",
+            "contentSize": 55458,
+            "description": "Data preparation sript",
+            "@id": "https://doi.org/10.25625/O5MAOA/TOCBHG",
+            "identifier": "https://doi.org/10.25625/O5MAOA/TOCBHG",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/273214"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "02_Silvopasture_data_cleaning_for analysis.do",
+            "encodingFormat": "application/x-stata-syntax",
+            "contentSize": 8256,
+            "description": "Data cleaning script",
+            "@id": "https://doi.org/10.25625/O5MAOA/ECIWLH",
+            "identifier": "https://doi.org/10.25625/O5MAOA/ECIWLH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/273212"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "04_Silvopasture_clean_174.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 50094,
+            "description": "cleaned dataset containing the variables used in the analysis",
+            "@id": "https://doi.org/10.25625/O5MAOA/XCAXML",
+            "identifier": "https://doi.org/10.25625/O5MAOA/XCAXML",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/273210"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Silvopasture_questionnaire_DE.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 666174,
+            "@id": "https://doi.org/10.25625/O5MAOA/THA6K2",
+            "identifier": "https://doi.org/10.25625/O5MAOA/THA6K2",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/273213"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Silvopasture_questionnaire_EN.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 630834,
+            "@id": "https://doi.org/10.25625/O5MAOA/W6WS5Q",
+            "identifier": "https://doi.org/10.25625/O5MAOA/W6WS5Q",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/273211"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "_readme.txt",
+            "encodingFormat": "text/plain",
+            "contentSize": 725,
+            "@id": "https://doi.org/10.25625/O5MAOA/59YOF5",
+            "identifier": "https://doi.org/10.25625/O5MAOA/59YOF5",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/273215"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "03_Silvopasture_plssem_analysis.R",
+            "encodingFormat": "type/x-r-syntax",
+            "contentSize": 82868,
+            "@id": "https://doi.org/10.25625/O5MAOA/O8IKE1",
+            "identifier": "https://doi.org/10.25625/O5MAOA/O8IKE1",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/273216"
+        }
+    ],
+    "license_title": "Creative Commons Attribution-NonCommercial 4.0 International",
+    "subjects": [
+        "Agricultural Sciences",
+        "Social Sciences"
+    ],
+    "publications": [
+        {
+            "citation": "Pallauf, M.S., von Cramon-Taubadel, S., and H\u00fcttel, S. (2026). German farmers' intentions to adopt modern silvopastoral systems, self-identity, and climate change risk perceptions. Ecological Economics. In press."
+        }
+    ]
+}

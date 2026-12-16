@@ -1,0 +1,2542 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/NFH9N3",
+    "identifier": "https://doi.org/10.25625/NFH9N3",
+    "name": "Audio\u2013GPS data supporting an analysis of alpaca humming and group dynamics",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Daniel",
+            "familyName": "Ariza Echeverri",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August University of G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0009-0000-1229-6919",
+            "@id": "https://orcid.org/0009-0000-1229-6919",
+            "identifier": "https://orcid.org/0009-0000-1229-6919",
+            "name": "Ariza Echeverri, Daniel"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Daniel",
+            "familyName": "Ariza Echeverri",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August University of G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0009-0000-1229-6919",
+            "@id": "https://orcid.org/0009-0000-1229-6919",
+            "identifier": "https://orcid.org/0009-0000-1229-6919",
+            "name": "Ariza Echeverri, Daniel"
+        }
+    ],
+    "datePublished": "2026-11-12",
+    "dateModified": "2026-11-12",
+    "version": "1",
+    "description": "This dataset accompanies a study investigating the relationship between alpaca (Vicugna pacos) humming, individual movement, and group spatial dynamics using synchronised animal-borne acoustic recordings and GPS data. The dataset contains a curated corpus of alpaca hum vocalisations; associated acoustic, event, and GPS-derived data; and the inputs and outputs of statistical analyses addressing two hypotheses concerning the potential role of humming in contact reinforcement (H1) and contact maintenance (H2). Additional materials include sensitivity analyses, figure-supporting data, selected examples of raw audio and GPS recordings, and documentation of data processing and variable definitions. Data were collected in February 2025 at the University of Adelaide's Roseworthy campus, South Australia. The H1 and H2 analyses use observations from 4\u201312 February 2025, excluding the period from 09:20 to 11:21 on 5 February when the alpacas were yarded and handled. The complete curated hum corpus also includes recordings outside the observation periods retained for the biological analyses. The files are organised into seven numbered sections covering shared analysis data, corpus construction, H1 analyses, H2 analyses, attenuation sensitivity, figure-supporting data, and subsamples. The accompanying README, metadata workbook, and variable dictionary document the organisation, variables, and interpretation of the deposited material. The dataset supports examination and reproduction of the reported analyses and is intended to be used together with the separately archived analysis code.",
+    "keywords": [
+        "Computer and Information Science",
+        "Medicine, Health and Life Sciences",
+        "Alpaca",
+        "Vicugna pacos",
+        "Bioacoustics",
+        "Biologging",
+        "Contact calls",
+        "Animal vocal communication",
+        "GPS tracking",
+        "GPS tracking",
+        "Group cohesion",
+        "Animal movement"
+    ],
+    "license": "http://creativecommons.org/licenses/by/4.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "metadata.xlsx",
+            "encodingFormat": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+            "contentSize": 53896,
+            "@id": "https://doi.org/10.25625/NFH9N3/3TRCHA",
+            "identifier": "https://doi.org/10.25625/NFH9N3/3TRCHA",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271301"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "README.md",
+            "encodingFormat": "text/markdown",
+            "contentSize": 2297,
+            "@id": "https://doi.org/10.25625/NFH9N3/BAO8BN",
+            "identifier": "https://doi.org/10.25625/NFH9N3/BAO8BN",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271259"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "VARIABLE_DICTIONARY.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 139730,
+            "@id": "https://doi.org/10.25625/NFH9N3/NJRPMM",
+            "identifier": "https://doi.org/10.25625/NFH9N3/NJRPMM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271096"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "events.parquet",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 1274739,
+            "@id": "https://doi.org/10.25625/NFH9N3/WJXDNP",
+            "identifier": "https://doi.org/10.25625/NFH9N3/WJXDNP",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271176"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "gps_blocker_rule.json",
+            "encodingFormat": "application/json",
+            "contentSize": 756,
+            "@id": "https://doi.org/10.25625/NFH9N3/7JSE7A",
+            "identifier": "https://doi.org/10.25625/NFH9N3/7JSE7A",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271155"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "manifest.json",
+            "encodingFormat": "application/json",
+            "contentSize": 5078,
+            "@id": "https://doi.org/10.25625/NFH9N3/MAYPIB",
+            "identifier": "https://doi.org/10.25625/NFH9N3/MAYPIB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271110"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "README.md",
+            "encodingFormat": "text/markdown",
+            "contentSize": 1306,
+            "@id": "https://doi.org/10.25625/NFH9N3/CCZPEK",
+            "identifier": "https://doi.org/10.25625/NFH9N3/CCZPEK",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271287"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "recorders.parquet",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 2935,
+            "@id": "https://doi.org/10.25625/NFH9N3/SZZS2M",
+            "identifier": "https://doi.org/10.25625/NFH9N3/SZZS2M",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271225"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "segments.parquet",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 15545,
+            "@id": "https://doi.org/10.25625/NFH9N3/NMW7NY",
+            "identifier": "https://doi.org/10.25625/NFH9N3/NMW7NY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271320"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "sidecar_index.parquet",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 19537,
+            "@id": "https://doi.org/10.25625/NFH9N3/M3GFUV",
+            "identifier": "https://doi.org/10.25625/NFH9N3/M3GFUV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271103"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "trace_points_filtered.parquet",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 168897788,
+            "@id": "https://doi.org/10.25625/NFH9N3/CCKZEX",
+            "identifier": "https://doi.org/10.25625/NFH9N3/CCKZEX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271086"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "h1_filter_audit.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 618,
+            "@id": "https://doi.org/10.25625/NFH9N3/RNE9OO",
+            "identifier": "https://doi.org/10.25625/NFH9N3/RNE9OO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271319"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "h2_attenuation_observation_period_audit.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 457,
+            "@id": "https://doi.org/10.25625/NFH9N3/LNGYVZ",
+            "identifier": "https://doi.org/10.25625/NFH9N3/LNGYVZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271278"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "h2_speed_filter_audit.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 488,
+            "@id": "https://doi.org/10.25625/NFH9N3/WA0C5X",
+            "identifier": "https://doi.org/10.25625/NFH9N3/WA0C5X",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271297"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "manifest.json",
+            "encodingFormat": "application/json",
+            "contentSize": 954,
+            "@id": "https://doi.org/10.25625/NFH9N3/1ANEXN",
+            "identifier": "https://doi.org/10.25625/NFH9N3/1ANEXN",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271075"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "README.md",
+            "encodingFormat": "text/markdown",
+            "contentSize": 1043,
+            "@id": "https://doi.org/10.25625/NFH9N3/DFXXY9",
+            "identifier": "https://doi.org/10.25625/NFH9N3/DFXXY9",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271216"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "manifest.json",
+            "encodingFormat": "application/json",
+            "contentSize": 52858484,
+            "@id": "https://doi.org/10.25625/NFH9N3/WGCEHD",
+            "identifier": "https://doi.org/10.25625/NFH9N3/WGCEHD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271310"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "review_selection_table.txt",
+            "encodingFormat": "text/plain",
+            "contentSize": 15416594,
+            "@id": "https://doi.org/10.25625/NFH9N3/CVOAF6",
+            "identifier": "https://doi.org/10.25625/NFH9N3/CVOAF6",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271212"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "manifest.json",
+            "encodingFormat": "application/json",
+            "contentSize": 4236,
+            "@id": "https://doi.org/10.25625/NFH9N3/Y5PS2M",
+            "identifier": "https://doi.org/10.25625/NFH9N3/Y5PS2M",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271205"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "review_concat_part_001.wav",
+            "encodingFormat": "audio/vnd.wave",
+            "contentSize": 240000044,
+            "@id": "https://doi.org/10.25625/NFH9N3/EGEF97",
+            "identifier": "https://doi.org/10.25625/NFH9N3/EGEF97",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271151"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "review_concat_part_002.wav",
+            "encodingFormat": "audio/vnd.wave",
+            "contentSize": 240000044,
+            "@id": "https://doi.org/10.25625/NFH9N3/9KLTOE",
+            "identifier": "https://doi.org/10.25625/NFH9N3/9KLTOE",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271224"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "review_concat_part_003.wav",
+            "encodingFormat": "audio/vnd.wave",
+            "contentSize": 240000044,
+            "@id": "https://doi.org/10.25625/NFH9N3/DDCLXY",
+            "identifier": "https://doi.org/10.25625/NFH9N3/DDCLXY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271102"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "review_concat_part_004.wav",
+            "encodingFormat": "audio/vnd.wave",
+            "contentSize": 240000044,
+            "@id": "https://doi.org/10.25625/NFH9N3/9FQ0LT",
+            "identifier": "https://doi.org/10.25625/NFH9N3/9FQ0LT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271309"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "review_concat_part_005.wav",
+            "encodingFormat": "audio/vnd.wave",
+            "contentSize": 240000044,
+            "@id": "https://doi.org/10.25625/NFH9N3/FAWNNK",
+            "identifier": "https://doi.org/10.25625/NFH9N3/FAWNNK",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271123"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "review_concat_part_006.wav",
+            "encodingFormat": "audio/vnd.wave",
+            "contentSize": 240000044,
+            "@id": "https://doi.org/10.25625/NFH9N3/MYWMBR",
+            "identifier": "https://doi.org/10.25625/NFH9N3/MYWMBR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271274"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "review_concat_part_007.wav",
+            "encodingFormat": "audio/vnd.wave",
+            "contentSize": 240000044,
+            "@id": "https://doi.org/10.25625/NFH9N3/OE5EDV",
+            "identifier": "https://doi.org/10.25625/NFH9N3/OE5EDV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271122"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "review_concat_part_008.wav",
+            "encodingFormat": "audio/vnd.wave",
+            "contentSize": 236779244,
+            "@id": "https://doi.org/10.25625/NFH9N3/POSPU7",
+            "identifier": "https://doi.org/10.25625/NFH9N3/POSPU7",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271160"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "cleaned_enriched_detections.parquet",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 5308992,
+            "@id": "https://doi.org/10.25625/NFH9N3/VIRWTR",
+            "identifier": "https://doi.org/10.25625/NFH9N3/VIRWTR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271195"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "cleaned_enriched_detections.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 65901132,
+            "@id": "https://doi.org/10.25625/NFH9N3/FQLEPH",
+            "identifier": "https://doi.org/10.25625/NFH9N3/FQLEPH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271090"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "excluded_enriched_detections.parquet",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 179047,
+            "@id": "https://doi.org/10.25625/NFH9N3/P7N7L0",
+            "identifier": "https://doi.org/10.25625/NFH9N3/P7N7L0",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271210"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "excluded_enriched_detections.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 1298898,
+            "@id": "https://doi.org/10.25625/NFH9N3/VN2MG4",
+            "identifier": "https://doi.org/10.25625/NFH9N3/VN2MG4",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271149"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "manifest.json",
+            "encodingFormat": "application/json",
+            "contentSize": 543,
+            "@id": "https://doi.org/10.25625/NFH9N3/EEP3OG",
+            "identifier": "https://doi.org/10.25625/NFH9N3/EEP3OG",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271294"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "source_wavs.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 339344,
+            "@id": "https://doi.org/10.25625/NFH9N3/Y78PSK",
+            "identifier": "https://doi.org/10.25625/NFH9N3/Y78PSK",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271104"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "source_wav_metadata_index.parquet",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 91051,
+            "@id": "https://doi.org/10.25625/NFH9N3/HFKX3O",
+            "identifier": "https://doi.org/10.25625/NFH9N3/HFKX3O",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271284"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "source_wav_metadata_index.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 633601,
+            "@id": "https://doi.org/10.25625/NFH9N3/BUYXYF",
+            "identifier": "https://doi.org/10.25625/NFH9N3/BUYXYF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271076"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "audio_export_summary.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 438,
+            "@id": "https://doi.org/10.25625/NFH9N3/DHMUEN",
+            "identifier": "https://doi.org/10.25625/NFH9N3/DHMUEN",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271260"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "collection_summary.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 2066,
+            "@id": "https://doi.org/10.25625/NFH9N3/LHGSBV",
+            "identifier": "https://doi.org/10.25625/NFH9N3/LHGSBV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271283"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "deduplicated_hums.parquet",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 2473612,
+            "@id": "https://doi.org/10.25625/NFH9N3/ZG2VUA",
+            "identifier": "https://doi.org/10.25625/NFH9N3/ZG2VUA",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271148"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "deduplicated_hums.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13867703,
+            "@id": "https://doi.org/10.25625/NFH9N3/JC7AMQ",
+            "identifier": "https://doi.org/10.25625/NFH9N3/JC7AMQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271340"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "dedup_event_members.parquet",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 525395,
+            "@id": "https://doi.org/10.25625/NFH9N3/HWTU8O",
+            "identifier": "https://doi.org/10.25625/NFH9N3/HWTU8O",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271196"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "dedup_event_members.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 3489073,
+            "@id": "https://doi.org/10.25625/NFH9N3/IQKOK0",
+            "identifier": "https://doi.org/10.25625/NFH9N3/IQKOK0",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271255"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "dedup_links.parquet",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 28695,
+            "@id": "https://doi.org/10.25625/NFH9N3/KUCKSD",
+            "identifier": "https://doi.org/10.25625/NFH9N3/KUCKSD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271114"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "dedup_links.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 107604,
+            "@id": "https://doi.org/10.25625/NFH9N3/HTN1YC",
+            "identifier": "https://doi.org/10.25625/NFH9N3/HTN1YC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271082"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "final_model_selection.json",
+            "encodingFormat": "application/json",
+            "contentSize": 280,
+            "@id": "https://doi.org/10.25625/NFH9N3/JBCHKY",
+            "identifier": "https://doi.org/10.25625/NFH9N3/JBCHKY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271344"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "recording_effort_by_individual.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 1112,
+            "@id": "https://doi.org/10.25625/NFH9N3/KVO9UA",
+            "identifier": "https://doi.org/10.25625/NFH9N3/KVO9UA",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271202"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "recording_effort_summary.json",
+            "encodingFormat": "application/json",
+            "contentSize": 1429,
+            "@id": "https://doi.org/10.25625/NFH9N3/SYMN4M",
+            "identifier": "https://doi.org/10.25625/NFH9N3/SYMN4M",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271243"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "source_file_summary.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 74456,
+            "@id": "https://doi.org/10.25625/NFH9N3/DKIC4X",
+            "identifier": "https://doi.org/10.25625/NFH9N3/DKIC4X",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271273"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "top_model_rankings.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 2348,
+            "@id": "https://doi.org/10.25625/NFH9N3/6PTTM6",
+            "identifier": "https://doi.org/10.25625/NFH9N3/6PTTM6",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271331"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "h1_filter_audit.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 618,
+            "@id": "https://doi.org/10.25625/NFH9N3/KNLHE4",
+            "identifier": "https://doi.org/10.25625/NFH9N3/KNLHE4",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271221"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "README.md",
+            "encodingFormat": "text/markdown",
+            "contentSize": 1888,
+            "@id": "https://doi.org/10.25625/NFH9N3/QUUMS4",
+            "identifier": "https://doi.org/10.25625/NFH9N3/QUUMS4",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271247"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_primary_scientific_lmm_run_config.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 512,
+            "@id": "https://doi.org/10.25625/NFH9N3/GER04R",
+            "identifier": "https://doi.org/10.25625/NFH9N3/GER04R",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271272"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_lmm_model_input_no_control_reuse.parquet",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 20055960,
+            "@id": "https://doi.org/10.25625/NFH9N3/QSGFBI",
+            "identifier": "https://doi.org/10.25625/NFH9N3/QSGFBI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271159"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_lmm_model_input_no_control_reuse.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 90210918,
+            "@id": "https://doi.org/10.25625/NFH9N3/WT7WAS",
+            "identifier": "https://doi.org/10.25625/NFH9N3/WT7WAS",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271177"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "W120_no_control_reuse_noMatchRE_blup_histograms.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 7260,
+            "@id": "https://doi.org/10.25625/NFH9N3/KQMXYV",
+            "identifier": "https://doi.org/10.25625/NFH9N3/KQMXYV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271227"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "W120_no_control_reuse_noMatchRE_blup_qq.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 16555,
+            "@id": "https://doi.org/10.25625/NFH9N3/RKW2SC",
+            "identifier": "https://doi.org/10.25625/NFH9N3/RKW2SC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271269"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "W120_no_control_reuse_noMatchRE_distributions.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 9411,
+            "@id": "https://doi.org/10.25625/NFH9N3/MYNKTD",
+            "identifier": "https://doi.org/10.25625/NFH9N3/MYNKTD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271236"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "W120_no_control_reuse_noMatchRE_fixed_effect_stability.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 4998,
+            "@id": "https://doi.org/10.25625/NFH9N3/JKFMKH",
+            "identifier": "https://doi.org/10.25625/NFH9N3/JKFMKH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271288"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "W120_no_control_reuse_noMatchRE_residual_diagnostics.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 1331171,
+            "@id": "https://doi.org/10.25625/NFH9N3/CJE8KW",
+            "identifier": "https://doi.org/10.25625/NFH9N3/CJE8KW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271233"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "W30_no_control_reuse_noMatchRE_blup_histograms.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 7377,
+            "@id": "https://doi.org/10.25625/NFH9N3/SV5MGH",
+            "identifier": "https://doi.org/10.25625/NFH9N3/SV5MGH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271254"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "W30_no_control_reuse_noMatchRE_blup_qq.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 16883,
+            "@id": "https://doi.org/10.25625/NFH9N3/HOSNCJ",
+            "identifier": "https://doi.org/10.25625/NFH9N3/HOSNCJ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271140"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "W30_no_control_reuse_noMatchRE_distributions.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 9374,
+            "@id": "https://doi.org/10.25625/NFH9N3/4ZCWBX",
+            "identifier": "https://doi.org/10.25625/NFH9N3/4ZCWBX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271246"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "W30_no_control_reuse_noMatchRE_fixed_effect_stability.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 4995,
+            "@id": "https://doi.org/10.25625/NFH9N3/4POA6A",
+            "identifier": "https://doi.org/10.25625/NFH9N3/4POA6A",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271343"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "W30_no_control_reuse_noMatchRE_residual_diagnostics.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 4549991,
+            "@id": "https://doi.org/10.25625/NFH9N3/X7DUMX",
+            "identifier": "https://doi.org/10.25625/NFH9N3/X7DUMX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271121"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "W60_no_control_reuse_noMatchRE_blup_histograms.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 7428,
+            "@id": "https://doi.org/10.25625/NFH9N3/MVHEQE",
+            "identifier": "https://doi.org/10.25625/NFH9N3/MVHEQE",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271119"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "W60_no_control_reuse_noMatchRE_blup_qq.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 17051,
+            "@id": "https://doi.org/10.25625/NFH9N3/IV3TIV",
+            "identifier": "https://doi.org/10.25625/NFH9N3/IV3TIV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271126"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "W60_no_control_reuse_noMatchRE_distributions.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 9410,
+            "@id": "https://doi.org/10.25625/NFH9N3/N14RVI",
+            "identifier": "https://doi.org/10.25625/NFH9N3/N14RVI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271141"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "W60_no_control_reuse_noMatchRE_fixed_effect_stability.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 5010,
+            "@id": "https://doi.org/10.25625/NFH9N3/IRVNIV",
+            "identifier": "https://doi.org/10.25625/NFH9N3/IRVNIV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271080"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "W60_no_control_reuse_noMatchRE_residual_diagnostics.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 3273634,
+            "@id": "https://doi.org/10.25625/NFH9N3/BA7VDI",
+            "identifier": "https://doi.org/10.25625/NFH9N3/BA7VDI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271325"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_scientific_lmm_guide_report.md",
+            "encodingFormat": "text/markdown",
+            "contentSize": 1502,
+            "@id": "https://doi.org/10.25625/NFH9N3/KNM8DO",
+            "identifier": "https://doi.org/10.25625/NFH9N3/KNM8DO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271211"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_lmm_blup_summary.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 10431,
+            "@id": "https://doi.org/10.25625/NFH9N3/RD0IGL",
+            "identifier": "https://doi.org/10.25625/NFH9N3/RD0IGL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271248"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_lmm_fixed_effects_lmerTest_REML.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 22930,
+            "@id": "https://doi.org/10.25625/NFH9N3/LTTNLI",
+            "identifier": "https://doi.org/10.25625/NFH9N3/LTTNLI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271199"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_lmm_full_null_tests.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 1028,
+            "@id": "https://doi.org/10.25625/NFH9N3/RTRBKS",
+            "identifier": "https://doi.org/10.25625/NFH9N3/RTRBKS",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271230"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_lmm_model_stability_detailed.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 140299,
+            "@id": "https://doi.org/10.25625/NFH9N3/LX5BUQ",
+            "identifier": "https://doi.org/10.25625/NFH9N3/LX5BUQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271249"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_lmm_model_stability_summary.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 4900,
+            "@id": "https://doi.org/10.25625/NFH9N3/I7SLDJ",
+            "identifier": "https://doi.org/10.25625/NFH9N3/I7SLDJ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271226"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_lmm_predictor_aic_scores.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 29995,
+            "@id": "https://doi.org/10.25625/NFH9N3/YAM0S6",
+            "identifier": "https://doi.org/10.25625/NFH9N3/YAM0S6",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271335"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_lmm_profile_ci.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 3,
+            "@id": "https://doi.org/10.25625/NFH9N3/DY76KN",
+            "identifier": "https://doi.org/10.25625/NFH9N3/DY76KN",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271089"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_lmm_profile_status.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 3,
+            "@id": "https://doi.org/10.25625/NFH9N3/KBFXVY",
+            "identifier": "https://doi.org/10.25625/NFH9N3/KBFXVY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271183"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_lmm_random_effect_variance.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 46924,
+            "@id": "https://doi.org/10.25625/NFH9N3/HSPJQQ",
+            "identifier": "https://doi.org/10.25625/NFH9N3/HSPJQQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271339"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_lmm_random_slope_decisions.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 17367,
+            "@id": "https://doi.org/10.25625/NFH9N3/EPCUN3",
+            "identifier": "https://doi.org/10.25625/NFH9N3/EPCUN3",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271327"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_lmm_residual_summary.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 1009,
+            "@id": "https://doi.org/10.25625/NFH9N3/PCEST0",
+            "identifier": "https://doi.org/10.25625/NFH9N3/PCEST0",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271296"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_lmm_transform_decisions.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 6975,
+            "@id": "https://doi.org/10.25625/NFH9N3/YKUCPE",
+            "identifier": "https://doi.org/10.25625/NFH9N3/YKUCPE",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271073"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_lmm_vif.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 5189,
+            "@id": "https://doi.org/10.25625/NFH9N3/3EE2OR",
+            "identifier": "https://doi.org/10.25625/NFH9N3/3EE2OR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271097"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "W120_no_control_reuse_noMatchRE_fe_re_tab_summary.txt",
+            "encodingFormat": "text/plain",
+            "contentSize": 3161,
+            "@id": "https://doi.org/10.25625/NFH9N3/4MBZ27",
+            "identifier": "https://doi.org/10.25625/NFH9N3/4MBZ27",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271326"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "W30_no_control_reuse_noMatchRE_fe_re_tab_summary.txt",
+            "encodingFormat": "text/plain",
+            "contentSize": 3308,
+            "@id": "https://doi.org/10.25625/NFH9N3/HMF1KF",
+            "identifier": "https://doi.org/10.25625/NFH9N3/HMF1KF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271307"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "W60_no_control_reuse_noMatchRE_fe_re_tab_summary.txt",
+            "encodingFormat": "text/plain",
+            "contentSize": 3266,
+            "@id": "https://doi.org/10.25625/NFH9N3/LHXTJW",
+            "identifier": "https://doi.org/10.25625/NFH9N3/LHXTJW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271127"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_threshold_global_model_input_no_control_reuse.parquet",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 37981791,
+            "@id": "https://doi.org/10.25625/NFH9N3/WPO5FD",
+            "identifier": "https://doi.org/10.25625/NFH9N3/WPO5FD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271328"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_threshold_global_model_input_no_control_reuse.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 196710213,
+            "@id": "https://doi.org/10.25625/NFH9N3/QLRRO3",
+            "identifier": "https://doi.org/10.25625/NFH9N3/QLRRO3",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271175"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "T49p358079m_W120_no_control_reuse_noMatchRE_blup_histograms.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 7105,
+            "@id": "https://doi.org/10.25625/NFH9N3/IQXLOF",
+            "identifier": "https://doi.org/10.25625/NFH9N3/IQXLOF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271241"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "T49p358079m_W120_no_control_reuse_noMatchRE_blup_qq.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 16494,
+            "@id": "https://doi.org/10.25625/NFH9N3/7MZ9NM",
+            "identifier": "https://doi.org/10.25625/NFH9N3/7MZ9NM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271169"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "T49p358079m_W120_no_control_reuse_noMatchRE_distributions.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 9483,
+            "@id": "https://doi.org/10.25625/NFH9N3/TQOALU",
+            "identifier": "https://doi.org/10.25625/NFH9N3/TQOALU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271185"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "T49p358079m_W120_no_control_reuse_noMatchRE_fixed_effect_stability.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 4999,
+            "@id": "https://doi.org/10.25625/NFH9N3/HMFMAL",
+            "identifier": "https://doi.org/10.25625/NFH9N3/HMFMAL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271139"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "T49p358079m_W120_no_control_reuse_noMatchRE_residual_diagnostics.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 1363859,
+            "@id": "https://doi.org/10.25625/NFH9N3/UM5OVU",
+            "identifier": "https://doi.org/10.25625/NFH9N3/UM5OVU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271188"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "T49p358079m_W30_no_control_reuse_noMatchRE_blup_histograms.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 7375,
+            "@id": "https://doi.org/10.25625/NFH9N3/GGCOGX",
+            "identifier": "https://doi.org/10.25625/NFH9N3/GGCOGX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271256"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "T49p358079m_W30_no_control_reuse_noMatchRE_blup_qq.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 17069,
+            "@id": "https://doi.org/10.25625/NFH9N3/F4HPMU",
+            "identifier": "https://doi.org/10.25625/NFH9N3/F4HPMU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271276"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "T49p358079m_W30_no_control_reuse_noMatchRE_distributions.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 9512,
+            "@id": "https://doi.org/10.25625/NFH9N3/DMSS7H",
+            "identifier": "https://doi.org/10.25625/NFH9N3/DMSS7H",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271144"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "T49p358079m_W30_no_control_reuse_noMatchRE_fixed_effect_stability.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 4994,
+            "@id": "https://doi.org/10.25625/NFH9N3/H28U3H",
+            "identifier": "https://doi.org/10.25625/NFH9N3/H28U3H",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271129"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "T49p358079m_W30_no_control_reuse_noMatchRE_residual_diagnostics.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 4599107,
+            "@id": "https://doi.org/10.25625/NFH9N3/OCA1RA",
+            "identifier": "https://doi.org/10.25625/NFH9N3/OCA1RA",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271157"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "T49p358079m_W60_no_control_reuse_noMatchRE_blup_histograms.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 7415,
+            "@id": "https://doi.org/10.25625/NFH9N3/YIBSBY",
+            "identifier": "https://doi.org/10.25625/NFH9N3/YIBSBY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271271"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "T49p358079m_W60_no_control_reuse_noMatchRE_blup_qq.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 16991,
+            "@id": "https://doi.org/10.25625/NFH9N3/VQGCBP",
+            "identifier": "https://doi.org/10.25625/NFH9N3/VQGCBP",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271171"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "T49p358079m_W60_no_control_reuse_noMatchRE_distributions.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 9454,
+            "@id": "https://doi.org/10.25625/NFH9N3/NHY9PH",
+            "identifier": "https://doi.org/10.25625/NFH9N3/NHY9PH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271118"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "T49p358079m_W60_no_control_reuse_noMatchRE_fixed_effect_stability.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 5013,
+            "@id": "https://doi.org/10.25625/NFH9N3/ICPURQ",
+            "identifier": "https://doi.org/10.25625/NFH9N3/ICPURQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271341"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "T49p358079m_W60_no_control_reuse_noMatchRE_residual_diagnostics.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 3353013,
+            "@id": "https://doi.org/10.25625/NFH9N3/QZID01",
+            "identifier": "https://doi.org/10.25625/NFH9N3/QZID01",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271324"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_scientific_lmm_guide_report.md",
+            "encodingFormat": "text/markdown",
+            "contentSize": 1275,
+            "@id": "https://doi.org/10.25625/NFH9N3/X6QUIR",
+            "identifier": "https://doi.org/10.25625/NFH9N3/X6QUIR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271181"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_lmm_blup_summary.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13794,
+            "@id": "https://doi.org/10.25625/NFH9N3/0EIE8E",
+            "identifier": "https://doi.org/10.25625/NFH9N3/0EIE8E",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271323"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_lmm_fixed_effects_lmerTest_REML.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 24611,
+            "@id": "https://doi.org/10.25625/NFH9N3/FCV6RG",
+            "identifier": "https://doi.org/10.25625/NFH9N3/FCV6RG",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271133"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_lmm_full_null_tests.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 1268,
+            "@id": "https://doi.org/10.25625/NFH9N3/JDGKBA",
+            "identifier": "https://doi.org/10.25625/NFH9N3/JDGKBA",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271242"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_lmm_model_stability_detailed.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 178379,
+            "@id": "https://doi.org/10.25625/NFH9N3/XN7PMD",
+            "identifier": "https://doi.org/10.25625/NFH9N3/XN7PMD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271079"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_lmm_model_stability_summary.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 6580,
+            "@id": "https://doi.org/10.25625/NFH9N3/3SBMTL",
+            "identifier": "https://doi.org/10.25625/NFH9N3/3SBMTL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271137"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_lmm_predictor_aic_scores.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 3,
+            "@id": "https://doi.org/10.25625/NFH9N3/VZS6GA",
+            "identifier": "https://doi.org/10.25625/NFH9N3/VZS6GA",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271261"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_lmm_profile_ci.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 3,
+            "@id": "https://doi.org/10.25625/NFH9N3/MEFVKD",
+            "identifier": "https://doi.org/10.25625/NFH9N3/MEFVKD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271091"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_lmm_profile_status.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 3,
+            "@id": "https://doi.org/10.25625/NFH9N3/SFOZHR",
+            "identifier": "https://doi.org/10.25625/NFH9N3/SFOZHR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271143"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_lmm_random_effect_variance.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 60629,
+            "@id": "https://doi.org/10.25625/NFH9N3/IQTWAZ",
+            "identifier": "https://doi.org/10.25625/NFH9N3/IQTWAZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271346"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_lmm_random_slope_decisions.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 20247,
+            "@id": "https://doi.org/10.25625/NFH9N3/WYBTVR",
+            "identifier": "https://doi.org/10.25625/NFH9N3/WYBTVR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271268"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_lmm_residual_summary.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 1249,
+            "@id": "https://doi.org/10.25625/NFH9N3/ONHOFS",
+            "identifier": "https://doi.org/10.25625/NFH9N3/ONHOFS",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271165"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_lmm_transform_decisions.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 7991,
+            "@id": "https://doi.org/10.25625/NFH9N3/YHSNDF",
+            "identifier": "https://doi.org/10.25625/NFH9N3/YHSNDF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271201"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_lmm_vif.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 6628,
+            "@id": "https://doi.org/10.25625/NFH9N3/JPBZVU",
+            "identifier": "https://doi.org/10.25625/NFH9N3/JPBZVU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271106"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "T49p358079m_W120_no_control_reuse_noMatchRE_fe_re_tab_summary.txt",
+            "encodingFormat": "text/plain",
+            "contentSize": 3181,
+            "@id": "https://doi.org/10.25625/NFH9N3/T3X8LS",
+            "identifier": "https://doi.org/10.25625/NFH9N3/T3X8LS",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271167"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "T49p358079m_W30_no_control_reuse_noMatchRE_fe_re_tab_summary.txt",
+            "encodingFormat": "text/plain",
+            "contentSize": 3308,
+            "@id": "https://doi.org/10.25625/NFH9N3/JOCFQJ",
+            "identifier": "https://doi.org/10.25625/NFH9N3/JOCFQJ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271194"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "T49p358079m_W60_no_control_reuse_noMatchRE_fe_re_tab_summary.txt",
+            "encodingFormat": "text/plain",
+            "contentSize": 3274,
+            "@id": "https://doi.org/10.25625/NFH9N3/OXFCHB",
+            "identifier": "https://doi.org/10.25625/NFH9N3/OXFCHB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271186"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_threshold_directional_movement_outcome_summary.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 475,
+            "@id": "https://doi.org/10.25625/NFH9N3/LQVVTW",
+            "identifier": "https://doi.org/10.25625/NFH9N3/LQVVTW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271282"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_threshold_directional_movement_summary.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 2323,
+            "@id": "https://doi.org/10.25625/NFH9N3/AC5V82",
+            "identifier": "https://doi.org/10.25625/NFH9N3/AC5V82",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271345"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_threshold_directional_movement_window_level.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 23540582,
+            "@id": "https://doi.org/10.25625/NFH9N3/JUWTLS",
+            "identifier": "https://doi.org/10.25625/NFH9N3/JUWTLS",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271322"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_threshold_geometry_exclusions.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 592,
+            "@id": "https://doi.org/10.25625/NFH9N3/9ROBME",
+            "identifier": "https://doi.org/10.25625/NFH9N3/9ROBME",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271313"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_threshold_matched_set_completeness.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 200,
+            "@id": "https://doi.org/10.25625/NFH9N3/KNVR37",
+            "identifier": "https://doi.org/10.25625/NFH9N3/KNVR37",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271277"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_threshold_model_input_summary.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 463,
+            "@id": "https://doi.org/10.25625/NFH9N3/XMPRB7",
+            "identifier": "https://doi.org/10.25625/NFH9N3/XMPRB7",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271252"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_threshold_pre_event_balance.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 3413,
+            "@id": "https://doi.org/10.25625/NFH9N3/UNMADW",
+            "identifier": "https://doi.org/10.25625/NFH9N3/UNMADW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271150"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_threshold_raw_change_summary.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 636,
+            "@id": "https://doi.org/10.25625/NFH9N3/RMWAT7",
+            "identifier": "https://doi.org/10.25625/NFH9N3/RMWAT7",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271295"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_threshold_retained_companion_distribution.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 2608,
+            "@id": "https://doi.org/10.25625/NFH9N3/T5PO6P",
+            "identifier": "https://doi.org/10.25625/NFH9N3/T5PO6P",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271303"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_threshold_row_comparison.csv.gz",
+            "encodingFormat": "application/gzip",
+            "contentSize": 21408586,
+            "@id": "https://doi.org/10.25625/NFH9N3/8CNC8C",
+            "identifier": "https://doi.org/10.25625/NFH9N3/8CNC8C",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271124"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_threshold_scientific_lmm_run_config.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 1766,
+            "@id": "https://doi.org/10.25625/NFH9N3/MQL8WV",
+            "identifier": "https://doi.org/10.25625/NFH9N3/MQL8WV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271166"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "threshold_preliminary_diagnostics_manifest.json",
+            "encodingFormat": "application/json",
+            "contentSize": 3973,
+            "@id": "https://doi.org/10.25625/NFH9N3/XTPICM",
+            "identifier": "https://doi.org/10.25625/NFH9N3/XTPICM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271308"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_threshold_calibration_distribution.png",
+            "encodingFormat": "image/png",
+            "contentSize": 214160,
+            "@id": "https://doi.org/10.25625/NFH9N3/JZ9FBL",
+            "identifier": "https://doi.org/10.25625/NFH9N3/JZ9FBL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271298"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_threshold_calibration_by_focal.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 1800,
+            "@id": "https://doi.org/10.25625/NFH9N3/JXIG2I",
+            "identifier": "https://doi.org/10.25625/NFH9N3/JXIG2I",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271270"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_threshold_calibration_by_session.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 1162,
+            "@id": "https://doi.org/10.25625/NFH9N3/EOXT5I",
+            "identifier": "https://doi.org/10.25625/NFH9N3/EOXT5I",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271244"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_threshold_calibration_row_availability.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 5047832,
+            "@id": "https://doi.org/10.25625/NFH9N3/ZTOPSD",
+            "identifier": "https://doi.org/10.25625/NFH9N3/ZTOPSD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271088"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_threshold_calibration_row_candidate_scores.csv.gz",
+            "encodingFormat": "application/gzip",
+            "contentSize": 4929095,
+            "@id": "https://doi.org/10.25625/NFH9N3/C5HPXA",
+            "identifier": "https://doi.org/10.25625/NFH9N3/C5HPXA",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271138"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_threshold_filter_effect_row_diagnostics.csv.gz",
+            "encodingFormat": "application/gzip",
+            "contentSize": 13389669,
+            "@id": "https://doi.org/10.25625/NFH9N3/D9UTI3",
+            "identifier": "https://doi.org/10.25625/NFH9N3/D9UTI3",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271142"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_threshold_filter_effect_summary.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 19840,
+            "@id": "https://doi.org/10.25625/NFH9N3/U9G7AV",
+            "identifier": "https://doi.org/10.25625/NFH9N3/U9G7AV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271240"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_threshold_outlier_companion_events.csv.gz",
+            "encodingFormat": "application/gzip",
+            "contentSize": 738658,
+            "@id": "https://doi.org/10.25625/NFH9N3/0YNV8V",
+            "identifier": "https://doi.org/10.25625/NFH9N3/0YNV8V",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271098"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_threshold_outlier_companion_frequency.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 10553,
+            "@id": "https://doi.org/10.25625/NFH9N3/VO5BRH",
+            "identifier": "https://doi.org/10.25625/NFH9N3/VO5BRH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271220"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_threshold_preliminary_inspections.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 44357,
+            "@id": "https://doi.org/10.25625/NFH9N3/9IDOCB",
+            "identifier": "https://doi.org/10.25625/NFH9N3/9IDOCB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271239"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_threshold_retained_count_by_primary_row.csv.gz",
+            "encodingFormat": "application/gzip",
+            "contentSize": 3582881,
+            "@id": "https://doi.org/10.25625/NFH9N3/Z1HMOA",
+            "identifier": "https://doi.org/10.25625/NFH9N3/Z1HMOA",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271135"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "h2_speed_filter_audit.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 488,
+            "@id": "https://doi.org/10.25625/NFH9N3/OEJEDD",
+            "identifier": "https://doi.org/10.25625/NFH9N3/OEJEDD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271173"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "README.md",
+            "encodingFormat": "text/markdown",
+            "contentSize": 1349,
+            "@id": "https://doi.org/10.25625/NFH9N3/JS1BNR",
+            "identifier": "https://doi.org/10.25625/NFH9N3/JS1BNR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271304"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_contact_maintenance_model_input_60s.parquet",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 1466820,
+            "@id": "https://doi.org/10.25625/NFH9N3/OVNIAE",
+            "identifier": "https://doi.org/10.25625/NFH9N3/OVNIAE",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271289"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_contact_maintenance_model_input_60s.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 8354015,
+            "@id": "https://doi.org/10.25625/NFH9N3/QVGHFY",
+            "identifier": "https://doi.org/10.25625/NFH9N3/QVGHFY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271182"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_speed_sensitivity_model_input_60s.parquet",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 2833187,
+            "@id": "https://doi.org/10.25625/NFH9N3/86SIEN",
+            "identifier": "https://doi.org/10.25625/NFH9N3/86SIEN",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271334"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_speed_sensitivity_model_input_60s.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 37556800,
+            "@id": "https://doi.org/10.25625/NFH9N3/CM9ONK",
+            "identifier": "https://doi.org/10.25625/NFH9N3/CM9ONK",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271235"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_dharma_nb1_additive_attenuation_amplitude_attenuation_primary.png",
+            "encodingFormat": "image/png",
+            "contentSize": 831101,
+            "@id": "https://doi.org/10.25625/NFH9N3/BEVEDQ",
+            "identifier": "https://doi.org/10.25625/NFH9N3/BEVEDQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271342"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_dharma_nb1_interaction_attenuation_amplitude_attenuation_primary.png",
+            "encodingFormat": "image/png",
+            "contentSize": 833187,
+            "@id": "https://doi.org/10.25625/NFH9N3/SQOZGZ",
+            "identifier": "https://doi.org/10.25625/NFH9N3/SQOZGZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271306"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_dharma_poisson_additive_attenuation_amplitude_attenuation_primary.png",
+            "encodingFormat": "image/png",
+            "contentSize": 833641,
+            "@id": "https://doi.org/10.25625/NFH9N3/8DMP3J",
+            "identifier": "https://doi.org/10.25625/NFH9N3/8DMP3J",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271109"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_dharma_poisson_interaction_attenuation_amplitude_attenuation_primary.png",
+            "encodingFormat": "image/png",
+            "contentSize": 834479,
+            "@id": "https://doi.org/10.25625/NFH9N3/WSE3QX",
+            "identifier": "https://doi.org/10.25625/NFH9N3/WSE3QX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271312"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_residuals_vs_window_nb1_additive_attenuation_amplitude_attenuation_primary.png",
+            "encodingFormat": "image/png",
+            "contentSize": 1064016,
+            "@id": "https://doi.org/10.25625/NFH9N3/5DDTJZ",
+            "identifier": "https://doi.org/10.25625/NFH9N3/5DDTJZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271257"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_residuals_vs_window_nb1_interaction_attenuation_amplitude_attenuation_primary.png",
+            "encodingFormat": "image/png",
+            "contentSize": 1063794,
+            "@id": "https://doi.org/10.25625/NFH9N3/88NYD5",
+            "identifier": "https://doi.org/10.25625/NFH9N3/88NYD5",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271338"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_residuals_vs_window_poisson_additive_attenuation_amplitude_attenuation_primary.png",
+            "encodingFormat": "image/png",
+            "contentSize": 1048656,
+            "@id": "https://doi.org/10.25625/NFH9N3/2YHOJ4",
+            "identifier": "https://doi.org/10.25625/NFH9N3/2YHOJ4",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271158"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_residuals_vs_window_poisson_interaction_attenuation_amplitude_attenuation_primary.png",
+            "encodingFormat": "image/png",
+            "contentSize": 1046928,
+            "@id": "https://doi.org/10.25625/NFH9N3/FCFF8O",
+            "identifier": "https://doi.org/10.25625/NFH9N3/FCFF8O",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271333"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_residual_acf_nb1_additive_attenuation_amplitude_attenuation_primary.png",
+            "encodingFormat": "image/png",
+            "contentSize": 96169,
+            "@id": "https://doi.org/10.25625/NFH9N3/HW43DT",
+            "identifier": "https://doi.org/10.25625/NFH9N3/HW43DT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271336"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_residual_acf_nb1_interaction_attenuation_amplitude_attenuation_primary.png",
+            "encodingFormat": "image/png",
+            "contentSize": 95553,
+            "@id": "https://doi.org/10.25625/NFH9N3/9LATRX",
+            "identifier": "https://doi.org/10.25625/NFH9N3/9LATRX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271293"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_residual_acf_poisson_additive_attenuation_amplitude_attenuation_primary.png",
+            "encodingFormat": "image/png",
+            "contentSize": 109890,
+            "@id": "https://doi.org/10.25625/NFH9N3/F5HJPY",
+            "identifier": "https://doi.org/10.25625/NFH9N3/F5HJPY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271250"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_residual_acf_poisson_interaction_attenuation_amplitude_attenuation_primary.png",
+            "encodingFormat": "image/png",
+            "contentSize": 115253,
+            "@id": "https://doi.org/10.25625/NFH9N3/ES77TD",
+            "identifier": "https://doi.org/10.25625/NFH9N3/ES77TD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271084"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_dharma_standard_tests.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 4184,
+            "@id": "https://doi.org/10.25625/NFH9N3/UFTLWW",
+            "identifier": "https://doi.org/10.25625/NFH9N3/UFTLWW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271231"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_dharma_temporal_autocorrelation.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 11055,
+            "@id": "https://doi.org/10.25625/NFH9N3/R2DRDV",
+            "identifier": "https://doi.org/10.25625/NFH9N3/R2DRDV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271107"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_fixed_effects.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 6518,
+            "@id": "https://doi.org/10.25625/NFH9N3/EZBXLL",
+            "identifier": "https://doi.org/10.25625/NFH9N3/EZBXLL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271219"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_model_formula.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 1600,
+            "@id": "https://doi.org/10.25625/NFH9N3/WJIY59",
+            "identifier": "https://doi.org/10.25625/NFH9N3/WJIY59",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271168"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_predictor_standardization.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 4372,
+            "@id": "https://doi.org/10.25625/NFH9N3/5LQ67V",
+            "identifier": "https://doi.org/10.25625/NFH9N3/5LQ67V",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271191"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_random_slope_decisions.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 7670,
+            "@id": "https://doi.org/10.25625/NFH9N3/GSPS51",
+            "identifier": "https://doi.org/10.25625/NFH9N3/GSPS51",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271111"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_residual_acf.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 202113,
+            "@id": "https://doi.org/10.25625/NFH9N3/DEGVLY",
+            "identifier": "https://doi.org/10.25625/NFH9N3/DEGVLY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271190"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_scaled_residuals.csv.gz",
+            "encodingFormat": "application/gzip",
+            "contentSize": 925056,
+            "@id": "https://doi.org/10.25625/NFH9N3/JFLOAH",
+            "identifier": "https://doi.org/10.25625/NFH9N3/JFLOAH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271229"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_speed_sensitivity_dharma_speed_10s.png",
+            "encodingFormat": "image/png",
+            "contentSize": 833010,
+            "@id": "https://doi.org/10.25625/NFH9N3/RLYA6S",
+            "identifier": "https://doi.org/10.25625/NFH9N3/RLYA6S",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271214"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_speed_sensitivity_dharma_speed_1s.png",
+            "encodingFormat": "image/png",
+            "contentSize": 832207,
+            "@id": "https://doi.org/10.25625/NFH9N3/XIS4XT",
+            "identifier": "https://doi.org/10.25625/NFH9N3/XIS4XT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271130"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_speed_sensitivity_dharma_speed_20s.png",
+            "encodingFormat": "image/png",
+            "contentSize": 828625,
+            "@id": "https://doi.org/10.25625/NFH9N3/62D4WZ",
+            "identifier": "https://doi.org/10.25625/NFH9N3/62D4WZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271238"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_speed_sensitivity_dharma_speed_5s.png",
+            "encodingFormat": "image/png",
+            "contentSize": 832106,
+            "@id": "https://doi.org/10.25625/NFH9N3/L79RER",
+            "identifier": "https://doi.org/10.25625/NFH9N3/L79RER",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271237"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_speed_sensitivity_fixed_effects_incidence_rate_ratios.png",
+            "encodingFormat": "image/png",
+            "contentSize": 60124,
+            "@id": "https://doi.org/10.25625/NFH9N3/SVT6DK",
+            "identifier": "https://doi.org/10.25625/NFH9N3/SVT6DK",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271314"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_speed_sensitivity_residuals_vs_window_speed_10s.png",
+            "encodingFormat": "image/png",
+            "contentSize": 1059880,
+            "@id": "https://doi.org/10.25625/NFH9N3/Y6SCPA",
+            "identifier": "https://doi.org/10.25625/NFH9N3/Y6SCPA",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271299"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_speed_sensitivity_residuals_vs_window_speed_1s.png",
+            "encodingFormat": "image/png",
+            "contentSize": 1062292,
+            "@id": "https://doi.org/10.25625/NFH9N3/SKD7YM",
+            "identifier": "https://doi.org/10.25625/NFH9N3/SKD7YM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271285"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_speed_sensitivity_residuals_vs_window_speed_20s.png",
+            "encodingFormat": "image/png",
+            "contentSize": 1059822,
+            "@id": "https://doi.org/10.25625/NFH9N3/XWKKFK",
+            "identifier": "https://doi.org/10.25625/NFH9N3/XWKKFK",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271145"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_speed_sensitivity_residuals_vs_window_speed_5s.png",
+            "encodingFormat": "image/png",
+            "contentSize": 1059958,
+            "@id": "https://doi.org/10.25625/NFH9N3/WS17ZK",
+            "identifier": "https://doi.org/10.25625/NFH9N3/WS17ZK",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271317"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_speed_sensitivity_residual_acf_speed_10s.png",
+            "encodingFormat": "image/png",
+            "contentSize": 83870,
+            "@id": "https://doi.org/10.25625/NFH9N3/XZNTX8",
+            "identifier": "https://doi.org/10.25625/NFH9N3/XZNTX8",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271253"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_speed_sensitivity_residual_acf_speed_1s.png",
+            "encodingFormat": "image/png",
+            "contentSize": 91601,
+            "@id": "https://doi.org/10.25625/NFH9N3/VRKD2M",
+            "identifier": "https://doi.org/10.25625/NFH9N3/VRKD2M",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271209"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_speed_sensitivity_residual_acf_speed_20s.png",
+            "encodingFormat": "image/png",
+            "contentSize": 98145,
+            "@id": "https://doi.org/10.25625/NFH9N3/MWVSCI",
+            "identifier": "https://doi.org/10.25625/NFH9N3/MWVSCI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271264"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_speed_sensitivity_residual_acf_speed_5s.png",
+            "encodingFormat": "image/png",
+            "contentSize": 83438,
+            "@id": "https://doi.org/10.25625/NFH9N3/DPSTBH",
+            "identifier": "https://doi.org/10.25625/NFH9N3/DPSTBH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271267"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_speed_sensitivity_speed_irr_by_interval.png",
+            "encodingFormat": "image/png",
+            "contentSize": 39492,
+            "@id": "https://doi.org/10.25625/NFH9N3/MA4QZ3",
+            "identifier": "https://doi.org/10.25625/NFH9N3/MA4QZ3",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271178"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_speed_sensitivity_dharma_standard_tests.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 4180,
+            "@id": "https://doi.org/10.25625/NFH9N3/UNRUMW",
+            "identifier": "https://doi.org/10.25625/NFH9N3/UNRUMW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271099"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_speed_sensitivity_dharma_temporal_autocorrelation.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 11067,
+            "@id": "https://doi.org/10.25625/NFH9N3/ZXYSEL",
+            "identifier": "https://doi.org/10.25625/NFH9N3/ZXYSEL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271215"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_speed_sensitivity_fixed_effects.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 7186,
+            "@id": "https://doi.org/10.25625/NFH9N3/CXIP4T",
+            "identifier": "https://doi.org/10.25625/NFH9N3/CXIP4T",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271204"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_speed_sensitivity_model_formulas.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 1604,
+            "@id": "https://doi.org/10.25625/NFH9N3/XBW7OS",
+            "identifier": "https://doi.org/10.25625/NFH9N3/XBW7OS",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271263"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_speed_sensitivity_predictor_standardization.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 4056,
+            "@id": "https://doi.org/10.25625/NFH9N3/U8QE7J",
+            "identifier": "https://doi.org/10.25625/NFH9N3/U8QE7J",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271206"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_speed_sensitivity_random_slope_decisions.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 8696,
+            "@id": "https://doi.org/10.25625/NFH9N3/CVKAPM",
+            "identifier": "https://doi.org/10.25625/NFH9N3/CVKAPM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271112"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_speed_sensitivity_residual_acf.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 203435,
+            "@id": "https://doi.org/10.25625/NFH9N3/XE22PY",
+            "identifier": "https://doi.org/10.25625/NFH9N3/XE22PY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271161"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_speed_sensitivity_scaled_residuals.csv.gz",
+            "encodingFormat": "application/gzip",
+            "contentSize": 889216,
+            "@id": "https://doi.org/10.25625/NFH9N3/QCNXK9",
+            "identifier": "https://doi.org/10.25625/NFH9N3/QCNXK9",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271128"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "h2_attenuation_observation_period_audit.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 457,
+            "@id": "https://doi.org/10.25625/NFH9N3/PSM8GN",
+            "identifier": "https://doi.org/10.25625/NFH9N3/PSM8GN",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271200"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "README.md",
+            "encodingFormat": "text/markdown",
+            "contentSize": 3141,
+            "@id": "https://doi.org/10.25625/NFH9N3/ODZRE9",
+            "identifier": "https://doi.org/10.25625/NFH9N3/ODZRE9",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271290"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_filter_model_input_60s.parquet",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 1970543,
+            "@id": "https://doi.org/10.25625/NFH9N3/GDGR3R",
+            "identifier": "https://doi.org/10.25625/NFH9N3/GDGR3R",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271318"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_filter_model_input_60s.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 25177198,
+            "@id": "https://doi.org/10.25625/NFH9N3/3XNP6Z",
+            "identifier": "https://doi.org/10.25625/NFH9N3/3XNP6Z",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271174"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_dharma_nb1_additive_attenuation_amplitude_attenuation_conservative.png",
+            "encodingFormat": "image/png",
+            "contentSize": 832317,
+            "@id": "https://doi.org/10.25625/NFH9N3/GSQM1A",
+            "identifier": "https://doi.org/10.25625/NFH9N3/GSQM1A",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271095"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_dharma_nb1_additive_attenuation_amplitude_attenuation_lenient.png",
+            "encodingFormat": "image/png",
+            "contentSize": 840553,
+            "@id": "https://doi.org/10.25625/NFH9N3/GYDJBW",
+            "identifier": "https://doi.org/10.25625/NFH9N3/GYDJBW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271292"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_dharma_nb1_additive_attenuation_amplitude_attenuation_primary.png",
+            "encodingFormat": "image/png",
+            "contentSize": 831101,
+            "@id": "https://doi.org/10.25625/NFH9N3/33ZDBF",
+            "identifier": "https://doi.org/10.25625/NFH9N3/33ZDBF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271302"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_dharma_nb1_interaction_attenuation_amplitude_attenuation_conservative.png",
+            "encodingFormat": "image/png",
+            "contentSize": 831405,
+            "@id": "https://doi.org/10.25625/NFH9N3/FIBEZC",
+            "identifier": "https://doi.org/10.25625/NFH9N3/FIBEZC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271275"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_dharma_nb1_interaction_attenuation_amplitude_attenuation_lenient.png",
+            "encodingFormat": "image/png",
+            "contentSize": 832796,
+            "@id": "https://doi.org/10.25625/NFH9N3/NNB2TF",
+            "identifier": "https://doi.org/10.25625/NFH9N3/NNB2TF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271074"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_dharma_nb1_interaction_attenuation_amplitude_attenuation_primary.png",
+            "encodingFormat": "image/png",
+            "contentSize": 833187,
+            "@id": "https://doi.org/10.25625/NFH9N3/STYHFQ",
+            "identifier": "https://doi.org/10.25625/NFH9N3/STYHFQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271187"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_dharma_poisson_additive_attenuation_amplitude_attenuation_conservative.png",
+            "encodingFormat": "image/png",
+            "contentSize": 839078,
+            "@id": "https://doi.org/10.25625/NFH9N3/KWPML7",
+            "identifier": "https://doi.org/10.25625/NFH9N3/KWPML7",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271116"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_dharma_poisson_additive_attenuation_amplitude_attenuation_lenient.png",
+            "encodingFormat": "image/png",
+            "contentSize": 826543,
+            "@id": "https://doi.org/10.25625/NFH9N3/VL39TX",
+            "identifier": "https://doi.org/10.25625/NFH9N3/VL39TX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271100"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_dharma_poisson_additive_attenuation_amplitude_attenuation_primary.png",
+            "encodingFormat": "image/png",
+            "contentSize": 833641,
+            "@id": "https://doi.org/10.25625/NFH9N3/0Q6QR3",
+            "identifier": "https://doi.org/10.25625/NFH9N3/0Q6QR3",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271154"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_dharma_poisson_interaction_attenuation_amplitude_attenuation_conservative.png",
+            "encodingFormat": "image/png",
+            "contentSize": 840746,
+            "@id": "https://doi.org/10.25625/NFH9N3/BT7ASH",
+            "identifier": "https://doi.org/10.25625/NFH9N3/BT7ASH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271136"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_dharma_poisson_interaction_attenuation_amplitude_attenuation_lenient.png",
+            "encodingFormat": "image/png",
+            "contentSize": 825743,
+            "@id": "https://doi.org/10.25625/NFH9N3/TYUUVX",
+            "identifier": "https://doi.org/10.25625/NFH9N3/TYUUVX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271132"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_dharma_poisson_interaction_attenuation_amplitude_attenuation_primary.png",
+            "encodingFormat": "image/png",
+            "contentSize": 834479,
+            "@id": "https://doi.org/10.25625/NFH9N3/STSNKO",
+            "identifier": "https://doi.org/10.25625/NFH9N3/STSNKO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271223"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_fixed_effects_incidence_rate_ratios.png",
+            "encodingFormat": "image/png",
+            "contentSize": 108499,
+            "@id": "https://doi.org/10.25625/NFH9N3/IBE19M",
+            "identifier": "https://doi.org/10.25625/NFH9N3/IBE19M",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271184"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_residuals_vs_window_nb1_additive_attenuation_amplitude_attenuation_conservative.png",
+            "encodingFormat": "image/png",
+            "contentSize": 1064797,
+            "@id": "https://doi.org/10.25625/NFH9N3/PPRREU",
+            "identifier": "https://doi.org/10.25625/NFH9N3/PPRREU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271330"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_residuals_vs_window_nb1_additive_attenuation_amplitude_attenuation_lenient.png",
+            "encodingFormat": "image/png",
+            "contentSize": 1057074,
+            "@id": "https://doi.org/10.25625/NFH9N3/KU8N22",
+            "identifier": "https://doi.org/10.25625/NFH9N3/KU8N22",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271078"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_residuals_vs_window_nb1_additive_attenuation_amplitude_attenuation_primary.png",
+            "encodingFormat": "image/png",
+            "contentSize": 1064016,
+            "@id": "https://doi.org/10.25625/NFH9N3/ZKVISX",
+            "identifier": "https://doi.org/10.25625/NFH9N3/ZKVISX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271077"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_residuals_vs_window_nb1_interaction_attenuation_amplitude_attenuation_conservative.png",
+            "encodingFormat": "image/png",
+            "contentSize": 1065105,
+            "@id": "https://doi.org/10.25625/NFH9N3/WAGE6K",
+            "identifier": "https://doi.org/10.25625/NFH9N3/WAGE6K",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271258"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_residuals_vs_window_nb1_interaction_attenuation_amplitude_attenuation_lenient.png",
+            "encodingFormat": "image/png",
+            "contentSize": 1060274,
+            "@id": "https://doi.org/10.25625/NFH9N3/TJJB7Y",
+            "identifier": "https://doi.org/10.25625/NFH9N3/TJJB7Y",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271164"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_residuals_vs_window_nb1_interaction_attenuation_amplitude_attenuation_primary.png",
+            "encodingFormat": "image/png",
+            "contentSize": 1063794,
+            "@id": "https://doi.org/10.25625/NFH9N3/1WACX1",
+            "identifier": "https://doi.org/10.25625/NFH9N3/1WACX1",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271265"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_residuals_vs_window_poisson_additive_attenuation_amplitude_attenuation_conservative.png",
+            "encodingFormat": "image/png",
+            "contentSize": 1056326,
+            "@id": "https://doi.org/10.25625/NFH9N3/YWQ4KV",
+            "identifier": "https://doi.org/10.25625/NFH9N3/YWQ4KV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271207"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_residuals_vs_window_poisson_additive_attenuation_amplitude_attenuation_lenient.png",
+            "encodingFormat": "image/png",
+            "contentSize": 1037767,
+            "@id": "https://doi.org/10.25625/NFH9N3/KG91MM",
+            "identifier": "https://doi.org/10.25625/NFH9N3/KG91MM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271197"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_residuals_vs_window_poisson_additive_attenuation_amplitude_attenuation_primary.png",
+            "encodingFormat": "image/png",
+            "contentSize": 1048656,
+            "@id": "https://doi.org/10.25625/NFH9N3/ZJKSZG",
+            "identifier": "https://doi.org/10.25625/NFH9N3/ZJKSZG",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271311"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_residuals_vs_window_poisson_interaction_attenuation_amplitude_attenuation_conservative.png",
+            "encodingFormat": "image/png",
+            "contentSize": 1053826,
+            "@id": "https://doi.org/10.25625/NFH9N3/WNJADP",
+            "identifier": "https://doi.org/10.25625/NFH9N3/WNJADP",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271332"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_residuals_vs_window_poisson_interaction_attenuation_amplitude_attenuation_lenient.png",
+            "encodingFormat": "image/png",
+            "contentSize": 1035624,
+            "@id": "https://doi.org/10.25625/NFH9N3/8SBM4W",
+            "identifier": "https://doi.org/10.25625/NFH9N3/8SBM4W",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271222"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_residuals_vs_window_poisson_interaction_attenuation_amplitude_attenuation_primary.png",
+            "encodingFormat": "image/png",
+            "contentSize": 1046928,
+            "@id": "https://doi.org/10.25625/NFH9N3/L4W6BX",
+            "identifier": "https://doi.org/10.25625/NFH9N3/L4W6BX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271228"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_residual_acf_nb1_additive_attenuation_amplitude_attenuation_conservative.png",
+            "encodingFormat": "image/png",
+            "contentSize": 95955,
+            "@id": "https://doi.org/10.25625/NFH9N3/A91BTS",
+            "identifier": "https://doi.org/10.25625/NFH9N3/A91BTS",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271115"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_residual_acf_nb1_additive_attenuation_amplitude_attenuation_lenient.png",
+            "encodingFormat": "image/png",
+            "contentSize": 104384,
+            "@id": "https://doi.org/10.25625/NFH9N3/DUT2GI",
+            "identifier": "https://doi.org/10.25625/NFH9N3/DUT2GI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271156"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_residual_acf_nb1_additive_attenuation_amplitude_attenuation_primary.png",
+            "encodingFormat": "image/png",
+            "contentSize": 96169,
+            "@id": "https://doi.org/10.25625/NFH9N3/SWWBGH",
+            "identifier": "https://doi.org/10.25625/NFH9N3/SWWBGH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271300"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_residual_acf_nb1_interaction_attenuation_amplitude_attenuation_conservative.png",
+            "encodingFormat": "image/png",
+            "contentSize": 97871,
+            "@id": "https://doi.org/10.25625/NFH9N3/0W7R7R",
+            "identifier": "https://doi.org/10.25625/NFH9N3/0W7R7R",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271163"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_residual_acf_nb1_interaction_attenuation_amplitude_attenuation_lenient.png",
+            "encodingFormat": "image/png",
+            "contentSize": 95670,
+            "@id": "https://doi.org/10.25625/NFH9N3/DTQUHN",
+            "identifier": "https://doi.org/10.25625/NFH9N3/DTQUHN",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271117"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_residual_acf_nb1_interaction_attenuation_amplitude_attenuation_primary.png",
+            "encodingFormat": "image/png",
+            "contentSize": 95553,
+            "@id": "https://doi.org/10.25625/NFH9N3/JVKNKL",
+            "identifier": "https://doi.org/10.25625/NFH9N3/JVKNKL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271217"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_residual_acf_poisson_additive_attenuation_amplitude_attenuation_conservative.png",
+            "encodingFormat": "image/png",
+            "contentSize": 100417,
+            "@id": "https://doi.org/10.25625/NFH9N3/ZHDJX8",
+            "identifier": "https://doi.org/10.25625/NFH9N3/ZHDJX8",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271180"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_residual_acf_poisson_additive_attenuation_amplitude_attenuation_lenient.png",
+            "encodingFormat": "image/png",
+            "contentSize": 105457,
+            "@id": "https://doi.org/10.25625/NFH9N3/L8KGML",
+            "identifier": "https://doi.org/10.25625/NFH9N3/L8KGML",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271146"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_residual_acf_poisson_additive_attenuation_amplitude_attenuation_primary.png",
+            "encodingFormat": "image/png",
+            "contentSize": 109890,
+            "@id": "https://doi.org/10.25625/NFH9N3/CYYHYM",
+            "identifier": "https://doi.org/10.25625/NFH9N3/CYYHYM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271305"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_residual_acf_poisson_interaction_attenuation_amplitude_attenuation_conservative.png",
+            "encodingFormat": "image/png",
+            "contentSize": 108888,
+            "@id": "https://doi.org/10.25625/NFH9N3/0WYJWJ",
+            "identifier": "https://doi.org/10.25625/NFH9N3/0WYJWJ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271213"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_residual_acf_poisson_interaction_attenuation_amplitude_attenuation_lenient.png",
+            "encodingFormat": "image/png",
+            "contentSize": 90223,
+            "@id": "https://doi.org/10.25625/NFH9N3/5ALWIQ",
+            "identifier": "https://doi.org/10.25625/NFH9N3/5ALWIQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271280"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_residual_acf_poisson_interaction_attenuation_amplitude_attenuation_primary.png",
+            "encodingFormat": "image/png",
+            "contentSize": 115253,
+            "@id": "https://doi.org/10.25625/NFH9N3/DUGQWI",
+            "identifier": "https://doi.org/10.25625/NFH9N3/DUGQWI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271286"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_dharma_standard_tests.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 12672,
+            "@id": "https://doi.org/10.25625/NFH9N3/XPYWQU",
+            "identifier": "https://doi.org/10.25625/NFH9N3/XPYWQU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271189"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_dharma_temporal_autocorrelation.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 33515,
+            "@id": "https://doi.org/10.25625/NFH9N3/6T87M9",
+            "identifier": "https://doi.org/10.25625/NFH9N3/6T87M9",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271251"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_fixed_effects.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 19807,
+            "@id": "https://doi.org/10.25625/NFH9N3/JTHEHT",
+            "identifier": "https://doi.org/10.25625/NFH9N3/JTHEHT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271131"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_model_formula.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 4840,
+            "@id": "https://doi.org/10.25625/NFH9N3/TCKUF3",
+            "identifier": "https://doi.org/10.25625/NFH9N3/TCKUF3",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271093"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_predictor_standardization.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13252,
+            "@id": "https://doi.org/10.25625/NFH9N3/KRAJSN",
+            "identifier": "https://doi.org/10.25625/NFH9N3/KRAJSN",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271179"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_random_slope_decisions.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 23190,
+            "@id": "https://doi.org/10.25625/NFH9N3/IFO4KU",
+            "identifier": "https://doi.org/10.25625/NFH9N3/IFO4KU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271234"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_residual_acf.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 617611,
+            "@id": "https://doi.org/10.25625/NFH9N3/YPPCBZ",
+            "identifier": "https://doi.org/10.25625/NFH9N3/YPPCBZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271203"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_scaled_residuals.csv.gz",
+            "encodingFormat": "application/gzip",
+            "contentSize": 2728654,
+            "@id": "https://doi.org/10.25625/NFH9N3/Z5AFQL",
+            "identifier": "https://doi.org/10.25625/NFH9N3/Z5AFQL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271232"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "README.md",
+            "encodingFormat": "text/markdown",
+            "contentSize": 980,
+            "@id": "https://doi.org/10.25625/NFH9N3/F20TLO",
+            "identifier": "https://doi.org/10.25625/NFH9N3/F20TLO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271266"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2-attenuation-calibration-by-receiver.png",
+            "encodingFormat": "image/png",
+            "contentSize": 474350,
+            "@id": "https://doi.org/10.25625/NFH9N3/ZKE24U",
+            "identifier": "https://doi.org/10.25625/NFH9N3/ZKE24U",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271316"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2-attenuation-calibration-distribution.png",
+            "encodingFormat": "image/png",
+            "contentSize": 76708,
+            "@id": "https://doi.org/10.25625/NFH9N3/WEMCVO",
+            "identifier": "https://doi.org/10.25625/NFH9N3/WEMCVO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271198"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "alpaca-hum-spectrogram.png",
+            "encodingFormat": "image/png",
+            "contentSize": 184495,
+            "@id": "https://doi.org/10.25625/NFH9N3/LYMWKA",
+            "identifier": "https://doi.org/10.25625/NFH9N3/LYMWKA",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271081"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2-attenuation-calibration-distribution.png",
+            "encodingFormat": "image/png",
+            "contentSize": 76708,
+            "@id": "https://doi.org/10.25625/NFH9N3/8Q9CDU",
+            "identifier": "https://doi.org/10.25625/NFH9N3/8Q9CDU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271281"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2-global-amplitude-distribution.png",
+            "encodingFormat": "image/png",
+            "contentSize": 69470,
+            "@id": "https://doi.org/10.25625/NFH9N3/0LPQFF",
+            "identifier": "https://doi.org/10.25625/NFH9N3/0LPQFF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271279"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_lmm_fixed_effects_lmerTest_REML.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 22930,
+            "@id": "https://doi.org/10.25625/NFH9N3/ATSMKG",
+            "identifier": "https://doi.org/10.25625/NFH9N3/ATSMKG",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271162"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_lmm_full_null_tests.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 1028,
+            "@id": "https://doi.org/10.25625/NFH9N3/MPPEMF",
+            "identifier": "https://doi.org/10.25625/NFH9N3/MPPEMF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271113"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "W60_no_control_reuse_noMatchRE_distributions.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 9410,
+            "@id": "https://doi.org/10.25625/NFH9N3/UQVKQD",
+            "identifier": "https://doi.org/10.25625/NFH9N3/UQVKQD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271291"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "W60_no_control_reuse_noMatchRE_fixed_effect_stability.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 5010,
+            "@id": "https://doi.org/10.25625/NFH9N3/SRCAI3",
+            "identifier": "https://doi.org/10.25625/NFH9N3/SRCAI3",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271125"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_lmm_fixed_effects_lmerTest_REML.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 24611,
+            "@id": "https://doi.org/10.25625/NFH9N3/Y5N40S",
+            "identifier": "https://doi.org/10.25625/NFH9N3/Y5N40S",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271192"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq1_lmm_full_null_tests.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 1268,
+            "@id": "https://doi.org/10.25625/NFH9N3/EQDSJS",
+            "identifier": "https://doi.org/10.25625/NFH9N3/EQDSJS",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271147"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "T49p358079m_W60_no_control_reuse_noMatchRE_fixed_effect_stability.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 5013,
+            "@id": "https://doi.org/10.25625/NFH9N3/3IF92C",
+            "identifier": "https://doi.org/10.25625/NFH9N3/3IF92C",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271245"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_fixed_effects.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 19807,
+            "@id": "https://doi.org/10.25625/NFH9N3/IWR3BL",
+            "identifier": "https://doi.org/10.25625/NFH9N3/IWR3BL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271218"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_fixed_effects_incidence_rate_ratios.png",
+            "encodingFormat": "image/png",
+            "contentSize": 108499,
+            "@id": "https://doi.org/10.25625/NFH9N3/E8C5UC",
+            "identifier": "https://doi.org/10.25625/NFH9N3/E8C5UC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271108"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_fixed_effects.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 6518,
+            "@id": "https://doi.org/10.25625/NFH9N3/8XGZGM",
+            "identifier": "https://doi.org/10.25625/NFH9N3/8XGZGM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271094"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_attenuation_residuals_vs_window_nb1_additive_attenuation_amplitude_attenuation_primary.png",
+            "encodingFormat": "image/png",
+            "contentSize": 1064016,
+            "@id": "https://doi.org/10.25625/NFH9N3/SLBWOP",
+            "identifier": "https://doi.org/10.25625/NFH9N3/SLBWOP",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271101"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_speed_sensitivity_fixed_effects.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 7186,
+            "@id": "https://doi.org/10.25625/NFH9N3/ZLADBV",
+            "identifier": "https://doi.org/10.25625/NFH9N3/ZLADBV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271087"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rq2_speed_sensitivity_speed_irr_by_interval.png",
+            "encodingFormat": "image/png",
+            "contentSize": 39492,
+            "@id": "https://doi.org/10.25625/NFH9N3/ILJASQ",
+            "identifier": "https://doi.org/10.25625/NFH9N3/ILJASQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271170"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "README.md",
+            "encodingFormat": "text/markdown",
+            "contentSize": 311,
+            "@id": "https://doi.org/10.25625/NFH9N3/GGP7VR",
+            "identifier": "https://doi.org/10.25625/NFH9N3/GGP7VR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271105"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "manifest.json",
+            "encodingFormat": "application/json",
+            "contentSize": 13124,
+            "@id": "https://doi.org/10.25625/NFH9N3/JPWQBU",
+            "identifier": "https://doi.org/10.25625/NFH9N3/JPWQBU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271337"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "README.md",
+            "encodingFormat": "text/markdown",
+            "contentSize": 2040,
+            "@id": "https://doi.org/10.25625/NFH9N3/MJCRA9",
+            "identifier": "https://doi.org/10.25625/NFH9N3/MJCRA9",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271329"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "cleaned_hum_01_5fa830c0d6f432791beb34dd.wav",
+            "encodingFormat": "audio/vnd.wave",
+            "contentSize": 67244,
+            "@id": "https://doi.org/10.25625/NFH9N3/6YXTUK",
+            "identifier": "https://doi.org/10.25625/NFH9N3/6YXTUK",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271262"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "cleaned_hum_02_7604f08cd225fcc7cb6b5b75.wav",
+            "encodingFormat": "audio/vnd.wave",
+            "contentSize": 48044,
+            "@id": "https://doi.org/10.25625/NFH9N3/6SFDDW",
+            "identifier": "https://doi.org/10.25625/NFH9N3/6SFDDW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271152"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "negative_nonhum_01_noise_bfe0366c.wav",
+            "encodingFormat": "audio/vnd.wave",
+            "contentSize": 28842,
+            "@id": "https://doi.org/10.25625/NFH9N3/CEM8BK",
+            "identifier": "https://doi.org/10.25625/NFH9N3/CEM8BK",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271083"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "negative_nonhum_02_noise_a33cf310.wav",
+            "encodingFormat": "audio/vnd.wave",
+            "contentSize": 57644,
+            "@id": "https://doi.org/10.25625/NFH9N3/J3ECLL",
+            "identifier": "https://doi.org/10.25625/NFH9N3/J3ECLL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271153"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "positive_hum_01_target_19ea4878.wav",
+            "encodingFormat": "audio/vnd.wave",
+            "contentSize": 43244,
+            "@id": "https://doi.org/10.25625/NFH9N3/DXNE1T",
+            "identifier": "https://doi.org/10.25625/NFH9N3/DXNE1T",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271120"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "positive_hum_02_target_d3205c92.wav",
+            "encodingFormat": "audio/vnd.wave",
+            "contentSize": 67244,
+            "@id": "https://doi.org/10.25625/NFH9N3/SSMXSZ",
+            "identifier": "https://doi.org/10.25625/NFH9N3/SSMXSZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271315"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "cleaned_hum_01_raw_gps_rows.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 6575,
+            "@id": "https://doi.org/10.25625/NFH9N3/WFJCXN",
+            "identifier": "https://doi.org/10.25625/NFH9N3/WFJCXN",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271092"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "cleaned_hum_02_raw_gps_rows.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 6579,
+            "@id": "https://doi.org/10.25625/NFH9N3/HMECPT",
+            "identifier": "https://doi.org/10.25625/NFH9N3/HMECPT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271321"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "negative_nonhum_01_raw_gps_rows.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 6555,
+            "@id": "https://doi.org/10.25625/NFH9N3/1EQYCF",
+            "identifier": "https://doi.org/10.25625/NFH9N3/1EQYCF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271134"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "negative_nonhum_02_raw_gps_rows.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 7038,
+            "@id": "https://doi.org/10.25625/NFH9N3/AD40MP",
+            "identifier": "https://doi.org/10.25625/NFH9N3/AD40MP",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271193"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "positive_hum_01_raw_gps_rows.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 6377,
+            "@id": "https://doi.org/10.25625/NFH9N3/YAFC4L",
+            "identifier": "https://doi.org/10.25625/NFH9N3/YAFC4L",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271208"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "positive_hum_02_raw_gps_rows.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 6669,
+            "@id": "https://doi.org/10.25625/NFH9N3/DOUNNW",
+            "identifier": "https://doi.org/10.25625/NFH9N3/DOUNNW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271085"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "raw_audio_gps_examples.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 4642,
+            "@id": "https://doi.org/10.25625/NFH9N3/A7EYZI",
+            "identifier": "https://doi.org/10.25625/NFH9N3/A7EYZI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271172"
+        }
+    ],
+    "license_title": "Creative Commons Attribution 4.0 International",
+    "subjects": [
+        "Computer and Information Science",
+        "Medicine, Health and Life Sciences"
+    ]
+}

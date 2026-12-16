@@ -154,10 +154,8 @@
             "source_property": "identifier",
             "ldm_property": "owner_org",
             "transformation_function": {
-                "function": "setConstant",
-                "parameters": {
-                    "value": "goettingen"
-                }
+                "function": "getGoettingenOwnerOrg",
+                "parameters": {}
             }
         },
         {

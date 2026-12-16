@@ -1,0 +1,159 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/P2AALK",
+    "identifier": "https://doi.org/10.25625/P2AALK",
+    "name": "Replication Code and Data for: Liesel: A Python Framework for Graph-Based Bayesian Modeling and Customizable MCMC with Support for Generalized Additive Models",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Hannes",
+            "familyName": "Riebl",
+            "name": "Riebl, Hannes"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Johannes",
+            "familyName": "Brachem",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "name": "Brachem, Johannes"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Thomas",
+            "familyName": "Kneib",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "name": "Kneib, Thomas"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Gianmarco",
+            "familyName": "Callegher",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "name": "Callegher, Gianmarco"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Paul F. V.",
+            "familyName": "Wiemann",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "The Ohio State University"
+            },
+            "name": "Wiemann, Paul F. V."
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Hannes",
+            "familyName": "Riebl",
+            "name": "Riebl, Hannes"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Johannes",
+            "familyName": "Brachem",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "name": "Brachem, Johannes"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Thomas",
+            "familyName": "Kneib",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "name": "Kneib, Thomas"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Gianmarco",
+            "familyName": "Callegher",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "name": "Callegher, Gianmarco"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Paul F. V.",
+            "familyName": "Wiemann",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "The Ohio State University"
+            },
+            "name": "Wiemann, Paul F. V."
+        }
+    ],
+    "datePublished": "2026-09-14",
+    "dateModified": "2026-09-14",
+    "version": "1",
+    "description": "Supplementary code and data accompanying \u201cLiesel: A Python Framework for Graph-Based Bayesian Modeling and Customizable MCMC with Support for Generalized Additive Models\u201d by Hannes Riebl, Johannes Brachem, Thomas Kneib, Gianmarco Callegher, and Paul F. V. Wiemann. This deposit contains the replication notebook and corresponding Python script, application data, saved Markov chain Monte Carlo (MCMC) results, and environment specifications. The notebook reproduces the figures and tables presented in the manuscript. Saved MCMC results allow the reported analyses to be reproduced without rerunning all sampling computations. Source distributions and installation packages for Liesel 0.5.0 and Liesel-GAM 0.1.4 are included. Installation instructions, execution guidance, and information on numerical reproducibility are provided in README.md. Maintained repository: https://github.com/liesel-devs/liesel-jss",
+    "keywords": [
+        "Mathematical Sciences",
+        "Bayesian inference",
+        "Probabilistic programming",
+        "Markov chain Monte Carlo",
+        "Generalized additive models",
+        "Distributional regression"
+    ],
+    "citation": [
+        {
+            "@type": "CreativeWork",
+            "name": "Riebl, H., Brachem, J., Kneib, T., Callegher, G., & Wiemann, P.F.V. (2026) Liesel: A Python Framework for Graph-Based Bayesian Modeling and Customizable MCMC with Support for Generalized Additive Models. arXiv. https://doi.org/10.48550/arXiv.2209.10975",
+            "@id": "https://doi.org/10.48550/arXiv.2209.10975",
+            "identifier": "https://doi.org/10.48550/arXiv.2209.10975",
+            "url": "https://doi.org/10.48550/arXiv.2209.10975"
+        }
+    ],
+    "license": "http://creativecommons.org/licenses/by/4.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "liesel-supplement.tar.gz",
+            "encodingFormat": "application/x-gzip",
+            "contentSize": 39903758,
+            "@id": "https://doi.org/10.25625/P2AALK/MGDBUD",
+            "identifier": "https://doi.org/10.25625/P2AALK/MGDBUD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/242236"
+        }
+    ],
+    "license_title": "Creative Commons Attribution 4.0 International",
+    "subjects": [
+        "Mathematical Sciences"
+    ],
+    "publications": [
+        {
+            "citation": "Riebl, H., Brachem, J., Kneib, T., Callegher, G., &amp; Wiemann, P.F.V. (2026) Liesel: A Python Framework for Graph-Based Bayesian Modeling and Customizable MCMC with Support for Generalized Additive Models. arXiv. https://doi.org/10.48550/arXiv.2209.10975",
+            "url": "https://doi.org/10.48550/arXiv.2209.10975"
+        }
+    ]
+}

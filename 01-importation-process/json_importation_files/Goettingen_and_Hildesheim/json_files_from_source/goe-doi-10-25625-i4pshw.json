@@ -1,0 +1,111 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/I4PSHW",
+    "identifier": "https://doi.org/10.25625/I4PSHW",
+    "name": "Replication Data for: Formal vs. Informal Mathematics: Evidence from School and Market-Based Numeracy Assessment in Aceh, Indonesia",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Santiago",
+            "familyName": "Castiblanco",
+            "name": "Castiblanco, Santiago"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Santiago",
+            "familyName": "Castiblanco",
+            "name": "Castiblanco, Santiago"
+        }
+    ],
+    "datePublished": "2026-10-19",
+    "dateModified": "2026-10-19",
+    "version": "1",
+    "description": "This dataset contains replication data for the peer-reviewed article \"Formal vs. Informal Mathematics: Evidence from School and Market-Based Numeracy Assessment in Aceh, Indonesia\". This research analyzes a mathematics skill gap between formal and informal mathematics in primary-school children in Aceh, Indonesia. The dataset includes raw data and code files to replicate the analysis.",
+    "keywords": [
+        "Social Sciences",
+        "primary school education, mathematics, informal mathematics, Indonesia, Aceh"
+    ],
+    "citation": [
+        {
+            "@type": "CreativeWork",
+            "name": "TBD"
+        }
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "1_preparing_data_aceh.do",
+            "encodingFormat": "application/x-stata-syntax",
+            "contentSize": 35760,
+            "description": "Stata code file to clean and prepare the raw datasets",
+            "@id": "https://doi.org/10.25625/I4PSHW/1ZOTD6",
+            "identifier": "https://doi.org/10.25625/I4PSHW/1ZOTD6",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/264078"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2_analysis_aceh.do",
+            "encodingFormat": "application/x-stata-syntax",
+            "contentSize": 23197,
+            "description": "Stata code file to replicate the analysis and figures of the research.",
+            "@id": "https://doi.org/10.25625/I4PSHW/F1FSJ2",
+            "identifier": "https://doi.org/10.25625/I4PSHW/F1FSJ2",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/264077"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Flashcards.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 1534485,
+            "@id": "https://doi.org/10.25625/I4PSHW/BY8C6Y",
+            "identifier": "https://doi.org/10.25625/I4PSHW/BY8C6Y",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/267349"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Observations_Raw.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 6213,
+            "description": "Raw dataset of the schools' observations",
+            "@id": "https://doi.org/10.25625/I4PSHW/84FKFS",
+            "identifier": "https://doi.org/10.25625/I4PSHW/84FKFS",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/264080"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Students_Raw.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 107899,
+            "description": "Raw dataset of the students' observations",
+            "@id": "https://doi.org/10.25625/I4PSHW/EK7Q95",
+            "identifier": "https://doi.org/10.25625/I4PSHW/EK7Q95",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/264079"
+        }
+    ],
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Social Sciences"
+    ],
+    "publications": [
+        {
+            "citation": "TBD"
+        }
+    ]
+}

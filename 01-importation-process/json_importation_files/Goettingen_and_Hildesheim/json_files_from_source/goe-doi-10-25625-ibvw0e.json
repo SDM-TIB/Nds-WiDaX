@@ -1,0 +1,158 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/IBVW0E",
+    "identifier": "https://doi.org/10.25625/IBVW0E",
+    "name": "Microwave Spectra of 2,4-dichlorobenzyl alcohol and 2,4-difluorobenzyl alcohol",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Jannes N.",
+            "familyName": "Hasselhorn",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institut f\u00fcr Physikalische Chemie, Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0009-0008-6060-7505",
+            "@id": "https://orcid.org/0009-0008-6060-7505",
+            "identifier": "https://orcid.org/0009-0008-6060-7505",
+            "name": "Hasselhorn, Jannes N."
+        },
+        {
+            "@type": "Person",
+            "givenName": "Elisabeth",
+            "familyName": "Sennert",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institut f\u00fcr Physikalische Chemie, Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0002-1466-4647",
+            "@id": "https://orcid.org/0000-0002-1466-4647",
+            "identifier": "https://orcid.org/0000-0002-1466-4647",
+            "name": "Sennert, Elisabeth"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Martin A.",
+            "familyName": "Suhm",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institut f\u00fcr Physikalische Chemie, Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0001-8841-7705",
+            "@id": "https://orcid.org/0000-0001-8841-7705",
+            "identifier": "https://orcid.org/0000-0001-8841-7705",
+            "name": "Suhm, Martin A."
+        },
+        {
+            "@type": "Person",
+            "givenName": "Daniel A.",
+            "familyName": "Obenchain",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institut f\u00fcr Physikalische Chemie, Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0001-5533-1163",
+            "@id": "https://orcid.org/0000-0001-5533-1163",
+            "identifier": "https://orcid.org/0000-0001-5533-1163",
+            "name": "Obenchain, Daniel A."
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Jannes N.",
+            "familyName": "Hasselhorn",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institut f\u00fcr Physikalische Chemie, Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0009-0008-6060-7505",
+            "@id": "https://orcid.org/0009-0008-6060-7505",
+            "identifier": "https://orcid.org/0009-0008-6060-7505",
+            "name": "Hasselhorn, Jannes N."
+        },
+        {
+            "@type": "Person",
+            "givenName": "Elisabeth",
+            "familyName": "Sennert",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institut f\u00fcr Physikalische Chemie, Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0002-1466-4647",
+            "@id": "https://orcid.org/0000-0002-1466-4647",
+            "identifier": "https://orcid.org/0000-0002-1466-4647",
+            "name": "Sennert, Elisabeth"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Martin A.",
+            "familyName": "Suhm",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institut f\u00fcr Physikalische Chemie, Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0001-8841-7705",
+            "@id": "https://orcid.org/0000-0001-8841-7705",
+            "identifier": "https://orcid.org/0000-0001-8841-7705",
+            "name": "Suhm, Martin A."
+        },
+        {
+            "@type": "Person",
+            "givenName": "Daniel A.",
+            "familyName": "Obenchain",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institut f\u00fcr Physikalische Chemie, Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0001-5533-1163",
+            "@id": "https://orcid.org/0000-0001-5533-1163",
+            "identifier": "https://orcid.org/0000-0001-5533-1163",
+            "name": "Obenchain, Daniel A."
+        }
+    ],
+    "datePublished": "2026-11-04",
+    "dateModified": "2026-11-04",
+    "version": "1",
+    "description": "We provide the raw microwave spectra of 2,4-dichlorobenzyl alcohol and 2,4-difluorobenzyl alcohol, measured on the QCUMBER Fourier-transform microwave cavity jet spectrometer in G\u00f6ttingen. Experimental details like the number of averages are encoded in each file. For the scans this information can also be found in the respective lab notebook .pdf files. For the scans, only the subdirectories listed in Tab. S6 were used for fitting. The provided .dat files are native formats of the FTMW++ program of Jens-Uwe Grabow used to record the spectra. The program can be downloaded and installed on a Windows PC without any instrumentation free of charge. For a copy of the program you can contact the authors or contact Jens Grabow jens-uwe.grabow@pci.uni-hannover.de. See Melanie Schnell, Deike Banser, Jens-Uwe Grabow; \"Coaxially aligned electrodes for Stark-effect applied in resonators using a supersonic jet Fourier transform microwave spectrometer\" Rev. Sci. Instrum. 2004; 75 (6): 2111\u20132115. DOI: 10.1063/1.1755439 for details on the program.",
+    "keywords": [
+        "Chemistry",
+        "Physics",
+        "Rotational spectroscopy",
+        "Cavity microwave spectroscopy",
+        "Microwave spectroscopy",
+        "Supersonic jet"
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "Spectra.zip",
+            "encodingFormat": "application/zip",
+            "contentSize": 13476942544,
+            "description": "FTMW++ Files of Spectra and Lab notebooks",
+            "@id": "https://doi.org/10.25625/IBVW0E/DNMRXD",
+            "identifier": "https://doi.org/10.25625/IBVW0E/DNMRXD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218518"
+        }
+    ],
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Chemistry",
+        "Physics"
+    ]
+}

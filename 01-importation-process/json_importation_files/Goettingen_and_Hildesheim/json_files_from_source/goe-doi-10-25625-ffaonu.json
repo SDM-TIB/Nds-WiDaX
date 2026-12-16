@@ -1,0 +1,131 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/FFAONU",
+    "identifier": "https://doi.org/10.25625/FFAONU",
+    "name": "no_duo1",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Maxim",
+            "familyName": "Igaev",
+            "name": "Igaev, Maxim"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Maxim",
+            "familyName": "Igaev",
+            "name": "Igaev, Maxim"
+        }
+    ],
+    "datePublished": "2026-09-22",
+    "dateModified": "2026-09-22",
+    "version": "1",
+    "description": "No Duo1 CTTs. Ionic strength = 0.15 M.",
+    "keywords": [
+        "Physics"
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "initial.pdb",
+            "encodingFormat": "application/vnd.palm",
+            "contentSize": 10495910,
+            "@id": "https://doi.org/10.25625/FFAONU/ZU9XJD",
+            "identifier": "https://doi.org/10.25625/FFAONU/ZU9XJD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/258149"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "mt_dam1_fragment.aa",
+            "encodingFormat": "audio/audible",
+            "contentSize": 1073741824,
+            "@id": "https://doi.org/10.25625/FFAONU/YZITJK",
+            "identifier": "https://doi.org/10.25625/FFAONU/YZITJK",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/258151"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "mt_dam1_fragment.ab",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 1073741824,
+            "@id": "https://doi.org/10.25625/FFAONU/YDQOMY",
+            "identifier": "https://doi.org/10.25625/FFAONU/YDQOMY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/258156"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "mt_dam1_fragment.ac",
+            "encodingFormat": "application/pkix-attr-cert",
+            "contentSize": 1073741824,
+            "@id": "https://doi.org/10.25625/FFAONU/V0OGUA",
+            "identifier": "https://doi.org/10.25625/FFAONU/V0OGUA",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/258150"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "mt_dam1_fragment.ad",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 1073741824,
+            "@id": "https://doi.org/10.25625/FFAONU/1Y4N1U",
+            "identifier": "https://doi.org/10.25625/FFAONU/1Y4N1U",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/258148"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "mt_dam1_fragment.ae",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 1073741824,
+            "@id": "https://doi.org/10.25625/FFAONU/YTC5RQ",
+            "identifier": "https://doi.org/10.25625/FFAONU/YTC5RQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/258155"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "mt_dam1_fragment.af",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 1073741824,
+            "@id": "https://doi.org/10.25625/FFAONU/AX6USG",
+            "identifier": "https://doi.org/10.25625/FFAONU/AX6USG",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/258153"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "mt_dam1_fragment.ag",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 1073741824,
+            "@id": "https://doi.org/10.25625/FFAONU/VP8ZHP",
+            "identifier": "https://doi.org/10.25625/FFAONU/VP8ZHP",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/258154"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "mt_dam1_fragment.ah",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 149977228,
+            "@id": "https://doi.org/10.25625/FFAONU/ZRPFDE",
+            "identifier": "https://doi.org/10.25625/FFAONU/ZRPFDE",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/258152"
+        }
+    ],
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Physics"
+    ]
+}

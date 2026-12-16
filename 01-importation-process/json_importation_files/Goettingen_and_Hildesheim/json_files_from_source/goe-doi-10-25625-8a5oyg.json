@@ -1,0 +1,402 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/8A5OYG",
+    "identifier": "https://doi.org/10.25625/8A5OYG",
+    "name": "Replication Data for: Photocatalytic Hydrogenation of an N2-Derived ReV Imido Complex",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Katharina",
+            "familyName": "Oelschlegel",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August-University Goettingen, Institute of Inorganic Chemistry"
+            },
+            "name": "Oelschlegel, Katharina"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Myron",
+            "familyName": "Heinz",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Goethe-University Frankfurt, Institute of Inorganic and Analytical Chemistry"
+            },
+            "name": "Heinz, Myron"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Sandipan",
+            "familyName": "Maji",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August-University Goettingen, Institute of Inorganic Chemistry"
+            },
+            "name": "Maji, Sandipan"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Robert",
+            "familyName": "Naumann",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Johannes Gutenberg University Mainz, Department of Chemistry"
+            },
+            "sameAs": "https://orcid.org/0000-0002-0912-7644",
+            "@id": "https://orcid.org/0000-0002-0912-7644",
+            "identifier": "https://orcid.org/0000-0002-0912-7644",
+            "name": "Naumann, Robert"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Yannis F. S.",
+            "familyName": "H\u00f6hle",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August-University Goettingen, Institute of Inorganic Chemistry"
+            },
+            "name": "H\u00f6hle, Yannis F. S."
+        },
+        {
+            "@type": "Person",
+            "givenName": "Niyaz",
+            "familyName": "Alizadeh",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August-University Goettingen, Institute of Inorganic Chemistry"
+            },
+            "name": "Alizadeh, Niyaz"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Markus",
+            "familyName": "Finger",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August-University Goettingen, Institute of Inorganic Chemistry"
+            },
+            "name": "Finger, Markus"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Matthias",
+            "familyName": "Otte",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August-University Goettingen, Institute of Inorganic Chemistry"
+            },
+            "sameAs": "https://orcid.org/0000-0001-6858-4960",
+            "@id": "https://orcid.org/0000-0001-6858-4960",
+            "identifier": "https://orcid.org/0000-0001-6858-4960",
+            "name": "Otte, Matthias"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Katja",
+            "familyName": "Heinze",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Johannes Gutenberg University Mainz, Department of Chemistry"
+            },
+            "sameAs": "https://orcid.org/0000-0003-1483-4156",
+            "@id": "https://orcid.org/0000-0003-1483-4156",
+            "identifier": "https://orcid.org/0000-0003-1483-4156",
+            "name": "Heinze, Katja"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Max C.",
+            "familyName": "Holthausen",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Goethe-University Frankfurt, Institute of Inorganic and Analytical Chemistry"
+            },
+            "sameAs": "https://orcid.org/0000-0001-7283-8329",
+            "@id": "https://orcid.org/0000-0001-7283-8329",
+            "identifier": "https://orcid.org/0000-0001-7283-8329",
+            "name": "Holthausen, Max C."
+        },
+        {
+            "@type": "Person",
+            "givenName": "Sven",
+            "familyName": "Schneider",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August-University Goettingen, Institute of Inorganic Chemistry"
+            },
+            "sameAs": "https://orcid.org/0000-0002-8432-7830",
+            "@id": "https://orcid.org/0000-0002-8432-7830",
+            "identifier": "https://orcid.org/0000-0002-8432-7830",
+            "name": "Schneider, Sven"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Katharina",
+            "familyName": "Oelschlegel",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August-University Goettingen, Institute of Inorganic Chemistry"
+            },
+            "name": "Oelschlegel, Katharina"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Myron",
+            "familyName": "Heinz",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Goethe-University Frankfurt, Institute of Inorganic and Analytical Chemistry"
+            },
+            "name": "Heinz, Myron"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Sandipan",
+            "familyName": "Maji",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August-University Goettingen, Institute of Inorganic Chemistry"
+            },
+            "name": "Maji, Sandipan"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Robert",
+            "familyName": "Naumann",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Johannes Gutenberg University Mainz, Department of Chemistry"
+            },
+            "sameAs": "https://orcid.org/0000-0002-0912-7644",
+            "@id": "https://orcid.org/0000-0002-0912-7644",
+            "identifier": "https://orcid.org/0000-0002-0912-7644",
+            "name": "Naumann, Robert"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Yannis F. S.",
+            "familyName": "H\u00f6hle",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August-University Goettingen, Institute of Inorganic Chemistry"
+            },
+            "name": "H\u00f6hle, Yannis F. S."
+        },
+        {
+            "@type": "Person",
+            "givenName": "Niyaz",
+            "familyName": "Alizadeh",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August-University Goettingen, Institute of Inorganic Chemistry"
+            },
+            "name": "Alizadeh, Niyaz"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Markus",
+            "familyName": "Finger",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August-University Goettingen, Institute of Inorganic Chemistry"
+            },
+            "name": "Finger, Markus"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Matthias",
+            "familyName": "Otte",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August-University Goettingen, Institute of Inorganic Chemistry"
+            },
+            "sameAs": "https://orcid.org/0000-0001-6858-4960",
+            "@id": "https://orcid.org/0000-0001-6858-4960",
+            "identifier": "https://orcid.org/0000-0001-6858-4960",
+            "name": "Otte, Matthias"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Katja",
+            "familyName": "Heinze",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Johannes Gutenberg University Mainz, Department of Chemistry"
+            },
+            "sameAs": "https://orcid.org/0000-0003-1483-4156",
+            "@id": "https://orcid.org/0000-0003-1483-4156",
+            "identifier": "https://orcid.org/0000-0003-1483-4156",
+            "name": "Heinze, Katja"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Max C.",
+            "familyName": "Holthausen",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Goethe-University Frankfurt, Institute of Inorganic and Analytical Chemistry"
+            },
+            "sameAs": "https://orcid.org/0000-0001-7283-8329",
+            "@id": "https://orcid.org/0000-0001-7283-8329",
+            "identifier": "https://orcid.org/0000-0001-7283-8329",
+            "name": "Holthausen, Max C."
+        },
+        {
+            "@type": "Person",
+            "givenName": "Sven",
+            "familyName": "Schneider",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August-University Goettingen, Institute of Inorganic Chemistry"
+            },
+            "sameAs": "https://orcid.org/0000-0002-8432-7830",
+            "@id": "https://orcid.org/0000-0002-8432-7830",
+            "identifier": "https://orcid.org/0000-0002-8432-7830",
+            "name": "Schneider, Sven"
+        }
+    ],
+    "datePublished": "2026-08-25",
+    "dateModified": "2026-08-25",
+    "version": "1",
+    "description": "The data includes spectroscopic data (NMR, UV-vis, IR, TA), CV, XRD, MS",
+    "keywords": [
+        "Chemistry"
+    ],
+    "citation": [
+        {
+            "@type": "CreativeWork",
+            "name": "JACS Au 2025, 5, 10, 4706\u20134713",
+            "@id": "https://doi.org/10.1021/jacsau.5c00525",
+            "identifier": "https://doi.org/10.1021/jacsau.5c00525",
+            "url": "https://doi.org/10.1021/jacsau.5c00525"
+        }
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "Photocatalysis.tar",
+            "encodingFormat": "application/x-tar",
+            "contentSize": 174358528,
+            "@id": "https://doi.org/10.25625/8A5OYG/G5WAQQ",
+            "identifier": "https://doi.org/10.25625/8A5OYG/G5WAQQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/157677"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Reactions.tar",
+            "encodingFormat": "application/x-tar",
+            "contentSize": 92889088,
+            "@id": "https://doi.org/10.25625/8A5OYG/ZUJ4PC",
+            "identifier": "https://doi.org/10.25625/8A5OYG/ZUJ4PC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/157681"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Stern-Volmer Quenching.tar",
+            "encodingFormat": "application/x-tar",
+            "contentSize": 1994752,
+            "@id": "https://doi.org/10.25625/8A5OYG/1S0XBB",
+            "identifier": "https://doi.org/10.25625/8A5OYG/1S0XBB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/157683"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "trans-[ReBr2PhCN]BArF (trans-6+).tar",
+            "encodingFormat": "application/x-tar",
+            "contentSize": 97959424,
+            "@id": "https://doi.org/10.25625/8A5OYG/MWKCXW",
+            "identifier": "https://doi.org/10.25625/8A5OYG/MWKCXW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/157679"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "trans-[ReBr2PhCONH2]BArF (trans-5+).tar",
+            "encodingFormat": "application/x-tar",
+            "contentSize": 124161536,
+            "@id": "https://doi.org/10.25625/8A5OYG/Q16PDY",
+            "identifier": "https://doi.org/10.25625/8A5OYG/Q16PDY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/157676"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Transient Absorption Spectroscopy.tar",
+            "encodingFormat": "application/x-tar",
+            "contentSize": 891904,
+            "@id": "https://doi.org/10.25625/8A5OYG/FIPVDN",
+            "identifier": "https://doi.org/10.25625/8A5OYG/FIPVDN",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/157675"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "[Ir(TPP)H] (8).tar",
+            "encodingFormat": "application/x-tar",
+            "contentSize": 92104192,
+            "@id": "https://doi.org/10.25625/8A5OYG/VVQ05A",
+            "identifier": "https://doi.org/10.25625/8A5OYG/VVQ05A",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/157678"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "[Ir(TPP)]2 (9).tar",
+            "encodingFormat": "application/x-tar",
+            "contentSize": 75106304,
+            "@id": "https://doi.org/10.25625/8A5OYG/FS2HWJ",
+            "identifier": "https://doi.org/10.25625/8A5OYG/FS2HWJ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/157680"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "[Re(PNHP)NC(O)Ph] (3).tar",
+            "encodingFormat": "application/x-tar",
+            "contentSize": 55808,
+            "@id": "https://doi.org/10.25625/8A5OYG/LSIWPF",
+            "identifier": "https://doi.org/10.25625/8A5OYG/LSIWPF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/157682"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "[Re(PNHP)NC(O)Ph]BArF (trans-3+).tar",
+            "encodingFormat": "application/x-tar",
+            "contentSize": 53910528,
+            "@id": "https://doi.org/10.25625/8A5OYG/JXTAUL",
+            "identifier": "https://doi.org/10.25625/8A5OYG/JXTAUL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/157674"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "[Re(PNHP)NHC(O)Ph] (4).tar",
+            "encodingFormat": "application/x-tar",
+            "contentSize": 52224,
+            "@id": "https://doi.org/10.25625/8A5OYG/WNW7IC",
+            "identifier": "https://doi.org/10.25625/8A5OYG/WNW7IC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/157673"
+        }
+    ],
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Chemistry"
+    ],
+    "publications": [
+        {
+            "citation": "JACS Au 2025, 5, 10, 4706\u20134713",
+            "url": "https://doi.org/10.1021/jacsau.5c00525"
+        }
+    ]
+}

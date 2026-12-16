@@ -1,0 +1,275 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/OQBVSL",
+    "identifier": "https://doi.org/10.25625/OQBVSL",
+    "name": "Data - Stuttering and social speech",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Nicole",
+            "familyName": "Neef",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "University Medical Center G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0003-2414-7595",
+            "@id": "https://orcid.org/0000-0003-2414-7595",
+            "identifier": "https://orcid.org/0000-0003-2414-7595",
+            "name": "Neef, Nicole"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Nicole",
+            "familyName": "Neef",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "University Medical Center G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0003-2414-7595",
+            "@id": "https://orcid.org/0000-0003-2414-7595",
+            "identifier": "https://orcid.org/0000-0003-2414-7595",
+            "name": "Neef, Nicole"
+        }
+    ],
+    "datePublished": "2026-09-15",
+    "dateModified": "2026-09-15",
+    "version": "1",
+    "description": "fMRI maps",
+    "keywords": [
+        "Medicine, Health and Life Sciences",
+        "nifti files"
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "ANOVA_Interaction_awns.nii.gz",
+            "encodingFormat": "application/gzip",
+            "contentSize": 283745,
+            "@id": "https://doi.org/10.25625/OQBVSL/QECXXI",
+            "identifier": "https://doi.org/10.25625/OQBVSL/QECXXI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/245121"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "ANOVA_Interaction_awns_vs_aws.nii.gz",
+            "encodingFormat": "application/gzip",
+            "contentSize": 281258,
+            "@id": "https://doi.org/10.25625/OQBVSL/7IKOAT",
+            "identifier": "https://doi.org/10.25625/OQBVSL/7IKOAT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/245119"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "ANOVA_Interaction_aws.nii.gz",
+            "encodingFormat": "application/gzip",
+            "contentSize": 280864,
+            "@id": "https://doi.org/10.25625/OQBVSL/VSWF7L",
+            "identifier": "https://doi.org/10.25625/OQBVSL/VSWF7L",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/245126"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "ANOVA_Interaction_aws_vs_awns.nii.gz",
+            "encodingFormat": "application/gzip",
+            "contentSize": 286563,
+            "@id": "https://doi.org/10.25625/OQBVSL/3DKWML",
+            "identifier": "https://doi.org/10.25625/OQBVSL/3DKWML",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/245117"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "ANOVA_Mode_awns.nii.gz",
+            "encodingFormat": "application/gzip",
+            "contentSize": 346737,
+            "@id": "https://doi.org/10.25625/OQBVSL/3H9WCU",
+            "identifier": "https://doi.org/10.25625/OQBVSL/3H9WCU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/245125"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "ANOVA_Mode_awns_vs_aws.nii.gz",
+            "encodingFormat": "application/gzip",
+            "contentSize": 294335,
+            "@id": "https://doi.org/10.25625/OQBVSL/CQTP4R",
+            "identifier": "https://doi.org/10.25625/OQBVSL/CQTP4R",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/245136"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "ANOVA_Mode_aws.nii.gz",
+            "encodingFormat": "application/gzip",
+            "contentSize": 452149,
+            "@id": "https://doi.org/10.25625/OQBVSL/UB0MPV",
+            "identifier": "https://doi.org/10.25625/OQBVSL/UB0MPV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/245135"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "ANOVA_Mode_aws_vs_awns.nii.gz",
+            "encodingFormat": "application/gzip",
+            "contentSize": 293611,
+            "@id": "https://doi.org/10.25625/OQBVSL/MSSWCB",
+            "identifier": "https://doi.org/10.25625/OQBVSL/MSSWCB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/245137"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "ANOVA_Person_awns.nii.gz",
+            "encodingFormat": "application/gzip",
+            "contentSize": 450596,
+            "@id": "https://doi.org/10.25625/OQBVSL/OTC7DU",
+            "identifier": "https://doi.org/10.25625/OQBVSL/OTC7DU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/245138"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "ANOVA_Person_awns_vs_aws.nii.gz",
+            "encodingFormat": "application/gzip",
+            "contentSize": 276366,
+            "@id": "https://doi.org/10.25625/OQBVSL/YZ3T37",
+            "identifier": "https://doi.org/10.25625/OQBVSL/YZ3T37",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/245134"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "ANOVA_Person_aws.nii.gz",
+            "encodingFormat": "application/gzip",
+            "contentSize": 322264,
+            "@id": "https://doi.org/10.25625/OQBVSL/WINMDU",
+            "identifier": "https://doi.org/10.25625/OQBVSL/WINMDU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/245131"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "ANOVA_Person_aws_vs_awns.nii.gz",
+            "encodingFormat": "application/gzip",
+            "contentSize": 256227,
+            "@id": "https://doi.org/10.25625/OQBVSL/FZCUQL",
+            "identifier": "https://doi.org/10.25625/OQBVSL/FZCUQL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/245129"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "averageBOLD_all_conditions.nii.gz",
+            "encodingFormat": "application/gzip",
+            "contentSize": 1952909,
+            "@id": "https://doi.org/10.25625/OQBVSL/BHSUX6",
+            "identifier": "https://doi.org/10.25625/OQBVSL/BHSUX6",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/245128"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "HCPex_v1p0_NAc_L.nii.gz",
+            "encodingFormat": "application/gzip",
+            "contentSize": 33559,
+            "@id": "https://doi.org/10.25625/OQBVSL/SRC8SY",
+            "identifier": "https://doi.org/10.25625/OQBVSL/SRC8SY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/245118"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "HCPex_v1p0_NAc_R.nii.gz",
+            "encodingFormat": "application/gzip",
+            "contentSize": 33605,
+            "@id": "https://doi.org/10.25625/OQBVSL/6BGTEX",
+            "identifier": "https://doi.org/10.25625/OQBVSL/6BGTEX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/245132"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "mni_icbm152_t1_tal_nlin_asym_09a_brain.nii.gz",
+            "encodingFormat": "application/gzip",
+            "contentSize": 6294270,
+            "@id": "https://doi.org/10.25625/OQBVSL/JDUAF3",
+            "identifier": "https://doi.org/10.25625/OQBVSL/JDUAF3",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/245124"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "self_vs_other_all.nii.gz",
+            "encodingFormat": "application/gzip",
+            "contentSize": 892935,
+            "@id": "https://doi.org/10.25625/OQBVSL/FUNBV3",
+            "identifier": "https://doi.org/10.25625/OQBVSL/FUNBV3",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/245127"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "self_vs_other_cluster_mask.nii.gz",
+            "encodingFormat": "application/gzip",
+            "contentSize": 70704,
+            "@id": "https://doi.org/10.25625/OQBVSL/TSHPRE",
+            "identifier": "https://doi.org/10.25625/OQBVSL/TSHPRE",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/245120"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "share_vs_private_all.nii.gz",
+            "encodingFormat": "application/gzip",
+            "contentSize": 784237,
+            "@id": "https://doi.org/10.25625/OQBVSL/RBVAUJ",
+            "identifier": "https://doi.org/10.25625/OQBVSL/RBVAUJ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/245139"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "share_vs_private_aws_OASES_positiveCorrelation.nii.gz",
+            "encodingFormat": "application/gzip",
+            "contentSize": 276712,
+            "@id": "https://doi.org/10.25625/OQBVSL/Y0SQXV",
+            "identifier": "https://doi.org/10.25625/OQBVSL/Y0SQXV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/245123"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "share_vs_private_aws_PAiS_negativeCorrelation.nii.gz",
+            "encodingFormat": "application/gzip",
+            "contentSize": 270493,
+            "@id": "https://doi.org/10.25625/OQBVSL/KC0NLZ",
+            "identifier": "https://doi.org/10.25625/OQBVSL/KC0NLZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/245130"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "share_vs_private_aws_PAiS_positiveCorrelation.nii.gz",
+            "encodingFormat": "application/gzip",
+            "contentSize": 273151,
+            "@id": "https://doi.org/10.25625/OQBVSL/LRLRX0",
+            "identifier": "https://doi.org/10.25625/OQBVSL/LRLRX0",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/245133"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "share_vs_private_cluster_mask.nii.gz",
+            "encodingFormat": "application/gzip",
+            "contentSize": 70451,
+            "@id": "https://doi.org/10.25625/OQBVSL/YWUZC3",
+            "identifier": "https://doi.org/10.25625/OQBVSL/YWUZC3",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/245122"
+        }
+    ],
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Medicine, Health and Life Sciences"
+    ],
+    "publications": [
+        {}
+    ]
+}

@@ -1,0 +1,74 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/40CDNP",
+    "identifier": "https://doi.org/10.25625/40CDNP",
+    "name": "Myosin activity drives entangled actin networks out-of-equilibrium \u2013 a quantitative approach",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Andreas",
+            "familyName": "Janshoff",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institut f\u00fcr Physikalische Chemie"
+            },
+            "sameAs": "https://orcid.org/0000-0002-0773-2963",
+            "@id": "https://orcid.org/0000-0002-0773-2963",
+            "identifier": "https://orcid.org/0000-0002-0773-2963",
+            "name": "Janshoff, Andreas"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Andreas",
+            "familyName": "Janshoff",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institut f\u00fcr Physikalische Chemie"
+            },
+            "sameAs": "https://orcid.org/0000-0002-0773-2963",
+            "@id": "https://orcid.org/0000-0002-0773-2963",
+            "identifier": "https://orcid.org/0000-0002-0773-2963",
+            "name": "Janshoff, Andreas"
+        }
+    ],
+    "datePublished": "2026-11-26",
+    "dateModified": "2026-11-26",
+    "version": "1",
+    "description": "Source code and files for publication",
+    "keywords": [
+        "Chemistry"
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "Figures.7z",
+            "encodingFormat": "application/x-7z-compressed",
+            "contentSize": 3463868307,
+            "description": "Source code and files for publication: Myosin activity drives entangled actin networks out-of-equilibrium \u2013 a quantitative approach.",
+            "@id": "https://doi.org/10.25625/40CDNP/ZZZF8T",
+            "identifier": "https://doi.org/10.25625/40CDNP/ZZZF8T",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272901"
+        }
+    ],
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Chemistry"
+    ]
+}

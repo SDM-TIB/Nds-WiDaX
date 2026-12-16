@@ -1,0 +1,59 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/YA0OSN",
+    "identifier": "https://doi.org/10.25625/YA0OSN",
+    "name": "Genes Panel-Seq",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Joana",
+            "familyName": "Oschwald",
+            "name": "Oschwald, Joana"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Joana",
+            "familyName": "Oschwald",
+            "name": "Oschwald, Joana"
+        }
+    ],
+    "datePublished": "2026-11-21",
+    "dateModified": "2026-11-21",
+    "version": "1",
+    "description": "List of genes included in the Panel-Seq conducted in the Institute of Human Genetics, UMG.",
+    "keywords": [
+        "Medicine, Health and Life Sciences"
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "genes Panel-Seq.xlsx",
+            "encodingFormat": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+            "contentSize": 10861,
+            "@id": "https://doi.org/10.25625/YA0OSN/PAWH88",
+            "identifier": "https://doi.org/10.25625/YA0OSN/PAWH88",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272444"
+        }
+    ],
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Medicine, Health and Life Sciences"
+    ]
+}

@@ -1,0 +1,158 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/UXZTPA",
+    "identifier": "https://doi.org/10.25625/UXZTPA",
+    "name": "FoAViS-ckpts",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Valentin",
+            "familyName": "Hassler",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg August Universit\u00e4t G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0009-0002-2191-3178",
+            "@id": "https://orcid.org/0009-0002-2191-3178",
+            "identifier": "https://orcid.org/0009-0002-2191-3178",
+            "name": "Hassler, Valentin"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Valentin",
+            "familyName": "Hassler",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg August Universit\u00e4t G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0009-0002-2191-3178",
+            "@id": "https://orcid.org/0009-0002-2191-3178",
+            "identifier": "https://orcid.org/0009-0002-2191-3178",
+            "name": "Hassler, Valentin"
+        }
+    ],
+    "datePublished": "2026-10-30",
+    "dateModified": "2026-10-30",
+    "version": "1",
+    "description": "Checkpoints of the final models for the 4 datasets.",
+    "keywords": [
+        "Computer and Information Science"
+    ],
+    "citation": [
+        {
+            "@type": "CreativeWork",
+            "@id": "https://github.com/ecker-lab/FoAViS#checkpoints",
+            "identifier": "https://github.com/ecker-lab/FoAViS#checkpoints",
+            "url": "https://github.com/ecker-lab/FoAViS#checkpoints"
+        }
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "ade20k_learned_s1.pth",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 57021314,
+            "@id": "https://doi.org/10.25625/UXZTPA/VZME3L",
+            "identifier": "https://doi.org/10.25625/UXZTPA/VZME3L",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270276"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "ade20k_random_s1.pth",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 57021185,
+            "@id": "https://doi.org/10.25625/UXZTPA/V3X6ZM",
+            "identifier": "https://doi.org/10.25625/UXZTPA/V3X6ZM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270273"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "cmnist_learned_s1.pth",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 60163682,
+            "@id": "https://doi.org/10.25625/UXZTPA/TSME8T",
+            "identifier": "https://doi.org/10.25625/UXZTPA/TSME8T",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270277"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "cmnist_random_s1.pth",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 60163549,
+            "@id": "https://doi.org/10.25625/UXZTPA/SAMCRS",
+            "identifier": "https://doi.org/10.25625/UXZTPA/SAMCRS",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270271"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "coco_stuff_learned_s1.pth",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 57037830,
+            "@id": "https://doi.org/10.25625/UXZTPA/BBFUZJ",
+            "identifier": "https://doi.org/10.25625/UXZTPA/BBFUZJ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270278"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "coco_stuff_random_s1.pth",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 57037701,
+            "@id": "https://doi.org/10.25625/UXZTPA/FI81IA",
+            "identifier": "https://doi.org/10.25625/UXZTPA/FI81IA",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270275"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "imagenet_learned_s1.pth",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 61186796,
+            "@id": "https://doi.org/10.25625/UXZTPA/PFLPPY",
+            "identifier": "https://doi.org/10.25625/UXZTPA/PFLPPY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270274"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "imagenet_random_s1.pth",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 60004739,
+            "@id": "https://doi.org/10.25625/UXZTPA/S1CQ8G",
+            "identifier": "https://doi.org/10.25625/UXZTPA/S1CQ8G",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270270"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "SHA256SUMS.txt",
+            "encodingFormat": "text/plain",
+            "contentSize": 712,
+            "@id": "https://doi.org/10.25625/UXZTPA/7TANSY",
+            "identifier": "https://doi.org/10.25625/UXZTPA/7TANSY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270272"
+        }
+    ],
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Computer and Information Science"
+    ],
+    "publications": [
+        {
+            "url": "https://github.com/ecker-lab/FoAViS#checkpoints"
+        }
+    ]
+}

@@ -1,0 +1,103 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/XGLWZB",
+    "identifier": "https://doi.org/10.25625/XGLWZB",
+    "name": "Whole-Genome-Sequencing data set (22x): Genetic Limbo - How low can we go? Comparing different genome sequencing approaches and coverages in European beech populations",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Ourania",
+            "familyName": "Grigoriadou Zormpa",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "University of G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0009-0000-2994-0643",
+            "@id": "https://orcid.org/0009-0000-2994-0643",
+            "identifier": "https://orcid.org/0009-0000-2994-0643",
+            "name": "Grigoriadou Zormpa, Ourania"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Selina",
+            "familyName": "Wilhelmi",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "University of G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0001-7640-6523",
+            "@id": "https://orcid.org/0000-0001-7640-6523",
+            "identifier": "https://orcid.org/0000-0001-7640-6523",
+            "name": "Selina Wilhelmi"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Ourania",
+            "familyName": "Grigoriadou Zormpa",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "University of G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0009-0000-2994-0643",
+            "@id": "https://orcid.org/0009-0000-2994-0643",
+            "identifier": "https://orcid.org/0009-0000-2994-0643",
+            "name": "Grigoriadou Zormpa, Ourania"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Selina",
+            "familyName": "Wilhelmi",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "University of G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0001-7640-6523",
+            "@id": "https://orcid.org/0000-0001-7640-6523",
+            "identifier": "https://orcid.org/0000-0001-7640-6523",
+            "name": "Selina Wilhelmi"
+        }
+    ],
+    "datePublished": "2026-09-24",
+    "dateModified": "2026-09-24",
+    "version": "1",
+    "description": "Variants called of WGS data set at 22x coverage of 96 European beech trees collected from five populations in the South-Eastern Romanian Carpathians along an elevational gradient. Population characteristics: Ruia (1400 m a.s.l.): 22 samples, Lupului (1100 m a.s.l.): 16 samples, Solomon (900 m a.s.l.): 18 samples, Tampa (700 m a.s.l.): 20 samples, Lempes (550 m a.s.l.): 20 samples.",
+    "keywords": [
+        "Earth and Environmental Sciences",
+        "Other",
+        "Whole-Genome-Sequencing (WGS)",
+        "European beech"
+    ],
+    "license": "http://creativecommons.org/licenses/by/4.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "whole_SNP.vcf.gz",
+            "encodingFormat": "application/x-gzip",
+            "contentSize": 22847925390,
+            "@id": "https://doi.org/10.25625/XGLWZB/KD2BQ6",
+            "identifier": "https://doi.org/10.25625/XGLWZB/KD2BQ6",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/252056"
+        }
+    ],
+    "license_title": "Creative Commons Attribution 4.0 International",
+    "subjects": [
+        "Earth and Environmental Sciences",
+        "Other"
+    ]
+}

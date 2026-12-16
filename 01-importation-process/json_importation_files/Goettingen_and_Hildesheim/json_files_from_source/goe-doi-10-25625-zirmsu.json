@@ -1,0 +1,204 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/ZIRMSU",
+    "identifier": "https://doi.org/10.25625/ZIRMSU",
+    "name": "Digitales Gl\u00fccksrad mit Fragenkatalog zum Forschungsdatenmanagement",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Sebastian B. C.",
+            "familyName": "Lehmann",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Hochschule Hannover"
+            },
+            "sameAs": "https://orcid.org/0000-0003-1111-3556",
+            "@id": "https://orcid.org/0000-0003-1111-3556",
+            "identifier": "https://orcid.org/0000-0003-1111-3556",
+            "name": "Lehmann, Sebastian B. C."
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Sebastian B. C.",
+            "familyName": "Lehmann",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Hochschule Hannover"
+            },
+            "sameAs": "https://orcid.org/0000-0003-1111-3556",
+            "@id": "https://orcid.org/0000-0003-1111-3556",
+            "identifier": "https://orcid.org/0000-0003-1111-3556",
+            "name": "Lehmann, Sebastian B. C."
+        }
+    ],
+    "datePublished": "2026-10-16",
+    "dateModified": "2026-10-16",
+    "version": "1",
+    "description": "Digitales Gl\u00fccksrad zur Verwendung bei Veranstaltungen Dieses digitale Gl\u00fccksrad wurde erstellt zur Verwendung auf Veranstaltungen. Es dient dazu einen spa\u00dfigen Einstieg in Fragestellungen des Forschungsdatenmanagements (FDM) zu schaffen. Anpassbarkeit Das Gl\u00fccksrad l\u00e4sst sich leicht auf die eigenen Bed\u00fcrfnisse anpassen. Farbgebung, Texte, Inhalt und Anzahl der Felder, sowie der Hintergrund lassen sich leicht mit einem Texteditor \u00e4ndern. Das Gl\u00fccksrad hat au\u00dfer Javascript und CSS keine besonderen Vorraussetzungen und l\u00e4uft in jedem g\u00e4ngigen Webbrowser. Die Aufl\u00f6sung wurde auf die zur Zeit weit verbreitete Bildschirmaufl\u00f6sung FullHD (1920x1080 Pixel) festgelegt. Der Inhalt passt sich daher nur bedingt dynamisch an andere Bildschirmaufl\u00f6sungen an. Quizfragen Dem Datensatz liegt ein Satz an FDM-bezogenen Quizfragen f\u00fcr die f\u00fcnf Kategorien Frage, Multiple-Choice, L\u00fcckentext und Sch\u00e4tzwert bei. Die Fragen basieren auf den Arbeiten meiner Kolleg:innen der Universit\u00e4t Oldenburg und der HAWK Hildesheim, Holzminden, G\u00f6ttingen und wurden um weitere Fragen erg\u00e4nzt und zur besseren Nachnutzung zum Ausdrucken und Ausschneiden aufbereitet. Eine editierbare Adobe InDesign sowie eine Microsoft Powerpoint-Vorlage liegen dem Datensatz bei. Beitr\u00e4ge zu diesem Datensatz Die Idee des Gl\u00fccksrades und der Aufgabenk\u00e4rtchen stammt von meiner Kollegin D\u00f6rte Wenke von der Carl von Ossietzky Universit\u00e4t Oldenburg, die das Gl\u00fccksrad f\u00fcr die Data Days 2025 in Braunschweig erstellt hat. Vielen Dank an: D\u00f6rte Wenke. Die Aufgabenk\u00e4rtchen mit den Quizfragen, wurden sp\u00e4ter von den Kolleginnen der FDM-Stelle an der HAWK weiter durch eigene Fragen erg\u00e4nzt. Vielen Dank an: Elisavet Kanaki, Ana Agniashvili, Jule Meyer und Diana Schmidt. Die Idee der Gutscheine wurde bei den Kolleg:innen der FDM-Stelle der Leibniz Universit\u00e4t Hannover abgeschauht. Vielen Dank an: Anna-Karina Renziehaus, Volker So\u00dfna, Yvana Glasenapp, Janna Neumann und Anneke Meyer. Hinweise zu Nachnutzung und Lizenz Die Dateien in diesem Datensatz stehen grunds\u00e4tzlich unter CC0. Davon ausgeschlossen sind anderweitig gekennzeichnete Dateien. Der Code des Gl\u00fccksrads und die Fragensammlung sind unter CC0 zur Nachnutzung freigegeben. Nicht unter CC0 stehen die Beispielinhalte mit HsH-Logo (Screenshot-digitales-Gluecksrad.png, Beispielhintergrund-HsH_GR-BG.png und Beispiel_Visitenkarte_Beratung.pdf). Diese Dateien dienen ausschlie\u00dflich der Inspiration und sind nicht zur Nachnutzung freigegeben. Viel Spa\u00df bei der Nachnutzung auf der n\u00e4chsten Veranstaltung! Gef\u00f6rdert durch: Der Aufbau von Basisstrukturen im Forschungsdatenmanagement an der HsH wird im Rahmen der Ma\u00dfnahmens\u00e4ule 2 der Landesinitiative FDM Niedersachsen durch zukunft.niedersachsen einem F\u00f6rderprogramm des nieders\u00e4chsischen Ministeriums f\u00fcr Wissenschaft und Kultur und der Volkswagenstiftung sowie durch die Hochschule.digital Niedersachsen gef\u00f6rdert.",
+    "keywords": [
+        "Other",
+        "Gl\u00fccksrad",
+        "Quiz",
+        "Forschungsdatenmanagement",
+        "Veranstaltung",
+        "Gl\u00fccksrad",
+        "Software",
+        "Forschungsdatenmanagement",
+        "Quiz"
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "Anleitung_digitales_Gluecksrad.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 78455,
+            "description": "Erstellt von Sebastian B. C. Lehmann. \nCC0 https://creativecommons.org/publicdomain/zero/1.0/deed.de",
+            "@id": "https://doi.org/10.25625/ZIRMSU/ZZN9PZ",
+            "identifier": "https://doi.org/10.25625/ZIRMSU/ZZN9PZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/188174"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Beispielhintergrund-HsH_GR-BG.png",
+            "encodingFormat": "image/png",
+            "contentSize": 172828,
+            "description": "Erstellt von Sebastian B. C. Lehmann. \nNicht zur Nachnutzung freigegeben. Alle Rechte vorbehalten.",
+            "@id": "https://doi.org/10.25625/ZIRMSU/VZSHYC",
+            "identifier": "https://doi.org/10.25625/ZIRMSU/VZSHYC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/188180"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "GR-BG.png",
+            "encodingFormat": "image/png",
+            "contentSize": 69709,
+            "description": "Erstellt von Sebastian B. C. Lehmann. \nCC0 https://creativecommons.org/publicdomain/zero/1.0/deed.de",
+            "@id": "https://doi.org/10.25625/ZIRMSU/HW1NP3",
+            "identifier": "https://doi.org/10.25625/ZIRMSU/HW1NP3",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/188176"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "index.html",
+            "encodingFormat": "text/html",
+            "contentSize": 601,
+            "description": "Erstellt von Sebastian B. C. Lehmann unter Nutzung von generativer KI. \nCC0 https://creativecommons.org/publicdomain/zero/1.0/deed.de",
+            "@id": "https://doi.org/10.25625/ZIRMSU/2HZYNJ",
+            "identifier": "https://doi.org/10.25625/ZIRMSU/2HZYNJ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/188173"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "README.txt",
+            "encodingFormat": "text/plain",
+            "contentSize": 1494,
+            "@id": "https://doi.org/10.25625/ZIRMSU/Q9QTIB",
+            "identifier": "https://doi.org/10.25625/ZIRMSU/Q9QTIB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/188179"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "script.js",
+            "encodingFormat": "application/x-javascript",
+            "contentSize": 7427,
+            "description": "Erstellt von Sebastian B. C. Lehmann unter Nutzung von generativer KI. \nCC0 https://creativecommons.org/publicdomain/zero/1.0/deed.de",
+            "@id": "https://doi.org/10.25625/ZIRMSU/IOR9EN",
+            "identifier": "https://doi.org/10.25625/ZIRMSU/IOR9EN",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/188175"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "style.css",
+            "encodingFormat": "text/css",
+            "contentSize": 2785,
+            "description": "Erstellt von Sebastian B. C. Lehmann unter Nutzung von generativer KI. \nCC0 https://creativecommons.org/publicdomain/zero/1.0/deed.de",
+            "@id": "https://doi.org/10.25625/ZIRMSU/DPXTRJ",
+            "identifier": "https://doi.org/10.25625/ZIRMSU/DPXTRJ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/188178"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Aufgabenkaertchen.indd",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 3411968,
+            "description": "Erstellt von Sebastian B. C. Lehmann. \nCC0 https://creativecommons.org/publicdomain/zero/1.0/deed.de\nZusammengestellt aus verschiedenen Quellen wie in der Beschreibung angegeben.",
+            "@id": "https://doi.org/10.25625/ZIRMSU/0AQ7FO",
+            "identifier": "https://doi.org/10.25625/ZIRMSU/0AQ7FO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/188183"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Aufgabenkaertchen.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 622631,
+            "description": "Erstellt von Sebastian B. C. Lehmann. \nCC0 https://creativecommons.org/publicdomain/zero/1.0/deed.de\nZusammengestellt aus verschiedenen Quellen wie in der Beschreibung angegeben.",
+            "@id": "https://doi.org/10.25625/ZIRMSU/SDS0PT",
+            "identifier": "https://doi.org/10.25625/ZIRMSU/SDS0PT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/188181"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Aufgabenkaertchen.pptx",
+            "encodingFormat": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+            "contentSize": 94153,
+            "description": "Erstellt von Sebastian B. C. Lehmann. \nCC0 https://creativecommons.org/publicdomain/zero/1.0/deed.de\nZusammengestellt aus verschiedenen Quellen wie in der Beschreibung angegeben.",
+            "@id": "https://doi.org/10.25625/ZIRMSU/FXHH7D",
+            "identifier": "https://doi.org/10.25625/ZIRMSU/FXHH7D",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/188177"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Beispiel_Visitenkarte_Beratung.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 694999,
+            "description": "Erstellt von Sebastian B. C. Lehmann. \nNicht zur Nachnutzung freigegeben. Alle Rechte vorbehalten.",
+            "@id": "https://doi.org/10.25625/ZIRMSU/H7CMQZ",
+            "identifier": "https://doi.org/10.25625/ZIRMSU/H7CMQZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/188182"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Gluecksrad-HG_leer.svg",
+            "encodingFormat": "image/svg+xml",
+            "contentSize": 1245,
+            "description": "Erstellt von Sebastian B. C. Lehmann. \nCC0 https://creativecommons.org/publicdomain/zero/1.0/deed.de",
+            "@id": "https://doi.org/10.25625/ZIRMSU/LPPB1S",
+            "identifier": "https://doi.org/10.25625/ZIRMSU/LPPB1S",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/188172"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Screenshot-digitales-Gluecksrad.png",
+            "encodingFormat": "image/png",
+            "contentSize": 365925,
+            "description": "Erstellt von Sebastian B. C. Lehmann. Nicht zur Nachnutzung freigegeben. Alle Rechte vorbehalten.\n",
+            "@id": "https://doi.org/10.25625/ZIRMSU/IATSKJ",
+            "identifier": "https://doi.org/10.25625/ZIRMSU/IATSKJ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/188184"
+        }
+    ],
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Other"
+    ],
+    "publications": [
+        {}
+    ]
+}

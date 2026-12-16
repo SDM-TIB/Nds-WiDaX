@@ -1,0 +1,126 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/DL1XS4",
+    "identifier": "https://doi.org/10.25625/DL1XS4",
+    "name": "Replication Code and Data for: Bayesian Penalized Transformation Models - Structured Additive Location-Scale Regression for Arbitrary Conditional Distributions",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Johannes",
+            "familyName": "Brachem",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "name": "Brachem, Johannes"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Paul F. V.",
+            "familyName": "Wiemann",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "The Ohio State University"
+            },
+            "name": "Wiemann, Paul F. V."
+        },
+        {
+            "@type": "Person",
+            "givenName": "Thomas",
+            "familyName": "Kneib",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "name": "Kneib, Thomas"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Johannes",
+            "familyName": "Brachem",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "name": "Brachem, Johannes"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Paul F. V.",
+            "familyName": "Wiemann",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "The Ohio State University"
+            },
+            "name": "Wiemann, Paul F. V."
+        },
+        {
+            "@type": "Person",
+            "givenName": "Thomas",
+            "familyName": "Kneib",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "name": "Kneib, Thomas"
+        }
+    ],
+    "datePublished": "2026-09-14",
+    "dateModified": "2026-09-14",
+    "version": "1",
+    "description": "Replication materials accompanying \u201cBayesian Penalized Transformation Models: Structured Additive Location-Scale Regression for Arbitrary Conditional Distributions\u201d by Johannes Brachem, Paul F. V. Wiemann, and Thomas Kneib. This deposit contains a snapshot of the PTM supplement repository, including code for the simulation studies and applications, analysis scripts, supplementary documentation, and environment specifications. Setup instructions and an overview of the contents are provided in README.md. The maintained repository is available at https://github.com/liesel-devs/ptm-supplement. The synthetic datasets for the main simulation study are archived separately at https://doi.org/10.5281/zenodo.18202553. Associated manuscript: https://doi.org/10.1080/10618600.2026.2703269",
+    "keywords": [
+        "Mathematical Sciences",
+        "Bayesian statistics",
+        "Distributional regression",
+        "Transformation models",
+        "Structured additive regression"
+    ],
+    "citation": [
+        {
+            "@type": "CreativeWork",
+            "name": "Brachem, J., Wiemann, P. F. V., & Kneib, T. (2026). Bayesian penalized transformation models: Structured additive location-scale regression for arbitrary conditional distributions. Journal of Computational and Graphical Statistics.",
+            "@id": "https://doi.org/10.1080/10618600.2026.2703269",
+            "identifier": "https://doi.org/10.1080/10618600.2026.2703269",
+            "url": "https://doi.org/10.1080/10618600.2026.2703269"
+        }
+    ],
+    "license": "http://creativecommons.org/licenses/by/4.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "ptm-supplement.tar.gz",
+            "encodingFormat": "application/x-gzip",
+            "contentSize": 215417122,
+            "@id": "https://doi.org/10.25625/DL1XS4/2HIO29",
+            "identifier": "https://doi.org/10.25625/DL1XS4/2HIO29",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/242235"
+        }
+    ],
+    "license_title": "Creative Commons Attribution 4.0 International",
+    "subjects": [
+        "Mathematical Sciences"
+    ],
+    "publications": [
+        {
+            "citation": "Brachem, J., Wiemann, P. F. V., &amp; Kneib, T. (2026). Bayesian penalized transformation models: Structured additive location-scale regression for arbitrary conditional distributions. Journal of Computational and Graphical Statistics.",
+            "url": "https://doi.org/10.1080/10618600.2026.2703269"
+        }
+    ]
+}

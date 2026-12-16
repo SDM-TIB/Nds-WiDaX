@@ -1,0 +1,207 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/NH1HQN",
+    "identifier": "https://doi.org/10.25625/NH1HQN",
+    "name": "Representative video recordings of spontaneous beating in 2D-cultured iPSC-CMs following VS-4718 or GSK215 treatment",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Sahar",
+            "familyName": "Qasem",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "University Medical Center G\u00f6ttingen, Department of Pharmacology and Toxicology, G\u00f6ttingen, Germany"
+            },
+            "sameAs": "https://orcid.org/0009-0004-3276-2189",
+            "@id": "https://orcid.org/0009-0004-3276-2189",
+            "identifier": "https://orcid.org/0009-0004-3276-2189",
+            "name": "Qasem, Sahar"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Sahar",
+            "familyName": "Qasem",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "University Medical Center G\u00f6ttingen, Department of Pharmacology and Toxicology, G\u00f6ttingen, Germany"
+            },
+            "sameAs": "https://orcid.org/0009-0004-3276-2189",
+            "@id": "https://orcid.org/0009-0004-3276-2189",
+            "identifier": "https://orcid.org/0009-0004-3276-2189",
+            "name": "Qasem, Sahar"
+        }
+    ],
+    "datePublished": "2026-10-02",
+    "dateModified": "2026-10-02",
+    "version": "1",
+    "description": "Representative bright-field video recordings of spontaneously beating 2D-cultured induced pluripotent stem cell-derived cardiomyocytes (iPSC-CMs) from independent experiment 2. Recordings are provided before treatment and at 4 and 96 h after treatment with vehicle control, VS-4718 (3 or 10 \u00b5M), or GSK215 (30 or 100 nM). The videos are provided as representative examples of the qualitative assessment of visible spontaneous beating, which was performed across three independent experiments. No quantitative analysis of beating frequency was performed.",
+    "keywords": [
+        "Medicine, Health and Life Sciences",
+        "iPSC-CM",
+        "cardiomyocyte",
+        "spontaneous beating",
+        "focal adhesion kinase",
+        "FAK",
+        "VS-4718",
+        "GSK215",
+        "PROTAC"
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "Exp2_Control_4h.MP4",
+            "encodingFormat": "video/mp4",
+            "contentSize": 21679929,
+            "@id": "https://doi.org/10.25625/NH1HQN/YZOP6P",
+            "identifier": "https://doi.org/10.25625/NH1HQN/YZOP6P",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/258674"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Exp2_Control_96h.MP4",
+            "encodingFormat": "video/mp4",
+            "contentSize": 22925651,
+            "@id": "https://doi.org/10.25625/NH1HQN/YAP3G6",
+            "identifier": "https://doi.org/10.25625/NH1HQN/YAP3G6",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/258669"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Exp2_Control_Baseline.MP4",
+            "encodingFormat": "video/mp4",
+            "contentSize": 20855191,
+            "@id": "https://doi.org/10.25625/NH1HQN/LJPUCJ",
+            "identifier": "https://doi.org/10.25625/NH1HQN/LJPUCJ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/258667"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Exp2_GSK215_100nM_4h.MP4",
+            "encodingFormat": "video/mp4",
+            "contentSize": 28105490,
+            "@id": "https://doi.org/10.25625/NH1HQN/UEZ32T",
+            "identifier": "https://doi.org/10.25625/NH1HQN/UEZ32T",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/258680"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Exp2_GSK215_100nM_96h.MP4",
+            "encodingFormat": "video/mp4",
+            "contentSize": 26532860,
+            "@id": "https://doi.org/10.25625/NH1HQN/PXLWXL",
+            "identifier": "https://doi.org/10.25625/NH1HQN/PXLWXL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/258678"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Exp2_GSK215_100nM_Baseline.MP4",
+            "encodingFormat": "video/mp4",
+            "contentSize": 21507250,
+            "@id": "https://doi.org/10.25625/NH1HQN/M6ZRE3",
+            "identifier": "https://doi.org/10.25625/NH1HQN/M6ZRE3",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/258668"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Exp2_GSK215_30nM_4h.MP4",
+            "encodingFormat": "video/mp4",
+            "contentSize": 18712534,
+            "@id": "https://doi.org/10.25625/NH1HQN/3LISX6",
+            "identifier": "https://doi.org/10.25625/NH1HQN/3LISX6",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/258666"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Exp2_GSK215_30nM_96h.MP4",
+            "encodingFormat": "video/mp4",
+            "contentSize": 24935238,
+            "@id": "https://doi.org/10.25625/NH1HQN/E3LMVD",
+            "identifier": "https://doi.org/10.25625/NH1HQN/E3LMVD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/258675"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Exp2_GSK215_30nM_Baseline.MP4",
+            "encodingFormat": "video/mp4",
+            "contentSize": 18002608,
+            "@id": "https://doi.org/10.25625/NH1HQN/TNPG3X",
+            "identifier": "https://doi.org/10.25625/NH1HQN/TNPG3X",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/258673"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Exp2_VS-4718_10uM_4h.MP4",
+            "encodingFormat": "video/mp4",
+            "contentSize": 21188364,
+            "@id": "https://doi.org/10.25625/NH1HQN/MC17MU",
+            "identifier": "https://doi.org/10.25625/NH1HQN/MC17MU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/258672"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Exp2_VS-4718_10uM_96h.MP4",
+            "encodingFormat": "video/mp4",
+            "contentSize": 19193693,
+            "@id": "https://doi.org/10.25625/NH1HQN/WWKWWW",
+            "identifier": "https://doi.org/10.25625/NH1HQN/WWKWWW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/258677"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Exp2_VS-4718_10uM_Baseline.MP4",
+            "encodingFormat": "video/mp4",
+            "contentSize": 18693632,
+            "@id": "https://doi.org/10.25625/NH1HQN/VVCXC1",
+            "identifier": "https://doi.org/10.25625/NH1HQN/VVCXC1",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/258676"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Exp2_VS-4718_3uM_4h.MP4",
+            "encodingFormat": "video/mp4",
+            "contentSize": 18587736,
+            "@id": "https://doi.org/10.25625/NH1HQN/5YKV0G",
+            "identifier": "https://doi.org/10.25625/NH1HQN/5YKV0G",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/258670"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Exp2_VS-4718_3uM_96h.MP4",
+            "encodingFormat": "video/mp4",
+            "contentSize": 15575073,
+            "@id": "https://doi.org/10.25625/NH1HQN/QGHICO",
+            "identifier": "https://doi.org/10.25625/NH1HQN/QGHICO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/258679"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Exp2_VS-4718_3uM_Baseline.MP4",
+            "encodingFormat": "video/mp4",
+            "contentSize": 20133373,
+            "@id": "https://doi.org/10.25625/NH1HQN/W2JYIN",
+            "identifier": "https://doi.org/10.25625/NH1HQN/W2JYIN",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/258671"
+        }
+    ],
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Medicine, Health and Life Sciences"
+    ]
+}

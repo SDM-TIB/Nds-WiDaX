@@ -1,0 +1,135 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/IT4MER",
+    "identifier": "https://doi.org/10.25625/IT4MER",
+    "name": "Supplementary Data: Between Visibility and Responsibility \u2013 Content Creators through the Lens of Discursive Destination Governance",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Noemi",
+            "familyName": "Krebs",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "University of Hildesheim"
+            },
+            "sameAs": "https://orcid.org/0009-0000-6002-3931",
+            "@id": "https://orcid.org/0009-0000-6002-3931",
+            "identifier": "https://orcid.org/0009-0000-6002-3931",
+            "name": "Krebs, Noemi"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Sabine",
+            "familyName": "Panzer-Krause",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "University of Hildesheim"
+            },
+            "sameAs": "https://orcid.org/0000-0003-4145-3789",
+            "@id": "https://orcid.org/0000-0003-4145-3789",
+            "identifier": "https://orcid.org/0000-0003-4145-3789",
+            "name": "Panzer-Krause, Sabine"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Noemi",
+            "familyName": "Krebs",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "University of Hildesheim"
+            },
+            "sameAs": "https://orcid.org/0009-0000-6002-3931",
+            "@id": "https://orcid.org/0009-0000-6002-3931",
+            "identifier": "https://orcid.org/0009-0000-6002-3931",
+            "name": "Krebs, Noemi"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Sabine",
+            "familyName": "Panzer-Krause",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "University of Hildesheim"
+            },
+            "sameAs": "https://orcid.org/0000-0003-4145-3789",
+            "@id": "https://orcid.org/0000-0003-4145-3789",
+            "identifier": "https://orcid.org/0000-0003-4145-3789",
+            "name": "Panzer-Krause, Sabine"
+        }
+    ],
+    "datePublished": "2026-11-16",
+    "dateModified": "2026-11-16",
+    "version": "1",
+    "description": "This supplementary material accompanies the paper \u201cBetween Visibility and Responsibility: Content Creators through the Lens of Discursive Destination Governance\u201d and includes the interview guide, anonymised information about the interview participants, and the codebook. 25 social media content creators were interviewed between April and November 2025.",
+    "keywords": [
+        "Earth and Environmental Sciences",
+        "Social Media",
+        "Tourism",
+        "Sustainability",
+        "Juist",
+        "Norderney"
+    ],
+    "license": "http://creativecommons.org/licenses/by/4.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "S1_Interview_Guide.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 343366,
+            "description": "Semi-structured interview guide",
+            "@id": "https://doi.org/10.25625/IT4MER/JXDPUU",
+            "identifier": "https://doi.org/10.25625/IT4MER/JXDPUU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271819"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "S2_Characteristics_of_Interview_Sample.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 158569,
+            "description": "Characteristics of the interview sample",
+            "@id": "https://doi.org/10.25625/IT4MER/0C078T",
+            "identifier": "https://doi.org/10.25625/IT4MER/0C078T",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271821"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "S3_Codebook.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 223146,
+            "description": "Selected coding framework relevant to the development of the content creator typology",
+            "@id": "https://doi.org/10.25625/IT4MER/XBV7OF",
+            "identifier": "https://doi.org/10.25625/IT4MER/XBV7OF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271820"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "S4_Qualitative_Classification_of_Interview_Participants.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 228957,
+            "description": "Qualitative classification of interview participants",
+            "@id": "https://doi.org/10.25625/IT4MER/VWDEDL",
+            "identifier": "https://doi.org/10.25625/IT4MER/VWDEDL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/271973"
+        }
+    ],
+    "license_title": "Creative Commons Attribution 4.0 International",
+    "subjects": [
+        "Earth and Environmental Sciences"
+    ]
+}

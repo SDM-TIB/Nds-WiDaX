@@ -1,0 +1,307 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/NFBEGZ",
+    "identifier": "https://doi.org/10.25625/NFBEGZ",
+    "name": "Spectral Compressed Sensing via Projected Gradient Descent: Numerical Simulation and Analysis \u2014 Source Code and Experiment Records",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Michael Hubert",
+            "familyName": "Duah",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August-Universit\u00e4t G\u00f6ttingen, Institute for Numerical and Applied Mathematics"
+            },
+            "name": "Duah, Michael Hubert"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Michael Hubert",
+            "familyName": "Duah",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August-Universit\u00e4t G\u00f6ttingen, Institute for Numerical and Applied Mathematics"
+            },
+            "name": "Duah, Michael Hubert"
+        }
+    ],
+    "datePublished": "2026-09-09",
+    "dateModified": "2026-09-09",
+    "version": "1",
+    "description": "Source code, numerical experiment records, environment specifications, and figure-generation scripts accompanying the MSc Mathematics thesis Spectral Compressed Sensing via Projected Gradient Descent \u2014 Numerical Simulation and Analysis. The archive contains implementations of Projected Gradient Descent (PGD), Fast Iterative Hard Thresholding (FIHT), Atomic Norm Minimisation (ANM), Hankel nuclear-norm recovery via ADMM, and Symmetric Hankel Gradient Descent (SHGD). It also contains the experiment drivers, trial-level result records, reproducibility files, and scripts used to generate Figures 5.1\u20135.5 of the thesis. The archived release corresponds to the thesis submission version of the accompanying GitLab repository.",
+    "keywords": [
+        "Mathematical Sciences",
+        "spectral compressed sensing",
+        "projected gradient descent",
+        "low-rank Hankel recovery",
+        "Hankel matrix",
+        "phase transition",
+        "fast iterative hard thresholding",
+        "atomic norm minimisation",
+        "symmetric Hankel gradient descent",
+        "numerical reproducibility"
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": ".gitattributes",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 94,
+            "description": "Git attributes configuration used by the repository.",
+            "@id": "https://doi.org/10.25625/NFBEGZ/WBTJ6J",
+            "identifier": "https://doi.org/10.25625/NFBEGZ/WBTJ6J",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220363"
+        },
+        {
+            "@type": "DataDownload",
+            "name": ".gitignore",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 429,
+            "description": "Git ignore rules for temporary, generated, and local files.",
+            "@id": "https://doi.org/10.25625/NFBEGZ/5SDWA5",
+            "identifier": "https://doi.org/10.25625/NFBEGZ/5SDWA5",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220361"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "admm_baseline.py",
+            "encodingFormat": "text/x-python",
+            "contentSize": 7791,
+            "description": "Hankel nuclear-norm minimisation solver implemented with ADMM.",
+            "@id": "https://doi.org/10.25625/NFBEGZ/VHBUPD",
+            "identifier": "https://doi.org/10.25625/NFBEGZ/VHBUPD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220362"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "anm_emac_baselines.py",
+            "encodingFormat": "text/x-python",
+            "contentSize": 13647,
+            "description": "Atomic Norm Minimisation and EMaC-compatible recovery routines.",
+            "@id": "https://doi.org/10.25625/NFBEGZ/TLFJPV",
+            "identifier": "https://doi.org/10.25625/NFBEGZ/TLFJPV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220359"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "comparison_engine.py",
+            "encodingFormat": "text/x-python",
+            "contentSize": 24087,
+            "description": "Shared experiment engine for paired trials, algorithm execution, checkpointing, statistics, and result storage.",
+            "@id": "https://doi.org/10.25625/NFBEGZ/U1YY62",
+            "identifier": "https://doi.org/10.25625/NFBEGZ/U1YY62",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220351"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "environment.yml",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 141,
+            "description": "Mamba/Conda environment used for independent validation on the Maryam server.",
+            "@id": "https://doi.org/10.25625/NFBEGZ/BFQRQ0",
+            "identifier": "https://doi.org/10.25625/NFBEGZ/BFQRQ0",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220369"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "experiment_a_reproduction.py",
+            "encodingFormat": "text/x-python",
+            "contentSize": 12186,
+            "description": "Experiment: A driver for the phase-transition, reproduction and multi-algorithm comparison.",
+            "@id": "https://doi.org/10.25625/NFBEGZ/DYRC4T",
+            "identifier": "https://doi.org/10.25625/NFBEGZ/DYRC4T",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220365"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "experiment_b_shgd_extension.py",
+            "encodingFormat": "text/x-python",
+            "contentSize": 7074,
+            "description": "Experiment B driver for the SHGD extension and comparison with PGD and FIHT.",
+            "@id": "https://doi.org/10.25625/NFBEGZ/FDMG5N",
+            "identifier": "https://doi.org/10.25625/NFBEGZ/FDMG5N",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220374"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "figures.py",
+            "encodingFormat": "text/x-python",
+            "contentSize": 23909,
+            "description": "Generates Figures 5.1\u20135.5 of the thesis from the completed trial-level result files.",
+            "@id": "https://doi.org/10.25625/NFBEGZ/3FPP2Y",
+            "identifier": "https://doi.org/10.25625/NFBEGZ/3FPP2Y",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220360"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "fiht_baseline.py",
+            "encodingFormat": "text/x-python",
+            "contentSize": 5714,
+            "description": "Fast Iterative Hard Thresholding baseline implementation.",
+            "@id": "https://doi.org/10.25625/NFBEGZ/XDR4DX",
+            "identifier": "https://doi.org/10.25625/NFBEGZ/XDR4DX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220357"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "pgd_algorithm.py",
+            "encodingFormat": "text/x-python",
+            "contentSize": 8924,
+            "description": "Projected Gradient Descent implementation for factorised low-rank Hankel recovery.",
+            "@id": "https://doi.org/10.25625/NFBEGZ/9RMKGD",
+            "identifier": "https://doi.org/10.25625/NFBEGZ/9RMKGD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220372"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "README.md",
+            "encodingFormat": "text/markdown",
+            "contentSize": 25558,
+            "description": "Main documentation for the software, experiments, reproducibility setup, and figure generation.",
+            "@id": "https://doi.org/10.25625/NFBEGZ/B0BHQ0",
+            "identifier": "https://doi.org/10.25625/NFBEGZ/B0BHQ0",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220354"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "requirements-full.txt",
+            "encodingFormat": "text/plain",
+            "contentSize": 694,
+            "description": "Complete snapshot of the original Python development/results environment.pip freeze",
+            "@id": "https://doi.org/10.25625/NFBEGZ/3FC8WK",
+            "identifier": "https://doi.org/10.25625/NFBEGZ/3FC8WK",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220368"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "requirements.txt",
+            "encodingFormat": "text/plain",
+            "contentSize": 154,
+            "description": "Minimal pinned Python dependencies corresponding to the original thesis-results environment.",
+            "@id": "https://doi.org/10.25625/NFBEGZ/WMMM75",
+            "identifier": "https://doi.org/10.25625/NFBEGZ/WMMM75",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220367"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "shgd_algorithm.py",
+            "encodingFormat": "text/x-python",
+            "contentSize": 20458,
+            "description": "Symmetric Hankel Gradient Descent implementation.",
+            "@id": "https://doi.org/10.25625/NFBEGZ/OONPSJ",
+            "identifier": "https://doi.org/10.25625/NFBEGZ/OONPSJ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220370"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "utils.py",
+            "encodingFormat": "text/x-python",
+            "contentSize": 13226,
+            "description": "Signal generation, Hankel operators, deterministic seeding, and shared numerical utilities.",
+            "@id": "https://doi.org/10.25625/NFBEGZ/TKP9R7",
+            "identifier": "https://doi.org/10.25625/NFBEGZ/TKP9R7",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220371"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "experiment_a_separated.json",
+            "encodingFormat": "application/json",
+            "contentSize": 856426,
+            "description": "Aggregated Experiment A results for the separated-frequency regime.",
+            "@id": "https://doi.org/10.25625/NFBEGZ/D9EKQD",
+            "identifier": "https://doi.org/10.25625/NFBEGZ/D9EKQD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220353"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "experiment_a_separated_trials.jsonl",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 50806219,
+            "description": "Trial-level Experiment A records for the separated-frequency regime.",
+            "@id": "https://doi.org/10.25625/NFBEGZ/RPL58Q",
+            "identifier": "https://doi.org/10.25625/NFBEGZ/RPL58Q",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220364"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "experiment_a_unseparated.json",
+            "encodingFormat": "application/json",
+            "contentSize": 890953,
+            "description": "Aggregated Experiment A results for the unseparated-frequency regime.",
+            "@id": "https://doi.org/10.25625/NFBEGZ/X5UUJR",
+            "identifier": "https://doi.org/10.25625/NFBEGZ/X5UUJR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220373"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "experiment_a_unseparated_trials.jsonl",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 52584404,
+            "description": "Trial-level Experiment A records for the unseparated-frequency regime.",
+            "@id": "https://doi.org/10.25625/NFBEGZ/0GWET6",
+            "identifier": "https://doi.org/10.25625/NFBEGZ/0GWET6",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220352"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "experiment_b_separated.json",
+            "encodingFormat": "application/json",
+            "contentSize": 76953,
+            "description": "Aggregated Experiment B results for the separated-frequency regime.",
+            "@id": "https://doi.org/10.25625/NFBEGZ/MTXQEY",
+            "identifier": "https://doi.org/10.25625/NFBEGZ/MTXQEY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220355"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "experiment_b_separated_trials.jsonl",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 2337465,
+            "description": "Trial-level Experiment B records for the separated-frequency regime.",
+            "@id": "https://doi.org/10.25625/NFBEGZ/LUL8BX",
+            "identifier": "https://doi.org/10.25625/NFBEGZ/LUL8BX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220358"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "experiment_b_unseparated.json",
+            "encodingFormat": "application/json",
+            "contentSize": 78538,
+            "description": "Aggregated Experiment B results for the unseparated-frequency regime.",
+            "@id": "https://doi.org/10.25625/NFBEGZ/9UQXFB",
+            "identifier": "https://doi.org/10.25625/NFBEGZ/9UQXFB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220356"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "experiment_b_unseparated_trials.jsonl",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 2341160,
+            "description": "Trial-level Experiment B records for the unseparated-frequency regime.",
+            "@id": "https://doi.org/10.25625/NFBEGZ/IBQEUA",
+            "identifier": "https://doi.org/10.25625/NFBEGZ/IBQEUA",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220366"
+        }
+    ],
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Mathematical Sciences"
+    ]
+}

@@ -1,0 +1,95 @@
+{
+    "doi": "10.25625/KZJBJI",
+    "identifier_type": "DOI",
+    "doi_date_published": "2025",
+    "source_metadata_created": "2025",
+    "publication_year": "2025",
+    "title": "Subject positions in old italian",
+    "organization": {
+        "approval_status": "approved",
+        "description": "As one of Germany’s oldest and most research-intensive universities, the **[University of Göttingen](https://uni-goettingen.de/)** is a major center for scientific excellence across natural sciences, mathematics, medicine, and the humanities. With a long-standing tradition of innovation and discovery, the university hosts numerous nationally and internationally funded research projects. It actively supports data stewardship, open science, and the long-term preservation of research data in compliance with FAIR principles.\r\n\r\n**[Göttingen Research Online Data (GRO.data)](https://data.goettingen-research-online.de/dataverse/gro)** is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the [Göttingen eResearch Alliance](https://www.eresearch.uni-goettingen.de/), a joint group of [SUB](https://www.sub.uni-goettingen.de/) and [GWDG](https://www.gwdg.de/).",
+        "display_name": "GöttingenResearchOnline",
+        "image_display_url": "logo-goettingen.png",
+        "image_url": "logo-goettingen.png",
+        "is_organization": true,
+        "name": "goettingen",
+        "state": "active",
+        "title": "GRO.data (Göttingen University)",
+        "type": "organization"
+    },
+    "name": "goe-doi-10-25625-kzjbji",
+    "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+    "license_title": "Creative Commons Zero (CC0)",
+    "notes": "Repository accompanying the project \"Low verbs, lower subjects: Word order in Old Italian\". This repository includes the following files and directories: - `CAnDA_poster.pdf` – the poster presented at CAnDA - `subject_position_data.csv` – the annotated dataset (221 clauses) - `models/` – CSV output files from the regression models: - `mdl_focus_aux_tidy.csv` – coefficients for the Focus $\\times$ Auxiliary interaction model - `mdl_contrastive_tidy.csv` – coefficients for the Contrastive-only model - `plots/` – PDF plots generated from the data: - `plot_by_auxiliary_dodged.pdf` – bar chart of preverbal proportions by focus and auxiliary - `plot_contrastive_vs_null.pdf` – bar chart of preverbal proportions of focused subjects by contrastivity - `scripts/` – R scripts for data analysis and visualization: - `models_subject_position.R` – fits the logistic regression models and saves outputs - `plots_subject_position.R` – generates the raw-data plots",
+    "publishers": [
+        {
+            "publisher": "GRO.data"
+        }
+    ],
+    "subject_areas": [
+        {
+            "subject_area_additional": "",
+            "subject_area_name": "Arts and Humanities"
+        }
+    ],
+    "resource_type": "Dataset",
+    "related_identifiers": [],
+    "tags": [
+        {
+            "display_name": "Arts and Humanities",
+            "name": "Arts and Humanities",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Word order",
+            "name": "Word order",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Subject position",
+            "name": "Subject position",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Information structure",
+            "name": "Information structure",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Old Italian",
+            "name": "Old Italian",
+            "state": "active",
+            "vocabulary_id": null
+        },
+        {
+            "display_name": "Corpus data",
+            "name": "Corpus data",
+            "state": "active",
+            "vocabulary_id": null
+        }
+    ],
+    "authors": [
+        {
+            "author": "Matticchio, Andrea",
+            "givenName": "Andrea",
+            "familyName": "Matticchio",
+            "orcid": ""
+        }
+    ],
+    "citation": [],
+    "doi_status": "True",
+    "owner_org": "goettingen",
+    "isopen": true,
+    "repository_name": "Göttingen Research Online Data",
+    "type": "dataset",
+    "source_metadata_modified": "",
+    "url": "https://doi.org/10.25625/KZJBJI",
+    "doi_publisher": "",
+    "resources": [
+        {}
+    ]
+}

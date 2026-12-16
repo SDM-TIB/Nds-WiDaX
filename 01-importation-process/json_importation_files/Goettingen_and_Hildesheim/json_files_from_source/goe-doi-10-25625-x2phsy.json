@@ -1,0 +1,81 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/X2PHSY",
+    "identifier": "https://doi.org/10.25625/X2PHSY",
+    "name": "ew",
+    "creator": [
+        {
+            "@type": "Person",
+            "name": "nfdixcs"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "name": "nfdixcs"
+        }
+    ],
+    "datePublished": "2026-09-22",
+    "dateModified": "2026-09-22",
+    "version": "1",
+    "description": "w",
+    "keywords": [
+        "Physics"
+    ],
+    "citation": [
+        {
+            "@type": "CreativeWork",
+            "name": "RDMC Citation",
+            "@id": "https://hdl.handle.net/21.T11.9997/NFDIxCS/5287d242-c648-460a-a578-39f6b026cc33?noredirect",
+            "identifier": "https://hdl.handle.net/21.T11.9997/NFDIxCS/5287d242-c648-460a-a578-39f6b026cc33?noredirect",
+            "url": "https://hdl.handle.net/21.T11.9997/NFDIxCS/5287d242-c648-460a-a578-39f6b026cc33?noredirect"
+        }
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "manifest.rdmc",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 978,
+            "description": "",
+            "@id": "https://doi.org/10.25625/X2PHSY/IRK7W3",
+            "identifier": "https://doi.org/10.25625/X2PHSY/IRK7W3",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/258347"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "smime.p7m",
+            "encodingFormat": "application/pkcs7-mime",
+            "contentSize": 176665,
+            "description": "",
+            "@id": "https://doi.org/10.25625/X2PHSY/WNX346",
+            "identifier": "https://doi.org/10.25625/X2PHSY/WNX346",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/258348"
+        }
+    ],
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Physics"
+    ],
+    "publications": [
+        {
+            "citation": "RDMC Citation",
+            "url": "https://hdl.handle.net/21.T11.9997/NFDIxCS/5287d242-c648-460a-a578-39f6b026cc33?noredirect"
+        }
+    ]
+}

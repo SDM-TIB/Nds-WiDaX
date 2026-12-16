@@ -1,0 +1,3275 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/O2OLFZ",
+    "identifier": "https://doi.org/10.25625/O2OLFZ",
+    "name": "Data for \"Loss of PSD-95 impairs binocular, but not monocular, visual performance in prey capture and orientation discrimination\"",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Subhodeep",
+            "familyName": "Bhattacharya",
+            "name": "Bhattacharya, Subhodeep"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Livia J. F.",
+            "familyName": "Wilod Versprille",
+            "sameAs": "https://orcid.org/0009-0006-9025-8671",
+            "@id": "https://orcid.org/0009-0006-9025-8671",
+            "identifier": "https://orcid.org/0009-0006-9025-8671",
+            "name": "Wilod Versprille, Livia J. F."
+        },
+        {
+            "@type": "Person",
+            "givenName": "Jonathan",
+            "familyName": "Ho",
+            "name": "Ho, Jonathan"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Xiaojie",
+            "familyName": "Huang",
+            "name": "Huang, Xiaojie"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Cornelia",
+            "familyName": "Sch\u00f6ne",
+            "name": "Sch\u00f6ne, Cornelia"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Oliver M.",
+            "familyName": "Schl\u00fcter",
+            "name": "Schl\u00fcter, Oliver M."
+        },
+        {
+            "@type": "Person",
+            "givenName": "Siegrid",
+            "familyName": "L\u00f6wel",
+            "name": "L\u00f6wel, Siegrid"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Subhodeep",
+            "familyName": "Bhattacharya",
+            "name": "Bhattacharya, Subhodeep"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Livia J. F.",
+            "familyName": "Wilod Versprille",
+            "sameAs": "https://orcid.org/0009-0006-9025-8671",
+            "@id": "https://orcid.org/0009-0006-9025-8671",
+            "identifier": "https://orcid.org/0009-0006-9025-8671",
+            "name": "Wilod Versprille, Livia J. F."
+        },
+        {
+            "@type": "Person",
+            "givenName": "Jonathan",
+            "familyName": "Ho",
+            "name": "Ho, Jonathan"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Xiaojie",
+            "familyName": "Huang",
+            "name": "Huang, Xiaojie"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Cornelia",
+            "familyName": "Sch\u00f6ne",
+            "name": "Sch\u00f6ne, Cornelia"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Oliver M.",
+            "familyName": "Schl\u00fcter",
+            "name": "Schl\u00fcter, Oliver M."
+        },
+        {
+            "@type": "Person",
+            "givenName": "Siegrid",
+            "familyName": "L\u00f6wel",
+            "name": "L\u00f6wel, Siegrid"
+        }
+    ],
+    "datePublished": "2026-09-10",
+    "dateModified": "2026-12-08",
+    "version": "2",
+    "description": "This dataset contains data for the peer-reviewed journal article \"Loss of PSD-95 impairs binocular, but not monocular, visual performance in prey capture and orientation discrimination\". The dataset includes data from the deeplabcut analysis pipeline and code files to replicate the analysis and statistical results.",
+    "keywords": [
+        "Medicine, Health and Life Sciences"
+    ],
+    "citation": [
+        {
+            "@type": "CreativeWork",
+            "name": "Bhattacharya, S., Wilod Versprille, L.J.F., Ho, J., Huang, X., Sch\u00f6ne, C., Schl\u00fcter, O.M., and L\u00f6wel, S. (2026). PSD-95 drives binocular vision maturation critical for predation. eLife, 2026 https://doi.org/10.7554/eLife.109851.1",
+            "@id": "https://doi.org/10.7554/eLife.109851.1",
+            "identifier": "https://doi.org/10.7554/eLife.109851.1",
+            "url": "https://doi.org/10.7554/eLife.109851.1"
+        }
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "20220711-155030_ID0625-78_Test_D10_T3_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 2142251,
+            "@id": "https://doi.org/10.25625/O2OLFZ/IX7YDO",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/IX7YDO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220549"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20220711-155629_ID0625-78_Test_D10_T4_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1915103,
+            "@id": "https://doi.org/10.25625/O2OLFZ/FPNELU",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/FPNELU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220508"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20220711-160255_ID0625-78_Test_D10_T5_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1979076,
+            "@id": "https://doi.org/10.25625/O2OLFZ/3DKIRD",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/3DKIRD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220472"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20220711-160842_ID0625-78_Test_D10_T6_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 788186,
+            "@id": "https://doi.org/10.25625/O2OLFZ/KQMRMF",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/KQMRMF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220725"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20220711-164357_ID0108-68_Test_D10_T2_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 3809765,
+            "@id": "https://doi.org/10.25625/O2OLFZ/U3DGZH",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/U3DGZH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220716"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20220711-165058_ID0108-68_Test_D10_T3_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 641272,
+            "@id": "https://doi.org/10.25625/O2OLFZ/O2L3SI",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/O2L3SI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220618"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20220711-165625_ID0108-68_Test_D10_T4_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 719465,
+            "@id": "https://doi.org/10.25625/O2OLFZ/PW2BLQ",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/PW2BLQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220489"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20220711-170321_ID0108-68_Test_D10_T5_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 3806342,
+            "@id": "https://doi.org/10.25625/O2OLFZ/VD3E4F",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/VD3E4F",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220611"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20220711-185536_ID4400-29_Test_D10_T1_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 28016,
+            "@id": "https://doi.org/10.25625/O2OLFZ/ZEQKRX",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/ZEQKRX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220584"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20220711-190041_ID4400-29_Test_D10_T2_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 28986,
+            "@id": "https://doi.org/10.25625/O2OLFZ/4HEXNL",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/4HEXNL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220585"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20220711-190603_ID4400-29_Test_D10_T3_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 56571,
+            "@id": "https://doi.org/10.25625/O2OLFZ/A6IBJC",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/A6IBJC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220577"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20220711-191044_ID4400-29_Test_D10_T4_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 279896,
+            "@id": "https://doi.org/10.25625/O2OLFZ/O1ZTL3",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/O1ZTL3",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220568"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20220711-191456_ID4400-29_Test_D10_T5_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 69365,
+            "@id": "https://doi.org/10.25625/O2OLFZ/U8HQLS",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/U8HQLS",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220513"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20220711-191904_ID4400-29_Test_D10_T6_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 241084,
+            "@id": "https://doi.org/10.25625/O2OLFZ/DW4LCB",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/DW4LCB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220554"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20220712-153654_ID0108-68_Test_D11_T3_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1793550,
+            "@id": "https://doi.org/10.25625/O2OLFZ/5M2ZLY",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/5M2ZLY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220592"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20220712-154213_ID0108-68_Test_D11_T4_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1517033,
+            "@id": "https://doi.org/10.25625/O2OLFZ/Z6EOSS",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/Z6EOSS",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220740"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20220712-155835_ID0108-68_Test_D11_T5_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1242990,
+            "@id": "https://doi.org/10.25625/O2OLFZ/LZDCR8",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/LZDCR8",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220510"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20220712-184852_ID0625-78_Test_D11_T3_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 3186585,
+            "@id": "https://doi.org/10.25625/O2OLFZ/UG6LHA",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/UG6LHA",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220543"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20220712-185514_ID0625-78_Test_D11_T4_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 436936,
+            "@id": "https://doi.org/10.25625/O2OLFZ/RMYS78",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/RMYS78",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220545"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20220712-190000_ID0625-78_Test_D11_T5_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 621143,
+            "@id": "https://doi.org/10.25625/O2OLFZ/AMWHUJ",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/AMWHUJ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220676"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20220712-190246_ID0625-78_Test_D11_T6_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 657574,
+            "@id": "https://doi.org/10.25625/O2OLFZ/GA9MCC",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/GA9MCC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220516"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20220712-192038_ID4400-29_Test_D11_T1_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 274429,
+            "@id": "https://doi.org/10.25625/O2OLFZ/PYQRQE",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/PYQRQE",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220736"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20220712-192334_ID4400-29_Test_D11_T2_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 125085,
+            "@id": "https://doi.org/10.25625/O2OLFZ/TOWQLL",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/TOWQLL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220533"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20220712-192701_ID4400-29_Test_D11_T3_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 284871,
+            "@id": "https://doi.org/10.25625/O2OLFZ/UIJGOW",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/UIJGOW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220661"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20220712-193159_ID4400-29_Test_D11_T4_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 266805,
+            "@id": "https://doi.org/10.25625/O2OLFZ/BEQFTR",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/BEQFTR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220589"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20220712-193752_ID4400-29_Test_D11_T5_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 333771,
+            "@id": "https://doi.org/10.25625/O2OLFZ/S5EWTW",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/S5EWTW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220698"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20220712-194208_ID4400-29_Test_D11_T6_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 161314,
+            "@id": "https://doi.org/10.25625/O2OLFZ/CAX919",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/CAX919",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220678"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221213-141155_ID5369-38_Training_D1_T1_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 14543676,
+            "@id": "https://doi.org/10.25625/O2OLFZ/SLFN7P",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/SLFN7P",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220599"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221213-143613_ID5369-38_Training_D1_T2_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 15199773,
+            "@id": "https://doi.org/10.25625/O2OLFZ/TZWGTD",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/TZWGTD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220548"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221213-145238_ID5369-38_Training_D1_T3_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 15980799,
+            "@id": "https://doi.org/10.25625/O2OLFZ/EMLRCQ",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/EMLRCQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220494"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221213-161706_ID2913-1_Training_D1_T1_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 15652518,
+            "@id": "https://doi.org/10.25625/O2OLFZ/BT3MYU",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/BT3MYU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220501"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221213-163327_ID2913-1_Training_D1_T2_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 15860481,
+            "@id": "https://doi.org/10.25625/O2OLFZ/1BD3OH",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/1BD3OH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220632"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221213-164751_ID2913-1_Training_D1_T3_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 15710899,
+            "@id": "https://doi.org/10.25625/O2OLFZ/PY4NCD",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/PY4NCD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220551"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221213-171156_ID3483-6_Training_D1_T1_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 2431054,
+            "@id": "https://doi.org/10.25625/O2OLFZ/ZBUFEC",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/ZBUFEC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220617"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221213-172049_ID3483-6_Training_D1_T2_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 6842069,
+            "@id": "https://doi.org/10.25625/O2OLFZ/XZWGD6",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/XZWGD6",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220672"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221213-173234_ID3483-6_Training_D1_T3_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 3551934,
+            "@id": "https://doi.org/10.25625/O2OLFZ/0LW7UZ",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/0LW7UZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220491"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221213-174646_ID3488-11_Training_D1_T1_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 16017568,
+            "@id": "https://doi.org/10.25625/O2OLFZ/JD5ZUO",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/JD5ZUO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220522"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221213-180132_ID3488-11_Training_D1_T2_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 15868351,
+            "@id": "https://doi.org/10.25625/O2OLFZ/2UJRLZ",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/2UJRLZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220666"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221213-181530_ID3488-11_Training_D1_T3_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 15874988,
+            "@id": "https://doi.org/10.25625/O2OLFZ/2FFF3H",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/2FFF3H",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220631"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221213-183832_ID0626-79_Training_D1_T1_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 15824127,
+            "@id": "https://doi.org/10.25625/O2OLFZ/R60DB1",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/R60DB1",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220485"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221213-185314_ID0626-79_Training_D1_T2_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 15716969,
+            "@id": "https://doi.org/10.25625/O2OLFZ/FZNKTK",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/FZNKTK",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220610"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221213-191001_ID0626-79_Training_D1_T3_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 15716237,
+            "@id": "https://doi.org/10.25625/O2OLFZ/IIFEXX",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/IIFEXX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220503"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221223-155231_ID2913-1_Test_D11_T1_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1118626,
+            "@id": "https://doi.org/10.25625/O2OLFZ/N8ZCNO",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/N8ZCNO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220714"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221223-160103_ID2913-1_Test_D11_T2_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1041507,
+            "@id": "https://doi.org/10.25625/O2OLFZ/ABGKRW",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/ABGKRW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220582"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221223-161317_ID2913-1_Test_D11_T3_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 2041441,
+            "@id": "https://doi.org/10.25625/O2OLFZ/RJ9V7E",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/RJ9V7E",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220705"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221223-162106_ID2913-1_Test_D11_T4_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1233773,
+            "@id": "https://doi.org/10.25625/O2OLFZ/BTPDF2",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/BTPDF2",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220569"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221223-162844_ID2913-1_Test_D11_T5_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 502027,
+            "@id": "https://doi.org/10.25625/O2OLFZ/LDZLHO",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/LDZLHO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220734"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221223-163350_ID2913-1_Test_D11_T6_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 854077,
+            "@id": "https://doi.org/10.25625/O2OLFZ/EQRWDT",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/EQRWDT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220739"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221223-163810_ID2913-1_Test_D11_T7_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 529835,
+            "@id": "https://doi.org/10.25625/O2OLFZ/AWUTWQ",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/AWUTWQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220542"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221223-170121_ID3488-11_Test_D11_T1_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 261289,
+            "@id": "https://doi.org/10.25625/O2OLFZ/LKPK1I",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/LKPK1I",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220475"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221223-170640_ID3488-11_Test_D11_T2_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1237421,
+            "@id": "https://doi.org/10.25625/O2OLFZ/PDUQQH",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/PDUQQH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220474"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221223-171348_ID3488-11_Test_D11_T3_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1495366,
+            "@id": "https://doi.org/10.25625/O2OLFZ/3V2DJX",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/3V2DJX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220647"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221223-171907_ID3488-11_Test_D11_T4_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 350018,
+            "@id": "https://doi.org/10.25625/O2OLFZ/8MY7VM",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/8MY7VM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220574"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221223-172536_ID3488-11_Test_D11_T5_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 933250,
+            "@id": "https://doi.org/10.25625/O2OLFZ/IEZLXH",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/IEZLXH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220523"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221223-173011_ID3488-11_Test_D11_T6_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 183512,
+            "@id": "https://doi.org/10.25625/O2OLFZ/G988UU",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/G988UU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220660"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221223-173408_ID3488-11_Test_D11_T7_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 205536,
+            "@id": "https://doi.org/10.25625/O2OLFZ/FBVGBE",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/FBVGBE",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220588"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221224-153559_ID0626-79_PreTest_D12_T2_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 6536708,
+            "@id": "https://doi.org/10.25625/O2OLFZ/WCUYYZ",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/WCUYYZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220649"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221224-154327_ID0626-79_PreTest_D12_T3_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 5221893,
+            "@id": "https://doi.org/10.25625/O2OLFZ/4UEQ3I",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/4UEQ3I",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220685"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221224-155121_ID0626-79_PreTest_D12_T4_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 3146884,
+            "@id": "https://doi.org/10.25625/O2OLFZ/3VIYMX",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/3VIYMX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220710"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221224-155737_ID0626-79_PreTest_D12_T5_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1300084,
+            "@id": "https://doi.org/10.25625/O2OLFZ/XFR7PI",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/XFR7PI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220712"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221224-160159_ID0626-79_PreTest_D12_T6_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1639227,
+            "@id": "https://doi.org/10.25625/O2OLFZ/KFER3P",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/KFER3P",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220667"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221224-163526_ID2913-1_Test_D12_T1_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1156905,
+            "@id": "https://doi.org/10.25625/O2OLFZ/45OKAP",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/45OKAP",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220605"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221224-164507_ID2913-1_Test_D12_T2_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 524202,
+            "@id": "https://doi.org/10.25625/O2OLFZ/2EH87W",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/2EH87W",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220707"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221224-164958_ID2913-1_Test_D12_T3_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 2161865,
+            "@id": "https://doi.org/10.25625/O2OLFZ/LAKS8T",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/LAKS8T",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220493"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221224-165617_ID2913-1_Test_D12_T4_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1762774,
+            "@id": "https://doi.org/10.25625/O2OLFZ/1ZBPE2",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/1ZBPE2",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220557"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221224-170202_ID2913-1_Test_D12_T5_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 474102,
+            "@id": "https://doi.org/10.25625/O2OLFZ/XZI1W5",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/XZI1W5",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220586"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221224-170657_ID2913-1_Test_D12_T6_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 397420,
+            "@id": "https://doi.org/10.25625/O2OLFZ/NBGTAU",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/NBGTAU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220670"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221224-171129_ID2913-1_Test_D12_T7_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 409728,
+            "@id": "https://doi.org/10.25625/O2OLFZ/VFBCQE",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/VFBCQE",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220646"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221224-171702_ID2913-1_Test_D12_T8_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1422929,
+            "@id": "https://doi.org/10.25625/O2OLFZ/LWCRDF",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/LWCRDF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220731"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221224-172207_ID2913-1_Test_D12_T9_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 931691,
+            "@id": "https://doi.org/10.25625/O2OLFZ/L2E6AF",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/L2E6AF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220488"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221224-174613_ID3488-11_Test_D12_T1_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 638130,
+            "@id": "https://doi.org/10.25625/O2OLFZ/O5RJJO",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/O5RJJO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220479"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221224-175223_ID3488-11_Test_D12_T2_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 334498,
+            "@id": "https://doi.org/10.25625/O2OLFZ/MQSFCG",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/MQSFCG",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220608"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221224-180050_ID3488-11_Test_D12_T3_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 657395,
+            "@id": "https://doi.org/10.25625/O2OLFZ/PB6P4G",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/PB6P4G",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220541"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221224-180539_ID3488-11_Test_D12_T4_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 419276,
+            "@id": "https://doi.org/10.25625/O2OLFZ/ONUNVO",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/ONUNVO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220682"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221224-181019_ID3488-11_Test_D12_T5_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 528018,
+            "@id": "https://doi.org/10.25625/O2OLFZ/CQ5ZMP",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/CQ5ZMP",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220573"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221224-181538_ID3488-11_Test_D12_T6_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 521464,
+            "@id": "https://doi.org/10.25625/O2OLFZ/HAZNWZ",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/HAZNWZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220547"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221224-182108_ID3488-11_Test_D12_T7_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 165541,
+            "@id": "https://doi.org/10.25625/O2OLFZ/HAVQL6",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/HAVQL6",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220518"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221224-182500_ID3488-11_Test_D12_T8_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 571415,
+            "@id": "https://doi.org/10.25625/O2OLFZ/EQLM8W",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/EQLM8W",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220590"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221224-182858_ID3488-11_Test_D12_T9_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 79905,
+            "@id": "https://doi.org/10.25625/O2OLFZ/1H1FOX",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/1H1FOX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220563"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221224-184112_ID3483-6_PreTest_D12_T1_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 514580,
+            "@id": "https://doi.org/10.25625/O2OLFZ/BMFPGY",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/BMFPGY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220540"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221224-184538_ID3483-6_PreTest_D12_T2_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 371037,
+            "@id": "https://doi.org/10.25625/O2OLFZ/77Z2SV",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/77Z2SV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220521"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221224-185230_ID3483-6_PreTest_D12_T3_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 382610,
+            "@id": "https://doi.org/10.25625/O2OLFZ/XKSQET",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/XKSQET",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220724"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221224-185650_ID3483-6_PreTest_D12_T4_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 312728,
+            "@id": "https://doi.org/10.25625/O2OLFZ/DPLMO7",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/DPLMO7",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220730"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221224-190854_ID5369-38_PreTest_D12_T1_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 370319,
+            "@id": "https://doi.org/10.25625/O2OLFZ/L3OCWY",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/L3OCWY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220512"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221224-191316_ID5369-38_PreTest_D12_T2_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 287930,
+            "@id": "https://doi.org/10.25625/O2OLFZ/NDHTYO",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/NDHTYO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220679"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221224-191639_ID5369-38_PreTest_D12_T3_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 77574,
+            "@id": "https://doi.org/10.25625/O2OLFZ/D23G6F",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/D23G6F",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220673"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221224-191952_ID5369-38_PreTest_D12_T4_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 405109,
+            "@id": "https://doi.org/10.25625/O2OLFZ/VRJUS7",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/VRJUS7",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220641"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221225-170800_ID5369-38_Test_D13_T1_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 485914,
+            "@id": "https://doi.org/10.25625/O2OLFZ/BLKNEO",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/BLKNEO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220623"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221225-171205_ID5369-38_Test_D13_T2_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 597240,
+            "@id": "https://doi.org/10.25625/O2OLFZ/BWRFYY",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/BWRFYY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220544"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221225-171629_ID5369-38_Test_D13_T3_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 2092179,
+            "@id": "https://doi.org/10.25625/O2OLFZ/POL3K1",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/POL3K1",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220559"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221225-172158_ID5369-38_Test_D13_T4_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 725909,
+            "@id": "https://doi.org/10.25625/O2OLFZ/S1L4D7",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/S1L4D7",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220509"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221225-172610_ID5369-38_Test_D13_T5_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 2251217,
+            "@id": "https://doi.org/10.25625/O2OLFZ/FILFVA",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/FILFVA",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220505"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221225-173131_ID5369-38_Test_D13_T6_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 244161,
+            "@id": "https://doi.org/10.25625/O2OLFZ/TVOVQS",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/TVOVQS",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220616"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221225-173602_ID5369-38_Test_D13_T7_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 742963,
+            "@id": "https://doi.org/10.25625/O2OLFZ/XTAFGH",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/XTAFGH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220629"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221225-174053_ID5369-38_Test_D13_T8_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1234496,
+            "@id": "https://doi.org/10.25625/O2OLFZ/DORPV8",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/DORPV8",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220532"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221225-181013_ID3483-6_Test_D13_T2_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1082279,
+            "@id": "https://doi.org/10.25625/O2OLFZ/LZXXXT",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/LZXXXT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220576"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221225-181529_ID3483-6_Test_D13_T3_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 288027,
+            "@id": "https://doi.org/10.25625/O2OLFZ/PAZPEB",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/PAZPEB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220675"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221225-181908_ID3483-6_Test_D13_T4_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 244365,
+            "@id": "https://doi.org/10.25625/O2OLFZ/BRSAQT",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/BRSAQT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220701"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221225-182221_ID3483-6_Test_D13_T5_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 892235,
+            "@id": "https://doi.org/10.25625/O2OLFZ/JCBBQB",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/JCBBQB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220607"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221225-182558_ID3483-6_Test_D13_T6_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1652226,
+            "@id": "https://doi.org/10.25625/O2OLFZ/L5YVEK",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/L5YVEK",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220612"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221225-183241_ID3483-6_Test_D13_T7_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 644299,
+            "@id": "https://doi.org/10.25625/O2OLFZ/PYRSF8",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/PYRSF8",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220728"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221225-183611_ID3483-6_Test_D13_T8_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 456921,
+            "@id": "https://doi.org/10.25625/O2OLFZ/AXP52F",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/AXP52F",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220598"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221225-183932_ID3483-6_Test_D13_T9_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 6510795,
+            "@id": "https://doi.org/10.25625/O2OLFZ/7GHWK9",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/7GHWK9",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220539"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221225-193314_ID0626-79_Test_D13_T1_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1156957,
+            "@id": "https://doi.org/10.25625/O2OLFZ/M4KJ5P",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/M4KJ5P",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220537"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221225-193826_ID0626-79_Test_D13_T2_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1414507,
+            "@id": "https://doi.org/10.25625/O2OLFZ/RTMAVB",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/RTMAVB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220727"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221225-194413_ID0626-79_Test_D13_T3_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 854238,
+            "@id": "https://doi.org/10.25625/O2OLFZ/6F3ZLZ",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/6F3ZLZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220566"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221225-194816_ID0626-79_Test_D13_T4_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1145742,
+            "@id": "https://doi.org/10.25625/O2OLFZ/TD7RHV",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/TD7RHV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220502"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221225-195248_ID0626-79_Test_D13_T5_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 10402155,
+            "@id": "https://doi.org/10.25625/O2OLFZ/OYMQUU",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/OYMQUU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220742"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221225-200306_ID0626-79_Test_D13_T6_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 4146719,
+            "@id": "https://doi.org/10.25625/O2OLFZ/RPMHVH",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/RPMHVH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220737"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221225-200905_ID0626-79_Test_D13_T7_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 307351,
+            "@id": "https://doi.org/10.25625/O2OLFZ/HEPP2N",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/HEPP2N",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220686"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221225-201311_ID0626-79_Test_D13_T8_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 395459,
+            "@id": "https://doi.org/10.25625/O2OLFZ/PJCGOV",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/PJCGOV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220706"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221225-201659_ID0626-79_Test_D13_T9_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 450337,
+            "@id": "https://doi.org/10.25625/O2OLFZ/NPZ32P",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/NPZ32P",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220581"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221225-202101_ID0626-79_Test_D13_T10_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 316195,
+            "@id": "https://doi.org/10.25625/O2OLFZ/SLKQW8",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/SLKQW8",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220495"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20221225-202448_ID0626-79_Test_D13_T11_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1000000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 305784,
+            "@id": "https://doi.org/10.25625/O2OLFZ/6DOHVY",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/6DOHVY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220657"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230220-140117_ID147766-70_Training_D1_T1_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1650597,
+            "@id": "https://doi.org/10.25625/O2OLFZ/NTSPV1",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/NTSPV1",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220525"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230220-140634_ID147766-70_Training_D1_T2_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1078213,
+            "@id": "https://doi.org/10.25625/O2OLFZ/QAJMOW",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/QAJMOW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220594"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230220-141039_ID147766-70_Training_D1_T3_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 386202,
+            "@id": "https://doi.org/10.25625/O2OLFZ/EZNG1L",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/EZNG1L",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220726"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230220-150218_ID149253-3_Training_D1_T1_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 12244266,
+            "@id": "https://doi.org/10.25625/O2OLFZ/9Y8G2C",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/9Y8G2C",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220643"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230220-151613_ID149253-3_Training_D1_T2_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 3499599,
+            "@id": "https://doi.org/10.25625/O2OLFZ/3P5YA4",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/3P5YA4",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220690"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230220-152600_ID149253-3_Training_D1_T3_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 5017809,
+            "@id": "https://doi.org/10.25625/O2OLFZ/VCFZTJ",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/VCFZTJ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220571"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230303-142237_ID147766-70_TestD0_D12_T1_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 263235,
+            "@id": "https://doi.org/10.25625/O2OLFZ/ALIHJZ",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/ALIHJZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220538"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230303-142506_ID147766-70_TestD0_D12_T2_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 280297,
+            "@id": "https://doi.org/10.25625/O2OLFZ/GPRDSR",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/GPRDSR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220597"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230303-142737_ID147766-70_TestD0_D12_T3_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 267048,
+            "@id": "https://doi.org/10.25625/O2OLFZ/GRB2W6",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/GRB2W6",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220663"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230303-144642_ID149253-3_TestD0_D12_T1_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 468318,
+            "@id": "https://doi.org/10.25625/O2OLFZ/9CE3WJ",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/9CE3WJ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220528"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230303-145135_ID149253-3_TestD0_D12_T2_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 101512,
+            "@id": "https://doi.org/10.25625/O2OLFZ/CNFMR0",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/CNFMR0",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220664"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230303-145338_ID149253-3_TestD0_D12_T3_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 152568,
+            "@id": "https://doi.org/10.25625/O2OLFZ/EV8DPH",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/EV8DPH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220496"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230303-145645_ID149253-3_TestD0_D12_T4_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 267992,
+            "@id": "https://doi.org/10.25625/O2OLFZ/RT4JVF",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/RT4JVF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220471"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230303-145921_ID149253-3_TestD0_D12_T5_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 227114,
+            "@id": "https://doi.org/10.25625/O2OLFZ/JXWOSD",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/JXWOSD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220615"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230304-132848_ID147766-70_TestD1_D13_T1_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1648958,
+            "@id": "https://doi.org/10.25625/O2OLFZ/3MAUN3",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/3MAUN3",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220718"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230304-133147_ID147766-70_TestD1_D13_T2_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 384786,
+            "@id": "https://doi.org/10.25625/O2OLFZ/1WWIUW",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/1WWIUW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220560"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230304-133413_ID147766-70_TestD1_D13_T3_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 365385,
+            "@id": "https://doi.org/10.25625/O2OLFZ/BMAOHC",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/BMAOHC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220691"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230304-134731_ID149253-3_TestD1_D13_T1_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 2730347,
+            "@id": "https://doi.org/10.25625/O2OLFZ/YQZOU5",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/YQZOU5",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220621"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230304-135120_ID149253-3_TestD1_D13_T2_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 352335,
+            "@id": "https://doi.org/10.25625/O2OLFZ/O4YFIU",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/O4YFIU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220648"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230304-135312_ID149253-3_TestD1_D13_T3_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 430629,
+            "@id": "https://doi.org/10.25625/O2OLFZ/ACZNRD",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/ACZNRD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220674"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230304-135524_ID149253-3_TestD1_D13_T4_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 330625,
+            "@id": "https://doi.org/10.25625/O2OLFZ/CYZJL2",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/CYZJL2",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220702"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230304-140105_ID149253-3_TestD1_D13_T6_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 596593,
+            "@id": "https://doi.org/10.25625/O2OLFZ/GUIKJW",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/GUIKJW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220637"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230413-124809_ID155825-80_Training_D1_T1_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 15889590,
+            "@id": "https://doi.org/10.25625/O2OLFZ/D200M3",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/D200M3",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220517"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230413-130101_ID155825-80_Training_D1_T2_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 15878999,
+            "@id": "https://doi.org/10.25625/O2OLFZ/XVZCGN",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/XVZCGN",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220719"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230413-131328_ID155825-80_Training_D1_T3_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 10319741,
+            "@id": "https://doi.org/10.25625/O2OLFZ/OVCNKL",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/OVCNKL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220564"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230413-132939_ID145787-58_Training_D1_T1_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 15842393,
+            "@id": "https://doi.org/10.25625/O2OLFZ/38V4EE",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/38V4EE",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220583"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230413-134230_ID145787-58_Training_D1_T2_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 15773402,
+            "@id": "https://doi.org/10.25625/O2OLFZ/7M457P",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/7M457P",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220469"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230413-135517_ID145787-58_Training_D1_T3_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 15839643,
+            "@id": "https://doi.org/10.25625/O2OLFZ/AXMXFE",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/AXMXFE",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220497"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230413-141134_ID165161-47_Training_D1_T1_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 6621946,
+            "@id": "https://doi.org/10.25625/O2OLFZ/F5FONU",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/F5FONU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220733"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230413-142114_ID165161-47_Training_D1_T2_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 5685586,
+            "@id": "https://doi.org/10.25625/O2OLFZ/ZSBBPO",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/ZSBBPO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220738"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230413-143406_ID165161-47_Training_D1_T3_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 6610269,
+            "@id": "https://doi.org/10.25625/O2OLFZ/LOVDUY",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/LOVDUY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220606"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230421-140306_ID165161-47_TestD0_D9_T3_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 132815,
+            "@id": "https://doi.org/10.25625/O2OLFZ/MQERX9",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/MQERX9",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220654"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230421-140553_ID165161-47_TestD0_D9_T4_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1474689,
+            "@id": "https://doi.org/10.25625/O2OLFZ/UYS6FR",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/UYS6FR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220553"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230421-140934_ID165161-47_TestD0_D9_T5_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 160462,
+            "@id": "https://doi.org/10.25625/O2OLFZ/MEX0QV",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/MEX0QV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220694"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230421-141203_ID165161-47_TestD0_D9_T6_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 539129,
+            "@id": "https://doi.org/10.25625/O2OLFZ/FOXCG7",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/FOXCG7",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220524"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230421-141558_ID165161-47_TestD0_D9_T7_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 386134,
+            "@id": "https://doi.org/10.25625/O2OLFZ/S2OXFY",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/S2OXFY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220713"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230421-142031_ID165161-47_TestD0_D9_T8_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 436225,
+            "@id": "https://doi.org/10.25625/O2OLFZ/N0R2ZF",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/N0R2ZF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220715"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230421-142720_ID165161-47_TestD0_D9_T10_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 737200,
+            "@id": "https://doi.org/10.25625/O2OLFZ/CNY4EN",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/CNY4EN",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220659"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230421-143054_ID165161-47_TestD0_D9_T11_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 558980,
+            "@id": "https://doi.org/10.25625/O2OLFZ/REVM14",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/REVM14",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220626"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230421-143409_ID165161-47_TestD0_D9_T12_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 75500,
+            "@id": "https://doi.org/10.25625/O2OLFZ/DLOZM3",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/DLOZM3",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220527"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230422-141223_ID165161-47_TestD1_D10_T1_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1111538,
+            "@id": "https://doi.org/10.25625/O2OLFZ/90G0YQ",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/90G0YQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220519"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230422-141611_ID165161-47_TestD1_D10_T2_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1012983,
+            "@id": "https://doi.org/10.25625/O2OLFZ/JVASOL",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/JVASOL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220578"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230422-141952_ID165161-47_TestD1_D10_T3_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1098397,
+            "@id": "https://doi.org/10.25625/O2OLFZ/JBUKS5",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/JBUKS5",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220565"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230422-142412_ID165161-47_TestD1_D10_T4_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1138514,
+            "@id": "https://doi.org/10.25625/O2OLFZ/VLXNSO",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/VLXNSO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220529"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230422-142821_ID165161-47_TestD1_D10_T5_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 2595733,
+            "@id": "https://doi.org/10.25625/O2OLFZ/2UJVC0",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/2UJVC0",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220481"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230422-143444_ID165161-47_TestD1_D10_T6_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 749608,
+            "@id": "https://doi.org/10.25625/O2OLFZ/3ZTJ6T",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/3ZTJ6T",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220717"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230422-143819_ID165161-47_TestD1_D10_T7_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1650274,
+            "@id": "https://doi.org/10.25625/O2OLFZ/D5JOBB",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/D5JOBB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220693"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230425-140138_ID155825-80_TestD0_D13_T1_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 179882,
+            "@id": "https://doi.org/10.25625/O2OLFZ/MN7DUG",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/MN7DUG",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220722"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230425-140410_ID155825-80_TestD0_D13_T2_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 64044,
+            "@id": "https://doi.org/10.25625/O2OLFZ/9B0GY7",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/9B0GY7",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220600"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230425-140640_ID155825-80_TestD0_D13_T3_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 333980,
+            "@id": "https://doi.org/10.25625/O2OLFZ/RYBR9W",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/RYBR9W",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220741"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230425-141015_ID155825-80_TestD0_D13_T4_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 161624,
+            "@id": "https://doi.org/10.25625/O2OLFZ/98GNTY",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/98GNTY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220480"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230425-141322_ID155825-80_TestD0_D13_T5_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 229744,
+            "@id": "https://doi.org/10.25625/O2OLFZ/TSX3RJ",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/TSX3RJ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220483"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230425-141854_ID155825-80_TestD0_D13_T7_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 114631,
+            "@id": "https://doi.org/10.25625/O2OLFZ/H6QFEZ",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/H6QFEZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220511"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230425-142115_ID155825-80_TestD0_D13_T8_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 124446,
+            "@id": "https://doi.org/10.25625/O2OLFZ/KWFVUV",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/KWFVUV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220634"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230425-142439_ID155825-80_TestD0_D13_T9_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 222908,
+            "@id": "https://doi.org/10.25625/O2OLFZ/QOYRAS",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/QOYRAS",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220614"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230425-143221_ID155825-80_TestD0_D13_T11_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 353633,
+            "@id": "https://doi.org/10.25625/O2OLFZ/ALWV6W",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/ALWV6W",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220696"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230425-145411_ID145787-58_TestD0_D13_T1_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 2999831,
+            "@id": "https://doi.org/10.25625/O2OLFZ/YHD9L7",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/YHD9L7",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220683"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230425-145850_ID145787-58_TestD0_D13_T2_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1397504,
+            "@id": "https://doi.org/10.25625/O2OLFZ/YJJQ8R",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/YJJQ8R",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220687"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230425-150159_ID145787-58_TestD0_D13_T3_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 568662,
+            "@id": "https://doi.org/10.25625/O2OLFZ/0J5UP5",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/0J5UP5",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220652"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230425-151535_ID145787-58_TestD0_D13_T5_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 360081,
+            "@id": "https://doi.org/10.25625/O2OLFZ/3LTORX",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/3LTORX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220487"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230426-173600_ID145787-58_TestD1_D14_T1_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1232713,
+            "@id": "https://doi.org/10.25625/O2OLFZ/HQJ0VP",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/HQJ0VP",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220665"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230426-173942_ID145787-58_TestD1_D14_T2_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1189161,
+            "@id": "https://doi.org/10.25625/O2OLFZ/OPIRA8",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/OPIRA8",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220729"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230426-174302_ID145787-58_TestD1_D14_T3_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 552733,
+            "@id": "https://doi.org/10.25625/O2OLFZ/RTMSF3",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/RTMSF3",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220624"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230426-180543_ID145787-58_TestD1_D14_T8_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 425780,
+            "@id": "https://doi.org/10.25625/O2OLFZ/BHG5EP",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/BHG5EP",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220500"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230426-181522_ID155825-80_TestD1_D14_T1_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 251570,
+            "@id": "https://doi.org/10.25625/O2OLFZ/V3GW8T",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/V3GW8T",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220575"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230426-181802_ID155825-80_TestD1_D14_T2_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 145838,
+            "@id": "https://doi.org/10.25625/O2OLFZ/08ABNZ",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/08ABNZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220635"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230426-182158_ID155825-80_TestD1_D14_T3_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1294615,
+            "@id": "https://doi.org/10.25625/O2OLFZ/SH3SPU",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/SH3SPU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220700"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230426-182640_ID155825-80_TestD1_D14_T4_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 166472,
+            "@id": "https://doi.org/10.25625/O2OLFZ/S5FM44",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/S5FM44",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220668"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230426-183021_ID155825-80_TestD1_D14_T5_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 237671,
+            "@id": "https://doi.org/10.25625/O2OLFZ/HL5D5R",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/HL5D5R",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220536"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230426-184721_ID155825-80_TestD1_D14_T6_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 692962,
+            "@id": "https://doi.org/10.25625/O2OLFZ/PGPN54",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/PGPN54",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220639"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230426-184955_ID155825-80_TestD1_D14_T7_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 312479,
+            "@id": "https://doi.org/10.25625/O2OLFZ/FZQH2D",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/FZQH2D",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220656"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230426-185327_ID155825-80_TestD1_D14_T8_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 364321,
+            "@id": "https://doi.org/10.25625/O2OLFZ/DZ5YDG",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/DZ5YDG",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220552"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230720-153715_ID166912-70_Training_D1_T1_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 15894788,
+            "@id": "https://doi.org/10.25625/O2OLFZ/FWWELB",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/FWWELB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220692"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230720-160002_ID166912-70_Training_D1_T2_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 15998696,
+            "@id": "https://doi.org/10.25625/O2OLFZ/ZAJDVH",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/ZAJDVH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220570"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230720-162342_ID166912-70_Training_D1_T3_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 15967849,
+            "@id": "https://doi.org/10.25625/O2OLFZ/7KEWCE",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/7KEWCE",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220671"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230720-171920_ID166923-81_Training_D1_T1_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 15858481,
+            "@id": "https://doi.org/10.25625/O2OLFZ/KYDGZT",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/KYDGZT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220681"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230720-174236_ID166923-81_Training_D1_T2_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 15825933,
+            "@id": "https://doi.org/10.25625/O2OLFZ/PACGBW",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/PACGBW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220478"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230720-180632_ID166923-81_Training_D1_T3_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 15812305,
+            "@id": "https://doi.org/10.25625/O2OLFZ/LUIBWA",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/LUIBWA",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220593"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230803-161427_ID166912-70_Test_D15_T1_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 2142589,
+            "@id": "https://doi.org/10.25625/O2OLFZ/L8A5FY",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/L8A5FY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220535"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230803-161932_ID166912-70_Test_D15_T2_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1685924,
+            "@id": "https://doi.org/10.25625/O2OLFZ/LL7SIT",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/LL7SIT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220492"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230803-162844_ID166912-70_Test_D15_T3_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 7538435,
+            "@id": "https://doi.org/10.25625/O2OLFZ/JLARLU",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/JLARLU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220579"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230803-164153_ID166912-70_Test_D15_T4_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 901107,
+            "@id": "https://doi.org/10.25625/O2OLFZ/9LXZVP",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/9LXZVP",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220506"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230803-164619_ID166912-70_Test_D15_T5_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 2645996,
+            "@id": "https://doi.org/10.25625/O2OLFZ/GTCLNW",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/GTCLNW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220677"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230803-165700_ID166912-70_Test_D15_T6_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1091410,
+            "@id": "https://doi.org/10.25625/O2OLFZ/7SW0JJ",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/7SW0JJ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220620"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230803-170759_ID166912-70_Test_D15_T8_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1894550,
+            "@id": "https://doi.org/10.25625/O2OLFZ/WLAZNV",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/WLAZNV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220630"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230803-171220_ID166912-70_Test_D15_T9_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1063600,
+            "@id": "https://doi.org/10.25625/O2OLFZ/J3OHLX",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/J3OHLX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220477"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230803-171630_ID166912-70_Test_D15_T10_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1361393,
+            "@id": "https://doi.org/10.25625/O2OLFZ/BP8SSF",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/BP8SSF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220595"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230803-172103_ID166912-70_Test_D15_T11_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 802385,
+            "@id": "https://doi.org/10.25625/O2OLFZ/COL0XH",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/COL0XH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220633"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230804-151215_ID166912-70_Test_D16_T2_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 3920814,
+            "@id": "https://doi.org/10.25625/O2OLFZ/7RIPUA",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/7RIPUA",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220625"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230804-151834_ID166912-70_Test_D16_T3_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1144099,
+            "@id": "https://doi.org/10.25625/O2OLFZ/LE4W5E",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/LE4W5E",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220704"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230804-152136_ID166912-70_Test_D16_T4_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 4443668,
+            "@id": "https://doi.org/10.25625/O2OLFZ/S4XYEX",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/S4XYEX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220601"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230804-153405_ID166912-70_Test_D16_T5_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 2288735,
+            "@id": "https://doi.org/10.25625/O2OLFZ/BRVRH1",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/BRVRH1",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220556"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230804-153850_ID166912-70_Test_D16_T6_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 883281,
+            "@id": "https://doi.org/10.25625/O2OLFZ/27NOYV",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/27NOYV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220613"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230804-154210_ID166912-70_Test_D16_T7_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1588450,
+            "@id": "https://doi.org/10.25625/O2OLFZ/GAGTHU",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/GAGTHU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220580"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230804-154741_ID166912-70_Test_D16_T8_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 3883830,
+            "@id": "https://doi.org/10.25625/O2OLFZ/WAFTHR",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/WAFTHR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220514"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230804-160611_ID166912-70_Test_D16_T9_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1939742,
+            "@id": "https://doi.org/10.25625/O2OLFZ/ZYOPKE",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/ZYOPKE",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220636"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230804-161040_ID166912-70_Test_D16_T10_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1028145,
+            "@id": "https://doi.org/10.25625/O2OLFZ/2CUQLL",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/2CUQLL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220515"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230804-161354_ID166912-70_Test_D16_T11_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 877146,
+            "@id": "https://doi.org/10.25625/O2OLFZ/NRTH8A",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/NRTH8A",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220558"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230804-165330_ID166923-81_Test_D16_T3_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 3822756,
+            "@id": "https://doi.org/10.25625/O2OLFZ/9QKDJ8",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/9QKDJ8",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220711"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230804-165913_ID166923-81_Test_D16_T4_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 8270350,
+            "@id": "https://doi.org/10.25625/O2OLFZ/CFLMOC",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/CFLMOC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220470"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230804-170738_ID166923-81_Test_D16_T5_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 5657371,
+            "@id": "https://doi.org/10.25625/O2OLFZ/ATODVQ",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/ATODVQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220650"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230804-171420_ID166923-81_Test_D16_T6_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1294508,
+            "@id": "https://doi.org/10.25625/O2OLFZ/YPILT3",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/YPILT3",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220644"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230804-171840_ID166923-81_Test_D16_T7_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 2485059,
+            "@id": "https://doi.org/10.25625/O2OLFZ/U1JA2E",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/U1JA2E",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220484"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230804-172356_ID166923-81_Test_D16_T8_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1102288,
+            "@id": "https://doi.org/10.25625/O2OLFZ/R54OSP",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/R54OSP",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220645"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230804-172758_ID166923-81_Test_D16_T9_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 917863,
+            "@id": "https://doi.org/10.25625/O2OLFZ/TNCEIS",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/TNCEIS",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220721"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230804-173231_ID166923-81_Test_D16_T10_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 675642,
+            "@id": "https://doi.org/10.25625/O2OLFZ/IPSFIV",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/IPSFIV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220531"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230804-173600_ID166923-81_Test_D16_T11_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1478577,
+            "@id": "https://doi.org/10.25625/O2OLFZ/HYIWY2",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/HYIWY2",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220476"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230804-174009_ID166923-81_Test_D16_T12_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1207743,
+            "@id": "https://doi.org/10.25625/O2OLFZ/V0ULGP",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/V0ULGP",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220550"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230805-184604_ID166923-81_Test_D17_T2_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 3414506,
+            "@id": "https://doi.org/10.25625/O2OLFZ/YDJ1AG",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/YDJ1AG",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220658"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230805-185240_ID166923-81_Test_D17_T3_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 2384278,
+            "@id": "https://doi.org/10.25625/O2OLFZ/UNMDKC",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/UNMDKC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220555"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230805-185707_ID166923-81_Test_D17_T4_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 2489838,
+            "@id": "https://doi.org/10.25625/O2OLFZ/W9DPBR",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/W9DPBR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220735"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230805-190638_ID166923-81_Test_D17_T5_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 824710,
+            "@id": "https://doi.org/10.25625/O2OLFZ/RYZNLH",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/RYZNLH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220640"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230805-190927_ID166923-81_Test_D17_T6_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 965966,
+            "@id": "https://doi.org/10.25625/O2OLFZ/KTZTTS",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/KTZTTS",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220567"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230805-191219_ID166923-81_Test_D17_T7_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1043067,
+            "@id": "https://doi.org/10.25625/O2OLFZ/YPU0HU",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/YPU0HU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220490"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230805-191536_ID166923-81_Test_D17_T8_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1373351,
+            "@id": "https://doi.org/10.25625/O2OLFZ/M21NWE",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/M21NWE",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220486"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230805-192424_ID166923-81_Test_D17_T9_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 608517,
+            "@id": "https://doi.org/10.25625/O2OLFZ/RD0JA1",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/RD0JA1",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220669"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230805-192703_ID166923-81_Test_D17_T10_D_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1305672,
+            "@id": "https://doi.org/10.25625/O2OLFZ/WBUM0N",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/WBUM0N",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220720"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230805-193015_ID166923-81_Test_D17_T11_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1734528,
+            "@id": "https://doi.org/10.25625/O2OLFZ/X9JH3C",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/X9JH3C",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220604"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "20230805-193501_ID166923-81_Test_D17_T12_L_undistortedDLC_resnet101_preycap_mainMar28shuffle6_1030000_filtered.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 463606,
+            "@id": "https://doi.org/10.25625/O2OLFZ/CGBDDI",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/CGBDDI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220504"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "addMrkr.m",
+            "encodingFormat": "text/x-matlab",
+            "contentSize": 352,
+            "@id": "https://doi.org/10.25625/O2OLFZ/NUMC5Z",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/NUMC5Z",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220817"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "analyse_PC_mixedMod.r",
+            "encodingFormat": "type/x-r-syntax",
+            "contentSize": 7881,
+            "@id": "https://doi.org/10.25625/O2OLFZ/N6CAC3",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/N6CAC3",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220813"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "analyzeCapture_SB.m",
+            "encodingFormat": "text/x-matlab",
+            "contentSize": 10504,
+            "@id": "https://doi.org/10.25625/O2OLFZ/D0VX80",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/D0VX80",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220798"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "applyhatch.m",
+            "encodingFormat": "text/x-matlab",
+            "contentSize": 3579,
+            "@id": "https://doi.org/10.25625/O2OLFZ/BVKWAU",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/BVKWAU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220820"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "applyhatch_pluscolor.m",
+            "encodingFormat": "text/x-matlab",
+            "contentSize": 10068,
+            "@id": "https://doi.org/10.25625/O2OLFZ/QWMXQB",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/QWMXQB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220830"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "camera_calibration.py",
+            "encodingFormat": "text/x-python",
+            "contentSize": 4524,
+            "@id": "https://doi.org/10.25625/O2OLFZ/QF7XAV",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/QF7XAV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220829"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "camera_calib_pickle-1.p",
+            "encodingFormat": "text/x-pascal",
+            "contentSize": 1825,
+            "@id": "https://doi.org/10.25625/O2OLFZ/AFEZES",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/AFEZES",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220807"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "camera_calib_pickle.p",
+            "encodingFormat": "text/x-pascal",
+            "contentSize": 1937,
+            "@id": "https://doi.org/10.25625/O2OLFZ/PFYI0K",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/PFYI0K",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220824"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "capture_window_data.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 3294907,
+            "@id": "https://doi.org/10.25625/O2OLFZ/NFKHFW",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/NFKHFW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220828"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "chessboard_input1.jpg",
+            "encodingFormat": "image/jpeg",
+            "contentSize": 199619,
+            "@id": "https://doi.org/10.25625/O2OLFZ/3S0QBY",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/3S0QBY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220804"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "chessboard_input10.jpg",
+            "encodingFormat": "image/jpeg",
+            "contentSize": 212750,
+            "@id": "https://doi.org/10.25625/O2OLFZ/BVA1BR",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/BVA1BR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220834"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "chessboard_input11.jpg",
+            "encodingFormat": "image/jpeg",
+            "contentSize": 197401,
+            "@id": "https://doi.org/10.25625/O2OLFZ/ZI7IIR",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/ZI7IIR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220818"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "chessboard_input12.jpg",
+            "encodingFormat": "image/jpeg",
+            "contentSize": 205865,
+            "@id": "https://doi.org/10.25625/O2OLFZ/KO1VIB",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/KO1VIB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220835"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "chessboard_input12_undistorted.jpg",
+            "encodingFormat": "image/jpeg",
+            "contentSize": 518159,
+            "@id": "https://doi.org/10.25625/O2OLFZ/XBVZH5",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/XBVZH5",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220827"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "chessboard_input12_undistorted1.jpg",
+            "encodingFormat": "image/jpeg",
+            "contentSize": 529016,
+            "@id": "https://doi.org/10.25625/O2OLFZ/XAW6D9",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/XAW6D9",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220846"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "chessboard_input2.jpg",
+            "encodingFormat": "image/jpeg",
+            "contentSize": 217295,
+            "@id": "https://doi.org/10.25625/O2OLFZ/TNYCTR",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/TNYCTR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220847"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "chessboard_input3.jpg",
+            "encodingFormat": "image/jpeg",
+            "contentSize": 200252,
+            "@id": "https://doi.org/10.25625/O2OLFZ/SA8QQR",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/SA8QQR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220825"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "chessboard_input4.jpg",
+            "encodingFormat": "image/jpeg",
+            "contentSize": 220320,
+            "@id": "https://doi.org/10.25625/O2OLFZ/PWUVGA",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/PWUVGA",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220831"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "chessboard_input5.jpg",
+            "encodingFormat": "image/jpeg",
+            "contentSize": 214957,
+            "@id": "https://doi.org/10.25625/O2OLFZ/SX8UH9",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/SX8UH9",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220819"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "chessboard_input6.jpg",
+            "encodingFormat": "image/jpeg",
+            "contentSize": 203912,
+            "@id": "https://doi.org/10.25625/O2OLFZ/Y0SPW8",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/Y0SPW8",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220845"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "chessboard_input7.jpg",
+            "encodingFormat": "image/jpeg",
+            "contentSize": 209087,
+            "@id": "https://doi.org/10.25625/O2OLFZ/HJINU9",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/HJINU9",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220848"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "chessboard_input8.jpg",
+            "encodingFormat": "image/jpeg",
+            "contentSize": 214952,
+            "@id": "https://doi.org/10.25625/O2OLFZ/W7MNSL",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/W7MNSL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220816"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "chessboard_input9.jpg",
+            "encodingFormat": "image/jpeg",
+            "contentSize": 208025,
+            "@id": "https://doi.org/10.25625/O2OLFZ/FMQTAK",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/FMQTAK",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220812"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "compileCaptureLoops.m",
+            "encodingFormat": "text/x-matlab",
+            "contentSize": 33859,
+            "@id": "https://doi.org/10.25625/O2OLFZ/CTI0J5",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/CTI0J5",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220796"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "compileCaptureLoops_SB.m",
+            "encodingFormat": "text/x-matlab",
+            "contentSize": 33866,
+            "@id": "https://doi.org/10.25625/O2OLFZ/HWGTZL",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/HWGTZL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220832"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "contact_window_data.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 6413395,
+            "@id": "https://doi.org/10.25625/O2OLFZ/IKNPGR",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/IKNPGR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220802"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Data VWT with KD.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 336,
+            "@id": "https://doi.org/10.25625/O2OLFZ/FZRGNB",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/FZRGNB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/230743"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Data VWT with KD_and training.xlsx",
+            "encodingFormat": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+            "contentSize": 11885,
+            "@id": "https://doi.org/10.25625/O2OLFZ/7ZMWBO",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/7ZMWBO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/230744"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "fileList.mat",
+            "encodingFormat": "application/matlab-mat",
+            "contentSize": 9016,
+            "@id": "https://doi.org/10.25625/O2OLFZ/CMAWNJ",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/CMAWNJ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220655"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "getSmoothAngle.m",
+            "encodingFormat": "text/x-matlab",
+            "contentSize": 275,
+            "@id": "https://doi.org/10.25625/O2OLFZ/CI54TV",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/CI54TV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220808"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "get_pixelMetric.py",
+            "encodingFormat": "text/x-python",
+            "contentSize": 5284,
+            "@id": "https://doi.org/10.25625/O2OLFZ/LVX5PT",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/LVX5PT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220811"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "hist2.m",
+            "encodingFormat": "text/x-matlab",
+            "contentSize": 1894,
+            "@id": "https://doi.org/10.25625/O2OLFZ/ZZRGJM",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/ZZRGJM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220800"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "inpaint_nans.m",
+            "encodingFormat": "text/x-matlab",
+            "contentSize": 17022,
+            "@id": "https://doi.org/10.25625/O2OLFZ/LSPEDX",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/LSPEDX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220806"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "loadMouseMovie.m",
+            "encodingFormat": "text/x-matlab",
+            "contentSize": 624,
+            "@id": "https://doi.org/10.25625/O2OLFZ/VMQXZM",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/VMQXZM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220810"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "makehatch.m",
+            "encodingFormat": "text/x-matlab",
+            "contentSize": 944,
+            "@id": "https://doi.org/10.25625/O2OLFZ/RFPHXR",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/RFPHXR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220822"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "makehatch_plus.m",
+            "encodingFormat": "text/x-matlab",
+            "contentSize": 2069,
+            "@id": "https://doi.org/10.25625/O2OLFZ/ZGSIDS",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/ZGSIDS",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220814"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "MakeTrackedVid.m",
+            "encodingFormat": "text/x-matlab",
+            "contentSize": 6449,
+            "@id": "https://doi.org/10.25625/O2OLFZ/QKMWRO",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/QKMWRO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220841"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "myHist2.m",
+            "encodingFormat": "text/x-matlab",
+            "contentSize": 508,
+            "@id": "https://doi.org/10.25625/O2OLFZ/HYMC3D",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/HYMC3D",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220826"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "myHist2Avg.m",
+            "encodingFormat": "text/x-matlab",
+            "contentSize": 627,
+            "@id": "https://doi.org/10.25625/O2OLFZ/8RV9YT",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/8RV9YT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220833"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "nanstdJLH.m",
+            "encodingFormat": "text/x-matlab",
+            "contentSize": 1307,
+            "@id": "https://doi.org/10.25625/O2OLFZ/9VCCGV",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/9VCCGV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220794"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "nanvarJLH.m",
+            "encodingFormat": "text/x-matlab",
+            "contentSize": 3184,
+            "@id": "https://doi.org/10.25625/O2OLFZ/GC4UBC",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/GC4UBC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220843"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "ndhist.m",
+            "encodingFormat": "text/x-matlab",
+            "contentSize": 33891,
+            "@id": "https://doi.org/10.25625/O2OLFZ/FHNDY0",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/FHNDY0",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220844"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "pcapsuccess.m",
+            "encodingFormat": "text/x-matlab",
+            "contentSize": 2026,
+            "@id": "https://doi.org/10.25625/O2OLFZ/ZQUU3D",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/ZQUU3D",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220803"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "pc_analysis_indcomp.m",
+            "encodingFormat": "text/x-matlab",
+            "contentSize": 154838,
+            "@id": "https://doi.org/10.25625/O2OLFZ/RMHQ6Y",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/RMHQ6Y",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220805"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "pc_analysis_indcomp_training.m",
+            "encodingFormat": "text/x-matlab",
+            "contentSize": 127857,
+            "@id": "https://doi.org/10.25625/O2OLFZ/GSKA4X",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/GSKA4X",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220837"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "pc_indcomp_dark.m",
+            "encodingFormat": "text/x-matlab",
+            "contentSize": 51266,
+            "@id": "https://doi.org/10.25625/O2OLFZ/MSZCGI",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/MSZCGI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220836"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "plotCustMark.m",
+            "encodingFormat": "text/x-matlab",
+            "contentSize": 2547,
+            "@id": "https://doi.org/10.25625/O2OLFZ/HUOFMV",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/HUOFMV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220821"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "polarfill.m",
+            "encodingFormat": "text/x-matlab",
+            "contentSize": 484,
+            "@id": "https://doi.org/10.25625/O2OLFZ/UJTFKU",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/UJTFKU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220809"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "preycap_stats_LWV.Rmd",
+            "encodingFormat": "text/x-r-notebook",
+            "contentSize": 68700,
+            "@id": "https://doi.org/10.25625/O2OLFZ/ABTTBP",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/ABTTBP",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220797"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "PSD95 VWT_Orientation_SB.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 4949,
+            "@id": "https://doi.org/10.25625/O2OLFZ/ORMYAW",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/ORMYAW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/231481"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "semedian.m",
+            "encodingFormat": "text/x-matlab",
+            "contentSize": 950,
+            "@id": "https://doi.org/10.25625/O2OLFZ/JST0CQ",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/JST0CQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220793"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "shadedErrorBar.m",
+            "encodingFormat": "text/x-matlab",
+            "contentSize": 7169,
+            "@id": "https://doi.org/10.25625/O2OLFZ/JSE6U9",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/JSE6U9",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220839"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "tbl_1stApp_dark_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 2808,
+            "@id": "https://doi.org/10.25625/O2OLFZ/ELKEIF",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/ELKEIF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220697"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "tbl_1stApp_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 4684,
+            "@id": "https://doi.org/10.25625/O2OLFZ/RXWWZN",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/RXWWZN",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220520"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "tbl_AppFreq_dark_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 3261,
+            "@id": "https://doi.org/10.25625/O2OLFZ/XPRAPE",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/XPRAPE",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220651"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "tbl_AppFreq_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 5428,
+            "@id": "https://doi.org/10.25625/O2OLFZ/MWKSSY",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/MWKSSY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220572"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "tbl_AppImmo_dark_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 3088,
+            "@id": "https://doi.org/10.25625/O2OLFZ/IAPSFK",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/IAPSFK",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220732"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "tbl_AppImmo_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 4877,
+            "@id": "https://doi.org/10.25625/O2OLFZ/B7V4TU",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/B7V4TU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220662"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "tbl_AppmDist_dark_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 2377,
+            "@id": "https://doi.org/10.25625/O2OLFZ/MC6WIH",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/MC6WIH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220638"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "tbl_AppmDist_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 3977,
+            "@id": "https://doi.org/10.25625/O2OLFZ/DSKP7K",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/DSKP7K",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220680"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "tbl_AppSp_dark_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 3194,
+            "@id": "https://doi.org/10.25625/O2OLFZ/BVOSCS",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/BVOSCS",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220695"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "tbl_AppSp_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 5326,
+            "@id": "https://doi.org/10.25625/O2OLFZ/4VS0JS",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/4VS0JS",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220546"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "tbl_BaseImmo_dark_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 3181,
+            "@id": "https://doi.org/10.25625/O2OLFZ/7A3VTD",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/7A3VTD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220602"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "tbl_BaseImmo_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 5346,
+            "@id": "https://doi.org/10.25625/O2OLFZ/OGNIRG",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/OGNIRG",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220708"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "tbl_CapProb_dark_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 2664,
+            "@id": "https://doi.org/10.25625/O2OLFZ/VFKUB0",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/VFKUB0",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220591"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "tbl_CapProb_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 4472,
+            "@id": "https://doi.org/10.25625/O2OLFZ/IUBH6T",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/IUBH6T",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220684"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "tbl_CaptureTime_dark_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 2318,
+            "@id": "https://doi.org/10.25625/O2OLFZ/6BFPCW",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/6BFPCW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220482"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "tbl_CaptureTime_dark_wg_mice.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 558,
+            "@id": "https://doi.org/10.25625/O2OLFZ/HF6QES",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/HF6QES",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220507"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "tbl_CaptureTime_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 3899,
+            "@id": "https://doi.org/10.25625/O2OLFZ/SS9IR1",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/SS9IR1",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220587"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "tbl_CaptureTime_wg_mice.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 881,
+            "@id": "https://doi.org/10.25625/O2OLFZ/7YG1H8",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/7YG1H8",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220709"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "tbl_ContDur_dark_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 3024,
+            "@id": "https://doi.org/10.25625/O2OLFZ/PVZB7S",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/PVZB7S",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220622"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "tbl_ContDur_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 5119,
+            "@id": "https://doi.org/10.25625/O2OLFZ/KSLWGK",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/KSLWGK",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220498"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "tbl_Ef1stApp_dark_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 2874,
+            "@id": "https://doi.org/10.25625/O2OLFZ/D5WWTB",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/D5WWTB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220473"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "tbl_Ef1stApp_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 4706,
+            "@id": "https://doi.org/10.25625/O2OLFZ/YBST4P",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/YBST4P",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220530"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "tbl_EfCaptureTime_dark_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 2309,
+            "@id": "https://doi.org/10.25625/O2OLFZ/OEILVI",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/OEILVI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220619"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "tbl_EfCaptureTime_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 3900,
+            "@id": "https://doi.org/10.25625/O2OLFZ/JX2AJS",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/JX2AJS",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220562"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "tbl_EndAppTheta_dark_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 20720,
+            "@id": "https://doi.org/10.25625/O2OLFZ/X7HGDR",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/X7HGDR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220609"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "tbl_EndAppTheta_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 19099,
+            "@id": "https://doi.org/10.25625/O2OLFZ/7G0LLZ",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/7G0LLZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220596"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "tbl_IntProb_dark_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 2605,
+            "@id": "https://doi.org/10.25625/O2OLFZ/I5XHR1",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/I5XHR1",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220723"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "tbl_IntProb_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 4213,
+            "@id": "https://doi.org/10.25625/O2OLFZ/0WOPQC",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/0WOPQC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220627"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "tbl_NonAppmDist_dark_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 2377,
+            "@id": "https://doi.org/10.25625/O2OLFZ/0FZMKQ",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/0FZMKQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220561"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "tbl_NonAppmDist_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 3995,
+            "@id": "https://doi.org/10.25625/O2OLFZ/IO802C",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/IO802C",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220653"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "tbl_nonAppSp_dark_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 3191,
+            "@id": "https://doi.org/10.25625/O2OLFZ/OOL5FM",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/OOL5FM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220534"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "tbl_nonAppSp_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 5329,
+            "@id": "https://doi.org/10.25625/O2OLFZ/VPOWC0",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/VPOWC0",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220603"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "tbl_TnonAppSp_dark_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 3180,
+            "@id": "https://doi.org/10.25625/O2OLFZ/ETP8WH",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/ETP8WH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220699"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "tbl_TnonAppSp_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 5326,
+            "@id": "https://doi.org/10.25625/O2OLFZ/IY4CLG",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/IY4CLG",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220688"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "tbl_TotContDur_dark_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 2990,
+            "@id": "https://doi.org/10.25625/O2OLFZ/VC4F4P",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/VC4F4P",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220499"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "tbl_TotContDur_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 4943,
+            "@id": "https://doi.org/10.25625/O2OLFZ/BTJVLO",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/BTJVLO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220703"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "tbl_TotmDist_dark_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 2405,
+            "@id": "https://doi.org/10.25625/O2OLFZ/5O9DNL",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/5O9DNL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220642"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "tbl_TotmDist_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 4032,
+            "@id": "https://doi.org/10.25625/O2OLFZ/5UBZ1G",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/5UBZ1G",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220628"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "tbl_TRUEBaseImmo_dark_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 3081,
+            "@id": "https://doi.org/10.25625/O2OLFZ/BPDBOM",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/BPDBOM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220526"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "tbl_TRUEBaseImmo_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 5203,
+            "@id": "https://doi.org/10.25625/O2OLFZ/QE2KJB",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/QE2KJB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220689"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "test_cam_aq.py",
+            "encodingFormat": "text/x-python",
+            "contentSize": 6158,
+            "@id": "https://doi.org/10.25625/O2OLFZ/QC8EHK",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/QC8EHK",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220815"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "tracklets.m",
+            "encodingFormat": "text/x-matlab",
+            "contentSize": 1377,
+            "@id": "https://doi.org/10.25625/O2OLFZ/BUQKB0",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/BUQKB0",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220842"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "trackMovie.m",
+            "encodingFormat": "text/x-matlab",
+            "contentSize": 1274,
+            "@id": "https://doi.org/10.25625/O2OLFZ/FK5VZ4",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/FK5VZ4",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220823"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Training_fileList.mat",
+            "encodingFormat": "application/matlab-mat",
+            "contentSize": 2433,
+            "@id": "https://doi.org/10.25625/O2OLFZ/XEWAPF",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/XEWAPF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220861"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Training_tbl_AppFreq_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 1370,
+            "@id": "https://doi.org/10.25625/O2OLFZ/9NBAIQ",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/9NBAIQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220857"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Training_tbl_AppmDist_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 911,
+            "@id": "https://doi.org/10.25625/O2OLFZ/SKPZQ9",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/SKPZQ9",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220859"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Training_tbl_AppSpeed_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 1297,
+            "@id": "https://doi.org/10.25625/O2OLFZ/NWAW4X",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/NWAW4X",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220849"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Training_tbl_BaseImmo_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 1324,
+            "@id": "https://doi.org/10.25625/O2OLFZ/MUGNA1",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/MUGNA1",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220852"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Training_tbl_contact1st_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 1139,
+            "@id": "https://doi.org/10.25625/O2OLFZ/K82GV6",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/K82GV6",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220851"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Training_tbl_ContDur_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 1255,
+            "@id": "https://doi.org/10.25625/O2OLFZ/3XXYVO",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/3XXYVO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220853"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Training_tbl_Ef1stApp_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 1115,
+            "@id": "https://doi.org/10.25625/O2OLFZ/KL74CM",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/KL74CM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220854"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Training_tbl_IntRate_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 1084,
+            "@id": "https://doi.org/10.25625/O2OLFZ/DC6M79",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/DC6M79",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220864"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Training_tbl_mAppImmo_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 1259,
+            "@id": "https://doi.org/10.25625/O2OLFZ/CEKO4W",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/CEKO4W",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220860"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Training_tbl_NonAppmDist_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 933,
+            "@id": "https://doi.org/10.25625/O2OLFZ/4AYAA3",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/4AYAA3",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220850"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Training_tbl_NonAppSpeed_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 1316,
+            "@id": "https://doi.org/10.25625/O2OLFZ/PSAIY0",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/PSAIY0",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220855"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Training_tbl_PreContact_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 13491,
+            "@id": "https://doi.org/10.25625/O2OLFZ/4HWTWP",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/4HWTWP",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220858"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Training_tbl_TnonAppSp_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 1304,
+            "@id": "https://doi.org/10.25625/O2OLFZ/1YR5KI",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/1YR5KI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220856"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Training_tbl_TotContDur_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 1218,
+            "@id": "https://doi.org/10.25625/O2OLFZ/HIQAR5",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/HIQAR5",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220862"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Training_tbl_TRUEBaseImmo_wg.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 1321,
+            "@id": "https://doi.org/10.25625/O2OLFZ/9EMTQT",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/9EMTQT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220863"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "undistort_video.py",
+            "encodingFormat": "text/x-python",
+            "contentSize": 2762,
+            "@id": "https://doi.org/10.25625/O2OLFZ/QQ7OKX",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/QQ7OKX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220799"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "use_mixedMod.r",
+            "encodingFormat": "type/x-r-syntax",
+            "contentSize": 902,
+            "@id": "https://doi.org/10.25625/O2OLFZ/U1SASP",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/U1SASP",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220838"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "VWT_KD_stats.Rmd",
+            "encodingFormat": "text/x-r-notebook",
+            "contentSize": 1780,
+            "@id": "https://doi.org/10.25625/O2OLFZ/HTBIQ6",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/HTBIQ6",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/220840"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "vwt_lme.R",
+            "encodingFormat": "type/x-r-syntax",
+            "contentSize": 2167,
+            "@id": "https://doi.org/10.25625/O2OLFZ/EE0VAR",
+            "identifier": "https://doi.org/10.25625/O2OLFZ/EE0VAR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/231480"
+        }
+    ],
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Medicine, Health and Life Sciences"
+    ],
+    "publications": [
+        {
+            "citation": "Bhattacharya, S., Wilod Versprille, L.J.F., Ho, J., Huang, X., Sch\u00f6ne, C., Schl\u00fcter, O.M., and L\u00f6wel, S. (2026). PSD-95 drives binocular vision maturation critical for predation. eLife, 2026 https://doi.org/10.7554/eLife.109851.1",
+            "url": "https://doi.org/10.7554/eLife.109851.1"
+        }
+    ]
+}

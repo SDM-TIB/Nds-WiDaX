@@ -1,0 +1,1911 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/YFXH1H",
+    "identifier": "https://doi.org/10.25625/YFXH1H",
+    "name": "Experimental and Theoretical NQCC Data",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Daniel A.",
+            "familyName": "Obenchain",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institut f\u00fcr Physikalische Chemie, Univeristy of G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0001-5533-1163",
+            "@id": "https://orcid.org/0000-0001-5533-1163",
+            "identifier": "https://orcid.org/0000-0001-5533-1163",
+            "name": "Obenchain, Daniel A."
+        },
+        {
+            "@type": "Person",
+            "givenName": "Jannes N.",
+            "familyName": "Hasselhorn",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institut f\u00fcr Physikalische Chemie, Univeristy of G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0009-0008-6060-7505",
+            "@id": "https://orcid.org/0009-0008-6060-7505",
+            "identifier": "https://orcid.org/0009-0008-6060-7505",
+            "name": "Hasselhorn, Jannes N."
+        },
+        {
+            "@type": "Person",
+            "givenName": "Beppo",
+            "familyName": "Hartwig",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institut f\u00fcr Physikalische Chemie, Univeristy of G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0002-6260-2248",
+            "@id": "https://orcid.org/0000-0002-6260-2248",
+            "identifier": "https://orcid.org/0000-0002-6260-2248",
+            "name": "Hartwig, Beppo"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Daniel A.",
+            "familyName": "Obenchain",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institut f\u00fcr Physikalische Chemie, Univeristy of G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0001-5533-1163",
+            "@id": "https://orcid.org/0000-0001-5533-1163",
+            "identifier": "https://orcid.org/0000-0001-5533-1163",
+            "name": "Obenchain, Daniel A."
+        },
+        {
+            "@type": "Person",
+            "givenName": "Jannes N.",
+            "familyName": "Hasselhorn",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institut f\u00fcr Physikalische Chemie, Univeristy of G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0009-0008-6060-7505",
+            "@id": "https://orcid.org/0009-0008-6060-7505",
+            "identifier": "https://orcid.org/0009-0008-6060-7505",
+            "name": "Hasselhorn, Jannes N."
+        },
+        {
+            "@type": "Person",
+            "givenName": "Beppo",
+            "familyName": "Hartwig",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institut f\u00fcr Physikalische Chemie, Univeristy of G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0002-6260-2248",
+            "@id": "https://orcid.org/0000-0002-6260-2248",
+            "identifier": "https://orcid.org/0000-0002-6260-2248",
+            "name": "Hartwig, Beppo"
+        }
+    ],
+    "datePublished": "2026-06-22",
+    "dateModified": "2026-12-03",
+    "version": "3",
+    "description": "This data set contains the latest experimental and computed data for the Qeff\u00a0 \"Parametrization of nuclear quadrupole coupling constants\" on the qmbench website\u00a0, inpired by the works of W. C. Bailey (see\u00a0https://nqcc.wcbailey.net/index.html). All data is available for download directly from the qmbench website, but can also be downloaded here. Files are sorted by their relevant isotope.\u00a0 Optimization and EFG files are sorted within each isotopic directory. All calculations (structure optimizations, analytical frequencies, and electric field gradients (EFG)) are completed using ORCA version 6.1. (Program Version 6.1.1 - RELEASE -(GIT: $487d211c$)($2025-11-21 10:33:24 +0100$)). Structures are optimized at the B3LYP-D3(BJ,abc)/ma-def2-TZVP level of theory. EFG calculations using the B3LYP functional, both without and with relativistic corrections (exact two-component theory (X2C), finite-nucleus model, and picture change effects), are performed in the isotope-specific inertial principal axis system, employing the x2c-TZVPPall basis set in both cases. Input files for the calculations described above are provided. All calculation methods are referenced in the dataset metadata. Individual references for the experimental data in the dataset can be found in the CSV file \"compiled_NQCC_Website_data.csv\"",
+    "keywords": [
+        "Chemistry",
+        "Physics",
+        "Nuclear Electric Quadrupole Coupling",
+        "Rotational Spectroscopy",
+        "Microwave Spectroscopy",
+        "electric field gradients"
+    ],
+    "citation": [
+        {
+            "@type": "CreativeWork",
+            "name": "Tuning halogen bond donor ability: benchmarking substituent effects in fluoroiodobenzenes",
+            "@id": "https://doi.org/10.1039/D6CP00032K",
+            "identifier": "https://doi.org/10.1039/D6CP00032K",
+            "url": "https://doi.org/10.1039/D6CP00032K"
+        },
+        {
+            "@type": "CreativeWork",
+            "name": "QMBENCH NQCC Parametrization of nuclear quadrupole coupling constants",
+            "@id": "https://qmbench.d.sub.uni-goettingen.de/nqcc/parametrization",
+            "identifier": "https://qmbench.d.sub.uni-goettingen.de/nqcc/parametrization",
+            "url": "https://qmbench.d.sub.uni-goettingen.de/nqcc/parametrization"
+        },
+        {
+            "@type": "CreativeWork",
+            "name": "\"Calculation of Nuclear Quadrupole Coupling Constants in Gaseous State Molecules\" W.C. Bailey",
+            "@id": "https://nqcc.wcbailey.net/index.html",
+            "identifier": "https://nqcc.wcbailey.net/index.html",
+            "url": "https://nqcc.wcbailey.net/index.html"
+        },
+        {
+            "@type": "CreativeWork",
+            "name": "Neese, F. Software update: the ORCA program system, version 6.0 WIRES Comput. Molec. Sci. 2025 15(1), e70019",
+            "@id": "https://doi.org/10.1002/wcms.70019",
+            "identifier": "https://doi.org/10.1002/wcms.70019",
+            "url": "https://doi.org/10.1002/wcms.70019"
+        },
+        {
+            "@type": "CreativeWork",
+            "name": "Neese, F. An improvement of the resolution of the identity approximation for the formation of the Coulomb matrix J. Comp. Chem. 2003 24(14), 1740-1747",
+            "@id": "https://doi.org/10.1002/jcc.10318",
+            "identifier": "https://doi.org/10.1002/jcc.10318",
+            "url": "https://doi.org/10.1002/jcc.10318"
+        },
+        {
+            "@type": "CreativeWork",
+            "name": "Neese, F.; Wennmohs, F.; Hansen, A.; Becker, U. Efficient, approximate and parallel Hartree-Fock and hybrid DFT calculations. A 'chain-of-spheres' algorithm for the Hartree-Fock exchange Chem. Phys. 2009 356(1-3), 98-109",
+            "@id": "https://doi.org/10.1016/j.chemphys.2008.10.036",
+            "identifier": "https://doi.org/10.1016/j.chemphys.2008.10.036",
+            "url": "https://doi.org/10.1016/j.chemphys.2008.10.036"
+        },
+        {
+            "@type": "CreativeWork",
+            "name": "Grimme, S.; Antony, J.; Ehrlich, S.; Krieg, H. A consistent and accurate ab initio parametrization of density functional dispersion correction (DFT-D) for the 94 elements H-Pu J. Chem. Phys. 2010 132 , 154104",
+            "@id": "https://doi.org/10.1063/1.3382344",
+            "identifier": "https://doi.org/10.1063/1.3382344",
+            "url": "https://doi.org/10.1063/1.3382344"
+        },
+        {
+            "@type": "CreativeWork",
+            "name": "Grimme, S.; Ehrlich, S.; Goerigk, L. Effect of the damping function in dispersion corrected density functional theory J. Comput. Chem. 2011 32(7), 1456-1465",
+            "@id": "https://doi.org/10.1002/jcc.21759",
+            "identifier": "https://doi.org/10.1002/jcc.21759",
+            "url": "https://doi.org/10.1002/jcc.21759"
+        },
+        {
+            "@type": "CreativeWork",
+            "name": "Helmich-Paris, B.; de Souza, B.; Neese, F.; Izs\u00e1k, R. An improved chain of spheres for exchange algorithm J. Chem. Phys. 2021 155(10), 104109",
+            "@id": "https://doi.org/10.1063/5.0058766",
+            "identifier": "https://doi.org/10.1063/5.0058766",
+            "url": "https://doi.org/10.1063/5.0058766"
+        },
+        {
+            "@type": "CreativeWork",
+            "name": "Bykov, D.; Petrenko, T.; Izsak, R.; Kossmann, S.; Becker, U.; Valeev, E.; Neese, F. Efficient implementation of the analytic second derivatives of Hartree-Fock and hybrid DFT energies: a detailed analysis of different approximations Molec. Phys. 2015 113 , 1961-1977",
+            "@id": "https://doi.org/10.1080/00268976.2015.1025114",
+            "identifier": "https://doi.org/10.1080/00268976.2015.1025114",
+            "url": "https://doi.org/10.1080/00268976.2015.1025114"
+        },
+        {
+            "@type": "CreativeWork",
+            "name": "Neese, F. The SHARK Integral Generation and Digestion System J. Comp. Chem. 2022 44(3), 381",
+            "@id": "https://doi.org/10.1002/jcc.26942",
+            "identifier": "https://doi.org/10.1002/jcc.26942",
+            "url": "https://doi.org/10.1002/jcc.26942"
+        },
+        {
+            "@type": "CreativeWork",
+            "name": "Izsak, R.; Neese, F. An overlap fitted chain of spheres exchange method J. Chem. Phys. 2011 135 , 144105",
+            "@id": "https://doi.org/10.1063/1.3646921",
+            "identifier": "https://doi.org/10.1063/1.3646921",
+            "url": "https://doi.org/10.1063/1.3646921"
+        },
+        {
+            "@type": "CreativeWork",
+            "name": "Izsak, R.; Hansen, A.; Neese, F. The resolution of identity and chain of spheres approximations for the LPNO-CCSD singles Fock term Molec. Phys. 2012 110 , 2413-2417",
+            "@id": "https://doi.org/10.1080/00268976.2012.687466",
+            "identifier": "https://doi.org/10.1080/00268976.2012.687466",
+            "url": "https://doi.org/10.1080/00268976.2012.687466"
+        },
+        {
+            "@type": "CreativeWork",
+            "name": "Neese, F. The ORCA program system WIRES Comput. Molec. Sci. 2012 2(1), 73-78",
+            "@id": "https://doi.org/10.1002/wcms.81",
+            "identifier": "https://doi.org/10.1002/wcms.81",
+            "url": "https://doi.org/10.1002/wcms.81"
+        },
+        {
+            "@type": "CreativeWork",
+            "name": "Izsak, R.; Neese, F.; Klopper, W. Robust fitting techniques in the chain of spheres approximation to the Fock exchange: The role of the complementary space J. Chem. Phys. 2013 139 ,",
+            "@id": "https://doi.org/10.1063/1.4819264",
+            "identifier": "https://doi.org/10.1063/1.4819264",
+            "url": "https://doi.org/10.1063/1.4819264"
+        },
+        {
+            "@type": "CreativeWork",
+            "name": "Neese, F. Software update: the ORCA program system, version 4.0 WIRES Comput. Molec. Sci. 2018 8(1), 1-6",
+            "@id": "https://doi.org/10.1002/wcms.1327",
+            "identifier": "https://doi.org/10.1002/wcms.1327",
+            "url": "https://doi.org/10.1002/wcms.1327"
+        },
+        {
+            "@type": "CreativeWork",
+            "name": "Neese, F.; Wennmohs, F.; Becker, U.; Riplinger, C. The ORCA quantum chemistry program package J. Chem. Phys. 2020 152(22), 224108",
+            "@id": "https://doi.org/10.1063/5.0004608",
+            "identifier": "https://doi.org/10.1063/5.0004608",
+            "url": "https://doi.org/10.1063/5.0004608"
+        },
+        {
+            "@type": "CreativeWork",
+            "name": "Neese, F. Software update: The ORCA program system\u2014Version 5.0 WIRES Comput. Molec. Sci. 2022 12(1), e1606",
+            "@id": "https://doi.org/10.1002/wcms.1606",
+            "identifier": "https://doi.org/10.1002/wcms.1606",
+            "url": "https://doi.org/10.1002/wcms.1606"
+        },
+        {
+            "@type": "CreativeWork",
+            "name": "Neese, F. Approximate second-order SCF convergence for spin unrestricted wavefunctions Chem. Phys. Lett. 2000 325(1-3), 93-98",
+            "@id": "https://doi.org/10.1016/s0009-2614(00)00662-x",
+            "identifier": "https://doi.org/10.1016/s0009-2614(00)00662-x",
+            "url": "https://doi.org/10.1016/s0009-2614(00)00662-x"
+        },
+        {
+            "@type": "CreativeWork",
+            "name": "C. Lee, W. Yang, R. G. Parr, \u201cDevelopment of the Colle-Salvetti correlation-energy formula into a functional of the electron density\u201d, Phys. Rev. B 1988, 37, 785\u2013789.",
+            "@id": "https://doi.org/10.1103/PhysRevB.37.785",
+            "identifier": "https://doi.org/10.1103/PhysRevB.37.785",
+            "url": "https://doi.org/10.1103/PhysRevB.37.785"
+        },
+        {
+            "@type": "CreativeWork",
+            "name": "B. Miehlich, A. Savin, H. Stoll, H. Preuss, \u201cResults obtained with the correlation energy density functionals of becke and Lee, Yang and Parr\u201d, Chem. Phys. Lett. 1989, 157, 200\u2013206.",
+            "@id": "https://doi.org/10.1016/0009-2614(89)87234-3",
+            "identifier": "https://doi.org/10.1016/0009-2614(89)87234-3",
+            "url": "https://doi.org/10.1016/0009-2614(89)87234-3"
+        },
+        {
+            "@type": "CreativeWork",
+            "name": "A. D. Becke, \u201cDensity-functional thermochemistry. III. The role of exact exchange\u201d, J. Chem. Phys. 1993, 98, 5648\u20135652.",
+            "@id": "https://doi.org/10.1063/1.464913",
+            "identifier": "https://doi.org/10.1063/1.464913",
+            "url": "https://doi.org/10.1063/1.464913"
+        },
+        {
+            "@type": "CreativeWork",
+            "name": "S. Grimme, J. Antony, S. Ehrlich, H. Krieg, \u201cA consistent and accurate ab initio parametrization of density functional dispersion correction (DFT-D) for the 94 elements H-Pu\u201d, J. Chem. Phys. 2010, 132, 154104.",
+            "@id": "https://doi.org/10.1063/1.3382344",
+            "identifier": "https://doi.org/10.1063/1.3382344",
+            "url": "https://doi.org/10.1063/1.3382344"
+        },
+        {
+            "@type": "CreativeWork",
+            "name": "S. Grimme, S. Ehrlich, L. Goerigk, \u201cEffect of the damping function in dispersion corrected density functional theory\u201d, J. Comput. Chem. 2011, 32, 1456\u20131465.",
+            "@id": "https://doi.org/10.1002/jcc.21759",
+            "identifier": "https://doi.org/10.1002/jcc.21759",
+            "url": "https://doi.org/10.1002/jcc.21759"
+        },
+        {
+            "@type": "CreativeWork",
+            "name": "B. M. Axilrod, E. Teller, \u201cInteraction of the van der Waals Type Between Three Atoms\u201d, J. Chem. Phys. 1943, 11, 299\u2013300.",
+            "@id": "https://doi.org/10.1063/1.1723844",
+            "identifier": "https://doi.org/10.1063/1.1723844",
+            "url": "https://doi.org/10.1063/1.1723844"
+        },
+        {
+            "@type": "CreativeWork",
+            "name": "Y. Muto, \u201cForce between nonpolar molecules\u201d, Proc. Phys.-Math. Soc. Jpn. 1943, 17, 629\u2013631."
+        },
+        {
+            "@type": "CreativeWork",
+            "name": "F. Neese, F.Wennmohs, A. Hansen, U. Becker, \u201cEfficient, approximate and parallel Hartree\u2013Fock and hybrid DFT calculations. A \u2018chain-of-spheres\u2019 algorithm for the Hartree\u2013Fock exchange\u201d, Chem. Phys. 2009, 356, 98\u2013109.",
+            "@id": "https://doi.org/10.1016/j.chemphys.2008.10.036",
+            "identifier": "https://doi.org/10.1016/j.chemphys.2008.10.036",
+            "url": "https://doi.org/10.1016/j.chemphys.2008.10.036"
+        },
+        {
+            "@type": "CreativeWork",
+            "name": "F. Weigend, R. Ahlrichs, \u201cBalanced basis sets of split valence, triple zeta valence and quadruple zeta valence quality for H to Rn: Design and assessment of accuracy\u201d, Phys. Chem. Chem. Phys. 2005, 7, 3297\u20133305.",
+            "@id": "https://doi.org/10.1039/B508541A",
+            "identifier": "https://doi.org/10.1039/B508541A",
+            "url": "https://doi.org/10.1039/B508541A"
+        },
+        {
+            "@type": "CreativeWork",
+            "name": "J. Zheng, X. Xu, D. Truhlar, \u201cMinimally augmented Karlsruhe basis sets\u201d, Theor. Chem. Acc. 2011, 128, 295\u2013305.",
+            "@id": "https://doi.org/10.1007/s00214-010-0846-z",
+            "identifier": "https://doi.org/10.1007/s00214-010-0846-z",
+            "url": "https://doi.org/10.1007/s00214-010-0846-z"
+        },
+        {
+            "@type": "CreativeWork",
+            "name": "K. A. Peterson, D. Figgen, E. Goll, H. Stoll, M. Dolg, \u201cSystematically convergent basis sets with relativistic pseudopotentials. II. Small-core pseudopotentials and correlation consistent basis sets for the post-d group 16\u201318 elements\u201d, J. Chem. Phys. 2003, 119, 11113\u201311123.",
+            "@id": "https://doi.org/10.1063/1.1622924",
+            "identifier": "https://doi.org/10.1063/1.1622924",
+            "url": "https://doi.org/10.1063/1.1622924"
+        },
+        {
+            "@type": "CreativeWork",
+            "name": "K. A. Peterson, B. C. Shepler, D. Figgen, H. Stoll, \u201cOn the Spectroscopic and Thermochemical Properties of ClO, BrO, IO, and Their Anions\u201d, J. Phys. Chem. A 2006, 110, 13877\u201313883.",
+            "@id": "https://doi.org/10.1021/jp065887l",
+            "identifier": "https://doi.org/10.1021/jp065887l",
+            "url": "https://doi.org/10.1021/jp065887l"
+        },
+        {
+            "@type": "CreativeWork",
+            "name": "L. Visscher, K. Dyall, \u201cDIRAC\u2013FOCK ATOMIC ELECTRONIC STRUCTURE CALCULATIONS USING DIFFERENT NUCLEAR CHARGE DISTRIBUTIONS\u201d, At. Data Nucl. Data Tables 1997, 67, 207\u2013224.",
+            "@id": "https://doi.org/10.1006/adnd.1997.0751",
+            "identifier": "https://doi.org/10.1006/adnd.1997.0751",
+            "url": "https://doi.org/10.1006/adnd.1997.0751"
+        },
+        {
+            "@type": "CreativeWork",
+            "name": "F. Neese, A. Wolf, T. Fleig, M. Reiher, B. A. Hess, \u201cCalculation of electric-field gradients based on higher-order generalized Douglas\u2013Kroll transformations\u201d, J. Chem. Phys. 2005, 122, 204107.",
+            "@id": "https://doi.org/10.1063/1.1904589",
+            "identifier": "https://doi.org/10.1063/1.1904589",
+            "url": "https://doi.org/10.1063/1.1904589"
+        },
+        {
+            "@type": "CreativeWork",
+            "name": "D. Peng, N. Middendorf, F. Weigend, M. Reiher, \u201cAn efficient implementation of two-component relativistic exact-decoupling methods for large molecules\u201d, J. Chem. Phys. 2013, 138, 184105.",
+            "@id": "https://doi.org/10.1063/1.4803693",
+            "identifier": "https://doi.org/10.1063/1.4803693",
+            "url": "https://doi.org/10.1063/1.4803693"
+        },
+        {
+            "@type": "CreativeWork",
+            "name": "Y. J. Franzke, F. Mack, F.Weigend, \u201cNMR Indirect Spin\u2013Spin Coupling Constants in a Modern Quasi-Relativistic Density Functional Framework\u201d, J. Chem. Theory Comput. 2021, 17, 3974\u20133994.",
+            "@id": "https://doi.org/10.1021/acs.jctc.1c00167",
+            "identifier": "https://doi.org/10.1021/acs.jctc.1c00167",
+            "url": "https://doi.org/10.1021/acs.jctc.1c00167"
+        }
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "compiled_NQCC_Website_data.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 11684,
+            "@id": "https://doi.org/10.25625/YFXH1H/MJX7O3",
+            "identifier": "https://doi.org/10.25625/YFXH1H/MJX7O3",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272216"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "nonrel.inp",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 217,
+            "@id": "https://doi.org/10.25625/YFXH1H/5PGMMN",
+            "identifier": "https://doi.org/10.25625/YFXH1H/5PGMMN",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272304"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "rel.inp",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 271,
+            "@id": "https://doi.org/10.25625/YFXH1H/WZJDY2",
+            "identifier": "https://doi.org/10.25625/YFXH1H/WZJDY2",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272322"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Structures.inp",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 233,
+            "@id": "https://doi.org/10.25625/YFXH1H/JAC07F",
+            "identifier": "https://doi.org/10.25625/YFXH1H/JAC07F",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272340"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2345_Tetrafluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 77713,
+            "@id": "https://doi.org/10.25625/YFXH1H/YA9QJS",
+            "identifier": "https://doi.org/10.25625/YFXH1H/YA9QJS",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272363"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2346_Tetrafluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 77712,
+            "@id": "https://doi.org/10.25625/YFXH1H/FPNX1X",
+            "identifier": "https://doi.org/10.25625/YFXH1H/FPNX1X",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272247"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "234_Trifluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 77058,
+            "@id": "https://doi.org/10.25625/YFXH1H/BHU7TJ",
+            "identifier": "https://doi.org/10.25625/YFXH1H/BHU7TJ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272319"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2356_Tetrafluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 77712,
+            "@id": "https://doi.org/10.25625/YFXH1H/IKTNH7",
+            "identifier": "https://doi.org/10.25625/YFXH1H/IKTNH7",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272287"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "235_Trifluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 77197,
+            "@id": "https://doi.org/10.25625/YFXH1H/SGCS7C",
+            "identifier": "https://doi.org/10.25625/YFXH1H/SGCS7C",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272323"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "236_Trifluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 77226,
+            "@id": "https://doi.org/10.25625/YFXH1H/USJHWH",
+            "identifier": "https://doi.org/10.25625/YFXH1H/USJHWH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272277"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "23_Difluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 76305,
+            "@id": "https://doi.org/10.25625/YFXH1H/WNSOQL",
+            "identifier": "https://doi.org/10.25625/YFXH1H/WNSOQL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272236"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "245_Trifluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 77032,
+            "@id": "https://doi.org/10.25625/YFXH1H/EBK54X",
+            "identifier": "https://doi.org/10.25625/YFXH1H/EBK54X",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272353"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "246_Trifluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 77227,
+            "@id": "https://doi.org/10.25625/YFXH1H/4VBC9X",
+            "identifier": "https://doi.org/10.25625/YFXH1H/4VBC9X",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272350"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "24_Difluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 76306,
+            "@id": "https://doi.org/10.25625/YFXH1H/5RCXOF",
+            "identifier": "https://doi.org/10.25625/YFXH1H/5RCXOF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272225"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "25_Difluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 76306,
+            "@id": "https://doi.org/10.25625/YFXH1H/PXLULI",
+            "identifier": "https://doi.org/10.25625/YFXH1H/PXLULI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272243"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "26_Difluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 76139,
+            "@id": "https://doi.org/10.25625/YFXH1H/ZE7XNU",
+            "identifier": "https://doi.org/10.25625/YFXH1H/ZE7XNU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272249"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2_Fluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 75560,
+            "@id": "https://doi.org/10.25625/YFXH1H/Y1Q4X2",
+            "identifier": "https://doi.org/10.25625/YFXH1H/Y1Q4X2",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272263"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2_Iodopropane.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 71939,
+            "@id": "https://doi.org/10.25625/YFXH1H/GRONIK",
+            "identifier": "https://doi.org/10.25625/YFXH1H/GRONIK",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272311"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "345_Trifluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 77060,
+            "@id": "https://doi.org/10.25625/YFXH1H/U9YJTT",
+            "identifier": "https://doi.org/10.25625/YFXH1H/U9YJTT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272307"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "34_Difluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 76417,
+            "@id": "https://doi.org/10.25625/YFXH1H/UTHGMQ",
+            "identifier": "https://doi.org/10.25625/YFXH1H/UTHGMQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272366"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "35_Difluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 76419,
+            "@id": "https://doi.org/10.25625/YFXH1H/5G2UOI",
+            "identifier": "https://doi.org/10.25625/YFXH1H/5G2UOI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272219"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "3_Fluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 75653,
+            "@id": "https://doi.org/10.25625/YFXH1H/Q20P0E",
+            "identifier": "https://doi.org/10.25625/YFXH1H/Q20P0E",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272341"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "4_Fluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 75795,
+            "@id": "https://doi.org/10.25625/YFXH1H/ZKHTGX",
+            "identifier": "https://doi.org/10.25625/YFXH1H/ZKHTGX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272343"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Carbononitridic_iodide.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 62633,
+            "@id": "https://doi.org/10.25625/YFXH1H/D0EDRS",
+            "identifier": "https://doi.org/10.25625/YFXH1H/D0EDRS",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272273"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Chloroiodomethane.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 65155,
+            "@id": "https://doi.org/10.25625/YFXH1H/VBHE2Y",
+            "identifier": "https://doi.org/10.25625/YFXH1H/VBHE2Y",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272239"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Diiodomethane.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 67079,
+            "@id": "https://doi.org/10.25625/YFXH1H/8WDNTK",
+            "identifier": "https://doi.org/10.25625/YFXH1H/8WDNTK",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272291"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "g_Iodmethylmethylether.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 70012,
+            "@id": "https://doi.org/10.25625/YFXH1H/16CARB",
+            "identifier": "https://doi.org/10.25625/YFXH1H/16CARB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272297"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Hydrogen_iodide.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 59918,
+            "@id": "https://doi.org/10.25625/YFXH1H/UVPAEG",
+            "identifier": "https://doi.org/10.25625/YFXH1H/UVPAEG",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272328"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Hypoiodous_acid.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 61969,
+            "@id": "https://doi.org/10.25625/YFXH1H/SRCPZU",
+            "identifier": "https://doi.org/10.25625/YFXH1H/SRCPZU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272274"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Iodine.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 62717,
+            "@id": "https://doi.org/10.25625/YFXH1H/GBEX3Z",
+            "identifier": "https://doi.org/10.25625/YFXH1H/GBEX3Z",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272244"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Iodine_azide.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 64359,
+            "@id": "https://doi.org/10.25625/YFXH1H/O5GZ3E",
+            "identifier": "https://doi.org/10.25625/YFXH1H/O5GZ3E",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272268"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Iodine_dioxide.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 68966,
+            "@id": "https://doi.org/10.25625/YFXH1H/GUBERH",
+            "identifier": "https://doi.org/10.25625/YFXH1H/GUBERH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272309"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Iodine_monofluoride.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 60713,
+            "@id": "https://doi.org/10.25625/YFXH1H/AMNKPE",
+            "identifier": "https://doi.org/10.25625/YFXH1H/AMNKPE",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272252"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Iodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 74865,
+            "@id": "https://doi.org/10.25625/YFXH1H/LMYFQE",
+            "identifier": "https://doi.org/10.25625/YFXH1H/LMYFQE",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272259"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Iodocyanoacetylene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 66270,
+            "@id": "https://doi.org/10.25625/YFXH1H/V1SEOW",
+            "identifier": "https://doi.org/10.25625/YFXH1H/V1SEOW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272288"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Iodoethane.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 67943,
+            "@id": "https://doi.org/10.25625/YFXH1H/FAIFZJ",
+            "identifier": "https://doi.org/10.25625/YFXH1H/FAIFZJ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272226"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Iodoethyne.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 63659,
+            "@id": "https://doi.org/10.25625/YFXH1H/BNHYTT",
+            "identifier": "https://doi.org/10.25625/YFXH1H/BNHYTT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272348"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Iodomethane.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 63950,
+            "@id": "https://doi.org/10.25625/YFXH1H/UUXLFU",
+            "identifier": "https://doi.org/10.25625/YFXH1H/UUXLFU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272217"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Iodomethyl_radical.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 69503,
+            "@id": "https://doi.org/10.25625/YFXH1H/UMWEIR",
+            "identifier": "https://doi.org/10.25625/YFXH1H/UMWEIR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272267"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Iodotrimethylsilane.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 76334,
+            "@id": "https://doi.org/10.25625/YFXH1H/JPUKUS",
+            "identifier": "https://doi.org/10.25625/YFXH1H/JPUKUS",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272262"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Pentafluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 78064,
+            "@id": "https://doi.org/10.25625/YFXH1H/6NRRFC",
+            "identifier": "https://doi.org/10.25625/YFXH1H/6NRRFC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272237"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Vinyl_iodide.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 65762,
+            "@id": "https://doi.org/10.25625/YFXH1H/HO5YTI",
+            "identifier": "https://doi.org/10.25625/YFXH1H/HO5YTI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272359"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2345_Tetrafluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 79447,
+            "@id": "https://doi.org/10.25625/YFXH1H/B1EHE7",
+            "identifier": "https://doi.org/10.25625/YFXH1H/B1EHE7",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272232"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2346_Tetrafluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 79447,
+            "@id": "https://doi.org/10.25625/YFXH1H/ZWARLR",
+            "identifier": "https://doi.org/10.25625/YFXH1H/ZWARLR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272360"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "234_Trifluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 78795,
+            "@id": "https://doi.org/10.25625/YFXH1H/VH48JW",
+            "identifier": "https://doi.org/10.25625/YFXH1H/VH48JW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272241"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2356_Tetrafluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 79525,
+            "@id": "https://doi.org/10.25625/YFXH1H/Y2YZAF",
+            "identifier": "https://doi.org/10.25625/YFXH1H/Y2YZAF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272221"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "235_Trifluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 78960,
+            "@id": "https://doi.org/10.25625/YFXH1H/TZCVTG",
+            "identifier": "https://doi.org/10.25625/YFXH1H/TZCVTG",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272293"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "236_Trifluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 78960,
+            "@id": "https://doi.org/10.25625/YFXH1H/OXCVK1",
+            "identifier": "https://doi.org/10.25625/YFXH1H/OXCVK1",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272325"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "23_Difluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 78345,
+            "@id": "https://doi.org/10.25625/YFXH1H/UIFN1E",
+            "identifier": "https://doi.org/10.25625/YFXH1H/UIFN1E",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272333"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "245_Trifluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 78960,
+            "@id": "https://doi.org/10.25625/YFXH1H/QN9N5T",
+            "identifier": "https://doi.org/10.25625/YFXH1H/QN9N5T",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272318"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "246_Trifluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 78960,
+            "@id": "https://doi.org/10.25625/YFXH1H/D15EKG",
+            "identifier": "https://doi.org/10.25625/YFXH1H/D15EKG",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272316"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "24_Difluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 78344,
+            "@id": "https://doi.org/10.25625/YFXH1H/Q8PES7",
+            "identifier": "https://doi.org/10.25625/YFXH1H/Q8PES7",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272314"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "25_Difluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 78320,
+            "@id": "https://doi.org/10.25625/YFXH1H/HP3DZC",
+            "identifier": "https://doi.org/10.25625/YFXH1H/HP3DZC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272356"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "26_Difluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 78320,
+            "@id": "https://doi.org/10.25625/YFXH1H/QR6VM1",
+            "identifier": "https://doi.org/10.25625/YFXH1H/QR6VM1",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272349"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2_Fluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 77667,
+            "@id": "https://doi.org/10.25625/YFXH1H/Y4PBF6",
+            "identifier": "https://doi.org/10.25625/YFXH1H/Y4PBF6",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272306"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2_Iodopropane.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 73832,
+            "@id": "https://doi.org/10.25625/YFXH1H/0GGVQY",
+            "identifier": "https://doi.org/10.25625/YFXH1H/0GGVQY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272234"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "345_Trifluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 78786,
+            "@id": "https://doi.org/10.25625/YFXH1H/TN1P0O",
+            "identifier": "https://doi.org/10.25625/YFXH1H/TN1P0O",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272235"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "34_Difluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 78375,
+            "@id": "https://doi.org/10.25625/YFXH1H/M88CBZ",
+            "identifier": "https://doi.org/10.25625/YFXH1H/M88CBZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272294"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "35_Difluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 78375,
+            "@id": "https://doi.org/10.25625/YFXH1H/RRODWZ",
+            "identifier": "https://doi.org/10.25625/YFXH1H/RRODWZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272296"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "3_Fluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 77723,
+            "@id": "https://doi.org/10.25625/YFXH1H/FLLIUO",
+            "identifier": "https://doi.org/10.25625/YFXH1H/FLLIUO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272240"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "4_Fluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 77722,
+            "@id": "https://doi.org/10.25625/YFXH1H/IXHGYU",
+            "identifier": "https://doi.org/10.25625/YFXH1H/IXHGYU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272299"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Carbononitridic_iodide.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 64788,
+            "@id": "https://doi.org/10.25625/YFXH1H/XT49ZX",
+            "identifier": "https://doi.org/10.25625/YFXH1H/XT49ZX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272295"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Chloroiodomethane.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 67054,
+            "@id": "https://doi.org/10.25625/YFXH1H/KWPAP5",
+            "identifier": "https://doi.org/10.25625/YFXH1H/KWPAP5",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272290"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Diiodomethane.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 69045,
+            "@id": "https://doi.org/10.25625/YFXH1H/OCZR28",
+            "identifier": "https://doi.org/10.25625/YFXH1H/OCZR28",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272320"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "g_Iodmethylmethylether.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 71993,
+            "@id": "https://doi.org/10.25625/YFXH1H/QTK0DP",
+            "identifier": "https://doi.org/10.25625/YFXH1H/QTK0DP",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272276"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Hydrogen_iodide.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 61880,
+            "@id": "https://doi.org/10.25625/YFXH1H/1EPQTN",
+            "identifier": "https://doi.org/10.25625/YFXH1H/1EPQTN",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272337"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Hypoiodous_acid.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 63947,
+            "@id": "https://doi.org/10.25625/YFXH1H/C493IT",
+            "identifier": "https://doi.org/10.25625/YFXH1H/C493IT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272313"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Iodine.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 64586,
+            "@id": "https://doi.org/10.25625/YFXH1H/YOQNH0",
+            "identifier": "https://doi.org/10.25625/YFXH1H/YOQNH0",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272245"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Iodine_azide.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 66079,
+            "@id": "https://doi.org/10.25625/YFXH1H/B5UAS2",
+            "identifier": "https://doi.org/10.25625/YFXH1H/B5UAS2",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272272"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Iodine_dioxide.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 71205,
+            "@id": "https://doi.org/10.25625/YFXH1H/WJU3RH",
+            "identifier": "https://doi.org/10.25625/YFXH1H/WJU3RH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272301"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Iodine_monofluoride.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 62665,
+            "@id": "https://doi.org/10.25625/YFXH1H/ERSTLH",
+            "identifier": "https://doi.org/10.25625/YFXH1H/ERSTLH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272238"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Iodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 76841,
+            "@id": "https://doi.org/10.25625/YFXH1H/ONXKPN",
+            "identifier": "https://doi.org/10.25625/YFXH1H/ONXKPN",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272335"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Iodocyanoacetylene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 68119,
+            "@id": "https://doi.org/10.25625/YFXH1H/2JEM1W",
+            "identifier": "https://doi.org/10.25625/YFXH1H/2JEM1W",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272358"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Iodoethane.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 69902,
+            "@id": "https://doi.org/10.25625/YFXH1H/6GYBL7",
+            "identifier": "https://doi.org/10.25625/YFXH1H/6GYBL7",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272223"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Iodoethyne.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 65468,
+            "@id": "https://doi.org/10.25625/YFXH1H/VOASUR",
+            "identifier": "https://doi.org/10.25625/YFXH1H/VOASUR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272282"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Iodomethane.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 66010,
+            "@id": "https://doi.org/10.25625/YFXH1H/INTDSD",
+            "identifier": "https://doi.org/10.25625/YFXH1H/INTDSD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272218"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Iodomethyl_radical.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 71577,
+            "@id": "https://doi.org/10.25625/YFXH1H/JMS0JF",
+            "identifier": "https://doi.org/10.25625/YFXH1H/JMS0JF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272329"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Iodotrimethylsilane.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 78157,
+            "@id": "https://doi.org/10.25625/YFXH1H/GNSEDL",
+            "identifier": "https://doi.org/10.25625/YFXH1H/GNSEDL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272345"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Pentafluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 79880,
+            "@id": "https://doi.org/10.25625/YFXH1H/JCUIQ3",
+            "identifier": "https://doi.org/10.25625/YFXH1H/JCUIQ3",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272367"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Vinyl_iodide.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 67627,
+            "@id": "https://doi.org/10.25625/YFXH1H/YJJHZW",
+            "identifier": "https://doi.org/10.25625/YFXH1H/YJJHZW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272280"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2345_Tetrafluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 969629,
+            "@id": "https://doi.org/10.25625/YFXH1H/BVZCJH",
+            "identifier": "https://doi.org/10.25625/YFXH1H/BVZCJH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272344"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2346_Tetrafluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 430735,
+            "@id": "https://doi.org/10.25625/YFXH1H/9XB8LA",
+            "identifier": "https://doi.org/10.25625/YFXH1H/9XB8LA",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272300"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "234_Trifluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 587221,
+            "@id": "https://doi.org/10.25625/YFXH1H/3Q0NTE",
+            "identifier": "https://doi.org/10.25625/YFXH1H/3Q0NTE",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272214"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2356_Tetrafluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 335737,
+            "@id": "https://doi.org/10.25625/YFXH1H/C1PCBN",
+            "identifier": "https://doi.org/10.25625/YFXH1H/C1PCBN",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272298"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "235_Trifluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 334104,
+            "@id": "https://doi.org/10.25625/YFXH1H/X06W7J",
+            "identifier": "https://doi.org/10.25625/YFXH1H/X06W7J",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272352"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "236_Trifluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 428730,
+            "@id": "https://doi.org/10.25625/YFXH1H/2UKW2S",
+            "identifier": "https://doi.org/10.25625/YFXH1H/2UKW2S",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272275"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "23_Difluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 490285,
+            "@id": "https://doi.org/10.25625/YFXH1H/WY5PPL",
+            "identifier": "https://doi.org/10.25625/YFXH1H/WY5PPL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272312"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "245_Trifluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 334290,
+            "@id": "https://doi.org/10.25625/YFXH1H/BQIXXV",
+            "identifier": "https://doi.org/10.25625/YFXH1H/BQIXXV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272229"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "246_Trifluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 713566,
+            "@id": "https://doi.org/10.25625/YFXH1H/B32WDD",
+            "identifier": "https://doi.org/10.25625/YFXH1H/B32WDD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272264"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "24_Difluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 490172,
+            "@id": "https://doi.org/10.25625/YFXH1H/5JNAZR",
+            "identifier": "https://doi.org/10.25625/YFXH1H/5JNAZR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272364"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "25_Difluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 332046,
+            "@id": "https://doi.org/10.25625/YFXH1H/VPSCDU",
+            "identifier": "https://doi.org/10.25625/YFXH1H/VPSCDU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272286"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "26_Difluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 363128,
+            "@id": "https://doi.org/10.25625/YFXH1H/SHJJUT",
+            "identifier": "https://doi.org/10.25625/YFXH1H/SHJJUT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272331"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2_Fluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 392850,
+            "@id": "https://doi.org/10.25625/YFXH1H/SGSCKD",
+            "identifier": "https://doi.org/10.25625/YFXH1H/SGSCKD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272220"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2_Iodopropane.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 155782,
+            "@id": "https://doi.org/10.25625/YFXH1H/3PM9NX",
+            "identifier": "https://doi.org/10.25625/YFXH1H/3PM9NX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272346"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "345_Trifluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 429025,
+            "@id": "https://doi.org/10.25625/YFXH1H/GYQPPW",
+            "identifier": "https://doi.org/10.25625/YFXH1H/GYQPPW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272284"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "34_Difluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 331891,
+            "@id": "https://doi.org/10.25625/YFXH1H/KRWHFC",
+            "identifier": "https://doi.org/10.25625/YFXH1H/KRWHFC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272355"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "35_Difluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 458282,
+            "@id": "https://doi.org/10.25625/YFXH1H/KLLKH8",
+            "identifier": "https://doi.org/10.25625/YFXH1H/KLLKH8",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272351"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "3_Fluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 424751,
+            "@id": "https://doi.org/10.25625/YFXH1H/P7FOLC",
+            "identifier": "https://doi.org/10.25625/YFXH1H/P7FOLC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272369"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "4_Fluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 329943,
+            "@id": "https://doi.org/10.25625/YFXH1H/H6GT99",
+            "identifier": "https://doi.org/10.25625/YFXH1H/H6GT99",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272361"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Carbononitridic_iodide.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 118884,
+            "@id": "https://doi.org/10.25625/YFXH1H/X22PFG",
+            "identifier": "https://doi.org/10.25625/YFXH1H/X22PFG",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272365"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Chloroiodomethane.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 126259,
+            "@id": "https://doi.org/10.25625/YFXH1H/HZTEBN",
+            "identifier": "https://doi.org/10.25625/YFXH1H/HZTEBN",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272270"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Diiodomethane.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 126327,
+            "@id": "https://doi.org/10.25625/YFXH1H/CMVOSN",
+            "identifier": "https://doi.org/10.25625/YFXH1H/CMVOSN",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272250"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "g_Iodmethylmethylether.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 145838,
+            "@id": "https://doi.org/10.25625/YFXH1H/HPI6XG",
+            "identifier": "https://doi.org/10.25625/YFXH1H/HPI6XG",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272215"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Hydrogen_iodide.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 109662,
+            "@id": "https://doi.org/10.25625/YFXH1H/FYULBK",
+            "identifier": "https://doi.org/10.25625/YFXH1H/FYULBK",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272253"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Hypoiodous_acid.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 116324,
+            "@id": "https://doi.org/10.25625/YFXH1H/QDHLVC",
+            "identifier": "https://doi.org/10.25625/YFXH1H/QDHLVC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272338"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Iodine.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 111894,
+            "@id": "https://doi.org/10.25625/YFXH1H/VALHA0",
+            "identifier": "https://doi.org/10.25625/YFXH1H/VALHA0",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272256"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Iodine_azide.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 123464,
+            "@id": "https://doi.org/10.25625/YFXH1H/TIDPFR",
+            "identifier": "https://doi.org/10.25625/YFXH1H/TIDPFR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272336"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Iodine_dioxide.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 129396,
+            "@id": "https://doi.org/10.25625/YFXH1H/29WPMZ",
+            "identifier": "https://doi.org/10.25625/YFXH1H/29WPMZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272334"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Iodine_monofluoride.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 112104,
+            "@id": "https://doi.org/10.25625/YFXH1H/YYEGAW",
+            "identifier": "https://doi.org/10.25625/YFXH1H/YYEGAW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272224"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Iodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 168030,
+            "@id": "https://doi.org/10.25625/YFXH1H/D2ZITT",
+            "identifier": "https://doi.org/10.25625/YFXH1H/D2ZITT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272321"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Iodocyanoacetylene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 129793,
+            "@id": "https://doi.org/10.25625/YFXH1H/XGAD37",
+            "identifier": "https://doi.org/10.25625/YFXH1H/XGAD37",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272279"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Iodoethane.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 138321,
+            "@id": "https://doi.org/10.25625/YFXH1H/LZEUE3",
+            "identifier": "https://doi.org/10.25625/YFXH1H/LZEUE3",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272222"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Iodoethyne.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 121888,
+            "@id": "https://doi.org/10.25625/YFXH1H/G6UW8T",
+            "identifier": "https://doi.org/10.25625/YFXH1H/G6UW8T",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272326"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Iodomethane.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 123456,
+            "@id": "https://doi.org/10.25625/YFXH1H/LB8BKY",
+            "identifier": "https://doi.org/10.25625/YFXH1H/LB8BKY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272305"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Iodomethyl_radical.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 129722,
+            "@id": "https://doi.org/10.25625/YFXH1H/P81LRM",
+            "identifier": "https://doi.org/10.25625/YFXH1H/P81LRM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272339"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Iodotrimethylsilane.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 175584,
+            "@id": "https://doi.org/10.25625/YFXH1H/GGSKOV",
+            "identifier": "https://doi.org/10.25625/YFXH1H/GGSKOV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272231"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Pentafluoroiodobenzene.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 432870,
+            "@id": "https://doi.org/10.25625/YFXH1H/OJZXCV",
+            "identifier": "https://doi.org/10.25625/YFXH1H/OJZXCV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272330"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Vinyl_iodide.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 129385,
+            "@id": "https://doi.org/10.25625/YFXH1H/QJUMIF",
+            "identifier": "https://doi.org/10.25625/YFXH1H/QJUMIF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272292"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2345_Tetrafluoroiodobenzene.xyz",
+            "encodingFormat": "chemical/x-xyz",
+            "contentSize": 977,
+            "@id": "https://doi.org/10.25625/YFXH1H/A4CXMP",
+            "identifier": "https://doi.org/10.25625/YFXH1H/A4CXMP",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272278"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2346_Tetrafluoroiodobenzene.xyz",
+            "encodingFormat": "chemical/x-xyz",
+            "contentSize": 977,
+            "@id": "https://doi.org/10.25625/YFXH1H/7RHEC8",
+            "identifier": "https://doi.org/10.25625/YFXH1H/7RHEC8",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272260"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "234_Trifluoroiodobenzene.xyz",
+            "encodingFormat": "chemical/x-xyz",
+            "contentSize": 974,
+            "@id": "https://doi.org/10.25625/YFXH1H/ADZGJO",
+            "identifier": "https://doi.org/10.25625/YFXH1H/ADZGJO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272283"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2356_Tetrafluoroiodobenzene.xyz",
+            "encodingFormat": "chemical/x-xyz",
+            "contentSize": 977,
+            "@id": "https://doi.org/10.25625/YFXH1H/KINPGI",
+            "identifier": "https://doi.org/10.25625/YFXH1H/KINPGI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272303"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "235_Trifluoroiodobenzene.xyz",
+            "encodingFormat": "chemical/x-xyz",
+            "contentSize": 974,
+            "@id": "https://doi.org/10.25625/YFXH1H/S7GMHY",
+            "identifier": "https://doi.org/10.25625/YFXH1H/S7GMHY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272257"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "236_Trifluoroiodobenzene.xyz",
+            "encodingFormat": "chemical/x-xyz",
+            "contentSize": 974,
+            "@id": "https://doi.org/10.25625/YFXH1H/QYIFOC",
+            "identifier": "https://doi.org/10.25625/YFXH1H/QYIFOC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272248"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "23_Difluoroiodobenzene.xyz",
+            "encodingFormat": "chemical/x-xyz",
+            "contentSize": 972,
+            "@id": "https://doi.org/10.25625/YFXH1H/L9XLSC",
+            "identifier": "https://doi.org/10.25625/YFXH1H/L9XLSC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272315"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "245_Trifluoroiodobenzene.xyz",
+            "encodingFormat": "chemical/x-xyz",
+            "contentSize": 974,
+            "@id": "https://doi.org/10.25625/YFXH1H/9WRIVT",
+            "identifier": "https://doi.org/10.25625/YFXH1H/9WRIVT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272254"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "246_Trifluoroiodobenzene.xyz",
+            "encodingFormat": "chemical/x-xyz",
+            "contentSize": 974,
+            "@id": "https://doi.org/10.25625/YFXH1H/6YSCC6",
+            "identifier": "https://doi.org/10.25625/YFXH1H/6YSCC6",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272251"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "24_Difluoroiodobenzene.xyz",
+            "encodingFormat": "chemical/x-xyz",
+            "contentSize": 972,
+            "@id": "https://doi.org/10.25625/YFXH1H/TVRWRG",
+            "identifier": "https://doi.org/10.25625/YFXH1H/TVRWRG",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272324"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "25_Difluoroiodobenzene.xyz",
+            "encodingFormat": "chemical/x-xyz",
+            "contentSize": 972,
+            "@id": "https://doi.org/10.25625/YFXH1H/WPSEQ1",
+            "identifier": "https://doi.org/10.25625/YFXH1H/WPSEQ1",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272310"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "26_Difluoroiodobenzene.xyz",
+            "encodingFormat": "chemical/x-xyz",
+            "contentSize": 972,
+            "@id": "https://doi.org/10.25625/YFXH1H/VQT7MX",
+            "identifier": "https://doi.org/10.25625/YFXH1H/VQT7MX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272317"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2_Fluoroiodobenzene.xyz",
+            "encodingFormat": "chemical/x-xyz",
+            "contentSize": 969,
+            "@id": "https://doi.org/10.25625/YFXH1H/ZHJUFN",
+            "identifier": "https://doi.org/10.25625/YFXH1H/ZHJUFN",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272347"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2_Iodopropane.xyz",
+            "encodingFormat": "chemical/x-xyz",
+            "contentSize": 888,
+            "@id": "https://doi.org/10.25625/YFXH1H/OSWRMO",
+            "identifier": "https://doi.org/10.25625/YFXH1H/OSWRMO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272362"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "345_Trifluoroiodobenzene.xyz",
+            "encodingFormat": "chemical/x-xyz",
+            "contentSize": 974,
+            "@id": "https://doi.org/10.25625/YFXH1H/JGE3QC",
+            "identifier": "https://doi.org/10.25625/YFXH1H/JGE3QC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272285"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "34_Difluoroiodobenzene.xyz",
+            "encodingFormat": "chemical/x-xyz",
+            "contentSize": 972,
+            "@id": "https://doi.org/10.25625/YFXH1H/741BWU",
+            "identifier": "https://doi.org/10.25625/YFXH1H/741BWU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272258"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "35_Difluoroiodobenzene.xyz",
+            "encodingFormat": "chemical/x-xyz",
+            "contentSize": 972,
+            "@id": "https://doi.org/10.25625/YFXH1H/GNTZD9",
+            "identifier": "https://doi.org/10.25625/YFXH1H/GNTZD9",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272233"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "3_Fluoroiodobenzene.xyz",
+            "encodingFormat": "chemical/x-xyz",
+            "contentSize": 969,
+            "@id": "https://doi.org/10.25625/YFXH1H/JAYFCL",
+            "identifier": "https://doi.org/10.25625/YFXH1H/JAYFCL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272281"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "4_Fluoroiodobenzene.xyz",
+            "encodingFormat": "chemical/x-xyz",
+            "contentSize": 969,
+            "@id": "https://doi.org/10.25625/YFXH1H/YYPF42",
+            "identifier": "https://doi.org/10.25625/YFXH1H/YYPF42",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272246"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Carbononitridic_iodide.xyz",
+            "encodingFormat": "chemical/x-xyz",
+            "contentSize": 296,
+            "@id": "https://doi.org/10.25625/YFXH1H/AQSCYL",
+            "identifier": "https://doi.org/10.25625/YFXH1H/AQSCYL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272230"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Chloroiodomethane.xyz",
+            "encodingFormat": "chemical/x-xyz",
+            "contentSize": 441,
+            "@id": "https://doi.org/10.25625/YFXH1H/XWPGZ5",
+            "identifier": "https://doi.org/10.25625/YFXH1H/XWPGZ5",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272266"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Diiodomethane.xyz",
+            "encodingFormat": "chemical/x-xyz",
+            "contentSize": 437,
+            "@id": "https://doi.org/10.25625/YFXH1H/LOJDKQ",
+            "identifier": "https://doi.org/10.25625/YFXH1H/LOJDKQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272227"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "g_Iodmethylmethylether.xyz",
+            "encodingFormat": "chemical/x-xyz",
+            "contentSize": 746,
+            "@id": "https://doi.org/10.25625/YFXH1H/XEHR02",
+            "identifier": "https://doi.org/10.25625/YFXH1H/XEHR02",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272354"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Hydrogen_iodide.xyz",
+            "encodingFormat": "chemical/x-xyz",
+            "contentSize": 214,
+            "@id": "https://doi.org/10.25625/YFXH1H/7MSCIE",
+            "identifier": "https://doi.org/10.25625/YFXH1H/7MSCIE",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272357"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Hypoiodous_acid.xyz",
+            "encodingFormat": "chemical/x-xyz",
+            "contentSize": 289,
+            "@id": "https://doi.org/10.25625/YFXH1H/VV6DLN",
+            "identifier": "https://doi.org/10.25625/YFXH1H/VV6DLN",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272327"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Iodine.xyz",
+            "encodingFormat": "chemical/x-xyz",
+            "contentSize": 205,
+            "@id": "https://doi.org/10.25625/YFXH1H/O9AGYN",
+            "identifier": "https://doi.org/10.25625/YFXH1H/O9AGYN",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272368"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Iodine_azide.xyz",
+            "encodingFormat": "chemical/x-xyz",
+            "contentSize": 361,
+            "@id": "https://doi.org/10.25625/YFXH1H/F0BANC",
+            "identifier": "https://doi.org/10.25625/YFXH1H/F0BANC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272269"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Iodine_dioxide.xyz",
+            "encodingFormat": "chemical/x-xyz",
+            "contentSize": 288,
+            "@id": "https://doi.org/10.25625/YFXH1H/O5PNY7",
+            "identifier": "https://doi.org/10.25625/YFXH1H/O5PNY7",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272261"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Iodine_monofluoride.xyz",
+            "encodingFormat": "chemical/x-xyz",
+            "contentSize": 218,
+            "@id": "https://doi.org/10.25625/YFXH1H/MS7NWR",
+            "identifier": "https://doi.org/10.25625/YFXH1H/MS7NWR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272302"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Iodobenzene.xyz",
+            "encodingFormat": "chemical/x-xyz",
+            "contentSize": 961,
+            "@id": "https://doi.org/10.25625/YFXH1H/P2AIHI",
+            "identifier": "https://doi.org/10.25625/YFXH1H/P2AIHI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272308"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Iodocyanoacetylene.xyz",
+            "encodingFormat": "chemical/x-xyz",
+            "contentSize": 442,
+            "@id": "https://doi.org/10.25625/YFXH1H/LDII5S",
+            "identifier": "https://doi.org/10.25625/YFXH1H/LDII5S",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272271"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Iodoethane.xyz",
+            "encodingFormat": "chemical/x-xyz",
+            "contentSize": 659,
+            "@id": "https://doi.org/10.25625/YFXH1H/8EFHUG",
+            "identifier": "https://doi.org/10.25625/YFXH1H/8EFHUG",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272342"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Iodoethyne.xyz",
+            "encodingFormat": "chemical/x-xyz",
+            "contentSize": 359,
+            "@id": "https://doi.org/10.25625/YFXH1H/5OGETW",
+            "identifier": "https://doi.org/10.25625/YFXH1H/5OGETW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272228"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Iodomethane.xyz",
+            "encodingFormat": "chemical/x-xyz",
+            "contentSize": 435,
+            "@id": "https://doi.org/10.25625/YFXH1H/SLQRUJ",
+            "identifier": "https://doi.org/10.25625/YFXH1H/SLQRUJ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272332"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Iodomethyl_radical.xyz",
+            "encodingFormat": "chemical/x-xyz",
+            "contentSize": 367,
+            "@id": "https://doi.org/10.25625/YFXH1H/UXEAFH",
+            "identifier": "https://doi.org/10.25625/YFXH1H/UXEAFH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272242"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Iodotrimethylsilane.xyz",
+            "encodingFormat": "chemical/x-xyz",
+            "contentSize": 1119,
+            "@id": "https://doi.org/10.25625/YFXH1H/SI7N25",
+            "identifier": "https://doi.org/10.25625/YFXH1H/SI7N25",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272255"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Pentafluoroiodobenzene.xyz",
+            "encodingFormat": "chemical/x-xyz",
+            "contentSize": 973,
+            "@id": "https://doi.org/10.25625/YFXH1H/D0XRTM",
+            "identifier": "https://doi.org/10.25625/YFXH1H/D0XRTM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272265"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Vinyl_iodide.xyz",
+            "encodingFormat": "chemical/x-xyz",
+            "contentSize": 511,
+            "@id": "https://doi.org/10.25625/YFXH1H/WHBOQQ",
+            "identifier": "https://doi.org/10.25625/YFXH1H/WHBOQQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272289"
+        }
+    ],
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Chemistry",
+        "Physics"
+    ],
+    "publications": [
+        {
+            "citation": "Tuning halogen bond donor ability: benchmarking substituent effects in fluoroiodobenzenes",
+            "url": "https://doi.org/10.1039/D6CP00032K"
+        },
+        {
+            "citation": "QMBENCH NQCC Parametrization of nuclear quadrupole coupling constants",
+            "url": "https://qmbench.d.sub.uni-goettingen.de/nqcc/parametrization"
+        },
+        {
+            "citation": "\"Calculation of Nuclear Quadrupole Coupling Constants in Gaseous State Molecules\" W.C. Bailey",
+            "url": "https://nqcc.wcbailey.net/index.html"
+        },
+        {
+            "citation": "Neese, F. Software update: the ORCA program system, version 6.0 WIRES Comput. Molec. Sci. 2025 15(1), e70019",
+            "url": "https://doi.org/10.1002/wcms.70019"
+        },
+        {
+            "citation": "Neese, F. An improvement of the resolution of the identity approximation for the formation of the Coulomb matrix J. Comp. Chem. 2003 24(14), 1740-1747",
+            "url": "https://doi.org/10.1002/jcc.10318"
+        },
+        {
+            "citation": "Neese, F.; Wennmohs, F.; Hansen, A.; Becker, U. Efficient, approximate and parallel Hartree-Fock and hybrid DFT calculations. A 'chain-of-spheres' algorithm for the Hartree-Fock exchange Chem. Phys. 2009 356(1-3), 98-109",
+            "url": "https://doi.org/10.1016/j.chemphys.2008.10.036"
+        },
+        {
+            "citation": "Grimme, S.; Antony, J.; Ehrlich, S.; Krieg, H. A consistent and accurate ab initio parametrization of density functional dispersion correction (DFT-D) for the 94 elements H-Pu J. Chem. Phys. 2010 132 , 154104",
+            "url": "https://doi.org/10.1063/1.3382344"
+        },
+        {
+            "citation": "Grimme, S.; Ehrlich, S.; Goerigk, L. Effect of the damping function in dispersion corrected density functional theory J. Comput. Chem. 2011 32(7), 1456-1465",
+            "url": "https://doi.org/10.1002/jcc.21759"
+        },
+        {
+            "citation": "Helmich-Paris, B.; de Souza, B.; Neese, F.; Izs\u00e1k, R. An improved chain of spheres for exchange algorithm J. Chem. Phys. 2021 155(10), 104109",
+            "url": "https://doi.org/10.1063/5.0058766"
+        },
+        {
+            "citation": "Bykov, D.; Petrenko, T.; Izsak, R.; Kossmann, S.; Becker, U.; Valeev, E.; Neese, F. Efficient implementation of the analytic second derivatives of Hartree-Fock and hybrid DFT energies: a detailed analysis of different approximations Molec. Phys. 2015 113 , 1961-1977",
+            "url": "https://doi.org/10.1080/00268976.2015.1025114"
+        },
+        {
+            "citation": "Neese, F. The SHARK Integral Generation and Digestion System J. Comp. Chem. 2022 44(3), 381",
+            "url": "https://doi.org/10.1002/jcc.26942"
+        },
+        {
+            "citation": "Izsak, R.; Neese, F. An overlap fitted chain of spheres exchange method J. Chem. Phys. 2011 135 , 144105",
+            "url": "https://doi.org/10.1063/1.3646921"
+        },
+        {
+            "citation": "Izsak, R.; Hansen, A.; Neese, F. The resolution of identity and chain of spheres approximations for the LPNO-CCSD singles Fock term Molec. Phys. 2012 110 , 2413-2417",
+            "url": "https://doi.org/10.1080/00268976.2012.687466"
+        },
+        {
+            "citation": "Neese, F. The ORCA program system WIRES Comput. Molec. Sci. 2012 2(1), 73-78",
+            "url": "https://doi.org/10.1002/wcms.81"
+        },
+        {
+            "citation": "Izsak, R.; Neese, F.; Klopper, W. Robust fitting techniques in the chain of spheres approximation to the Fock exchange: The role of the complementary space J. Chem. Phys. 2013 139 ,",
+            "url": "https://doi.org/10.1063/1.4819264"
+        },
+        {
+            "citation": "Neese, F. Software update: the ORCA program system, version 4.0 WIRES Comput. Molec. Sci. 2018 8(1), 1-6",
+            "url": "https://doi.org/10.1002/wcms.1327"
+        },
+        {
+            "citation": "Neese, F.; Wennmohs, F.; Becker, U.; Riplinger, C. The ORCA quantum chemistry program package J. Chem. Phys. 2020 152(22), 224108",
+            "url": "https://doi.org/10.1063/5.0004608"
+        },
+        {
+            "citation": "Neese, F. Software update: The ORCA program system\u2014Version 5.0 WIRES Comput. Molec. Sci. 2022 12(1), e1606",
+            "url": "https://doi.org/10.1002/wcms.1606"
+        },
+        {
+            "citation": "Neese, F. Approximate second-order SCF convergence for spin unrestricted wavefunctions Chem. Phys. Lett. 2000 325(1-3), 93-98",
+            "url": "https://doi.org/10.1016/s0009-2614(00)00662-x"
+        },
+        {
+            "citation": "C. Lee, W. Yang, R. G. Parr, \u201cDevelopment of the Colle-Salvetti correlation-energy formula into a functional of the electron density\u201d, Phys. Rev. B 1988, 37, 785\u2013789.",
+            "url": "https://doi.org/10.1103/PhysRevB.37.785"
+        },
+        {
+            "citation": "B. Miehlich, A. Savin, H. Stoll, H. Preuss, \u201cResults obtained with the correlation energy density functionals of becke and Lee, Yang and Parr\u201d, Chem. Phys. Lett. 1989, 157, 200\u2013206.",
+            "url": "https://doi.org/10.1016/0009-2614(89)87234-3"
+        },
+        {
+            "citation": "A. D. Becke, \u201cDensity-functional thermochemistry. III. The role of exact exchange\u201d, J. Chem. Phys. 1993, 98, 5648\u20135652.",
+            "url": "https://doi.org/10.1063/1.464913"
+        },
+        {
+            "citation": "S. Grimme, J. Antony, S. Ehrlich, H. Krieg, \u201cA consistent and accurate ab initio parametrization of density functional dispersion correction (DFT-D) for the 94 elements H-Pu\u201d, J. Chem. Phys. 2010, 132, 154104.",
+            "url": "https://doi.org/10.1063/1.3382344"
+        },
+        {
+            "citation": "S. Grimme, S. Ehrlich, L. Goerigk, \u201cEffect of the damping function in dispersion corrected density functional theory\u201d, J. Comput. Chem. 2011, 32, 1456\u20131465.",
+            "url": "https://doi.org/10.1002/jcc.21759"
+        },
+        {
+            "citation": "B. M. Axilrod, E. Teller, \u201cInteraction of the van der Waals Type Between Three Atoms\u201d, J. Chem. Phys. 1943, 11, 299\u2013300.",
+            "url": "https://doi.org/10.1063/1.1723844"
+        },
+        {
+            "citation": "Y. Muto, \u201cForce between nonpolar molecules\u201d, Proc. Phys.-Math. Soc. Jpn. 1943, 17, 629\u2013631."
+        },
+        {
+            "citation": "F. Neese, F.Wennmohs, A. Hansen, U. Becker, \u201cEfficient, approximate and parallel Hartree\u2013Fock and hybrid DFT calculations. A \u2018chain-of-spheres\u2019 algorithm for the Hartree\u2013Fock exchange\u201d, Chem. Phys. 2009, 356, 98\u2013109.",
+            "url": "https://doi.org/10.1016/j.chemphys.2008.10.036"
+        },
+        {
+            "citation": "F. Weigend, R. Ahlrichs, \u201cBalanced basis sets of split valence, triple zeta valence and quadruple zeta valence quality for H to Rn: Design and assessment of accuracy\u201d, Phys. Chem. Chem. Phys. 2005, 7, 3297\u20133305.",
+            "url": "https://doi.org/10.1039/B508541A"
+        },
+        {
+            "citation": "J. Zheng, X. Xu, D. Truhlar, \u201cMinimally augmented Karlsruhe basis sets\u201d, Theor. Chem. Acc. 2011, 128, 295\u2013305.",
+            "url": "https://doi.org/10.1007/s00214-010-0846-z"
+        },
+        {
+            "citation": "K. A. Peterson, D. Figgen, E. Goll, H. Stoll, M. Dolg, \u201cSystematically convergent basis sets with relativistic pseudopotentials. II. Small-core pseudopotentials and correlation consistent basis sets for the post-d group 16\u201318 elements\u201d, J. Chem. Phys. 2003, 119, 11113\u201311123.",
+            "url": "https://doi.org/10.1063/1.1622924"
+        },
+        {
+            "citation": "K. A. Peterson, B. C. Shepler, D. Figgen, H. Stoll, \u201cOn the Spectroscopic and Thermochemical Properties of ClO, BrO, IO, and Their Anions\u201d, J. Phys. Chem. A 2006, 110, 13877\u201313883.",
+            "url": "https://doi.org/10.1021/jp065887l"
+        },
+        {
+            "citation": "L. Visscher, K. Dyall, \u201cDIRAC\u2013FOCK ATOMIC ELECTRONIC STRUCTURE CALCULATIONS USING DIFFERENT NUCLEAR CHARGE DISTRIBUTIONS\u201d, At. Data Nucl. Data Tables 1997, 67, 207\u2013224.",
+            "url": "https://doi.org/10.1006/adnd.1997.0751"
+        },
+        {
+            "citation": "F. Neese, A. Wolf, T. Fleig, M. Reiher, B. A. Hess, \u201cCalculation of electric-field gradients based on higher-order generalized Douglas\u2013Kroll transformations\u201d, J. Chem. Phys. 2005, 122, 204107.",
+            "url": "https://doi.org/10.1063/1.1904589"
+        },
+        {
+            "citation": "D. Peng, N. Middendorf, F. Weigend, M. Reiher, \u201cAn efficient implementation of two-component relativistic exact-decoupling methods for large molecules\u201d, J. Chem. Phys. 2013, 138, 184105.",
+            "url": "https://doi.org/10.1063/1.4803693"
+        },
+        {
+            "citation": "Y. J. Franzke, F. Mack, F.Weigend, \u201cNMR Indirect Spin\u2013Spin Coupling Constants in a Modern Quasi-Relativistic Density Functional Framework\u201d, J. Chem. Theory Comput. 2021, 17, 3974\u20133994.",
+            "url": "https://doi.org/10.1021/acs.jctc.1c00167"
+        }
+    ]
+}

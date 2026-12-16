@@ -1,0 +1,102 @@
+{
+    "doi": "10.25625/U2JGD7",
+    "identifier_type": "DOI",
+    "doi_date_published": "2025",
+    "source_metadata_created": "2025",
+    "publication_year": "2025",
+    "title": "Rmnystat. a régi magyarországi nyomtatványok statisztikai szempontú adatbázisa",
+    "organization": {
+        "approval_status": "approved",
+        "description": "As one of Germany’s oldest and most research-intensive universities, the **[University of Göttingen](https://uni-goettingen.de/)** is a major center for scientific excellence across natural sciences, mathematics, medicine, and the humanities. With a long-standing tradition of innovation and discovery, the university hosts numerous nationally and internationally funded research projects. It actively supports data stewardship, open science, and the long-term preservation of research data in compliance with FAIR principles.\r\n\r\n**[Göttingen Research Online Data (GRO.data)](https://data.goettingen-research-online.de/dataverse/gro)** is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the [Göttingen eResearch Alliance](https://www.eresearch.uni-goettingen.de/), a joint group of [SUB](https://www.sub.uni-goettingen.de/) and [GWDG](https://www.gwdg.de/).",
+        "display_name": "GöttingenResearchOnline",
+        "image_display_url": "logo-goettingen.png",
+        "image_url": "logo-goettingen.png",
+        "is_organization": true,
+        "name": "goettingen",
+        "state": "active",
+        "title": "GRO.data (Göttingen University)",
+        "type": "organization"
+    },
+    "name": "goe-doi-10-25625-u2jgd7",
+    "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+    "license_title": "Creative Commons Zero (CC0)",
+    "notes": "Az adatbázis a retrospektív nemzeti bibliográfia azaz a Régi Magyarországi Nyomtatványok (RMNY) könyvsorozat alapján készült, de annak nem teljes körű feldolgozása. A kutatási témánk szempontjából fontosnak ítélt adatelemeket (pl. a nyomdahelyeket, a példányok jelenlegi őrzési helyére vonatkozó adatokat, továbbá a mára már fenn nem maradt példányok egykori őrzési helyét) normalizáltuk és adatgazdagítottuk (pl. helynevek esetében térképi koordinátákkal). Az RMNy bibliográfiában közölt adatokat egykori tulajdonosokra vonatkozó adatokkal egészítettük ki könyvtári katalógusok és kora újkori könyv- és olvasmánytörténeti források (elsősorban Könyvtártörténeti Füzetek. Könyvjegyzékek bibliográfiája (KF), Adattár XVI-XVIII. századi szellemi mozgalmaink történetéhez (Adattár), A Kárpát-medence koraújkori könyvtárai (KKK) sorozatokban publikált) adataival. A kutatás során az RMNYStat adatbázis több nagy változáson ment keresztül, ami érintette mind az adatok struktúráját, mind az adattartalmat (ez utóbbi az idők során bővült). Az adatbázist egy megosztott táblázatkezelőben tartjuk karban, ebből exportáltuk az itt közreadott állományokat. Az adatokat két formátumban adjuk közre 1) Microsoft Excel fájlban, ami adott esetben több táblázatot is tartalmazhat 2) az egyes táblázatokat külön-külön egy-egy Tab Separated Values (TSV) formátumban, ami egy szöveges fájl, melyben a mezőket egy taulátor karakter hatérolja. 1.0 változat (utolsó módosítás: 2024-03-08) RMNYStat.xlsx: az adatbázis MS Excel formátumban RMNYStat.tsv: az RMNY tételek (az adatbázis RMNYStat táblája) Appendix.tsv: az Appendixben szereplő tételek (az adatbázis Appendix táblája) Vacat.tsv: az üres, Vacat-ként megjelölt tételek (az adatbázis Vacat táblája) Papírméretek.tsv: korban szokásos papírméretek táblázata, ez alapján számoltuk ki a valószínűsíthető ívméreteket (az adatbázis Papírméretek táblája) 2.0 változat (utolsó módosítás: 2025-01-12) Főbb változások: az RMNYStat táblába beolvasztottuk az Appandix tételeket, de különválasztottuk a példányokra vonatkozó információkat. Az Adattár és a KKK alapján felvettünk egykori könyvtárakban szereplő RMNY tételeket. RMNYStat.xlsx: az adatbázis MS Excel formátumban RMNYStat.tsv: az RMNY tételek (az adatbázis RMNYStat táblája) Példányok.tsv: az példányokra vonatkozó információk (az adatbázis Példányok táblája) Példánytörténet.tsv: a példányok történetére vonatkozó információk a KKK és az Adattár sorozat kötetei alapján (az adatbázis Példánytörténet táblája) Papírméretek.tsv: korban szokásos papírméretek táblázata, ez alapján számoltuk ki a valószínűsíthető ívméreteket (az adatbázis Papírméretek táblája) A 3.0 változatot visszavontuk, az nem érhető el. 4.0 változat (utolsó módosítás: 2025-01-13) Főbb változások: az adatbázis nem tartalmazza külön a Példánytörténet táblázatot. RMNYStat.xlsx: az adatbázis MS Excel formátumban RMNYStat.tsv: az RMNY tételek (az adatbázis RMNYStat táblája) 5.0 változat (utolsó módosítás: 2025-03-03) Főbb változások: az első kötetre vonatkozó metaadatok és példányokra vonatkozó adatok kiegészültek az RMNY csoport belső nyilvántartásából (az úgynevezett „sárga cédulákból”) felvitt adatokkal. RMNYStat.xlsx: az adatbázis MS Excel formátumban RMNYStat.tsv: az RMNY tételek (az adatbázis RMNYStat táblája) RMNYStat-Fields.xlsx: az RMNYStat mezőinek jelentése MS Excel formátumban RMNYStat-Fields.xlsx: az RMNYStat mezőinek jelentése TSV formátumban",
+    "publishers": [
+        {
+            "publisher": "GRO.data"
+        }
+    ],
+    "subject_areas": [
+        {
+            "subject_area_additional": "",
+            "subject_area_name": "Arts and Humanities"
+        }
+    ],
+    "resource_type": "Dataset",
+    "related_identifiers": [
+        {
+            "identifier": "https://mek.oszk.hu/23700/23720/",
+            "identifier_type": "URL",
+            "relation_type": "IsPublishedIn",
+            "title": "Borsa Gedeon - Hervay Ferenc - Holl Béla - Käfer István - Kelecsényi Ákos: Régi magyarországi nyomtatványok 1473–1600. Budapest: Akadémiai, 1971"
+        },
+        {
+            "identifier": "https://mek.oszk.hu/23700/23721/",
+            "identifier_type": "URL",
+            "relation_type": "IsPublishedIn",
+            "title": "Borsa Gedeon - Hervay Ferenc - Holl Béla: Régi magyarországi nyomtatványok 1601–1635. (Közreműködött Fazakas József, Heltai János, Kelecsényi Ákos, Vásárhelyi Judit). Budapest: Akadémiai, 1983."
+        },
+        {
+            "identifier": "https://mek.oszk.hu/11900/11979/",
+            "identifier_type": "URL",
+            "relation_type": "IsPublishedIn",
+            "title": "Heltai János - Pavercsik Ilona - Perger Péter - P. Vásárhelyi Judit: Régi magyarországi nyomtatványok 1656–1670. (Közreműködött V. Ecsedy Judit, Käfer István). Budapest: Akadémiai–Országos Széchényi Könyvtár, 2012."
+        },
+        {
+            "identifier": "https://mek.oszk.hu/25500/25552/",
+            "identifier_type": "URL",
+            "relation_type": "IsPublishedIn",
+            "title": "Heltai János - Kovács Eszter - P. Vásárhelyi Judit - Perger Péter - Szvorényi Róbert - Tóth Anna Judit - V. Ecsedy Judit: Régi magyarországi nyomtatványok 1671–1685. Budapest: Országos Széchényi Könyvtár, 2023."
+        }
+    ],
+    "tags": [
+        {
+            "display_name": "Arts and Humanities",
+            "name": "Arts and Humanities",
+            "state": "active",
+            "vocabulary_id": null
+        }
+    ],
+    "authors": [
+        {
+            "author": "Káldos, János",
+            "givenName": "János",
+            "familyName": "Káldos",
+            "orcid": ""
+        },
+        {
+            "author": "Farkas, Gábor Farkas",
+            "givenName": "Gábor Farkas",
+            "familyName": "Farkas",
+            "orcid": ""
+        },
+        {
+            "author": "Király, Péter",
+            "givenName": "Péter",
+            "familyName": "Király",
+            "orcid": ""
+        }
+    ],
+    "citation": [],
+    "doi_status": "True",
+    "owner_org": "goettingen",
+    "isopen": true,
+    "repository_name": "Göttingen Research Online Data",
+    "type": "dataset",
+    "source_metadata_modified": "",
+    "url": "https://doi.org/10.25625/U2JGD7",
+    "doi_publisher": "",
+    "resources": [
+        {}
+    ]
+}

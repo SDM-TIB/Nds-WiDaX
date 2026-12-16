@@ -1,0 +1,274 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/1V9NMQ",
+    "identifier": "https://doi.org/10.25625/1V9NMQ",
+    "name": "Computational output files for the optimization and frequency calculations of the most stable monomers of 2,4-difluorobenzyl alcohol and 2,4-dichlorobenzyl alcohol",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Jannes N.",
+            "familyName": "Hasselhorn",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institut f\u00fcr Physikalische Chemie, Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0009-0008-6060-7505",
+            "@id": "https://orcid.org/0009-0008-6060-7505",
+            "identifier": "https://orcid.org/0009-0008-6060-7505",
+            "name": "Hasselhorn, Jannes N."
+        },
+        {
+            "@type": "Person",
+            "givenName": "Elisabeth",
+            "familyName": "Sennert",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institut f\u00fcr Physikalische Chemie, Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0002-1466-4647",
+            "@id": "https://orcid.org/0000-0002-1466-4647",
+            "identifier": "https://orcid.org/0000-0002-1466-4647",
+            "name": "Sennert, Elisabeth"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Martin A.",
+            "familyName": "Suhm",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institut f\u00fcr Physikalische Chemie, Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0001-8841-7705",
+            "@id": "https://orcid.org/0000-0001-8841-7705",
+            "identifier": "https://orcid.org/0000-0001-8841-7705",
+            "name": "Suhm, Martin A."
+        },
+        {
+            "@type": "Person",
+            "givenName": "Daniel A.",
+            "familyName": "Obenchain",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institut f\u00fcr Physikalische Chemie, Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0001-5533-1163",
+            "@id": "https://orcid.org/0000-0001-5533-1163",
+            "identifier": "https://orcid.org/0000-0001-5533-1163",
+            "name": "Obenchain, Daniel A."
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Jannes N.",
+            "familyName": "Hasselhorn",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institut f\u00fcr Physikalische Chemie, Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0009-0008-6060-7505",
+            "@id": "https://orcid.org/0009-0008-6060-7505",
+            "identifier": "https://orcid.org/0009-0008-6060-7505",
+            "name": "Hasselhorn, Jannes N."
+        },
+        {
+            "@type": "Person",
+            "givenName": "Elisabeth",
+            "familyName": "Sennert",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institut f\u00fcr Physikalische Chemie, Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0002-1466-4647",
+            "@id": "https://orcid.org/0000-0002-1466-4647",
+            "identifier": "https://orcid.org/0000-0002-1466-4647",
+            "name": "Sennert, Elisabeth"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Martin A.",
+            "familyName": "Suhm",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institut f\u00fcr Physikalische Chemie, Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0001-8841-7705",
+            "@id": "https://orcid.org/0000-0001-8841-7705",
+            "identifier": "https://orcid.org/0000-0001-8841-7705",
+            "name": "Suhm, Martin A."
+        },
+        {
+            "@type": "Person",
+            "givenName": "Daniel A.",
+            "familyName": "Obenchain",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institut f\u00fcr Physikalische Chemie, Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0001-5533-1163",
+            "@id": "https://orcid.org/0000-0001-5533-1163",
+            "identifier": "https://orcid.org/0000-0001-5533-1163",
+            "name": "Obenchain, Daniel A."
+        }
+    ],
+    "datePublished": "2026-11-04",
+    "dateModified": "2026-11-04",
+    "version": "1",
+    "description": "Provided are the computational output files (ORCA) for the optimization and frequency calculations at B3LYP-D3(BJ,abc)/def2-QZVP level for the three most stable monomers of: - 2,4-difluorobenzyl alcohol (24F): G'g, Tg, Tt - 2,4-dichlorobenzyl alcohol (24Cl): G'g, Tg, Tt Additionally the output files of the single point calculations at DLPNO-CCSD(T)/aug-cc-pVQZ//B3LYP-D3(BJ,abc)/def2-QZVP level are provided for these six monomers.",
+    "keywords": [
+        "Chemistry",
+        "Physics"
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "funder": [
+        {
+            "@type": "Organization",
+            "name": "Deutsche Forschungsgemeinschaft (DFG, German Research Foundation)"
+        },
+        {
+            "@type": "Organization",
+            "name": "Deutsche Forschungsgemeinschaft (DFG, German Research Foundation)"
+        }
+    ],
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "24Cl_CC_Gg_0p0.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 156265,
+            "description": "ORCA output file for the single point calculations at DLPNO-CCSD(T)/aug-cc-pVQZ//B3LYP-D3(BJ,abc)/def2-QZVP level for 24Cl G'g.",
+            "@id": "https://doi.org/10.25625/1V9NMQ/JLA2IO",
+            "identifier": "https://doi.org/10.25625/1V9NMQ/JLA2IO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/191523"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "24Cl_CC_Tg_1p3.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 156307,
+            "description": "ORCA output file for the single point calculations at DLPNO-CCSD(T)/aug-cc-pVQZ//B3LYP-D3(BJ,abc)/def2-QZVP level for 24Cl Tg.",
+            "@id": "https://doi.org/10.25625/1V9NMQ/JLFWHK",
+            "identifier": "https://doi.org/10.25625/1V9NMQ/JLFWHK",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/191524"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "24Cl_CC_Tt_0p5.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 155384,
+            "description": "ORCA output file for the single point calculations at DLPNO-CCSD(T)/aug-cc-pVQZ//B3LYP-D3(BJ,abc)/def2-QZVP level for 24Cl Tt.",
+            "@id": "https://doi.org/10.25625/1V9NMQ/IOXWMW",
+            "identifier": "https://doi.org/10.25625/1V9NMQ/IOXWMW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/191525"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "24Cl_QZ_Gg_0p0.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 353362,
+            "description": "ORCA output file for the geonetry optimization and frequency calculations at B3LYP-D3(BJ,abc)/def2-QZVP level for 24Cl G'g.",
+            "@id": "https://doi.org/10.25625/1V9NMQ/I6EIGI",
+            "identifier": "https://doi.org/10.25625/1V9NMQ/I6EIGI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/191518"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "24Cl_QZ_Tg_1p0.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 440880,
+            "description": "ORCA output file for the geonetry optimization and frequency calculations at B3LYP-D3(BJ,abc)/def2-QZVP level for 24Cl Tg.",
+            "@id": "https://doi.org/10.25625/1V9NMQ/9RZR2E",
+            "identifier": "https://doi.org/10.25625/1V9NMQ/9RZR2E",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/191517"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "24Cl_QZ_Tt_0p5.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 352907,
+            "description": "ORCA output file for the geonetry optimization and frequency calculations at B3LYP-D3(BJ,abc)/def2-QZVP level for 24Cl Tt.",
+            "@id": "https://doi.org/10.25625/1V9NMQ/QWNCIV",
+            "identifier": "https://doi.org/10.25625/1V9NMQ/QWNCIV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/191521"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "24F_CC_Gg_0p0.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 150953,
+            "description": "ORCA output file for the single point calculations at DLPNO-CCSD(T)/aug-cc-pVQZ//B3LYP-D3(BJ,abc)/def2-QZVP level for 24F G'g.",
+            "@id": "https://doi.org/10.25625/1V9NMQ/MCPTSF",
+            "identifier": "https://doi.org/10.25625/1V9NMQ/MCPTSF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/191526"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "24F_CC_Tg_1p2.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 150731,
+            "description": "ORCA output file for the single point calculations at DLPNO-CCSD(T)/aug-cc-pVQZ//B3LYP-D3(BJ,abc)/def2-QZVP level for 24F Tg.",
+            "@id": "https://doi.org/10.25625/1V9NMQ/HXDXPU",
+            "identifier": "https://doi.org/10.25625/1V9NMQ/HXDXPU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/191527"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "24F_CC_Tt_1p3.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 150365,
+            "description": "ORCA output file for the single point calculations at DLPNO-CCSD(T)/aug-cc-pVQZ//B3LYP-D3(BJ,abc)/def2-QZVP level for 24F Tt.",
+            "@id": "https://doi.org/10.25625/1V9NMQ/R6SHZD",
+            "identifier": "https://doi.org/10.25625/1V9NMQ/R6SHZD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/191528"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "24F_QZ_Gg_0p0.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 438124,
+            "description": "ORCA output file for the geonetry optimization and frequency calculations at B3LYP-D3(BJ,abc)/def2-QZVP level for 24F G'g.",
+            "@id": "https://doi.org/10.25625/1V9NMQ/R7VPTL",
+            "identifier": "https://doi.org/10.25625/1V9NMQ/R7VPTL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/191522"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "24F_QZ_Tg_1p0.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 438772,
+            "description": "ORCA output file for the geonetry optimization and frequency calculations at B3LYP-D3(BJ,abc)/def2-QZVP level for 24F Tg.",
+            "@id": "https://doi.org/10.25625/1V9NMQ/QTGDF6",
+            "identifier": "https://doi.org/10.25625/1V9NMQ/QTGDF6",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/191520"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "24F_QZ_Tt_1p3.out",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 350529,
+            "description": "ORCA output file for the geonetry optimization and frequency calculations at B3LYP-D3(BJ,abc)/def2-QZVP level for 24F Tt.",
+            "@id": "https://doi.org/10.25625/1V9NMQ/KFWZVB",
+            "identifier": "https://doi.org/10.25625/1V9NMQ/KFWZVB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/191519"
+        }
+    ],
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Chemistry",
+        "Physics"
+    ]
+}

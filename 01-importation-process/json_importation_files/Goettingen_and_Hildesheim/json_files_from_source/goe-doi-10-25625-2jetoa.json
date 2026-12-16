@@ -1,0 +1,873 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/2JETOA",
+    "identifier": "https://doi.org/10.25625/2JETOA",
+    "name": "GEOROC Compilation: Rock Types",
+    "creator": [
+        {
+            "@type": "Organization",
+            "parentOrganization": {
+                "@type": "Organization",
+                "name": "G\u00f6ttingen University, G\u00f6ttingen, Germany"
+            },
+            "name": "DIGIS Team"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Organization",
+            "parentOrganization": {
+                "@type": "Organization",
+                "name": "G\u00f6ttingen University, G\u00f6ttingen, Germany"
+            },
+            "name": "DIGIS Team"
+        }
+    ],
+    "datePublished": "2021-12-08",
+    "dateModified": "2026-12-16",
+    "version": "16",
+    "description": "Compilation of geochemical and isotopic rock compositions held in the GEOROC database, grouped by rock type. Files were generated from the GEOROC database on 2026-12-01.",
+    "keywords": [
+        "Earth and Environmental Sciences"
+    ],
+    "license": "http://creativecommons.org/licenses/by-sa/4.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "funder": [
+        {
+            "@type": "Organization",
+            "name": "Deutsche Forschungsgemeinschaft (DFG)"
+        }
+    ],
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_ADAKITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1081067,
+            "@id": "https://doi.org/10.25625/2JETOA/PUB3KU",
+            "identifier": "https://doi.org/10.25625/2JETOA/PUB3KU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274549"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_ALKALI_BASALT_part1.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 4001950,
+            "@id": "https://doi.org/10.25625/2JETOA/MP2FI6",
+            "identifier": "https://doi.org/10.25625/2JETOA/MP2FI6",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274584"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_ALKALI_BASALT_part2.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 6486692,
+            "@id": "https://doi.org/10.25625/2JETOA/FR8UHJ",
+            "identifier": "https://doi.org/10.25625/2JETOA/FR8UHJ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274515"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_ANDESITE_part1.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 10300596,
+            "@id": "https://doi.org/10.25625/2JETOA/GBAN6M",
+            "identifier": "https://doi.org/10.25625/2JETOA/GBAN6M",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274512"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_ANDESITE_part2.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 7412151,
+            "@id": "https://doi.org/10.25625/2JETOA/GFGQSI",
+            "identifier": "https://doi.org/10.25625/2JETOA/GFGQSI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274551"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_ANDESITE_part3.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 12637194,
+            "@id": "https://doi.org/10.25625/2JETOA/RT0KOW",
+            "identifier": "https://doi.org/10.25625/2JETOA/RT0KOW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274537"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_ANKARAMITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 633752,
+            "@id": "https://doi.org/10.25625/2JETOA/GSJFFC",
+            "identifier": "https://doi.org/10.25625/2JETOA/GSJFFC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274598"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_ANORTHOSITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 542972,
+            "@id": "https://doi.org/10.25625/2JETOA/LNASN7",
+            "identifier": "https://doi.org/10.25625/2JETOA/LNASN7",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274581"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_BASALTIC-ANDESITE_part1.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 7614317,
+            "@id": "https://doi.org/10.25625/2JETOA/PHFMZT",
+            "identifier": "https://doi.org/10.25625/2JETOA/PHFMZT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274592"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_BASALTIC-ANDESITE_part2.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 9135916,
+            "@id": "https://doi.org/10.25625/2JETOA/IJUIAE",
+            "identifier": "https://doi.org/10.25625/2JETOA/IJUIAE",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274582"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_BASALTIC-TRACHYANDESITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 2369124,
+            "@id": "https://doi.org/10.25625/2JETOA/BVOEVJ",
+            "identifier": "https://doi.org/10.25625/2JETOA/BVOEVJ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274514"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_BASALT_part1.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 11401331,
+            "@id": "https://doi.org/10.25625/2JETOA/JILMUF",
+            "identifier": "https://doi.org/10.25625/2JETOA/JILMUF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274591"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_BASALT_part2.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 8701507,
+            "@id": "https://doi.org/10.25625/2JETOA/ZV0QJV",
+            "identifier": "https://doi.org/10.25625/2JETOA/ZV0QJV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274585"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_BASALT_part3.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 9325075,
+            "@id": "https://doi.org/10.25625/2JETOA/ZBQURI",
+            "identifier": "https://doi.org/10.25625/2JETOA/ZBQURI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274576"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_BASALT_part4.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 7480601,
+            "@id": "https://doi.org/10.25625/2JETOA/92UM7Z",
+            "identifier": "https://doi.org/10.25625/2JETOA/92UM7Z",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274532"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_BASALT_part5.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 7121326,
+            "@id": "https://doi.org/10.25625/2JETOA/WDJPYK",
+            "identifier": "https://doi.org/10.25625/2JETOA/WDJPYK",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274521"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_BASALT_part6.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 7572677,
+            "@id": "https://doi.org/10.25625/2JETOA/PHSXZM",
+            "identifier": "https://doi.org/10.25625/2JETOA/PHSXZM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274564"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_BASALT_part7.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 12751955,
+            "@id": "https://doi.org/10.25625/2JETOA/KTJSXQ",
+            "identifier": "https://doi.org/10.25625/2JETOA/KTJSXQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274572"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_BASALT_part8.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 13372706,
+            "@id": "https://doi.org/10.25625/2JETOA/GUIPJZ",
+            "identifier": "https://doi.org/10.25625/2JETOA/GUIPJZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274534"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_BASALT_part9.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 12500260,
+            "@id": "https://doi.org/10.25625/2JETOA/POPTKY",
+            "identifier": "https://doi.org/10.25625/2JETOA/POPTKY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274524"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_BASANITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 6214473,
+            "@id": "https://doi.org/10.25625/2JETOA/CC7UMX",
+            "identifier": "https://doi.org/10.25625/2JETOA/CC7UMX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274539"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_BENMOREITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 624019,
+            "@id": "https://doi.org/10.25625/2JETOA/RMHQFM",
+            "identifier": "https://doi.org/10.25625/2JETOA/RMHQFM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274578"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_BONINITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1437362,
+            "@id": "https://doi.org/10.25625/2JETOA/L8XSMJ",
+            "identifier": "https://doi.org/10.25625/2JETOA/L8XSMJ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274589"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_CALC-ALKALI_BASALT.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 709064,
+            "@id": "https://doi.org/10.25625/2JETOA/QSO6KH",
+            "identifier": "https://doi.org/10.25625/2JETOA/QSO6KH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274523"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_CARBONATITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 3652865,
+            "@id": "https://doi.org/10.25625/2JETOA/6VM59C",
+            "identifier": "https://doi.org/10.25625/2JETOA/6VM59C",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274546"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_CLINOPYROXENITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 929957,
+            "@id": "https://doi.org/10.25625/2JETOA/GDEYYQ",
+            "identifier": "https://doi.org/10.25625/2JETOA/GDEYYQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274561"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_COMENDITIC_RHYOLITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 609997,
+            "@id": "https://doi.org/10.25625/2JETOA/MEEICT",
+            "identifier": "https://doi.org/10.25625/2JETOA/MEEICT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274538"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_DACITE_part1.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 5856214,
+            "@id": "https://doi.org/10.25625/2JETOA/UTAXD5",
+            "identifier": "https://doi.org/10.25625/2JETOA/UTAXD5",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274527"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_DACITE_part2.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 7927786,
+            "@id": "https://doi.org/10.25625/2JETOA/YBQD9B",
+            "identifier": "https://doi.org/10.25625/2JETOA/YBQD9B",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274530"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_DIORITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 6952349,
+            "@id": "https://doi.org/10.25625/2JETOA/B3295D",
+            "identifier": "https://doi.org/10.25625/2JETOA/B3295D",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274522"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_DOLERITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 9223793,
+            "@id": "https://doi.org/10.25625/2JETOA/CSRJWN",
+            "identifier": "https://doi.org/10.25625/2JETOA/CSRJWN",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274570"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_DUNITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1199567,
+            "@id": "https://doi.org/10.25625/2JETOA/YAPUUN",
+            "identifier": "https://doi.org/10.25625/2JETOA/YAPUUN",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274542"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_FOIDITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 402119,
+            "@id": "https://doi.org/10.25625/2JETOA/RYB47L",
+            "identifier": "https://doi.org/10.25625/2JETOA/RYB47L",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274519"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_GABBRODIORITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 680759,
+            "@id": "https://doi.org/10.25625/2JETOA/X22AFL",
+            "identifier": "https://doi.org/10.25625/2JETOA/X22AFL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274531"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_GABBRONORITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1102946,
+            "@id": "https://doi.org/10.25625/2JETOA/EMDG9K",
+            "identifier": "https://doi.org/10.25625/2JETOA/EMDG9K",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274517"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_GABBRO_part1.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 7968849,
+            "@id": "https://doi.org/10.25625/2JETOA/5MZMLW",
+            "identifier": "https://doi.org/10.25625/2JETOA/5MZMLW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274590"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_GABBRO_part2.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 5167916,
+            "@id": "https://doi.org/10.25625/2JETOA/CFOTLX",
+            "identifier": "https://doi.org/10.25625/2JETOA/CFOTLX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274586"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_GRANITE_part1.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 9910131,
+            "@id": "https://doi.org/10.25625/2JETOA/2R7NNA",
+            "identifier": "https://doi.org/10.25625/2JETOA/2R7NNA",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274579"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_GRANITE_part2.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 13357876,
+            "@id": "https://doi.org/10.25625/2JETOA/S7UTBE",
+            "identifier": "https://doi.org/10.25625/2JETOA/S7UTBE",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274563"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_GRANITE_part3.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 2228947,
+            "@id": "https://doi.org/10.25625/2JETOA/OXLBCF",
+            "identifier": "https://doi.org/10.25625/2JETOA/OXLBCF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274597"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_GRANODIORITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 8000961,
+            "@id": "https://doi.org/10.25625/2JETOA/2FKOI3",
+            "identifier": "https://doi.org/10.25625/2JETOA/2FKOI3",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274600"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_HARZBURGITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 2368058,
+            "@id": "https://doi.org/10.25625/2JETOA/IZFC9Y",
+            "identifier": "https://doi.org/10.25625/2JETOA/IZFC9Y",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274525"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_HAWAIITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 2679488,
+            "@id": "https://doi.org/10.25625/2JETOA/XXCTMF",
+            "identifier": "https://doi.org/10.25625/2JETOA/XXCTMF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274533"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_KIMBERLITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 4940575,
+            "@id": "https://doi.org/10.25625/2JETOA/LE9ZEK",
+            "identifier": "https://doi.org/10.25625/2JETOA/LE9ZEK",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274536"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_KOMATIITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 4684328,
+            "@id": "https://doi.org/10.25625/2JETOA/AQODSE",
+            "identifier": "https://doi.org/10.25625/2JETOA/AQODSE",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274548"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_LAMPROITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1352800,
+            "@id": "https://doi.org/10.25625/2JETOA/2ZYERA",
+            "identifier": "https://doi.org/10.25625/2JETOA/2ZYERA",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274587"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_LAMPROPHYRE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1893632,
+            "@id": "https://doi.org/10.25625/2JETOA/OBQJUT",
+            "identifier": "https://doi.org/10.25625/2JETOA/OBQJUT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274550"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_LATITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1307311,
+            "@id": "https://doi.org/10.25625/2JETOA/POVRO4",
+            "identifier": "https://doi.org/10.25625/2JETOA/POVRO4",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274594"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_LEUCITITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 792058,
+            "@id": "https://doi.org/10.25625/2JETOA/Q85YFT",
+            "identifier": "https://doi.org/10.25625/2JETOA/Q85YFT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274513"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_LHERZOLITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 3976480,
+            "@id": "https://doi.org/10.25625/2JETOA/BRTAH9",
+            "identifier": "https://doi.org/10.25625/2JETOA/BRTAH9",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274577"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_MELILITITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 827614,
+            "@id": "https://doi.org/10.25625/2JETOA/GLIKQN",
+            "identifier": "https://doi.org/10.25625/2JETOA/GLIKQN",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274593"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_MONZODIORITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1535390,
+            "@id": "https://doi.org/10.25625/2JETOA/CEXPTV",
+            "identifier": "https://doi.org/10.25625/2JETOA/CEXPTV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274520"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_MONZOGABBRO.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 258235,
+            "@id": "https://doi.org/10.25625/2JETOA/PEELSK",
+            "identifier": "https://doi.org/10.25625/2JETOA/PEELSK",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274573"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_MONZOGRANITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 4731034,
+            "@id": "https://doi.org/10.25625/2JETOA/ABGXOR",
+            "identifier": "https://doi.org/10.25625/2JETOA/ABGXOR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274583"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_MONZONITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 2655753,
+            "@id": "https://doi.org/10.25625/2JETOA/R6OCW2",
+            "identifier": "https://doi.org/10.25625/2JETOA/R6OCW2",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274552"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_MUGEARITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1062847,
+            "@id": "https://doi.org/10.25625/2JETOA/6ASOS2",
+            "identifier": "https://doi.org/10.25625/2JETOA/6ASOS2",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274516"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_NEPHELINITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 2381667,
+            "@id": "https://doi.org/10.25625/2JETOA/HLKOAB",
+            "identifier": "https://doi.org/10.25625/2JETOA/HLKOAB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274565"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_NORITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 617261,
+            "@id": "https://doi.org/10.25625/2JETOA/QUI6BC",
+            "identifier": "https://doi.org/10.25625/2JETOA/QUI6BC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274566"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_OCEANITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 217664,
+            "@id": "https://doi.org/10.25625/2JETOA/8PTNFY",
+            "identifier": "https://doi.org/10.25625/2JETOA/8PTNFY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274595"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_ORTHOPYROXENITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 300462,
+            "@id": "https://doi.org/10.25625/2JETOA/SFF9BM",
+            "identifier": "https://doi.org/10.25625/2JETOA/SFF9BM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274567"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_PANTELLERITIC_RHYOLITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 478431,
+            "@id": "https://doi.org/10.25625/2JETOA/5H5AMP",
+            "identifier": "https://doi.org/10.25625/2JETOA/5H5AMP",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274526"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_PERIDOTITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 3457853,
+            "@id": "https://doi.org/10.25625/2JETOA/PK6B3F",
+            "identifier": "https://doi.org/10.25625/2JETOA/PK6B3F",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274540"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_PHONOLITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 4109297,
+            "@id": "https://doi.org/10.25625/2JETOA/AHUTFM",
+            "identifier": "https://doi.org/10.25625/2JETOA/AHUTFM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274518"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_PHONOLITIC-TEPHRITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 825846,
+            "@id": "https://doi.org/10.25625/2JETOA/ARC4JP",
+            "identifier": "https://doi.org/10.25625/2JETOA/ARC4JP",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274553"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_PHOSCORITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 143402,
+            "@id": "https://doi.org/10.25625/2JETOA/NPWWUG",
+            "identifier": "https://doi.org/10.25625/2JETOA/NPWWUG",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274568"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_PICRITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 2955460,
+            "@id": "https://doi.org/10.25625/2JETOA/CKTOWO",
+            "identifier": "https://doi.org/10.25625/2JETOA/CKTOWO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274541"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_PICROBASALT.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 478959,
+            "@id": "https://doi.org/10.25625/2JETOA/A5OHUV",
+            "identifier": "https://doi.org/10.25625/2JETOA/A5OHUV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274528"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_PYROXENITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 2318108,
+            "@id": "https://doi.org/10.25625/2JETOA/UEEKBJ",
+            "identifier": "https://doi.org/10.25625/2JETOA/UEEKBJ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274545"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_RHYODACITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1903759,
+            "@id": "https://doi.org/10.25625/2JETOA/IA584Y",
+            "identifier": "https://doi.org/10.25625/2JETOA/IA584Y",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274588"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_RHYOLITE_part1.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 7072458,
+            "@id": "https://doi.org/10.25625/2JETOA/PG4MMB",
+            "identifier": "https://doi.org/10.25625/2JETOA/PG4MMB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274601"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_RHYOLITE_part2.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 8073663,
+            "@id": "https://doi.org/10.25625/2JETOA/XSKVTK",
+            "identifier": "https://doi.org/10.25625/2JETOA/XSKVTK",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274599"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_RHYOLITE_part3.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 10355995,
+            "@id": "https://doi.org/10.25625/2JETOA/Y4NGDO",
+            "identifier": "https://doi.org/10.25625/2JETOA/Y4NGDO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274544"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_SHOSHONITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1230331,
+            "@id": "https://doi.org/10.25625/2JETOA/DNJDBT",
+            "identifier": "https://doi.org/10.25625/2JETOA/DNJDBT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274558"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_SUBALKALI_BASALT.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 497436,
+            "@id": "https://doi.org/10.25625/2JETOA/WGGWPK",
+            "identifier": "https://doi.org/10.25625/2JETOA/WGGWPK",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274543"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_SYENITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 4406703,
+            "@id": "https://doi.org/10.25625/2JETOA/WSLNWT",
+            "identifier": "https://doi.org/10.25625/2JETOA/WSLNWT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274529"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_SYENOGRANITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1557653,
+            "@id": "https://doi.org/10.25625/2JETOA/GDOY27",
+            "identifier": "https://doi.org/10.25625/2JETOA/GDOY27",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274554"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_TEPHRITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1506526,
+            "@id": "https://doi.org/10.25625/2JETOA/KGEEZV",
+            "identifier": "https://doi.org/10.25625/2JETOA/KGEEZV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274596"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_TEPHRITIC-PHONOLITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 714907,
+            "@id": "https://doi.org/10.25625/2JETOA/9BXNLR",
+            "identifier": "https://doi.org/10.25625/2JETOA/9BXNLR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274571"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_THOLEIITIC_ANDESITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 362895,
+            "@id": "https://doi.org/10.25625/2JETOA/WTQXAI",
+            "identifier": "https://doi.org/10.25625/2JETOA/WTQXAI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274575"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_THOLEIITIC_BASALT_part1.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 7680745,
+            "@id": "https://doi.org/10.25625/2JETOA/TQDI0M",
+            "identifier": "https://doi.org/10.25625/2JETOA/TQDI0M",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274580"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_THOLEIITIC_BASALT_part2.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 10359721,
+            "@id": "https://doi.org/10.25625/2JETOA/2BRC0I",
+            "identifier": "https://doi.org/10.25625/2JETOA/2BRC0I",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274559"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_TONALITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 2572621,
+            "@id": "https://doi.org/10.25625/2JETOA/CYT2MT",
+            "identifier": "https://doi.org/10.25625/2JETOA/CYT2MT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274556"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_TRACHYANDESITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 3648532,
+            "@id": "https://doi.org/10.25625/2JETOA/Z469GV",
+            "identifier": "https://doi.org/10.25625/2JETOA/Z469GV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274560"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_TRACHYBASALT.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 3692472,
+            "@id": "https://doi.org/10.25625/2JETOA/DZ3VSD",
+            "identifier": "https://doi.org/10.25625/2JETOA/DZ3VSD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274574"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_TRACHYDACITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 833844,
+            "@id": "https://doi.org/10.25625/2JETOA/OPZS8S",
+            "identifier": "https://doi.org/10.25625/2JETOA/OPZS8S",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274555"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_TRACHYTE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 8097864,
+            "@id": "https://doi.org/10.25625/2JETOA/CJP1QK",
+            "identifier": "https://doi.org/10.25625/2JETOA/CJP1QK",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274557"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_TRANSITIONAL_BASALT.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1346878,
+            "@id": "https://doi.org/10.25625/2JETOA/6H0MYO",
+            "identifier": "https://doi.org/10.25625/2JETOA/6H0MYO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274569"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_TRONDHJEMITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 612336,
+            "@id": "https://doi.org/10.25625/2JETOA/SUPOKO",
+            "identifier": "https://doi.org/10.25625/2JETOA/SUPOKO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274547"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_WEBSTERITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 672496,
+            "@id": "https://doi.org/10.25625/2JETOA/DVFWVL",
+            "identifier": "https://doi.org/10.25625/2JETOA/DVFWVL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274535"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-2JETOA_WEHRLITE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 547904,
+            "@id": "https://doi.org/10.25625/2JETOA/KUMTFO",
+            "identifier": "https://doi.org/10.25625/2JETOA/KUMTFO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274562"
+        }
+    ],
+    "license_title": "Creative Commons Attribution-ShareAlike 4.0 International",
+    "subjects": [
+        "Earth and Environmental Sciences"
+    ],
+    "publications": [
+        {}
+    ]
+}

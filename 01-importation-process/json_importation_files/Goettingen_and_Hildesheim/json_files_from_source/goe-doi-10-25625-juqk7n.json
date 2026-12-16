@@ -1,0 +1,936 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/JUQK7N",
+    "identifier": "https://doi.org/10.25625/JUQK7N",
+    "name": "GEOROC Compilation: Seamounts",
+    "creator": [
+        {
+            "@type": "Organization",
+            "parentOrganization": {
+                "@type": "Organization",
+                "name": "G\u00f6ttingen University, G\u00f6ttingen, Germany"
+            },
+            "name": "DIGIS Team"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Organization",
+            "parentOrganization": {
+                "@type": "Organization",
+                "name": "G\u00f6ttingen University, G\u00f6ttingen, Germany"
+            },
+            "name": "DIGIS Team"
+        }
+    ],
+    "datePublished": "2021-12-13",
+    "dateModified": "2026-12-16",
+    "version": "14",
+    "description": "Compilation of geochemical and isotopic rock compositions from seamounts held in the GEOROC database. Results are grouped by geographical provinces. Files were generated from the GEOROC database on 2026-12-01.",
+    "keywords": [
+        "Earth and Environmental Sciences"
+    ],
+    "license": "http://creativecommons.org/licenses/by-sa/4.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "funder": [
+        {
+            "@type": "Organization",
+            "name": "Deutsche Forschungsgemeinschaft (DFG)"
+        }
+    ],
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_AEGEAN_ARC.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 61471,
+            "@id": "https://doi.org/10.25625/JUQK7N/ECCUPQ",
+            "identifier": "https://doi.org/10.25625/JUQK7N/ECCUPQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274470"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_AEOLIAN_ARC.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 80954,
+            "@id": "https://doi.org/10.25625/JUQK7N/V8UKET",
+            "identifier": "https://doi.org/10.25625/JUQK7N/V8UKET",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274448"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_ALEUTIAN_ARC.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 32249,
+            "@id": "https://doi.org/10.25625/JUQK7N/TPCJ0D",
+            "identifier": "https://doi.org/10.25625/JUQK7N/TPCJ0D",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274430"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_AMSTERDAM-ST_PAUL.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 14059,
+            "@id": "https://doi.org/10.25625/JUQK7N/CONPQ2",
+            "identifier": "https://doi.org/10.25625/JUQK7N/CONPQ2",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274450"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_ANEWETAK_SEAMOUNT_TRAIL.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 12932,
+            "@id": "https://doi.org/10.25625/JUQK7N/XQQL00",
+            "identifier": "https://doi.org/10.25625/JUQK7N/XQQL00",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274478"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_AUSTRAL-COOK_ISLANDS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 143605,
+            "@id": "https://doi.org/10.25625/JUQK7N/V5A27L",
+            "identifier": "https://doi.org/10.25625/JUQK7N/V5A27L",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274423"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_AZORES.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 43682,
+            "@id": "https://doi.org/10.25625/JUQK7N/JJ3CWW",
+            "identifier": "https://doi.org/10.25625/JUQK7N/JJ3CWW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274487"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_BAHIA_CHAIN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 11396,
+            "@id": "https://doi.org/10.25625/JUQK7N/UJOZ4L",
+            "identifier": "https://doi.org/10.25625/JUQK7N/UJOZ4L",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274467"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_BATHYMETRISTS_OR_GRIMALDI_SEAMOUNT_CHAIN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 38084,
+            "@id": "https://doi.org/10.25625/JUQK7N/MI6M83",
+            "identifier": "https://doi.org/10.25625/JUQK7N/MI6M83",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274456"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_BETIC-RIF_OROGENIC_BELT_OR_GIBRALTAR_ARC.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 12768,
+            "@id": "https://doi.org/10.25625/JUQK7N/ZDYRGD",
+            "identifier": "https://doi.org/10.25625/JUQK7N/ZDYRGD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274505"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_BISMARCK_ARC_NEW_BRITAIN_ARC.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 266503,
+            "@id": "https://doi.org/10.25625/JUQK7N/OP28LM",
+            "identifier": "https://doi.org/10.25625/JUQK7N/OP28LM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274455"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_CANARY_ISLANDS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 63738,
+            "@id": "https://doi.org/10.25625/JUQK7N/IEAJCQ",
+            "identifier": "https://doi.org/10.25625/JUQK7N/IEAJCQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274492"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_CAPE_VERDE_ISLANDS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 220615,
+            "@id": "https://doi.org/10.25625/JUQK7N/CIIKHF",
+            "identifier": "https://doi.org/10.25625/JUQK7N/CIIKHF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274464"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_CARNEGIE_RIDGE_SEAMOUNTS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 12754,
+            "@id": "https://doi.org/10.25625/JUQK7N/WYCMMX",
+            "identifier": "https://doi.org/10.25625/JUQK7N/WYCMMX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274434"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_CASTOR_GUYOT.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 4879,
+            "@id": "https://doi.org/10.25625/JUQK7N/CQHC6I",
+            "identifier": "https://doi.org/10.25625/JUQK7N/CQHC6I",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274426"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_CHRISTMAS_ISLAND_SEAMOUNT_PROVINCE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 41878,
+            "@id": "https://doi.org/10.25625/JUQK7N/RDZJOX",
+            "identifier": "https://doi.org/10.25625/JUQK7N/RDZJOX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274511"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_COBB_SEAMOUNT_CHAIN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 30621,
+            "@id": "https://doi.org/10.25625/JUQK7N/VYFTIM",
+            "identifier": "https://doi.org/10.25625/JUQK7N/VYFTIM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274490"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_COCOS_ISLAND_SEAMOUNTS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 17793,
+            "@id": "https://doi.org/10.25625/JUQK7N/7PIVCQ",
+            "identifier": "https://doi.org/10.25625/JUQK7N/7PIVCQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274484"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_COCOS_RIDGE_SEAMOUNTS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 13731,
+            "@id": "https://doi.org/10.25625/JUQK7N/Y2KT4O",
+            "identifier": "https://doi.org/10.25625/JUQK7N/Y2KT4O",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274418"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_COIBA_RIDGE_SEAMOUNTS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 4381,
+            "@id": "https://doi.org/10.25625/JUQK7N/AMC4IG",
+            "identifier": "https://doi.org/10.25625/JUQK7N/AMC4IG",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274493"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_CONTINENTAL_MARGIN_OFFSHORE_CALIFORNIA_SEAMOUNTS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 414641,
+            "@id": "https://doi.org/10.25625/JUQK7N/XRT3CX",
+            "identifier": "https://doi.org/10.25625/JUQK7N/XRT3CX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274415"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_COSTA_RICA_SEAMOUNT_PROVINCE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 23765,
+            "@id": "https://doi.org/10.25625/JUQK7N/ZKQVAS",
+            "identifier": "https://doi.org/10.25625/JUQK7N/ZKQVAS",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274442"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_DE_GERLACH_SEAMOUNTS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 7938,
+            "@id": "https://doi.org/10.25625/JUQK7N/RGDSMR",
+            "identifier": "https://doi.org/10.25625/JUQK7N/RGDSMR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274498"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_DISCOVERY_TABLEMOUNT.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 8744,
+            "@id": "https://doi.org/10.25625/JUQK7N/ZNPB9K",
+            "identifier": "https://doi.org/10.25625/JUQK7N/ZNPB9K",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274494"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_EASTER_SEAMOUNT_CHAIN_SALAS_Y_GOMEZ_RIDGE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 179989,
+            "@id": "https://doi.org/10.25625/JUQK7N/V660S6",
+            "identifier": "https://doi.org/10.25625/JUQK7N/V660S6",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274482"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_EAST_SHIKOKU_BASIN_SEAMOUNTS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 8672,
+            "@id": "https://doi.org/10.25625/JUQK7N/UVNFBE",
+            "identifier": "https://doi.org/10.25625/JUQK7N/UVNFBE",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274452"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_ENPO_SEAMOUNT_CHAIN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 5838,
+            "@id": "https://doi.org/10.25625/JUQK7N/BH0UYY",
+            "identifier": "https://doi.org/10.25625/JUQK7N/BH0UYY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274466"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_EXPLORER_SEAMOUNT_CHAIN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 3461,
+            "@id": "https://doi.org/10.25625/JUQK7N/0EWUTK",
+            "identifier": "https://doi.org/10.25625/JUQK7N/0EWUTK",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274427"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_FIEBERLING-GUADALUPE_SEAMOUNT_TRAIL.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 93473,
+            "@id": "https://doi.org/10.25625/JUQK7N/TZWHNQ",
+            "identifier": "https://doi.org/10.25625/JUQK7N/TZWHNQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274440"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_FOUNDATION_SEAMOUNT_CHAIN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 59675,
+            "@id": "https://doi.org/10.25625/JUQK7N/SYHARL",
+            "identifier": "https://doi.org/10.25625/JUQK7N/SYHARL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274447"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_GALAPAGOS_ISLANDS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 205384,
+            "@id": "https://doi.org/10.25625/JUQK7N/SQDQVX",
+            "identifier": "https://doi.org/10.25625/JUQK7N/SQDQVX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274451"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_GENROKU_SEAMOUNT_CHAIN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 7308,
+            "@id": "https://doi.org/10.25625/JUQK7N/WLXGJB",
+            "identifier": "https://doi.org/10.25625/JUQK7N/WLXGJB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274469"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_GILBERT_RIDGE_SEAMOUNTS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 15711,
+            "@id": "https://doi.org/10.25625/JUQK7N/G8KZQS",
+            "identifier": "https://doi.org/10.25625/JUQK7N/G8KZQS",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274417"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_HAWAIIAN-EMPEROR_CHAIN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 516597,
+            "@id": "https://doi.org/10.25625/JUQK7N/KLVTXD",
+            "identifier": "https://doi.org/10.25625/JUQK7N/KLVTXD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274463"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_HAWAIIAN_ISLANDS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 641737,
+            "@id": "https://doi.org/10.25625/JUQK7N/QTRLPY",
+            "identifier": "https://doi.org/10.25625/JUQK7N/QTRLPY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274436"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_HIKURANGI_SEAMOUNTS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 18160,
+            "@id": "https://doi.org/10.25625/JUQK7N/L0M95E",
+            "identifier": "https://doi.org/10.25625/JUQK7N/L0M95E",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274454"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_HONSHU_ARC.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 29438,
+            "@id": "https://doi.org/10.25625/JUQK7N/BFL2PI",
+            "identifier": "https://doi.org/10.25625/JUQK7N/BFL2PI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274509"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_IZU-BONIN-MARIANA_ARC.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 767371,
+            "@id": "https://doi.org/10.25625/JUQK7N/QAHSBV",
+            "identifier": "https://doi.org/10.25625/JUQK7N/QAHSBV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274510"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_IZU-BONIN_ARC.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 229559,
+            "@id": "https://doi.org/10.25625/JUQK7N/SSMFWL",
+            "identifier": "https://doi.org/10.25625/JUQK7N/SSMFWL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274441"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_IZU-BONIN_BACK-ARC_SEAMOUNT_CHAIN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 10496,
+            "@id": "https://doi.org/10.25625/JUQK7N/HWNKP1",
+            "identifier": "https://doi.org/10.25625/JUQK7N/HWNKP1",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274437"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_JAPANESE_SEAMOUNT_TRAIL.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 3415,
+            "@id": "https://doi.org/10.25625/JUQK7N/EDNBBQ",
+            "identifier": "https://doi.org/10.25625/JUQK7N/EDNBBQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274431"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_JUAN_FERNANDEZ_RIDGE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 48999,
+            "@id": "https://doi.org/10.25625/JUQK7N/JWYK18",
+            "identifier": "https://doi.org/10.25625/JUQK7N/JWYK18",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274449"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_KAMCHATKA.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 3455,
+            "@id": "https://doi.org/10.25625/JUQK7N/PAR4GM",
+            "identifier": "https://doi.org/10.25625/JUQK7N/PAR4GM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274460"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_KANEI_SEAMOUNT_CHAIN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 6200,
+            "@id": "https://doi.org/10.25625/JUQK7N/6OTNC7",
+            "identifier": "https://doi.org/10.25625/JUQK7N/6OTNC7",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274508"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_KERGUELEN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 12350,
+            "@id": "https://doi.org/10.25625/JUQK7N/QW5JCG",
+            "identifier": "https://doi.org/10.25625/JUQK7N/QW5JCG",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274495"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_KERMADEC_ARC.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 524253,
+            "@id": "https://doi.org/10.25625/JUQK7N/AK6RWZ",
+            "identifier": "https://doi.org/10.25625/JUQK7N/AK6RWZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274479"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_KINAN_ESCARPMENT.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 10130,
+            "@id": "https://doi.org/10.25625/JUQK7N/WDVMIC",
+            "identifier": "https://doi.org/10.25625/JUQK7N/WDVMIC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274503"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_KINAN_SEAMOUNT_CHAIN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 25853,
+            "@id": "https://doi.org/10.25625/JUQK7N/3TEZRG",
+            "identifier": "https://doi.org/10.25625/JUQK7N/3TEZRG",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274471"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_KURILE_ARC.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 49265,
+            "@id": "https://doi.org/10.25625/JUQK7N/LCC1ME",
+            "identifier": "https://doi.org/10.25625/JUQK7N/LCC1ME",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274475"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_KYUSHU-PALAU_RIDGE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 92269,
+            "@id": "https://doi.org/10.25625/JUQK7N/HP0NUT",
+            "identifier": "https://doi.org/10.25625/JUQK7N/HP0NUT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274507"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_LESSER_ANTILLES.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 45467,
+            "@id": "https://doi.org/10.25625/JUQK7N/XJ8RIO",
+            "identifier": "https://doi.org/10.25625/JUQK7N/XJ8RIO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274502"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_LINE_ISLANDS_CHAIN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 108068,
+            "@id": "https://doi.org/10.25625/JUQK7N/AGL8Z7",
+            "identifier": "https://doi.org/10.25625/JUQK7N/AGL8Z7",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274465"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_LORD_HOWE_TRACK.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 6172,
+            "@id": "https://doi.org/10.25625/JUQK7N/40RQTP",
+            "identifier": "https://doi.org/10.25625/JUQK7N/40RQTP",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274459"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_LOUISVILLE_SEAMOUNT_CHAIN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 415680,
+            "@id": "https://doi.org/10.25625/JUQK7N/YPMZQ4",
+            "identifier": "https://doi.org/10.25625/JUQK7N/YPMZQ4",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274485"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_LUZON_ARC.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 19544,
+            "@id": "https://doi.org/10.25625/JUQK7N/YHLS5T",
+            "identifier": "https://doi.org/10.25625/JUQK7N/YHLS5T",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274481"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_MAGELLAN_SEAMOUNT_TRAIL.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 48676,
+            "@id": "https://doi.org/10.25625/JUQK7N/LKUKEQ",
+            "identifier": "https://doi.org/10.25625/JUQK7N/LKUKEQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274425"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_MALPELO_RIDGE_SEAMOUNTS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 16353,
+            "@id": "https://doi.org/10.25625/JUQK7N/NYTZZZ",
+            "identifier": "https://doi.org/10.25625/JUQK7N/NYTZZZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274453"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_MANJI_SEAMOUNT_CHAIN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 7249,
+            "@id": "https://doi.org/10.25625/JUQK7N/IND0YZ",
+            "identifier": "https://doi.org/10.25625/JUQK7N/IND0YZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274501"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_MARIANA_NORTHERN_SEAMOUNT_PROVINCE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 40482,
+            "@id": "https://doi.org/10.25625/JUQK7N/BNKI1I",
+            "identifier": "https://doi.org/10.25625/JUQK7N/BNKI1I",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274461"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_MARIE_BYRD_SEAMOUNTS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 16643,
+            "@id": "https://doi.org/10.25625/JUQK7N/SPWOHW",
+            "identifier": "https://doi.org/10.25625/JUQK7N/SPWOHW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274499"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_MARION_ISLANDS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 9689,
+            "@id": "https://doi.org/10.25625/JUQK7N/UV0KQF",
+            "identifier": "https://doi.org/10.25625/JUQK7N/UV0KQF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274504"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_MARQUESAS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 14853,
+            "@id": "https://doi.org/10.25625/JUQK7N/6P7Z0K",
+            "identifier": "https://doi.org/10.25625/JUQK7N/6P7Z0K",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274457"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_MARSHALL_SEAMOUNT_GROUP.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 33773,
+            "@id": "https://doi.org/10.25625/JUQK7N/XBIDJW",
+            "identifier": "https://doi.org/10.25625/JUQK7N/XBIDJW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274474"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_MEDITERRANEAN_SEAMOUNTS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 17368,
+            "@id": "https://doi.org/10.25625/JUQK7N/CESLBC",
+            "identifier": "https://doi.org/10.25625/JUQK7N/CESLBC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274491"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_MID-PACIFIC_MOUNTAINS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 48284,
+            "@id": "https://doi.org/10.25625/JUQK7N/LNQNIN",
+            "identifier": "https://doi.org/10.25625/JUQK7N/LNQNIN",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274486"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_MUSICIANS_SEAMOUNTS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 12215,
+            "@id": "https://doi.org/10.25625/JUQK7N/G4HBXR",
+            "identifier": "https://doi.org/10.25625/JUQK7N/G4HBXR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274419"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_NEW_ENGLAND_SEAMOUNT_CHAIN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 39994,
+            "@id": "https://doi.org/10.25625/JUQK7N/T2ZYOF",
+            "identifier": "https://doi.org/10.25625/JUQK7N/T2ZYOF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274489"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_NEW_HEBRIDES_ARC_VANUATU_ARCHIPELAGO.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 96917,
+            "@id": "https://doi.org/10.25625/JUQK7N/HS9WKX",
+            "identifier": "https://doi.org/10.25625/JUQK7N/HS9WKX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274472"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_NORTH_ATLANTIC_SEAMOUNTS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 10201,
+            "@id": "https://doi.org/10.25625/JUQK7N/YYAMKE",
+            "identifier": "https://doi.org/10.25625/JUQK7N/YYAMKE",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274438"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_PERNAMBUCO_CHAIN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 27002,
+            "@id": "https://doi.org/10.25625/JUQK7N/SYRIA3",
+            "identifier": "https://doi.org/10.25625/JUQK7N/SYRIA3",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274497"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_PITCAIRN-GAMBIER_CHAIN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 171798,
+            "@id": "https://doi.org/10.25625/JUQK7N/YF0HKT",
+            "identifier": "https://doi.org/10.25625/JUQK7N/YF0HKT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274421"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_PRATT-WELKER_SEAMOUNT_CHAIN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 16251,
+            "@id": "https://doi.org/10.25625/JUQK7N/T7NBBZ",
+            "identifier": "https://doi.org/10.25625/JUQK7N/T7NBBZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274444"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_RALIK_SEAMOUNT_GROUP.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 40291,
+            "@id": "https://doi.org/10.25625/JUQK7N/X9SQDP",
+            "identifier": "https://doi.org/10.25625/JUQK7N/X9SQDP",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274435"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_RATAK_SEAMOUNT_GROUP.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 36695,
+            "@id": "https://doi.org/10.25625/JUQK7N/TOXKNH",
+            "identifier": "https://doi.org/10.25625/JUQK7N/TOXKNH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274488"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_RED_SEA_SEMOUNTS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 6511,
+            "@id": "https://doi.org/10.25625/JUQK7N/3ITFGH",
+            "identifier": "https://doi.org/10.25625/JUQK7N/3ITFGH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274445"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_ROSS_SEA_SEAMOUNTS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 14069,
+            "@id": "https://doi.org/10.25625/JUQK7N/1CV1QT",
+            "identifier": "https://doi.org/10.25625/JUQK7N/1CV1QT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274480"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_SAMOAN_ISLANDS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 297039,
+            "@id": "https://doi.org/10.25625/JUQK7N/P6AAM1",
+            "identifier": "https://doi.org/10.25625/JUQK7N/P6AAM1",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274422"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_SCOTIA_ARC.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 45325,
+            "@id": "https://doi.org/10.25625/JUQK7N/ILM06E",
+            "identifier": "https://doi.org/10.25625/JUQK7N/ILM06E",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274500"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_SELVAGEN_ISLANDS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 22581,
+            "@id": "https://doi.org/10.25625/JUQK7N/HGYSS4",
+            "identifier": "https://doi.org/10.25625/JUQK7N/HGYSS4",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274429"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_SHIKOKU_BASIN_FLOOR_NEAR_KINAN_SEAMOUNT_CHAIN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 4451,
+            "@id": "https://doi.org/10.25625/JUQK7N/LJ2HSH",
+            "identifier": "https://doi.org/10.25625/JUQK7N/LJ2HSH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274468"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_SOCIETY_ISLANDS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 127342,
+            "@id": "https://doi.org/10.25625/JUQK7N/031JLH",
+            "identifier": "https://doi.org/10.25625/JUQK7N/031JLH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274483"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_SOLITARY_SEAMOUNTS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 4498,
+            "@id": "https://doi.org/10.25625/JUQK7N/J79E5R",
+            "identifier": "https://doi.org/10.25625/JUQK7N/J79E5R",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274424"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_SOUTHERN_AZORES_SEAMOUNT_CHAIN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 23657,
+            "@id": "https://doi.org/10.25625/JUQK7N/EHPCCK",
+            "identifier": "https://doi.org/10.25625/JUQK7N/EHPCCK",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274473"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_SOUTHWESTERN_SEAMOUNT_PROVINCE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 7034,
+            "@id": "https://doi.org/10.25625/JUQK7N/JSCHPF",
+            "identifier": "https://doi.org/10.25625/JUQK7N/JSCHPF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274428"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_SUNDA_ARC.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 14257,
+            "@id": "https://doi.org/10.25625/JUQK7N/HVNFKE",
+            "identifier": "https://doi.org/10.25625/JUQK7N/HVNFKE",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274476"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_TARAVA_SEAMOUNT_CHAIN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 4395,
+            "@id": "https://doi.org/10.25625/JUQK7N/HRGBEL",
+            "identifier": "https://doi.org/10.25625/JUQK7N/HRGBEL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274446"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_TASMANTID_SEAMOUNTS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 30531,
+            "@id": "https://doi.org/10.25625/JUQK7N/FYGMPC",
+            "identifier": "https://doi.org/10.25625/JUQK7N/FYGMPC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274416"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_TOKELAU_SEAMOUNTS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 15700,
+            "@id": "https://doi.org/10.25625/JUQK7N/ESJVQS",
+            "identifier": "https://doi.org/10.25625/JUQK7N/ESJVQS",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274458"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_TONGA_ARC.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 288348,
+            "@id": "https://doi.org/10.25625/JUQK7N/VHMNWN",
+            "identifier": "https://doi.org/10.25625/JUQK7N/VHMNWN",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274433"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_TORE-MADEIRA_RISE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 40282,
+            "@id": "https://doi.org/10.25625/JUQK7N/N3NFDH",
+            "identifier": "https://doi.org/10.25625/JUQK7N/N3NFDH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274496"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_TRINDADE-VITORIA_RISE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 23349,
+            "@id": "https://doi.org/10.25625/JUQK7N/NMBS0X",
+            "identifier": "https://doi.org/10.25625/JUQK7N/NMBS0X",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274432"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_TUVALU_SEAMOUNT_CHAIN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 38220,
+            "@id": "https://doi.org/10.25625/JUQK7N/WU2EDJ",
+            "identifier": "https://doi.org/10.25625/JUQK7N/WU2EDJ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274506"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_TYPHOON_SEAMOUNT_GROUP.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 4386,
+            "@id": "https://doi.org/10.25625/JUQK7N/JOOYTF",
+            "identifier": "https://doi.org/10.25625/JUQK7N/JOOYTF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274439"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_UJLAN_SEAMOUNTS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 5977,
+            "@id": "https://doi.org/10.25625/JUQK7N/PDFYQJ",
+            "identifier": "https://doi.org/10.25625/JUQK7N/PDFYQJ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274443"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_UNION_SEAMOUNT_CHAIN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 3462,
+            "@id": "https://doi.org/10.25625/JUQK7N/F4ZGAU",
+            "identifier": "https://doi.org/10.25625/JUQK7N/F4ZGAU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274462"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_WAKE_SEAMOUNT_GROUP.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 53018,
+            "@id": "https://doi.org/10.25625/JUQK7N/IOURIW",
+            "identifier": "https://doi.org/10.25625/JUQK7N/IOURIW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274477"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JUQK7N_s_YAMATO_SEAMOUNT_CHAIN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 18670,
+            "@id": "https://doi.org/10.25625/JUQK7N/SLRNIH",
+            "identifier": "https://doi.org/10.25625/JUQK7N/SLRNIH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274420"
+        }
+    ],
+    "license_title": "Creative Commons Attribution-ShareAlike 4.0 International",
+    "subjects": [
+        "Earth and Environmental Sciences"
+    ],
+    "publications": [
+        {}
+    ]
+}

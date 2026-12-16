@@ -1,0 +1,97 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/SQATCH",
+    "identifier": "https://doi.org/10.25625/SQATCH",
+    "name": "Nurulalia_TrophicCaterpillars2026",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Jochen",
+            "familyName": "Drescher",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Animal Ecology, JFB Institute for of Zoology and Anthropology, University of G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0002-5162-9779",
+            "@id": "https://orcid.org/0000-0002-5162-9779",
+            "identifier": "https://orcid.org/0000-0002-5162-9779",
+            "name": "Drescher, Jochen"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Jochen",
+            "familyName": "Drescher",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Animal Ecology, JFB Institute for of Zoology and Anthropology, University of G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0002-5162-9779",
+            "@id": "https://orcid.org/0000-0002-5162-9779",
+            "identifier": "https://orcid.org/0000-0002-5162-9779",
+            "name": "Drescher, Jochen"
+        }
+    ],
+    "datePublished": "2026-06-19",
+    "dateModified": "2026-09-18",
+    "version": "2",
+    "description": "R project files for: Title: \"Canopy caterpillars predominantly live on phyllosphere microorganisms rather than leaf tissue across tropical land-use systems\" (in review) Authors: Lia Nurulalia, Tamara R. Hartke, Melanie M. Pollierer, Rizky Nazarreta, Damayanti Buchori, Purnama Hidayat, Stefan Scheu, Jochen Drescher",
+    "keywords": [
+        "Agricultural Sciences",
+        "Earth and Environmental Sciences",
+        "Medicine, Health and Life Sciences"
+    ],
+    "citation": [
+        {
+            "@type": "CreativeWork",
+            "name": "Title: \"Canopy caterpillars predominantly live on phyllosphere microorganisms rather than leaf tissue across tropical land-use systems\" (in review) Authors: Lia Nurulalia, Tamara R. Hartke, Melanie M. Pollierer, Rizky Nazarreta, Damayanti Buchori, Purnama Hidayat, Stefan Scheu, Jochen Drescher"
+        }
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "Nurulalia_TrophicCaterpillars2026_Rproject.zip",
+            "encodingFormat": "application/zip",
+            "contentSize": 29373,
+            "@id": "https://doi.org/10.25625/SQATCH/PIMGCP",
+            "identifier": "https://doi.org/10.25625/SQATCH/PIMGCP",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/252273"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "ReadMe.txt",
+            "encodingFormat": "text/plain",
+            "contentSize": 388,
+            "@id": "https://doi.org/10.25625/SQATCH/ACQPCI",
+            "identifier": "https://doi.org/10.25625/SQATCH/ACQPCI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/252274"
+        }
+    ],
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Agricultural Sciences",
+        "Earth and Environmental Sciences",
+        "Medicine, Health and Life Sciences"
+    ],
+    "publications": [
+        {
+            "citation": "Title: \"Canopy caterpillars predominantly live on phyllosphere microorganisms rather than leaf tissue across tropical land-use systems\" (in review) Authors: Lia Nurulalia, Tamara R. Hartke, Melanie M. Pollierer, Rizky Nazarreta, Damayanti Buchori, Purnama Hidayat, Stefan Scheu, Jochen Drescher"
+        }
+    ]
+}

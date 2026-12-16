@@ -1,0 +1,114 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/15NCA9",
+    "identifier": "https://doi.org/10.25625/15NCA9",
+    "name": "Pandemic Preparedness Konzept aus Sicht einer zentralen Biobank",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Rajin",
+            "familyName": "Bayer",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Universit\u00e4tsmedizin G\u00f6ttingen, Zentrale Biobank UMG"
+            },
+            "name": "Bayer, Rajin"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Friederike",
+            "familyName": "K\u00fchl",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Universit\u00e4tsmedizin G\u00f6ttingen, Zentrale Biobank UMG"
+            },
+            "name": "K\u00fchl, Friederike"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Sara Y.",
+            "familyName": "Nussbeck",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Universit\u00e4tsmedizin G\u00f6ttingen, Zentrale Biobank UMG"
+            },
+            "sameAs": "https://orcid.org/0000-0003-1223-6494",
+            "@id": "https://orcid.org/0000-0003-1223-6494",
+            "identifier": "https://orcid.org/0000-0003-1223-6494",
+            "name": "Nussbeck, Sara Y."
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Rajin",
+            "familyName": "Bayer",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Universit\u00e4tsmedizin G\u00f6ttingen, Zentrale Biobank UMG"
+            },
+            "name": "Bayer, Rajin"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Friederike",
+            "familyName": "K\u00fchl",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Universit\u00e4tsmedizin G\u00f6ttingen, Zentrale Biobank UMG"
+            },
+            "name": "K\u00fchl, Friederike"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Sara Y.",
+            "familyName": "Nussbeck",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Universit\u00e4tsmedizin G\u00f6ttingen, Zentrale Biobank UMG"
+            },
+            "sameAs": "https://orcid.org/0000-0003-1223-6494",
+            "@id": "https://orcid.org/0000-0003-1223-6494",
+            "identifier": "https://orcid.org/0000-0003-1223-6494",
+            "name": "Nussbeck, Sara Y."
+        }
+    ],
+    "datePublished": "2026-08-28",
+    "dateModified": "2026-08-28",
+    "version": "1",
+    "description": "Ziel des Pandemic Preparedness Konzepts ist es aus den Erfahrungen der abgeschlossenen und noch laufenden COVID-19 Sammlungen der Zentralen Biobank UMG Ma\u00dfnahmen abzuleiten, die aus Sicht einer Biobank f\u00fcr zuk\u00fcnftige Pandemien zwingend durchgef\u00fchrt oder explizit vermieden werden sollten.",
+    "keywords": [
+        "Medicine, Health and Life Sciences"
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "Pandemic_Preparedness_Konzept.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 795513,
+            "description": "Ziel des Pandemic Preparedness Konzepts ist es aus den Erfahrungen der abgeschlossenen und noch laufenden COVID-19 Sammlungen der Zentralen Biobank UMG Ma\u00dfnahmen abzuleiten, die aus Sicht einer Biobank f\u00fcr zuk\u00fcnftige Pandemien zwingend durchgef\u00fchrt oder explizit vermieden werden sollten.",
+            "@id": "https://doi.org/10.25625/15NCA9/6NH5PS",
+            "identifier": "https://doi.org/10.25625/15NCA9/6NH5PS",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218409"
+        }
+    ],
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Medicine, Health and Life Sciences"
+    ]
+}

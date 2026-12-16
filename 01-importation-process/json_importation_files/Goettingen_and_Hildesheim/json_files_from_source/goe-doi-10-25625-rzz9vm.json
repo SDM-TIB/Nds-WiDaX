@@ -1,0 +1,1098 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/RZZ9VM",
+    "identifier": "https://doi.org/10.25625/RZZ9VM",
+    "name": "GEOROC Compilation: Intraplate Volcanic Rocks",
+    "creator": [
+        {
+            "@type": "Organization",
+            "parentOrganization": {
+                "@type": "Organization",
+                "name": "G\u00f6ttingen University, G\u00f6ttingen, Germany"
+            },
+            "name": "DIGIS Team"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Organization",
+            "parentOrganization": {
+                "@type": "Organization",
+                "name": "G\u00f6ttingen University, G\u00f6ttingen, Germany"
+            },
+            "name": "DIGIS Team"
+        }
+    ],
+    "datePublished": "2021-12-08",
+    "dateModified": "2026-12-16",
+    "version": "14",
+    "description": "Compilation of geochemical and isotopic compositions from intraplate volcanic rocks held in the GEOROC database. Results are grouped by geographical region and geological era. Files were generated from the GEOROC database on 2026-12-01.",
+    "keywords": [
+        "Earth and Environmental Sciences"
+    ],
+    "license": "http://creativecommons.org/licenses/by-sa/4.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "funder": [
+        {
+            "@type": "Organization",
+            "name": "Deutsche Forschungsgemeinschaft (DFG)"
+        }
+    ],
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_ADRIA_DOMAIN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 305292,
+            "@id": "https://doi.org/10.25625/RZZ9VM/WCW9GM",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/WCW9GM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274217"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_AFGHANISTAN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 100188,
+            "@id": "https://doi.org/10.25625/RZZ9VM/I05RVF",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/I05RVF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274214"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_ALPS_SARDINIA_CORSICA.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1392967,
+            "@id": "https://doi.org/10.25625/RZZ9VM/TSXVQC",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/TSXVQC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274195"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_AMAZONIAN_CRATON.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1530394,
+            "@id": "https://doi.org/10.25625/RZZ9VM/KQW2XB",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/KQW2XB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274144"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_ANATOLIA-IRAN_BELT_part1.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 6360964,
+            "@id": "https://doi.org/10.25625/RZZ9VM/2YMDE3",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/2YMDE3",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274201"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_ANATOLIA-IRAN_BELT_part2.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 8495263,
+            "@id": "https://doi.org/10.25625/RZZ9VM/PENVKL",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/PENVKL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274177"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_ANDEAN_BASINS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 340033,
+            "@id": "https://doi.org/10.25625/RZZ9VM/4C54BN",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/4C54BN",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274137"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_ANGOLA_SHIELD.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 105706,
+            "@id": "https://doi.org/10.25625/RZZ9VM/L5YP9A",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/L5YP9A",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274204"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_ANTARCTICA.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 367802,
+            "@id": "https://doi.org/10.25625/RZZ9VM/OMVJNF",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/OMVJNF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274171"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_ANTARCTICA_PATAGONIA.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 488663,
+            "@id": "https://doi.org/10.25625/RZZ9VM/N1VDRC",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/N1VDRC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274131"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_ARABIAN-NUBIAN_SHIELD.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 6227347,
+            "@id": "https://doi.org/10.25625/RZZ9VM/CSXFOB",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/CSXFOB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274192"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_ARAVALLI_CRATON.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 452426,
+            "@id": "https://doi.org/10.25625/RZZ9VM/63AWFW",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/63AWFW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274151"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_ARCTIC_ALASKA-CHUKOTKA_MICROPLATE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 9059,
+            "@id": "https://doi.org/10.25625/RZZ9VM/AM8PEH",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/AM8PEH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274159"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_ATLAS_MOUNTAINS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1251298,
+            "@id": "https://doi.org/10.25625/RZZ9VM/IAZNIO",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/IAZNIO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274122"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_AUSTRALIA.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 7598484,
+            "@id": "https://doi.org/10.25625/RZZ9VM/FFM2B8",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/FFM2B8",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274147"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_BALKAN_FOLD-AND-THRUST_BELT.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 19963,
+            "@id": "https://doi.org/10.25625/RZZ9VM/CQUD0N",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/CQUD0N",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274150"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_BALTIC_SHIELD.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 9148198,
+            "@id": "https://doi.org/10.25625/RZZ9VM/I3ILAM",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/I3ILAM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274173"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_BANGWEULU_BLOCK_IRUMIDE_BELT.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 138738,
+            "@id": "https://doi.org/10.25625/RZZ9VM/SZVFG8",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/SZVFG8",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274148"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_BASTAR_CRATON.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 912998,
+            "@id": "https://doi.org/10.25625/RZZ9VM/68CAWG",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/68CAWG",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274196"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_BENGAL_BASIN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 24053,
+            "@id": "https://doi.org/10.25625/RZZ9VM/A0N9NM",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/A0N9NM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274179"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_BERING_SEA_BASALT_PROVINCE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 185123,
+            "@id": "https://doi.org/10.25625/RZZ9VM/NDIMN5",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/NDIMN5",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274210"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_BORBOREMA_PROVINCE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1484450,
+            "@id": "https://doi.org/10.25625/RZZ9VM/LCE8BZ",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/LCE8BZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274124"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_BUNDELKHAND_CRATON.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 43062,
+            "@id": "https://doi.org/10.25625/RZZ9VM/GMNQAR",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/GMNQAR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274233"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_CALEDONIDES.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 69459,
+            "@id": "https://doi.org/10.25625/RZZ9VM/6YJVSM",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/6YJVSM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274181"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_CANADIAN_SHIELD.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 2021279,
+            "@id": "https://doi.org/10.25625/RZZ9VM/VEH7SW",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/VEH7SW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274168"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_CARPATHIAN_BELT_AND_PANNONIAN_BASIN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 5002148,
+            "@id": "https://doi.org/10.25625/RZZ9VM/MGFSYC",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/MGFSYC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274221"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_CENTRAL_AFRICAN_FOLD_BELT.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 367431,
+            "@id": "https://doi.org/10.25625/RZZ9VM/8VTSYF",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/8VTSYF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274186"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_CENTRAL_ASIAN_FOLDBELT_-_MESOZOIC_part3.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 4612589,
+            "@id": "https://doi.org/10.25625/RZZ9VM/MZWGUS",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/MZWGUS",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274127"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_CENTRAL_ASIAN_FOLDBELT_CENOZOIC_QUATERNARY_part1.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 7337801,
+            "@id": "https://doi.org/10.25625/RZZ9VM/GYGA9L",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/GYGA9L",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274191"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_CENTRAL_ASIAN_FOLDBELT_CENOZOIC_QUATERNARY_part2.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 9701625,
+            "@id": "https://doi.org/10.25625/RZZ9VM/XASLAY",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/XASLAY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274175"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_CENTRAL_ASIAN_FOLDBELT_MESOZOIC_part1.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 9092934,
+            "@id": "https://doi.org/10.25625/RZZ9VM/BSMH7W",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/BSMH7W",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274167"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_CENTRAL_ASIAN_FOLDBELT_MESOZOIC_part2.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 11199703,
+            "@id": "https://doi.org/10.25625/RZZ9VM/RBWOR4",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/RBWOR4",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274129"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_CENTRAL_ASIAN_FOLDBELT_PALEOZOIC_part1.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 11841283,
+            "@id": "https://doi.org/10.25625/RZZ9VM/MOTKAR",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/MOTKAR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274166"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_CENTRAL_ASIAN_FOLDBELT_PALEOZOIC_part2.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 6385060,
+            "@id": "https://doi.org/10.25625/RZZ9VM/WPRKTF",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/WPRKTF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274123"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_CENTRAL_ASIAN_FOLDBELT_PROTEROZOIC.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 11893465,
+            "@id": "https://doi.org/10.25625/RZZ9VM/TWDN5O",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/TWDN5O",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274160"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_CENTRAL_INDIAN_TECTONIC_ZONE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 11694,
+            "@id": "https://doi.org/10.25625/RZZ9VM/ECGJAN",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/ECGJAN",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274187"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_CIRCUM-PARANA_ALKALINE_VOLCANIC_PROVINCES.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 2460858,
+            "@id": "https://doi.org/10.25625/RZZ9VM/VA9BAT",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/VA9BAT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274161"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_COLORADO_PLATEAU.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 526184,
+            "@id": "https://doi.org/10.25625/RZZ9VM/NGDMVU",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/NGDMVU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274130"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_CONGO_CRATON.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 134065,
+            "@id": "https://doi.org/10.25625/RZZ9VM/NPMR9W",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/NPMR9W",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274198"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_DAMARA_OROGEN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 335041,
+            "@id": "https://doi.org/10.25625/RZZ9VM/2GOQFL",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/2GOQFL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274226"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_DARFUR_DOME_VOLCANIC_PROVINCE_SUDAN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 276617,
+            "@id": "https://doi.org/10.25625/RZZ9VM/GRWDC5",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/GRWDC5",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274193"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_DHARWAR_CRATON.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1202790,
+            "@id": "https://doi.org/10.25625/RZZ9VM/APGTRJ",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/APGTRJ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274134"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_DINARIDES.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 168233,
+            "@id": "https://doi.org/10.25625/RZZ9VM/WVJFT6",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/WVJFT6",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274227"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_EAST_EUROPEAN_CRATON.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 9721001,
+            "@id": "https://doi.org/10.25625/RZZ9VM/F3CY6W",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/F3CY6W",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274216"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_EAST_SAHARA_SWELL_CRETACEOUS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 135600,
+            "@id": "https://doi.org/10.25625/RZZ9VM/WAUVGI",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/WAUVGI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274146"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_EQUATORIAL_AFRICAN_CRATON.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 38876,
+            "@id": "https://doi.org/10.25625/RZZ9VM/RFANDS",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/RFANDS",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274163"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_ETHIOPIAN_PLATEAU.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 36656,
+            "@id": "https://doi.org/10.25625/RZZ9VM/CDUVWT",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/CDUVWT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274212"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_EUROPEAN_OROGENIC_BELT_CENOZOIC_QUATERNARY.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 5344032,
+            "@id": "https://doi.org/10.25625/RZZ9VM/NDRETL",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/NDRETL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274178"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_EUROPEAN_OROGENIC_BELT_MESOZOIC.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 44087,
+            "@id": "https://doi.org/10.25625/RZZ9VM/3ZOADV",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/3ZOADV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274132"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_EUROPEAN_OROGENIC_BELT_PALEOZOIC.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 5311773,
+            "@id": "https://doi.org/10.25625/RZZ9VM/LQRTUE",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/LQRTUE",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274222"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_EUROPEAN_OROGENIC_BELT_PROTEROZOIC.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 258242,
+            "@id": "https://doi.org/10.25625/RZZ9VM/YRBWNK",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/YRBWNK",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274174"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_FALKLAND_PLATEAU.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 181201,
+            "@id": "https://doi.org/10.25625/RZZ9VM/F36WPW",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/F36WPW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274120"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_GONDWANA_BASINS_INDIA.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 21672,
+            "@id": "https://doi.org/10.25625/RZZ9VM/GCWHUQ",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/GCWHUQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274153"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_GREAT_INDIAN_PROTEROZOIC_FOLD_BELT.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 23528,
+            "@id": "https://doi.org/10.25625/RZZ9VM/MOZNQL",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/MOZNQL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274231"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_GREAT_METEOR_OR_NEW_ENGLAND_HOTSPOT_TRACK_OR_CONT.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 83605,
+            "@id": "https://doi.org/10.25625/RZZ9VM/A6PKF7",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/A6PKF7",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274213"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_HELLENIDES.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 15010,
+            "@id": "https://doi.org/10.25625/RZZ9VM/BKOS2I",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/BKOS2I",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274142"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_HIMALAYAN_OROGEN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 44578,
+            "@id": "https://doi.org/10.25625/RZZ9VM/GCCTAO",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/GCCTAO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274169"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_HINDUKUSH_MOUNTAINS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 38583,
+            "@id": "https://doi.org/10.25625/RZZ9VM/UCHN4X",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/UCHN4X",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274229"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_ILLINOIS-KENTUCKY_FLUORSPAR_DISTRICT.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 9921,
+            "@id": "https://doi.org/10.25625/RZZ9VM/A2S2VT",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/A2S2VT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274138"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_INDIAN_SHIELD.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 111683,
+            "@id": "https://doi.org/10.25625/RZZ9VM/JVX61W",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/JVX61W",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274158"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_KAAPVAAL_CRATON.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 4546057,
+            "@id": "https://doi.org/10.25625/RZZ9VM/L0XY2P",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/L0XY2P",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274126"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_KALAHARI_CRATON.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 25793,
+            "@id": "https://doi.org/10.25625/RZZ9VM/5K3CVF",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/5K3CVF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274128"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_KASAI_SHIELD_MESOZOIC.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 9452,
+            "@id": "https://doi.org/10.25625/RZZ9VM/E4KMPT",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/E4KMPT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274133"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_KATANGAN_BASIN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 63064,
+            "@id": "https://doi.org/10.25625/RZZ9VM/GAOFDZ",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/GAOFDZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274188"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_KIBARAN_BELT.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 63636,
+            "@id": "https://doi.org/10.25625/RZZ9VM/HLVVDT",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/HLVVDT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274208"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_KLAMATH_MOUNTAINS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 110985,
+            "@id": "https://doi.org/10.25625/RZZ9VM/RLGJCW",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/RLGJCW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274154"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_LIBYA.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 262243,
+            "@id": "https://doi.org/10.25625/RZZ9VM/3J4LFJ",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/3J4LFJ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274184"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_LIMPOPO_BELT.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 49672,
+            "@id": "https://doi.org/10.25625/RZZ9VM/PNKOPZ",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/PNKOPZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274209"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_MADAGASCAR.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 492173,
+            "@id": "https://doi.org/10.25625/RZZ9VM/KLOAX1",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/KLOAX1",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274182"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_MAKKOVIK-KETILIDIAN_OROGENIC_BELT.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 150512,
+            "@id": "https://doi.org/10.25625/RZZ9VM/GVMKYD",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/GVMKYD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274149"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_MAURITANIDES_OROGEN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 12921,
+            "@id": "https://doi.org/10.25625/RZZ9VM/DCF1LB",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/DCF1LB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274152"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_MIDCONTINENT_US_KIMBERLITE-CARBONATITE_PROVINCE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 131288,
+            "@id": "https://doi.org/10.25625/RZZ9VM/QKLLFB",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/QKLLFB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274176"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_MOZAMBIQUE_MOBILE_BELT.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 173876,
+            "@id": "https://doi.org/10.25625/RZZ9VM/KSCBVV",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/KSCBVV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274170"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_MUNSTER_BASIN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 49479,
+            "@id": "https://doi.org/10.25625/RZZ9VM/VHQE56",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/VHQE56",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274200"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_NAGSSUGTOQIDIAN_OROGEN_BELT.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 22070,
+            "@id": "https://doi.org/10.25625/RZZ9VM/DVONOZ",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/DVONOZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274156"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_NAMAQUALAND_NATAL_BELT.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1184706,
+            "@id": "https://doi.org/10.25625/RZZ9VM/GBJ6EP",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/GBJ6EP",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274206"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_NEW_ZEALAND.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 3189336,
+            "@id": "https://doi.org/10.25625/RZZ9VM/YLTX31",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/YLTX31",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274230"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_NIGER-NIGERIA_ALKALINE_GRANITE_PROVINCE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 10145,
+            "@id": "https://doi.org/10.25625/RZZ9VM/QZTULP",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/QZTULP",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274172"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_NORTH_AMERICAN_CORDILLERA_CENOZOIC_QUATERNARY.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 2220116,
+            "@id": "https://doi.org/10.25625/RZZ9VM/UXW39D",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/UXW39D",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274197"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_NORTH_AMERICAN_CORDILLERA_MESOZOIC.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 659059,
+            "@id": "https://doi.org/10.25625/RZZ9VM/OROS8K",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/OROS8K",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274223"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_NORTH_AMERICAN_CORDILLERA_PALEOZOIC.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 493666,
+            "@id": "https://doi.org/10.25625/RZZ9VM/5B9WNH",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/5B9WNH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274199"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_NORTH_AMERICAN_CORDILLERA_PROTEROZOIC.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 54883,
+            "@id": "https://doi.org/10.25625/RZZ9VM/O59J8D",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/O59J8D",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274141"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_NORTH_ATLANTIC_CRATON.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 974280,
+            "@id": "https://doi.org/10.25625/RZZ9VM/RTZYFW",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/RTZYFW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274225"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_OLKHON_TERRANE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 49121,
+            "@id": "https://doi.org/10.25625/RZZ9VM/WRJRQ4",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/WRJRQ4",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274211"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_PAN-AFRICAN_BRASILIANO_BELTS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 2049855,
+            "@id": "https://doi.org/10.25625/RZZ9VM/5B7HYU",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/5B7HYU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274215"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_PARAGUA_CRATON.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 8961,
+            "@id": "https://doi.org/10.25625/RZZ9VM/XOUFHQ",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/XOUFHQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274189"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_PARNAIBA_SEDIMENTARY_BASIN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 120708,
+            "@id": "https://doi.org/10.25625/RZZ9VM/D5VO1A",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/D5VO1A",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274162"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_PATAGONIA.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 41628,
+            "@id": "https://doi.org/10.25625/RZZ9VM/RM06O4",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/RM06O4",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274203"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_PENOKEAN_OROGEN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 29728,
+            "@id": "https://doi.org/10.25625/RZZ9VM/GU3JGV",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/GU3JGV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274207"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_RIO_DE_LA_PLATA_CRATON.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 331316,
+            "@id": "https://doi.org/10.25625/RZZ9VM/7L4OEW",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/7L4OEW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274183"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_SAHARAN_METACRATON.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 61857,
+            "@id": "https://doi.org/10.25625/RZZ9VM/8LHY8T",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/8LHY8T",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274140"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_SAHARAN_PLATFORM.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 11991,
+            "@id": "https://doi.org/10.25625/RZZ9VM/A3IDVJ",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/A3IDVJ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274180"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_SAO_FRANCISCO_CRATON.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 793617,
+            "@id": "https://doi.org/10.25625/RZZ9VM/CECBUX",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/CECBUX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274145"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_SAO_LUIS_CRATONIC_FRAGMENT-GURUPI_BELT_BRAZIL.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 34466,
+            "@id": "https://doi.org/10.25625/RZZ9VM/VEM0XX",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/VEM0XX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274157"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_SARMATIAN_CRATON.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 438840,
+            "@id": "https://doi.org/10.25625/RZZ9VM/7VJAI8",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/7VJAI8",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274190"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_SIBERIAN_PLATFORM.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 14269,
+            "@id": "https://doi.org/10.25625/RZZ9VM/KJ2VIB",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/KJ2VIB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274228"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_SIERRAS_ARGENTINA.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 668670,
+            "@id": "https://doi.org/10.25625/RZZ9VM/SF0YA8",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/SF0YA8",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274135"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_SINGHBHUM_CRATON.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 307313,
+            "@id": "https://doi.org/10.25625/RZZ9VM/7QNJG3",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/7QNJG3",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274155"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_SRI_LANKA.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 47416,
+            "@id": "https://doi.org/10.25625/RZZ9VM/1ZIG0Z",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/1ZIG0Z",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274232"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_SUL_RIO_GRANDENSE_SHIELD.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 289891,
+            "@id": "https://doi.org/10.25625/RZZ9VM/L87LIF",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/L87LIF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274202"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_TANZANIA_CRATON.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 58508,
+            "@id": "https://doi.org/10.25625/RZZ9VM/KWZNPT",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/KWZNPT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274219"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_TOCANTINS_PROVINCE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 774516,
+            "@id": "https://doi.org/10.25625/RZZ9VM/BLIEXI",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/BLIEXI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274136"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_TRANS-HUDSON_OROGEN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1437233,
+            "@id": "https://doi.org/10.25625/RZZ9VM/DCPMAO",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/DCPMAO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274139"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_TRANS-PECOS_MAGMATIC_PROVINCE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 340496,
+            "@id": "https://doi.org/10.25625/RZZ9VM/50FUTY",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/50FUTY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274164"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_TRANS-SAHARAN_FOLD_BELT.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 38394,
+            "@id": "https://doi.org/10.25625/RZZ9VM/EXYL1O",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/EXYL1O",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274143"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_TUAREG_SHIELD.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 339419,
+            "@id": "https://doi.org/10.25625/RZZ9VM/UIQYY6",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/UIQYY6",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274220"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_UBENDIAN_BELT.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 124410,
+            "@id": "https://doi.org/10.25625/RZZ9VM/6IOYVD",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/6IOYVD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274205"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_URALS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 411293,
+            "@id": "https://doi.org/10.25625/RZZ9VM/AOYY4M",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/AOYY4M",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274119"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_VERKHOYANSK-CHUKOTKA_COLLISION_ZONE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 61030,
+            "@id": "https://doi.org/10.25625/RZZ9VM/O2D8LA",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/O2D8LA",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274218"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_WEST_AFRICAN_CRATON.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1483417,
+            "@id": "https://doi.org/10.25625/RZZ9VM/8WSOHI",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/8WSOHI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274224"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_WEST_AFRICAN_YOUNGER_RING_COMPLEXES.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 41678,
+            "@id": "https://doi.org/10.25625/RZZ9VM/MQMJCX",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/MQMJCX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274165"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_WYOMING_CRATON.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 460070,
+            "@id": "https://doi.org/10.25625/RZZ9VM/RGWZS4",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/RGWZS4",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274185"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_YAVAPAI-MAZATZAL_PROVINCE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 23286,
+            "@id": "https://doi.org/10.25625/RZZ9VM/DTC6WT",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/DTC6WT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274121"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_ZAMBEZI_BELT.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 7561,
+            "@id": "https://doi.org/10.25625/RZZ9VM/BWISBM",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/BWISBM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274125"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-RZZ9VM_ZIMBABWE_CRATON.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 33580,
+            "@id": "https://doi.org/10.25625/RZZ9VM/EDAKR6",
+            "identifier": "https://doi.org/10.25625/RZZ9VM/EDAKR6",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274194"
+        }
+    ],
+    "license_title": "Creative Commons Attribution-ShareAlike 4.0 International",
+    "subjects": [
+        "Earth and Environmental Sciences"
+    ],
+    "publications": [
+        {}
+    ]
+}

@@ -1,0 +1,67 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/SPRID6",
+    "identifier": "https://doi.org/10.25625/SPRID6",
+    "name": "Drug libraries",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Joana",
+            "familyName": "Oschwald",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "University Medica Center G\u00f6ttingen"
+            },
+            "name": "Oschwald, Joana"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Joana",
+            "familyName": "Oschwald",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "University Medica Center G\u00f6ttingen"
+            },
+            "name": "Oschwald, Joana"
+        }
+    ],
+    "datePublished": "2026-11-21",
+    "dateModified": "2026-11-21",
+    "version": "1",
+    "description": "Drug libraries for screening with drug class/ targeted pathway annotations used for the dissertation with the title \"Lineage plasticity in patient-derived models of pancreatic cancer\", submitted 12/2026 by Joana Oschwald.",
+    "keywords": [
+        "Medicine, Health and Life Sciences"
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "drug libraries.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 101,
+            "@id": "https://doi.org/10.25625/SPRID6/0MOPUU",
+            "identifier": "https://doi.org/10.25625/SPRID6/0MOPUU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272440"
+        }
+    ],
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Medicine, Health and Life Sciences"
+    ]
+}

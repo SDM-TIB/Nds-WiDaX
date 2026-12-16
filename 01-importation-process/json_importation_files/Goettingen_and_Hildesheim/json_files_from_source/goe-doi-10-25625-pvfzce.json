@@ -1,0 +1,477 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/PVFZCE",
+    "identifier": "https://doi.org/10.25625/PVFZCE",
+    "name": "GEOROC Compilation: Convergent Margins",
+    "creator": [
+        {
+            "@type": "Organization",
+            "parentOrganization": {
+                "@type": "Organization",
+                "name": "G\u00f6ttingen University, G\u00f6ttingen, Germany"
+            },
+            "name": "DIGIS Team"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Organization",
+            "parentOrganization": {
+                "@type": "Organization",
+                "name": "G\u00f6ttingen University, G\u00f6ttingen, Germany"
+            },
+            "name": "DIGIS Team"
+        }
+    ],
+    "datePublished": "2021-12-08",
+    "dateModified": "2026-12-16",
+    "version": "14",
+    "description": "Compilation of geochemical and isotopic rock compositions from convergent margins held in the GEOROC database. Results are grouped by volcanic arc, belt or complex. Files were generated from the GEOROC database on 2026-12-01.",
+    "keywords": [
+        "Earth and Environmental Sciences"
+    ],
+    "license": "http://creativecommons.org/licenses/by-sa/4.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "funder": [
+        {
+            "@type": "Organization",
+            "name": "Deutsche Forschungsgemeinschaft (DFG)"
+        }
+    ],
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "2026-12- PVFZCE_CHAGAI-RASKOH_BELT.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 69501,
+            "@id": "https://doi.org/10.25625/PVFZCE/8MUMSD",
+            "identifier": "https://doi.org/10.25625/PVFZCE/8MUMSD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274408"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-PVFZCE_AEGEAN_ARC.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 3342438,
+            "@id": "https://doi.org/10.25625/PVFZCE/MTVUQS",
+            "identifier": "https://doi.org/10.25625/PVFZCE/MTVUQS",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274380"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-PVFZCE_AEOLIAN_ARC.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 4967479,
+            "@id": "https://doi.org/10.25625/PVFZCE/DI8J4Z",
+            "identifier": "https://doi.org/10.25625/PVFZCE/DI8J4Z",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274369"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-PVFZCE_ALEUTIAN_ARC.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 3146841,
+            "@id": "https://doi.org/10.25625/PVFZCE/JJGUWE",
+            "identifier": "https://doi.org/10.25625/PVFZCE/JJGUWE",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274374"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-PVFZCE_ALISITOS_ARC.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 53212,
+            "@id": "https://doi.org/10.25625/PVFZCE/N9VHO8",
+            "identifier": "https://doi.org/10.25625/PVFZCE/N9VHO8",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274385"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-PVFZCE_ANDEAN_ARC_part1.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 6878058,
+            "@id": "https://doi.org/10.25625/PVFZCE/FDSPXL",
+            "identifier": "https://doi.org/10.25625/PVFZCE/FDSPXL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274397"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-PVFZCE_ANDEAN_ARC_part2.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 9079009,
+            "@id": "https://doi.org/10.25625/PVFZCE/UI14SV",
+            "identifier": "https://doi.org/10.25625/PVFZCE/UI14SV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274414"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-PVFZCE_ANDEAN_ARC_part3.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 7771146,
+            "@id": "https://doi.org/10.25625/PVFZCE/E9SLUY",
+            "identifier": "https://doi.org/10.25625/PVFZCE/E9SLUY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274384"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-PVFZCE_APENNINIC-MAGHREBIDES_CHAIN_part1.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 3341412,
+            "@id": "https://doi.org/10.25625/PVFZCE/MB8JNQ",
+            "identifier": "https://doi.org/10.25625/PVFZCE/MB8JNQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274383"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-PVFZCE_APENNINIC-MAGHREBIDES_CHAIN_part2.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 7767343,
+            "@id": "https://doi.org/10.25625/PVFZCE/VQ2V23",
+            "identifier": "https://doi.org/10.25625/PVFZCE/VQ2V23",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274375"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-PVFZCE_BANDA_ARC.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 374594,
+            "@id": "https://doi.org/10.25625/PVFZCE/U8XKL9",
+            "identifier": "https://doi.org/10.25625/PVFZCE/U8XKL9",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274370"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-PVFZCE_BETIC-RIF_OROGENIC_BELT_OR_GIBRALTAR_ARC.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 915174,
+            "@id": "https://doi.org/10.25625/PVFZCE/LONSON",
+            "identifier": "https://doi.org/10.25625/PVFZCE/LONSON",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274387"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-PVFZCE_BISMARCK_ARC_NEW_BRITAIN_ARC.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1663335,
+            "@id": "https://doi.org/10.25625/PVFZCE/WAE90A",
+            "identifier": "https://doi.org/10.25625/PVFZCE/WAE90A",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274391"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-PVFZCE_CASCADES.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 6252292,
+            "@id": "https://doi.org/10.25625/PVFZCE/DMH15P",
+            "identifier": "https://doi.org/10.25625/PVFZCE/DMH15P",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274390"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-PVFZCE_CENTRAL_AMERICAN_VOLCANIC_ARC.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 4975213,
+            "@id": "https://doi.org/10.25625/PVFZCE/UY3OSQ",
+            "identifier": "https://doi.org/10.25625/PVFZCE/UY3OSQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274386"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-PVFZCE_GREATER_ANTILLES.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1498032,
+            "@id": "https://doi.org/10.25625/PVFZCE/CKZ1P9",
+            "identifier": "https://doi.org/10.25625/PVFZCE/CKZ1P9",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274393"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-PVFZCE_HALMAHERA_ARC.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 51781,
+            "@id": "https://doi.org/10.25625/PVFZCE/BGMWIB",
+            "identifier": "https://doi.org/10.25625/PVFZCE/BGMWIB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274400"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-PVFZCE_HONSHU_ARC_part1.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 8950721,
+            "@id": "https://doi.org/10.25625/PVFZCE/GEPO0C",
+            "identifier": "https://doi.org/10.25625/PVFZCE/GEPO0C",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274412"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-PVFZCE_HONSHU_ARC_part2.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 7643586,
+            "@id": "https://doi.org/10.25625/PVFZCE/VRPUYZ",
+            "identifier": "https://doi.org/10.25625/PVFZCE/VRPUYZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274378"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-PVFZCE_IZU-BONIN-MARIANA_ARC.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 4518032,
+            "@id": "https://doi.org/10.25625/PVFZCE/YVVYH7",
+            "identifier": "https://doi.org/10.25625/PVFZCE/YVVYH7",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274411"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-PVFZCE_IZU-BONIN_ARC.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 7094580,
+            "@id": "https://doi.org/10.25625/PVFZCE/76PL4Q",
+            "identifier": "https://doi.org/10.25625/PVFZCE/76PL4Q",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274405"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-PVFZCE_KAMCHATKA_ARC.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 6172340,
+            "@id": "https://doi.org/10.25625/PVFZCE/D4AP2I",
+            "identifier": "https://doi.org/10.25625/PVFZCE/D4AP2I",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274376"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-PVFZCE_KERMADEC_ARC.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 665087,
+            "@id": "https://doi.org/10.25625/PVFZCE/FYYBQB",
+            "identifier": "https://doi.org/10.25625/PVFZCE/FYYBQB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274392"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-PVFZCE_KOHISTAN-LADAKH_TERRANE_OR_GANGDISE_BELT.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1300056,
+            "@id": "https://doi.org/10.25625/PVFZCE/AWNGYD",
+            "identifier": "https://doi.org/10.25625/PVFZCE/AWNGYD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274372"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-PVFZCE_KURILE_ARC.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 3189678,
+            "@id": "https://doi.org/10.25625/PVFZCE/WHAA6K",
+            "identifier": "https://doi.org/10.25625/PVFZCE/WHAA6K",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274388"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-PVFZCE_LESSER_ANTILLES.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 3330648,
+            "@id": "https://doi.org/10.25625/PVFZCE/MFOHML",
+            "identifier": "https://doi.org/10.25625/PVFZCE/MFOHML",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274399"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-PVFZCE_LIGURIA-SARDO-TYRRHENIAN_ARC.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1416753,
+            "@id": "https://doi.org/10.25625/PVFZCE/101T4K",
+            "identifier": "https://doi.org/10.25625/PVFZCE/101T4K",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274379"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-PVFZCE_LUZON_ARC.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1825388,
+            "@id": "https://doi.org/10.25625/PVFZCE/2TD1GZ",
+            "identifier": "https://doi.org/10.25625/PVFZCE/2TD1GZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274373"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-PVFZCE_MEXICAN_VOLCANIC_BELTS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 5596362,
+            "@id": "https://doi.org/10.25625/PVFZCE/3VFFWZ",
+            "identifier": "https://doi.org/10.25625/PVFZCE/3VFFWZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274389"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-PVFZCE_MIDDLE_AMERICA_TRENCH_GUATEMALA_TRENCH.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 117830,
+            "@id": "https://doi.org/10.25625/PVFZCE/1WSD58",
+            "identifier": "https://doi.org/10.25625/PVFZCE/1WSD58",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274394"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-PVFZCE_NEW_CALEDONIA.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 58421,
+            "@id": "https://doi.org/10.25625/PVFZCE/5HKUV2",
+            "identifier": "https://doi.org/10.25625/PVFZCE/5HKUV2",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274403"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-PVFZCE_NEW_HEBRIDES_ARC_VANUATU_ARCHIPELAGO.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1313242,
+            "@id": "https://doi.org/10.25625/PVFZCE/SXJQ0C",
+            "identifier": "https://doi.org/10.25625/PVFZCE/SXJQ0C",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274395"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-PVFZCE_NEW_ZEALAND.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 6612513,
+            "@id": "https://doi.org/10.25625/PVFZCE/OGDVTC",
+            "identifier": "https://doi.org/10.25625/PVFZCE/OGDVTC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274413"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-PVFZCE_OKHOTSK-CHUKOTKA_ARC.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 336175,
+            "@id": "https://doi.org/10.25625/PVFZCE/ZF5O2T",
+            "identifier": "https://doi.org/10.25625/PVFZCE/ZF5O2T",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274382"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-PVFZCE_RYUKYU_ARC.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 3302072,
+            "@id": "https://doi.org/10.25625/PVFZCE/5TYCH2",
+            "identifier": "https://doi.org/10.25625/PVFZCE/5TYCH2",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274401"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-PVFZCE_SCOTIA_ARC.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1536780,
+            "@id": "https://doi.org/10.25625/PVFZCE/W0DBOD",
+            "identifier": "https://doi.org/10.25625/PVFZCE/W0DBOD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274407"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-PVFZCE_SIERRA_NEVADA_MAGMATIC_ARC.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 130123,
+            "@id": "https://doi.org/10.25625/PVFZCE/OGZY15",
+            "identifier": "https://doi.org/10.25625/PVFZCE/OGZY15",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274398"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-PVFZCE_SIKHOTE-ALIN-SAKHALIN_ARC.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 702862,
+            "@id": "https://doi.org/10.25625/PVFZCE/EY9KSY",
+            "identifier": "https://doi.org/10.25625/PVFZCE/EY9KSY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274404"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-PVFZCE_SOLOMON_ISLAND_ARC.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 529278,
+            "@id": "https://doi.org/10.25625/PVFZCE/1MYD7R",
+            "identifier": "https://doi.org/10.25625/PVFZCE/1MYD7R",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274371"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-PVFZCE_SULAWESI_ARC.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 672827,
+            "@id": "https://doi.org/10.25625/PVFZCE/WBFOLF",
+            "identifier": "https://doi.org/10.25625/PVFZCE/WBFOLF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274410"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-PVFZCE_SUNDA_ARC.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 3182854,
+            "@id": "https://doi.org/10.25625/PVFZCE/ZRMYM1",
+            "identifier": "https://doi.org/10.25625/PVFZCE/ZRMYM1",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274381"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-PVFZCE_TALKEETNA_ARC.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 114340,
+            "@id": "https://doi.org/10.25625/PVFZCE/IMWDDX",
+            "identifier": "https://doi.org/10.25625/PVFZCE/IMWDDX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274402"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-PVFZCE_TONGA_ARC.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 3431269,
+            "@id": "https://doi.org/10.25625/PVFZCE/ZESFEM",
+            "identifier": "https://doi.org/10.25625/PVFZCE/ZESFEM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274377"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-PVFZCE_UDA-MURGAL_ARC.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 4960,
+            "@id": "https://doi.org/10.25625/PVFZCE/VMHEYB",
+            "identifier": "https://doi.org/10.25625/PVFZCE/VMHEYB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274396"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-PVFZCE_WESTERN_ALPS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 33413,
+            "@id": "https://doi.org/10.25625/PVFZCE/EV3E4O",
+            "identifier": "https://doi.org/10.25625/PVFZCE/EV3E4O",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274409"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-PVFZCE_YAP_ARC.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 137443,
+            "@id": "https://doi.org/10.25625/PVFZCE/A3KHVT",
+            "identifier": "https://doi.org/10.25625/PVFZCE/A3KHVT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274406"
+        }
+    ],
+    "license_title": "Creative Commons Attribution-ShareAlike 4.0 International",
+    "subjects": [
+        "Earth and Environmental Sciences"
+    ],
+    "publications": [
+        {}
+    ]
+}

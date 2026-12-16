@@ -1,0 +1,203 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/S7X6QI",
+    "identifier": "https://doi.org/10.25625/S7X6QI",
+    "name": "TrailScan - trained models (ONNX)",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Tanja",
+            "familyName": "Kempen",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "HAWK - Hochschule f\u00fcr angewandte Wissenschaft und Kunst Hildesheim/Holzminden/G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0009-0007-0586-2370",
+            "@id": "https://orcid.org/0009-0007-0586-2370",
+            "identifier": "https://orcid.org/0009-0007-0586-2370",
+            "name": "Kempen, Tanja"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Maximilian",
+            "familyName": "Freudenberg",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0002-5831-6150",
+            "@id": "https://orcid.org/0000-0002-5831-6150",
+            "identifier": "https://orcid.org/0000-0002-5831-6150",
+            "name": "Freudenberg, Maximilian"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Dominik",
+            "familyName": "Seidel",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0003-4131-9424",
+            "@id": "https://orcid.org/0000-0003-4131-9424",
+            "identifier": "https://orcid.org/0000-0003-4131-9424",
+            "name": "Seidel, Dominik"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Paul",
+            "familyName": "Magdon",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "HAWK - Hochschule f\u00fcr angewandte Wissenschaft und Kunst Hildesheim/Holzminden/G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0003-3777-5478",
+            "@id": "https://orcid.org/0000-0003-3777-5478",
+            "identifier": "https://orcid.org/0000-0003-3777-5478",
+            "name": "Magdon, Paul"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Tanja",
+            "familyName": "Kempen",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "HAWK - Hochschule f\u00fcr angewandte Wissenschaft und Kunst Hildesheim/Holzminden/G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0009-0007-0586-2370",
+            "@id": "https://orcid.org/0009-0007-0586-2370",
+            "identifier": "https://orcid.org/0009-0007-0586-2370",
+            "name": "Kempen, Tanja"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Maximilian",
+            "familyName": "Freudenberg",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0002-5831-6150",
+            "@id": "https://orcid.org/0000-0002-5831-6150",
+            "identifier": "https://orcid.org/0000-0002-5831-6150",
+            "name": "Freudenberg, Maximilian"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Dominik",
+            "familyName": "Seidel",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0003-4131-9424",
+            "@id": "https://orcid.org/0000-0003-4131-9424",
+            "identifier": "https://orcid.org/0000-0003-4131-9424",
+            "name": "Seidel, Dominik"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Paul",
+            "familyName": "Magdon",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "HAWK - Hochschule f\u00fcr angewandte Wissenschaft und Kunst Hildesheim/Holzminden/G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0003-3777-5478",
+            "@id": "https://orcid.org/0000-0003-3777-5478",
+            "identifier": "https://orcid.org/0000-0003-3777-5478",
+            "name": "Magdon, Paul"
+        }
+    ],
+    "datePublished": "2026-11-20",
+    "dateModified": "2026-11-20",
+    "version": "1",
+    "description": "Dual-head U-Net models (ResNet-34 encoder) for mapping logging infrastructure (Narrow Trails, Logging and Skid Trails, Forest Roads) from leaf-off airborne laser scanning data, as described and evaluated in: Kempen, T., Freudenberg, M., Seidel, D., Magdon, P. (2026). Mapping the Trail Network: CNN-based Segmentation of Logging Infrastructure from ALS in Temperate Deciduous and Mixed Forests. Manuscript submitted for publication.",
+    "keywords": [
+        "Earth and Environmental Sciences"
+    ],
+    "citation": [
+        {
+            "@type": "CreativeWork",
+            "name": "Kempen, T., Freudenberg, M., Seidel, D., Magdon, P. (2026). Mapping the Trail Network: CNN-based Segmentation of Logging Infrastructure from ALS in Temperate Deciduous and Mixed Forests. Manuscript submitted for publication."
+        }
+    ],
+    "license": "http://creativecommons.org/licenses/by/4.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "TrailScan_All-Trails-Net.onnx",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 110389526,
+            "description": "TrailScan_All-Trails-Net.onnx channel 0 = probability of logging infrastructure (all classes); channel 1 = centerline heatmap\n area head tau*: All-Trails 0.95\n centerline head tau*: 0.70\n",
+            "@id": "https://doi.org/10.25625/S7X6QI/F8LP5U",
+            "identifier": "https://doi.org/10.25625/S7X6QI/F8LP5U",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272434"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "TrailScan_Forest-Road.onnx",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 110389526,
+            "description": "TrailScan_Forest-Road.onnx\n channel 0 = probability of Forest Road; channel 1 = centerline heatmap\n area head tau*: Forest Road 0.94\n centerline head tau*: 0.72",
+            "@id": "https://doi.org/10.25625/S7X6QI/DBLVXF",
+            "identifier": "https://doi.org/10.25625/S7X6QI/DBLVXF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272437"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "TrailScan_Log-Skid-Trail.onnx",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 110389526,
+            "description": "TrailScan_Log-Skid-Trail.onnx\n channel 0 = probability of Logging and Skid Trail; channel 1 = centerline heatmap\n area head tau*: Logging and Skid Trail 0.93\n centerline head tau*: 0.70\n",
+            "@id": "https://doi.org/10.25625/S7X6QI/MHNZK4",
+            "identifier": "https://doi.org/10.25625/S7X6QI/MHNZK4",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272436"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "TrailScan_Narrow-Trail.onnx",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 110389526,
+            "description": "TrailScan_Narrow-Trail.onnx\n channel 0 = probability of Narrow Trail; channel 1 = centerline heatmap\n area head tau*: Narrow Trail 0.75\n centerline head tau*: 0.70\n",
+            "@id": "https://doi.org/10.25625/S7X6QI/W2KASF",
+            "identifier": "https://doi.org/10.25625/S7X6QI/W2KASF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272438"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "TrailScan_Trail-Classes.onnx",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 110390252,
+            "description": "TrailScan_Trail-Classes.onnx\n channels 0-3 = probabilities of background, Narrow Trail, Logging and Skid Trail, Forest Road; channel 4 = centerline heatmap\n area head tau*: Narrow Trail (OvR) 0.72; Logging and Skid Trail (OvR) 0.87; Forest Road (OvR) 0.83; All-Trails 0.93\n centerline head tau*: 0.70\n",
+            "@id": "https://doi.org/10.25625/S7X6QI/V3SB1X",
+            "identifier": "https://doi.org/10.25625/S7X6QI/V3SB1X",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272435"
+        }
+    ],
+    "license_title": "Creative Commons Attribution 4.0 International",
+    "subjects": [
+        "Earth and Environmental Sciences"
+    ],
+    "publications": [
+        {
+            "citation": "Kempen, T., Freudenberg, M., Seidel, D., Magdon, P. (2026). Mapping the Trail Network: CNN-based Segmentation of Logging Infrastructure from ALS in Temperate Deciduous and Mixed Forests. Manuscript submitted for publication."
+        }
+    ]
+}

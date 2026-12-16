@@ -1,0 +1,91 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/VGQ4YY",
+    "identifier": "https://doi.org/10.25625/VGQ4YY",
+    "name": "test meta",
+    "creator": [
+        {
+            "@type": "Person",
+            "name": "0841640"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "name": "0841640"
+        }
+    ],
+    "datePublished": "2026-09-17",
+    "dateModified": "2026-09-17",
+    "version": "1",
+    "description": "Test Python environment",
+    "keywords": [
+        "Computer and Information Science"
+    ],
+    "citation": [
+        {
+            "@type": "CreativeWork",
+            "name": "RDMC Citation",
+            "@id": "https://hdl.handle.net/21.T11.9997/NFDIxCS/4911fec2-af76-4e21-8ff0-27be92761b20?noredirect",
+            "identifier": "https://hdl.handle.net/21.T11.9997/NFDIxCS/4911fec2-af76-4e21-8ff0-27be92761b20?noredirect",
+            "url": "https://hdl.handle.net/21.T11.9997/NFDIxCS/4911fec2-af76-4e21-8ff0-27be92761b20?noredirect"
+        }
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "manifest.rdmc",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 1039,
+            "description": "",
+            "@id": "https://doi.org/10.25625/VGQ4YY/WOZYHA",
+            "identifier": "https://doi.org/10.25625/VGQ4YY/WOZYHA",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/250014"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "metabase.json",
+            "encodingFormat": "application/json",
+            "contentSize": 11657439,
+            "description": "",
+            "@id": "https://doi.org/10.25625/VGQ4YY/JT7DGM",
+            "identifier": "https://doi.org/10.25625/VGQ4YY/JT7DGM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/250016"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "test.py",
+            "encodingFormat": "text/x-python",
+            "contentSize": 7,
+            "description": "",
+            "@id": "https://doi.org/10.25625/VGQ4YY/IZHMBZ",
+            "identifier": "https://doi.org/10.25625/VGQ4YY/IZHMBZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/250017"
+        }
+    ],
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Computer and Information Science"
+    ],
+    "publications": [
+        {
+            "citation": "RDMC Citation",
+            "url": "https://hdl.handle.net/21.T11.9997/NFDIxCS/4911fec2-af76-4e21-8ff0-27be92761b20?noredirect"
+        }
+    ]
+}

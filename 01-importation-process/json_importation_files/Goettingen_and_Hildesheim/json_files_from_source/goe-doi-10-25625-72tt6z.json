@@ -1,0 +1,169 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/72TT6Z",
+    "identifier": "https://doi.org/10.25625/72TT6Z",
+    "name": "CRP Simenti Meteorological Data",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Lisa",
+            "familyName": "Ohrndorf",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "German Primate Center"
+            },
+            "sameAs": "https://orcid.org/0009-0008-4475-6105",
+            "@id": "https://orcid.org/0009-0008-4475-6105",
+            "identifier": "https://orcid.org/0009-0008-4475-6105",
+            "name": "Ohrndorf, Lisa"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Federica",
+            "familyName": "Dal Pesco",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "German Primate Center"
+            },
+            "sameAs": "https://orcid.org/0000-0003-2326-1185",
+            "@id": "https://orcid.org/0000-0003-2326-1185",
+            "identifier": "https://orcid.org/0000-0003-2326-1185",
+            "name": "Dal Pesco, Federica"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Dietmar",
+            "familyName": "Zinner",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "German Primate Center"
+            },
+            "sameAs": "https://orcid.org/0000-0003-3967-8014",
+            "@id": "https://orcid.org/0000-0003-3967-8014",
+            "identifier": "https://orcid.org/0000-0003-3967-8014",
+            "name": "Zinner, Dietmar"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Julia",
+            "familyName": "Fischer",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "German Primate Center"
+            },
+            "sameAs": "https://orcid.org/0000-0002-5807-0074",
+            "@id": "https://orcid.org/0000-0002-5807-0074",
+            "identifier": "https://orcid.org/0000-0002-5807-0074",
+            "name": "Fischer, Julia"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Lisa",
+            "familyName": "Ohrndorf",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "German Primate Center"
+            },
+            "sameAs": "https://orcid.org/0009-0008-4475-6105",
+            "@id": "https://orcid.org/0009-0008-4475-6105",
+            "identifier": "https://orcid.org/0009-0008-4475-6105",
+            "name": "Ohrndorf, Lisa"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Federica",
+            "familyName": "Dal Pesco",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "German Primate Center"
+            },
+            "sameAs": "https://orcid.org/0000-0003-2326-1185",
+            "@id": "https://orcid.org/0000-0003-2326-1185",
+            "identifier": "https://orcid.org/0000-0003-2326-1185",
+            "name": "Dal Pesco, Federica"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Dietmar",
+            "familyName": "Zinner",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "German Primate Center"
+            },
+            "sameAs": "https://orcid.org/0000-0003-3967-8014",
+            "@id": "https://orcid.org/0000-0003-3967-8014",
+            "identifier": "https://orcid.org/0000-0003-3967-8014",
+            "name": "Zinner, Dietmar"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Julia",
+            "familyName": "Fischer",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "German Primate Center"
+            },
+            "sameAs": "https://orcid.org/0000-0002-5807-0074",
+            "@id": "https://orcid.org/0000-0002-5807-0074",
+            "identifier": "https://orcid.org/0000-0002-5807-0074",
+            "name": "Fischer, Julia"
+        }
+    ],
+    "datePublished": "2026-08-21",
+    "dateModified": "2026-08-24",
+    "version": "1",
+    "description": "Meteorological Data from the field station CRP Simenti, Senegal Ohrndorf, Lisa; Dal Pesco, Federica; Zinner, Dietmar & Fischer, Julia This data set compiles meteorological data taken at the field site of the CRP Simenti (13\u00b001\u201934\u201dN, 13\u00b017\u201941\u201dW) in the Niokolo-Koba National Park, Senegal from 2010 to the first quarter of 2026 (N=4740 entries). For further information on the field site, see Fischer et al. 2017 \u201cCharting the neglected West: The social system of Guinea baboons\u201d published in American Journal of Physical Anthropology https://doi.org/10.1002/ajpa.23144). The data set contains values for minimum and maximum temperature, minimum and maximum relative humidity and precipitation on a daily basis. Please note that from 10/04/2020 to 01/12/2020 the field site was closed due to COVID-19. Acknowledgements We want to thank the Dir\u00e9ction des Parcs Nationaux and Minist\u00e8re de l\u2019Environnement et de la Protection de la Nature de la R\u00e9publique du S\u00e9n\u00e9gal for permission to work in the Niokolo-Koba National Park. We very much appreciate the support the project has received from the conservators of the park over time. We are grateful to all previous and current camp managers, field assistants, students and volunteers who have contributed to this dataset. We want to particularly thank Peter Maciej, Annika Patzelt, Gisela H. Kopp, Urs Kalbitzer, Matthias Klapproth, Adeelia S. Goffe, Ulrike Barnett, Matthis Drolet, Laurianne Faraut, Davide Montanari, Sonia Dom\u00ednguez Alba, Ana\u00efs Avil\u00e9s de Diego, Dominique Treschnak, Irene Guti\u00e9rrez D\u00edez, Augustin Brouillet, Dame Diallo, and Alfred Oga for resisting scorching heat as well as heavy rain throughout the years.",
+    "keywords": [
+        "Earth and Environmental Sciences",
+        "Medicine, Health and Life Sciences",
+        "Meteorological Data",
+        "CRP Simenti",
+        "Niokolo Koba National Park",
+        "Senegal"
+    ],
+    "temporalCoverage": [
+        "2010/2026-03-31"
+    ],
+    "license": "http://creativecommons.org/licenses/by-nc-nd/4.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "Meta_Data_CRP_Simenti_Meteorology.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 790,
+            "@id": "https://doi.org/10.25625/72TT6Z/ZOQLZV",
+            "identifier": "https://doi.org/10.25625/72TT6Z/ZOQLZV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218222"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Meteorology_CRP_Simenti_2010-26Q1-1.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 295643,
+            "@id": "https://doi.org/10.25625/72TT6Z/NG7KLX",
+            "identifier": "https://doi.org/10.25625/72TT6Z/NG7KLX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218223"
+        }
+    ],
+    "license_title": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International",
+    "subjects": [
+        "Earth and Environmental Sciences",
+        "Medicine, Health and Life Sciences"
+    ]
+}

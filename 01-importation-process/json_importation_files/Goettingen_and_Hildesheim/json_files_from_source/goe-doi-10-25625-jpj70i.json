@@ -1,0 +1,176 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/JPJ70I",
+    "identifier": "https://doi.org/10.25625/JPJ70I",
+    "name": "screens",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Jan-Philipp",
+            "familyName": "Re\u00dfler",
+            "name": "Re\u00dfler, Jan-Philipp"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Jan-Philipp",
+            "familyName": "Re\u00dfler",
+            "name": "Re\u00dfler, Jan-Philipp"
+        }
+    ],
+    "datePublished": "2026-09-02",
+    "dateModified": "2026-09-02",
+    "version": "1",
+    "description": "test",
+    "keywords": [
+        "Other"
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "1920px-Andromeda_Galaxy_(with_h-alpha)_rotated.jpeg",
+            "encodingFormat": "image/jpeg",
+            "contentSize": 905691,
+            "@id": "https://doi.org/10.25625/JPJ70I/F1XD8J",
+            "identifier": "https://doi.org/10.25625/JPJ70I/F1XD8J",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218527"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "1920px-NGC6537.jpg",
+            "encodingFormat": "image/jpeg",
+            "contentSize": 456714,
+            "@id": "https://doi.org/10.25625/JPJ70I/4DLYEY",
+            "identifier": "https://doi.org/10.25625/JPJ70I/4DLYEY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218535"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Andromeda_Galaxy_(with_h-alpha)_rotated.jpg",
+            "encodingFormat": "image/jpeg",
+            "contentSize": 5585922,
+            "@id": "https://doi.org/10.25625/JPJ70I/BQ359R",
+            "identifier": "https://doi.org/10.25625/JPJ70I/BQ359R",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218533"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Barnard_33.jpg",
+            "encodingFormat": "image/jpeg",
+            "contentSize": 5987597,
+            "@id": "https://doi.org/10.25625/JPJ70I/VRWRLR",
+            "identifier": "https://doi.org/10.25625/JPJ70I/VRWRLR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218536"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Catseye-big.jpg",
+            "encodingFormat": "image/jpeg",
+            "contentSize": 1069206,
+            "@id": "https://doi.org/10.25625/JPJ70I/XSKVMD",
+            "identifier": "https://doi.org/10.25625/JPJ70I/XSKVMD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218534"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Eta_carinae_IR.jpg",
+            "encodingFormat": "image/jpeg",
+            "contentSize": 7286723,
+            "@id": "https://doi.org/10.25625/JPJ70I/SF7XQA",
+            "identifier": "https://doi.org/10.25625/JPJ70I/SF7XQA",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218528"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Fairy_of_Eagle_Nebula.jpg",
+            "encodingFormat": "image/jpeg",
+            "contentSize": 344305,
+            "@id": "https://doi.org/10.25625/JPJ70I/30F2BD",
+            "identifier": "https://doi.org/10.25625/JPJ70I/30F2BD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218531"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "IC_434,_Horsehead_Nebula.jpg",
+            "encodingFormat": "image/jpeg",
+            "contentSize": 324231,
+            "@id": "https://doi.org/10.25625/JPJ70I/JT3RM1",
+            "identifier": "https://doi.org/10.25625/JPJ70I/JT3RM1",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218529"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "mytar.tar",
+            "encodingFormat": "application/x-tar",
+            "contentSize": 24821760,
+            "@id": "https://doi.org/10.25625/JPJ70I/TOQ90Q",
+            "identifier": "https://doi.org/10.25625/JPJ70I/TOQ90Q",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218530"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "nasa-iphone-jupiter-south-pole-9u578ruwtvocq627-3181525633.jpg",
+            "encodingFormat": "image/jpeg",
+            "contentSize": 774088,
+            "@id": "https://doi.org/10.25625/JPJ70I/NQPAR8",
+            "identifier": "https://doi.org/10.25625/JPJ70I/NQPAR8",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218525"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "NGC_2023_-_Horsehead_Nebula.jpg",
+            "encodingFormat": "image/jpeg",
+            "contentSize": 1513698,
+            "@id": "https://doi.org/10.25625/JPJ70I/4DW92S",
+            "identifier": "https://doi.org/10.25625/JPJ70I/4DW92S",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218537"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "NGC_2264_by_ESO.jpg",
+            "encodingFormat": "image/jpeg",
+            "contentSize": 432509,
+            "@id": "https://doi.org/10.25625/JPJ70I/LVNOT0",
+            "identifier": "https://doi.org/10.25625/JPJ70I/LVNOT0",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218524"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Orion_Nebula_-_Hubble_2006_mosaic.jpg",
+            "encodingFormat": "image/jpeg",
+            "contentSize": 435925,
+            "@id": "https://doi.org/10.25625/JPJ70I/38HSDH",
+            "identifier": "https://doi.org/10.25625/JPJ70I/38HSDH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218526"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Pillars_of_creation_2014_HST_WFC3-UVIS_full-res_denoised.jpg",
+            "encodingFormat": "image/jpeg",
+            "contentSize": 591265,
+            "@id": "https://doi.org/10.25625/JPJ70I/HP7KWO",
+            "identifier": "https://doi.org/10.25625/JPJ70I/HP7KWO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218532"
+        }
+    ],
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Other"
+    ]
+}

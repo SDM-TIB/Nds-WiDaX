@@ -1,0 +1,89 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/607Z0H",
+    "identifier": "https://doi.org/10.25625/607Z0H",
+    "name": "Registry evidence on the decommissioning of photovoltaic systems and stationary battery storage in Lower Saxony, Germany: code and derived data (Papers A, B, C)",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Thomas",
+            "familyName": "Potempa",
+            "sameAs": "https://orcid.org/0000-0003-4823-0924",
+            "@id": "https://orcid.org/0000-0003-4823-0924",
+            "identifier": "https://orcid.org/0000-0003-4823-0924",
+            "name": "Potempa, Thomas"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Thomas",
+            "familyName": "Potempa",
+            "sameAs": "https://orcid.org/0000-0003-4823-0924",
+            "@id": "https://orcid.org/0000-0003-4823-0924",
+            "identifier": "https://orcid.org/0000-0003-4823-0924",
+            "name": "Potempa, Thomas"
+        }
+    ],
+    "datePublished": "2026-11-23",
+    "dateModified": "2026-11-23",
+    "version": "1",
+    "description": "Code, derived aggregate tables and supplementary workbooks for three companion papers on the decommissioning of small energy assets, based on the German market master data register (Marktstammdatenregister, MaStR) of the Bundesnetzagentur for Lower Saxony (export of 3 November 2026; 756,146 PV units and 361,545 battery storage units). Paper A: The 20-Year Cliff: How the End of EEG Feed-in Tariffs Shapes the Decommissioning of Photovoltaic Systems in Lower Saxony (Poisson event study around tariff expiry). Paper B: Decommissioning of Stationary Battery Storage in a Fast-Growing Fleet: Registry Evidence from Lower Saxony (unit-level hazards, cross-sectional bias, successor test). Paper C: How Long Do PV Systems Last in Practice? Registry Evidence on Age-Specific Exit, Modelled Failure Versus Observed Decommissioning, and the Collection Gap in Germany. The dataset contains a Python package (mastrexit), scripts and notebooks that reproduce every table and figure, the derived tables (counts, rates, ratios; no unit-level records, no operator identifiers), small parameter tables from the literature, and one supplementary workbook per paper that lists and checks every number reported in the manuscripts. The raw MaStR exports are not redistributed; manifests with row counts and SHA-256 checksums allow the exact exports to be identified.",
+    "keywords": [
+        "Earth and Environmental Sciences",
+        "Engineering",
+        "photovoltaics \u00b7 battery storage \u00b7 decommissioning \u00b7 end of life \u00b7 lifetime \u00b7 hazard analysis \u00b7 event study \u00b7 feed-in tariff \u00b7 Marktstammdatenregister \u00b7 Lower Saxony \u00b7 industrial ecology \u00b7 circular economy"
+    ],
+    "citation": [
+        {
+            "@type": "CreativeWork",
+            "name": "Potempa, T. (in preparation). The 20-Year Cliff: How the End of EEG Feed-in Tariffs Shapes the Decommissioning of Photovoltaic Systems in Lower Saxony. Energy Policy."
+        },
+        {
+            "@type": "CreativeWork",
+            "name": "Potempa, T. (in preparation). Decommissioning of Stationary Battery Storage in a Fast-Growing Fleet: Registry Evidence from Lower Saxony. Journal of Industrial Ecology."
+        },
+        {
+            "@type": "CreativeWork",
+            "name": "Potempa, T. (in preparation). How Long Do PV Systems Last in Practice? Registry Evidence on Age-Specific Exit, Modelled Failure Versus Observed Decommissioning, and the Collection Gap in Germany. Journal of Industrial Ecology."
+        },
+        {
+            "@type": "CreativeWork",
+            "name": "Potempa, T. (under review). A Catch-Curve Approach to Product Cohort Mortality: Estimating Discard and Export Rates from Observational Data Without Stock Registers. Journal of Industrial Ecology."
+        }
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Earth and Environmental Sciences",
+        "Engineering"
+    ],
+    "publications": [
+        {
+            "citation": "Potempa, T. (in preparation). The 20-Year Cliff: How the End of EEG Feed-in Tariffs Shapes the Decommissioning of Photovoltaic Systems in Lower Saxony. Energy Policy."
+        },
+        {
+            "citation": "Potempa, T. (in preparation). Decommissioning of Stationary Battery Storage in a Fast-Growing Fleet: Registry Evidence from Lower Saxony. Journal of Industrial Ecology."
+        },
+        {
+            "citation": "Potempa, T. (in preparation). How Long Do PV Systems Last in Practice? Registry Evidence on Age-Specific Exit, Modelled Failure Versus Observed Decommissioning, and the Collection Gap in Germany. Journal of Industrial Ecology."
+        },
+        {
+            "citation": "Potempa, T. (under review). A Catch-Curve Approach to Product Cohort Mortality: Estimating Discard and Export Rates from Observational Data Without Stock Registers. Journal of Industrial Ecology."
+        }
+    ]
+}

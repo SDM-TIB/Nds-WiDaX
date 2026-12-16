@@ -1,0 +1,160 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/NTXP95",
+    "identifier": "https://doi.org/10.25625/NTXP95",
+    "name": "Trust in AI under political bias",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Hao",
+            "familyName": "Luo",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "University of G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0003-3780-4849",
+            "@id": "https://orcid.org/0000-0003-3780-4849",
+            "identifier": "https://orcid.org/0000-0003-3780-4849",
+            "name": "Luo, Hao"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Hanna",
+            "familyName": "de Boer",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "University of Bonn"
+            },
+            "sameAs": "https://orcid.org/0009-0003-6841-1068",
+            "@id": "https://orcid.org/0009-0003-6841-1068",
+            "identifier": "https://orcid.org/0009-0003-6841-1068",
+            "name": "de Boer, Hanna"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Oliver",
+            "familyName": "Musshoff",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Humboldt-Universit\u00e4t zu Berlin"
+            },
+            "sameAs": "https://orcid.org/0000-0002-3746-623X",
+            "@id": "https://orcid.org/0000-0002-3746-623X",
+            "identifier": "https://orcid.org/0000-0002-3746-623X",
+            "name": "Musshoff, Oliver"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Daniel",
+            "familyName": "Hermann",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "University of Bonn"
+            },
+            "sameAs": "https://orcid.org/0000-0003-0023-3675",
+            "@id": "https://orcid.org/0000-0003-0023-3675",
+            "identifier": "https://orcid.org/0000-0003-0023-3675",
+            "name": "Hermann, Daniel"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Hao",
+            "familyName": "Luo",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "University of G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0003-3780-4849",
+            "@id": "https://orcid.org/0000-0003-3780-4849",
+            "identifier": "https://orcid.org/0000-0003-3780-4849",
+            "name": "Luo, Hao"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Hanna",
+            "familyName": "de Boer",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "University of Bonn"
+            },
+            "sameAs": "https://orcid.org/0009-0003-6841-1068",
+            "@id": "https://orcid.org/0009-0003-6841-1068",
+            "identifier": "https://orcid.org/0009-0003-6841-1068",
+            "name": "de Boer, Hanna"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Oliver",
+            "familyName": "Musshoff",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Humboldt-Universit\u00e4t zu Berlin"
+            },
+            "sameAs": "https://orcid.org/0000-0002-3746-623X",
+            "@id": "https://orcid.org/0000-0002-3746-623X",
+            "identifier": "https://orcid.org/0000-0002-3746-623X",
+            "name": "Musshoff, Oliver"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Daniel",
+            "familyName": "Hermann",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "University of Bonn"
+            },
+            "sameAs": "https://orcid.org/0000-0003-0023-3675",
+            "@id": "https://orcid.org/0000-0003-0023-3675",
+            "identifier": "https://orcid.org/0000-0003-0023-3675",
+            "name": "Hermann, Daniel"
+        }
+    ],
+    "datePublished": "2026-10-26",
+    "dateModified": "2026-10-26",
+    "version": "1",
+    "description": "Data and replication code for the study.",
+    "keywords": [
+        "Social Sciences"
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "AI_Trust.do",
+            "encodingFormat": "application/x-stata-syntax",
+            "contentSize": 4956,
+            "@id": "https://doi.org/10.25625/NTXP95/9FQT99",
+            "identifier": "https://doi.org/10.25625/NTXP95/9FQT99",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270094"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Full_Sample.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 112229,
+            "@id": "https://doi.org/10.25625/NTXP95/EUMZXH",
+            "identifier": "https://doi.org/10.25625/NTXP95/EUMZXH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270093"
+        }
+    ],
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Social Sciences"
+    ]
+}

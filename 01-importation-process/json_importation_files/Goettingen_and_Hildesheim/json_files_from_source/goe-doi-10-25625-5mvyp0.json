@@ -1,0 +1,122 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/5MVYP0",
+    "identifier": "https://doi.org/10.25625/5MVYP0",
+    "name": "der_mt_dam1c_ring_code",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Maxim",
+            "familyName": "Igaev",
+            "name": "Igaev, Maxim"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Maxim",
+            "familyName": "Igaev",
+            "name": "Igaev, Maxim"
+        }
+    ],
+    "datePublished": "2026-09-22",
+    "dateModified": "2026-09-22",
+    "version": "1",
+    "description": "Extension of der_simulator_MT (https://github.com/moozzz/der_simulator_MT). Each protofilament (PF) is a discrete elastic rod. A ring of beads encircles the MT and its center of mass is held along the MT axis by a harmonic restraint (or pulled with a constant force). See README.txt for the full description.",
+    "keywords": [
+        "Physics"
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "convert_der2pdb_MT_ring.py",
+            "encodingFormat": "text/x-python-script",
+            "contentSize": 5427,
+            "@id": "https://doi.org/10.25625/5MVYP0/2DBI1W",
+            "identifier": "https://doi.org/10.25625/5MVYP0/2DBI1W",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/257944"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "der_simulator_MT_ring.py",
+            "encodingFormat": "text/x-python-script",
+            "contentSize": 5729,
+            "@id": "https://doi.org/10.25625/5MVYP0/BHYYVW",
+            "identifier": "https://doi.org/10.25625/5MVYP0/BHYYVW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/257940"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "functions_bd_mt_ring.py",
+            "encodingFormat": "text/x-python-script",
+            "contentSize": 15770,
+            "@id": "https://doi.org/10.25625/5MVYP0/QZTJLG",
+            "identifier": "https://doi.org/10.25625/5MVYP0/QZTJLG",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/257945"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "functions_forces.py",
+            "encodingFormat": "text/x-python-script",
+            "contentSize": 11023,
+            "@id": "https://doi.org/10.25625/5MVYP0/M47HAM",
+            "identifier": "https://doi.org/10.25625/5MVYP0/M47HAM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/257942"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "functions_pf.py",
+            "encodingFormat": "text/x-python-script",
+            "contentSize": 7988,
+            "@id": "https://doi.org/10.25625/5MVYP0/EUPOME",
+            "identifier": "https://doi.org/10.25625/5MVYP0/EUPOME",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/257943"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "params_bd_ff.py",
+            "encodingFormat": "text/x-python-script",
+            "contentSize": 9583,
+            "@id": "https://doi.org/10.25625/5MVYP0/WOYUXC",
+            "identifier": "https://doi.org/10.25625/5MVYP0/WOYUXC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/257939"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "README.txt",
+            "encodingFormat": "text/plain",
+            "contentSize": 3001,
+            "@id": "https://doi.org/10.25625/5MVYP0/KLM9JR",
+            "identifier": "https://doi.org/10.25625/5MVYP0/KLM9JR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/257946"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "vmd.vmd",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 27773,
+            "@id": "https://doi.org/10.25625/5MVYP0/SCNDRQ",
+            "identifier": "https://doi.org/10.25625/5MVYP0/SCNDRQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/257941"
+        }
+    ],
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Physics"
+    ]
+}

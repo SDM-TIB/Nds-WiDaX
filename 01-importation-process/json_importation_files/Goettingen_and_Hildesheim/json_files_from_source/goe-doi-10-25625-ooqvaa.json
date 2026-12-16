@@ -1,0 +1,81 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/OOQVAA",
+    "identifier": "https://doi.org/10.25625/OOQVAA",
+    "name": "Numerical tools for Riemannian Sinkhorn metric",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Jonas",
+            "familyName": "Luckhardt",
+            "sameAs": "https://orcid.org/0009-0002-3057-4446",
+            "@id": "https://orcid.org/0009-0002-3057-4446",
+            "identifier": "https://orcid.org/0009-0002-3057-4446",
+            "name": "Luckhardt, Jonas"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Jonas",
+            "familyName": "Luckhardt",
+            "sameAs": "https://orcid.org/0009-0002-3057-4446",
+            "@id": "https://orcid.org/0009-0002-3057-4446",
+            "identifier": "https://orcid.org/0009-0002-3057-4446",
+            "name": "Luckhardt, Jonas"
+        }
+    ],
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08",
+    "version": "1",
+    "description": "Python tools for numerically computing the Riemannian Sinkhorn metric: - Sinkhorn chain - Geodesic shooting - Linearization",
+    "keywords": [
+        "Mathematical Sciences"
+    ],
+    "citation": [
+        {
+            "@type": "CreativeWork",
+            "name": "Approximation and computation of the geodesic Sinkhorn distance",
+            "@id": "https://arxiv.org/abs/2610.02007",
+            "identifier": "https://arxiv.org/abs/2610.02007",
+            "url": "https://arxiv.org/abs/2610.02007"
+        }
+    ],
+    "license": "http://creativecommons.org/licenses/by/4.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "ds_tools.zip",
+            "encodingFormat": "application/zip",
+            "contentSize": 127431,
+            "description": "Zip containing python package",
+            "@id": "https://doi.org/10.25625/OOQVAA/FNQSNN",
+            "identifier": "https://doi.org/10.25625/OOQVAA/FNQSNN",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/273218"
+        }
+    ],
+    "license_title": "Creative Commons Attribution 4.0 International",
+    "subjects": [
+        "Mathematical Sciences"
+    ],
+    "publications": [
+        {
+            "citation": "Approximation and computation of the geodesic Sinkhorn distance",
+            "url": "https://arxiv.org/abs/2610.02007"
+        }
+    ]
+}

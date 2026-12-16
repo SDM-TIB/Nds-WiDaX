@@ -1,0 +1,62 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/PSH87C",
+    "identifier": "https://doi.org/10.25625/PSH87C",
+    "name": "Gene sets RNA-Seq",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Joana",
+            "familyName": "Oschwald",
+            "name": "Oschwald, Joana"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Joana",
+            "familyName": "Oschwald",
+            "name": "Oschwald, Joana"
+        }
+    ],
+    "datePublished": "2026-11-21",
+    "dateModified": "2026-11-21",
+    "version": "1",
+    "description": "Gene sets utilized for GSEA or GSVA in bulk RNA-Seq in the dissertation with the title \"Lineage plasticity in patient-derived models of pancreatic cancer\", submitted 12/2026 by Joana Oschwald.",
+    "keywords": [
+        "Medicine, Health and Life Sciences"
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "gene sets RNA-Seq.xlsx",
+            "encodingFormat": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+            "contentSize": 86047,
+            "@id": "https://doi.org/10.25625/PSH87C/65GXUP",
+            "identifier": "https://doi.org/10.25625/PSH87C/65GXUP",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272442"
+        }
+    ],
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Medicine, Health and Life Sciences"
+    ],
+    "publications": [
+        {}
+    ]
+}

@@ -1,0 +1,340 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/NPNR1O",
+    "identifier": "https://doi.org/10.25625/NPNR1O",
+    "name": "Fused Drone and ground-based laser scanning data of the plot areas",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Dominik",
+            "familyName": "Seidel",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Abteilung R\u00e4umliche Strukturen und Digitalisierung von W\u00e4ldern"
+            },
+            "name": "Seidel, Dominik"
+        },
+        {
+            "@type": "Person",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Abteilung R\u00e4umliche Strukturen und Digitalisierung von W\u00e4ldern"
+            },
+            "name": "Tatsuro Kikuchi"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Svenja",
+            "familyName": "Dobelmann",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "HAWK G\u00f6ttingen"
+            },
+            "name": "Svenja Dobelmann"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Paul",
+            "familyName": "Magdon",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "HAWK G\u00f6ttingen"
+            },
+            "name": "Paul Magdon"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Dominik",
+            "familyName": "Seidel",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Abteilung R\u00e4umliche Strukturen und Digitalisierung von W\u00e4ldern"
+            },
+            "name": "Seidel, Dominik"
+        },
+        {
+            "@type": "Person",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Abteilung R\u00e4umliche Strukturen und Digitalisierung von W\u00e4ldern"
+            },
+            "name": "Tatsuro Kikuchi"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Svenja",
+            "familyName": "Dobelmann",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "HAWK G\u00f6ttingen"
+            },
+            "name": "Svenja Dobelmann"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Paul",
+            "familyName": "Magdon",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "HAWK G\u00f6ttingen"
+            },
+            "name": "Paul Magdon"
+        }
+    ],
+    "datePublished": "2026-11-18",
+    "dateModified": "2026-11-18",
+    "version": "1",
+    "description": "Fused point clouds from the MLS and UAV-LS laser scanning for winter 2024/25 for the plot area. Data is xyz (georeferenced) plus point origin (UAV or MLS)",
+    "keywords": [
+        "Earth and Environmental Sciences",
+        "LiDAR; UAV-LS; MLS"
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "G1_fused_Normalize by Ground Points_Convert to ASCII.txt",
+            "encodingFormat": "text/plain",
+            "contentSize": 1173006575,
+            "@id": "https://doi.org/10.25625/NPNR1O/ZIOR1Z",
+            "identifier": "https://doi.org/10.25625/NPNR1O/ZIOR1Z",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272002"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "G2_fused_Normalize by Ground Points_Convert to ASCII.txt",
+            "encodingFormat": "text/plain",
+            "contentSize": 1445388977,
+            "@id": "https://doi.org/10.25625/NPNR1O/QB7TDT",
+            "identifier": "https://doi.org/10.25625/NPNR1O/QB7TDT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272005"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "G3_fused_Normalize by Ground Points_Convert to ASCII.txt",
+            "encodingFormat": "text/plain",
+            "contentSize": 1451815460,
+            "@id": "https://doi.org/10.25625/NPNR1O/NB8OXR",
+            "identifier": "https://doi.org/10.25625/NPNR1O/NB8OXR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272006"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "G4_fused_Normalize by Ground Points_Convert to ASCII.txt",
+            "encodingFormat": "text/plain",
+            "contentSize": 985399792,
+            "@id": "https://doi.org/10.25625/NPNR1O/F6STO0",
+            "identifier": "https://doi.org/10.25625/NPNR1O/F6STO0",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272007"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "G5_fused_Normalize by Ground Points_Convert to ASCII.txt",
+            "encodingFormat": "text/plain",
+            "contentSize": 980827865,
+            "@id": "https://doi.org/10.25625/NPNR1O/FCVEPP",
+            "identifier": "https://doi.org/10.25625/NPNR1O/FCVEPP",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272008"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "H1_fused_Normalize by Ground Points_Convert to ASCII.txt",
+            "encodingFormat": "text/plain",
+            "contentSize": 871541002,
+            "@id": "https://doi.org/10.25625/NPNR1O/SB5A6F",
+            "identifier": "https://doi.org/10.25625/NPNR1O/SB5A6F",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272011"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "H2_fused_Normalize by Ground Points_Convert to ASCII.txt",
+            "encodingFormat": "text/plain",
+            "contentSize": 1232789389,
+            "@id": "https://doi.org/10.25625/NPNR1O/W4TXQZ",
+            "identifier": "https://doi.org/10.25625/NPNR1O/W4TXQZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272009"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "H3_fused_Normalize by Ground Points_Convert to ASCII.txt",
+            "encodingFormat": "text/plain",
+            "contentSize": 1075700442,
+            "@id": "https://doi.org/10.25625/NPNR1O/UIIM8Q",
+            "identifier": "https://doi.org/10.25625/NPNR1O/UIIM8Q",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272010"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "H4_fused_Normalize by Ground Points_Convert to ASCII.txt",
+            "encodingFormat": "text/plain",
+            "contentSize": 1067748535,
+            "@id": "https://doi.org/10.25625/NPNR1O/KKSIRQ",
+            "identifier": "https://doi.org/10.25625/NPNR1O/KKSIRQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272013"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "H5_fused_Normalize by Ground Points_Convert to ASCII.txt",
+            "encodingFormat": "text/plain",
+            "contentSize": 1154414579,
+            "@id": "https://doi.org/10.25625/NPNR1O/82ROF4",
+            "identifier": "https://doi.org/10.25625/NPNR1O/82ROF4",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272012"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "L1_fused_Normalize by Ground Points_Convert to ASCII.txt",
+            "encodingFormat": "text/plain",
+            "contentSize": 1251322050,
+            "@id": "https://doi.org/10.25625/NPNR1O/K0SBDI",
+            "identifier": "https://doi.org/10.25625/NPNR1O/K0SBDI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272019"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "L2_fused_Normalize by Ground Points_Convert to ASCII.txt",
+            "encodingFormat": "text/plain",
+            "contentSize": 982923145,
+            "@id": "https://doi.org/10.25625/NPNR1O/S7ZBMA",
+            "identifier": "https://doi.org/10.25625/NPNR1O/S7ZBMA",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272015"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "L3_fused_Normalize by Ground Points_Convert to ASCII.txt",
+            "encodingFormat": "text/plain",
+            "contentSize": 864860604,
+            "@id": "https://doi.org/10.25625/NPNR1O/M4ZHLN",
+            "identifier": "https://doi.org/10.25625/NPNR1O/M4ZHLN",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272017"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "L4_fused_Normalize by Ground Points_Convert to ASCII.txt",
+            "encodingFormat": "text/plain",
+            "contentSize": 1314049774,
+            "@id": "https://doi.org/10.25625/NPNR1O/BHIYKI",
+            "identifier": "https://doi.org/10.25625/NPNR1O/BHIYKI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272016"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "L5_fused_Normalize by Ground Points_Convert to ASCII.txt",
+            "encodingFormat": "text/plain",
+            "contentSize": 873713392,
+            "@id": "https://doi.org/10.25625/NPNR1O/JTJ1AB",
+            "identifier": "https://doi.org/10.25625/NPNR1O/JTJ1AB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272018"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "S1_fused_Normalize by Ground Points_Convert to ASCII.txt",
+            "encodingFormat": "text/plain",
+            "contentSize": 1048200685,
+            "@id": "https://doi.org/10.25625/NPNR1O/0ALPHE",
+            "identifier": "https://doi.org/10.25625/NPNR1O/0ALPHE",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272022"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "S2_fused_Normalize by Ground Points_Convert to ASCII.txt",
+            "encodingFormat": "text/plain",
+            "contentSize": 1265478820,
+            "@id": "https://doi.org/10.25625/NPNR1O/SFQFTH",
+            "identifier": "https://doi.org/10.25625/NPNR1O/SFQFTH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272024"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "S3_fused_Normalize by Ground Points_Convert to ASCII.txt",
+            "encodingFormat": "text/plain",
+            "contentSize": 908421334,
+            "@id": "https://doi.org/10.25625/NPNR1O/0ZWLUB",
+            "identifier": "https://doi.org/10.25625/NPNR1O/0ZWLUB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272023"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "S4_fused_Normalize by Ground Points_Convert to ASCII.txt",
+            "encodingFormat": "text/plain",
+            "contentSize": 1005556093,
+            "@id": "https://doi.org/10.25625/NPNR1O/TLDABE",
+            "identifier": "https://doi.org/10.25625/NPNR1O/TLDABE",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272020"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "S5_fused_Normalize by Ground Points_Convert to ASCII.txt",
+            "encodingFormat": "text/plain",
+            "contentSize": 1054603137,
+            "@id": "https://doi.org/10.25625/NPNR1O/NXSCNG",
+            "identifier": "https://doi.org/10.25625/NPNR1O/NXSCNG",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272021"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "U1_fused_Normalize by Ground Points_Convert to ASCII.txt",
+            "encodingFormat": "text/plain",
+            "contentSize": 2197842835,
+            "@id": "https://doi.org/10.25625/NPNR1O/8KJ154",
+            "identifier": "https://doi.org/10.25625/NPNR1O/8KJ154",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272026"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "U2_fused_Normalize by Ground Points_Convert to ASCII.txt",
+            "encodingFormat": "text/plain",
+            "contentSize": 1735963857,
+            "@id": "https://doi.org/10.25625/NPNR1O/A2NENW",
+            "identifier": "https://doi.org/10.25625/NPNR1O/A2NENW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272025"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "U3_fused_Normalize by Ground Points_Convert to ASCII.txt",
+            "encodingFormat": "text/plain",
+            "contentSize": 2034351249,
+            "@id": "https://doi.org/10.25625/NPNR1O/4RE5DC",
+            "identifier": "https://doi.org/10.25625/NPNR1O/4RE5DC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272028"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "U4_fused_Normalize by Ground Points_Convert to ASCII.txt",
+            "encodingFormat": "text/plain",
+            "contentSize": 1906744582,
+            "@id": "https://doi.org/10.25625/NPNR1O/3OQKFY",
+            "identifier": "https://doi.org/10.25625/NPNR1O/3OQKFY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272027"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "U5_fused_Normalize by Ground Points_Convert to ASCII.txt",
+            "encodingFormat": "text/plain",
+            "contentSize": 1700122106,
+            "@id": "https://doi.org/10.25625/NPNR1O/JWNTHD",
+            "identifier": "https://doi.org/10.25625/NPNR1O/JWNTHD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272029"
+        }
+    ],
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Earth and Environmental Sciences"
+    ]
+}

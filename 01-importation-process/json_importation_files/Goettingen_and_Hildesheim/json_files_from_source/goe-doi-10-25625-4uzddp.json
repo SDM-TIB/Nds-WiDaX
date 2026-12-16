@@ -1,0 +1,59 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/4UZDDP",
+    "identifier": "https://doi.org/10.25625/4UZDDP",
+    "name": "Clinical data CDOT donor patients",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Joana",
+            "familyName": "Oschwald",
+            "name": "Oschwald, Joana"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Joana",
+            "familyName": "Oschwald",
+            "name": "Oschwald, Joana"
+        }
+    ],
+    "datePublished": "2026-11-23",
+    "dateModified": "2026-11-23",
+    "version": "1",
+    "description": "Clinical data of CDOT donor patients as described in the dissertation with the title \"Lineage plasticity in patient-derived models of pancreatic cancer\", submitted 12/2026 by Joana Oschwald",
+    "keywords": [
+        "Medicine, Health and Life Sciences"
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "clinical data CDOT donor patients.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 35,
+            "@id": "https://doi.org/10.25625/4UZDDP/BKFHDP",
+            "identifier": "https://doi.org/10.25625/4UZDDP/BKFHDP",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272633"
+        }
+    ],
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Medicine, Health and Life Sciences"
+    ]
+}

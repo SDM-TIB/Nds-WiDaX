@@ -1,0 +1,1073 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/MXONJM",
+    "identifier": "https://doi.org/10.25625/MXONJM",
+    "name": "Ranunculus sect. Euromontani Phylogenomics and Biogeography",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Eleonora",
+            "familyName": "Manzo",
+            "name": "Manzo, Eleonora"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Eleonora",
+            "familyName": "Manzo",
+            "name": "Manzo, Eleonora"
+        }
+    ],
+    "datePublished": "2026-10-13",
+    "dateModified": "2026-10-13",
+    "version": "1",
+    "description": "This dataset is composed of supplementary files regarding the related publication.",
+    "keywords": [
+        "Earth and Environmental Sciences"
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_100_trnN-GUU.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 9499,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/RNWCFV",
+            "identifier": "https://doi.org/10.25625/MXONJM/RNWCFV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218510"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_101_ycf1.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 21707,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/8YFNS8",
+            "identifier": "https://doi.org/10.25625/MXONJM/8YFNS8",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218501"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_102_ndhF.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 169342,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/OQ1LZU",
+            "identifier": "https://doi.org/10.25625/MXONJM/OQ1LZU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218419"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_103_rpl32.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 15433,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/9PJMLC",
+            "identifier": "https://doi.org/10.25625/MXONJM/9PJMLC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218498"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_104_trnL-UAG.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 9354,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/DSPBDS",
+            "identifier": "https://doi.org/10.25625/MXONJM/DSPBDS",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218438"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_105_ccsA.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 75848,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/JFB675",
+            "identifier": "https://doi.org/10.25625/MXONJM/JFB675",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218479"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_106_ndhD.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 116242,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/DI4NST",
+            "identifier": "https://doi.org/10.25625/MXONJM/DI4NST",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218504"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_107_psaC.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 22438,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/7IQ20L",
+            "identifier": "https://doi.org/10.25625/MXONJM/7IQ20L",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218473"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_108_ndhE.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 28883,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/HJJT9E",
+            "identifier": "https://doi.org/10.25625/MXONJM/HJJT9E",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218457"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_109_ndhG.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 45456,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/GL1BQ0",
+            "identifier": "https://doi.org/10.25625/MXONJM/GL1BQ0",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218494"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_10_trnS-GCU.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 10249,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/3RODCZ",
+            "identifier": "https://doi.org/10.25625/MXONJM/3RODCZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218454"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_110_ndhI.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 44386,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/JUWAHY",
+            "identifier": "https://doi.org/10.25625/MXONJM/JUWAHY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218487"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_111_ndhA.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 158617,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/Y2JINO",
+            "identifier": "https://doi.org/10.25625/MXONJM/Y2JINO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218449"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_112_ndhH.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 95422,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/CIJ80W",
+            "identifier": "https://doi.org/10.25625/MXONJM/CIJ80W",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218418"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_113_rps15.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 25169,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/MGDAS2",
+            "identifier": "https://doi.org/10.25625/MXONJM/MGDAS2",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218450"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_114_ycf1.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 399059,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/0NJH2Y",
+            "identifier": "https://doi.org/10.25625/MXONJM/0NJH2Y",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218417"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_117_rrn5.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 11374,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/ZAY8SV",
+            "identifier": "https://doi.org/10.25625/MXONJM/ZAY8SV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218465"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_118_rrn4-5.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 10384,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/Y4L83A",
+            "identifier": "https://doi.org/10.25625/MXONJM/Y4L83A",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218467"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_11_trnR-UCU.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 8970,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/1Y6POY",
+            "identifier": "https://doi.org/10.25625/MXONJM/1Y6POY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218452"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_123_trnV-GAC.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 8961,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/KHBVJP",
+            "identifier": "https://doi.org/10.25625/MXONJM/KHBVJP",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218500"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_12_atpA.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 118942,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/8APB7S",
+            "identifier": "https://doi.org/10.25625/MXONJM/8APB7S",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218435"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_13_atpF.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 104627,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/OYFZGB",
+            "identifier": "https://doi.org/10.25625/MXONJM/OYFZGB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218423"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_14_atpH.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 22410,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/4IVW8V",
+            "identifier": "https://doi.org/10.25625/MXONJM/4IVW8V",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218460"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_15_atpI.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 59687,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/NR8XMP",
+            "identifier": "https://doi.org/10.25625/MXONJM/NR8XMP",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218502"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_16_rps2.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 59438,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/RURQV1",
+            "identifier": "https://doi.org/10.25625/MXONJM/RURQV1",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218446"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_17_rpoC2.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 314467,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/BDKMBA",
+            "identifier": "https://doi.org/10.25625/MXONJM/BDKMBA",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218485"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_18_rpoC1.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 216442,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/XG15QN",
+            "identifier": "https://doi.org/10.25625/MXONJM/XG15QN",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218476"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_19_rpoB.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 244042,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/DZSFGI",
+            "identifier": "https://doi.org/10.25625/MXONJM/DZSFGI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218463"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_20_trnC-GCA.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 8886,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/PKHVLC",
+            "identifier": "https://doi.org/10.25625/MXONJM/PKHVLC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218425"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_21_petN.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 10101,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/SRNGDJ",
+            "identifier": "https://doi.org/10.25625/MXONJM/SRNGDJ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218439"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_22_psbM.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 11258,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/TLXBV8",
+            "identifier": "https://doi.org/10.25625/MXONJM/TLXBV8",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218512"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_23_trnD-GUC.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 8830,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/Y2JEAA",
+            "identifier": "https://doi.org/10.25625/MXONJM/Y2JEAA",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218475"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_24_trnY-GUA.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 9934,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/CCFSGV",
+            "identifier": "https://doi.org/10.25625/MXONJM/CCFSGV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218483"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_25_trnE-UUC.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 8953,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/IIC9BS",
+            "identifier": "https://doi.org/10.25625/MXONJM/IIC9BS",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218416"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_26_trnT-GGU.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 8969,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/EQAE8H",
+            "identifier": "https://doi.org/10.25625/MXONJM/EQAE8H",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218420"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_27_psbD.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 84969,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/HS8UUV",
+            "identifier": "https://doi.org/10.25625/MXONJM/HS8UUV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218458"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_28_psbC.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 112661,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/MDNJVT",
+            "identifier": "https://doi.org/10.25625/MXONJM/MDNJVT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218497"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_29_trnS-UGA.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 10480,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/JBA6TO",
+            "identifier": "https://doi.org/10.25625/MXONJM/JBA6TO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218461"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_2_trnH-GUG.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 8582,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/8DXF0W",
+            "identifier": "https://doi.org/10.25625/MXONJM/8DXF0W",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218442"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_30_psbZ.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 17724,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/WHYKW5",
+            "identifier": "https://doi.org/10.25625/MXONJM/WHYKW5",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218429"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_31_trnG-GCC.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 8758,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/AANK9A",
+            "identifier": "https://doi.org/10.25625/MXONJM/AANK9A",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218462"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_32_trnM-CAU.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 8622,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/RR1QDR",
+            "identifier": "https://doi.org/10.25625/MXONJM/RR1QDR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218432"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_33_rps14.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 25841,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/L0DZZW",
+            "identifier": "https://doi.org/10.25625/MXONJM/L0DZZW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218456"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_34_psaB.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 170696,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/NSMLG7",
+            "identifier": "https://doi.org/10.25625/MXONJM/NSMLG7",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218443"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_35_psaA.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 174344,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/NW4XGN",
+            "identifier": "https://doi.org/10.25625/MXONJM/NW4XGN",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218415"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_36_ycf3.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 151626,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/VYY3RC",
+            "identifier": "https://doi.org/10.25625/MXONJM/VYY3RC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218505"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_37_trnS-GGA.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 10691,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/QO2UQF",
+            "identifier": "https://doi.org/10.25625/MXONJM/QO2UQF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218474"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_38_rps4.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 49830,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/VWX4VV",
+            "identifier": "https://doi.org/10.25625/MXONJM/VWX4VV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218489"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_39_trnT-UGU.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 8949,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/QCZYHI",
+            "identifier": "https://doi.org/10.25625/MXONJM/QCZYHI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218481"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_3_psbA.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 86058,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/EQA8TO",
+            "identifier": "https://doi.org/10.25625/MXONJM/EQA8TO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218459"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_40_trnL-UAA.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 46828,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/ZTUU7M",
+            "identifier": "https://doi.org/10.25625/MXONJM/ZTUU7M",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218426"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_41_trnF-GAA.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 8795,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/I7OATM",
+            "identifier": "https://doi.org/10.25625/MXONJM/I7OATM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218453"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_42_ndhJ.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 39896,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/A0JAVY",
+            "identifier": "https://doi.org/10.25625/MXONJM/A0JAVY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218511"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_43_ndhK.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 56567,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/Q78YW4",
+            "identifier": "https://doi.org/10.25625/MXONJM/Q78YW4",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218431"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_44_ndhC.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 31537,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/W4CSUF",
+            "identifier": "https://doi.org/10.25625/MXONJM/W4CSUF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218444"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_45_trnV-UAC.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 54153,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/QV1GR4",
+            "identifier": "https://doi.org/10.25625/MXONJM/QV1GR4",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218436"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_46_trnM-CAU.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 8793,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/AICM1W",
+            "identifier": "https://doi.org/10.25625/MXONJM/AICM1W",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218491"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_47_atpE.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 34790,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/EHVWU2",
+            "identifier": "https://doi.org/10.25625/MXONJM/EHVWU2",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218451"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_48_atpB.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 118447,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/ILMRKN",
+            "identifier": "https://doi.org/10.25625/MXONJM/ILMRKN",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218427"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_49_rbcL.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 114599,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/PX706H",
+            "identifier": "https://doi.org/10.25625/MXONJM/PX706H",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218437"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_50_accD.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 118901,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/EBKSFI",
+            "identifier": "https://doi.org/10.25625/MXONJM/EBKSFI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218508"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_51_psaI.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 11736,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/ITAX8Q",
+            "identifier": "https://doi.org/10.25625/MXONJM/ITAX8Q",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218493"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_52_ycf4.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 46507,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/0QWS0J",
+            "identifier": "https://doi.org/10.25625/MXONJM/0QWS0J",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218477"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_53_cemA.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 59269,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/QUSRSA",
+            "identifier": "https://doi.org/10.25625/MXONJM/QUSRSA",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218468"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_54_petA.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 77784,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/K9N97G",
+            "identifier": "https://doi.org/10.25625/MXONJM/K9N97G",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218488"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_55_psbJ.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 12141,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/30IPFX",
+            "identifier": "https://doi.org/10.25625/MXONJM/30IPFX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218513"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_56_psbL.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 12353,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/8B3HCJ",
+            "identifier": "https://doi.org/10.25625/MXONJM/8B3HCJ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218496"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_57_psbF.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 12067,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/R5BGXB",
+            "identifier": "https://doi.org/10.25625/MXONJM/R5BGXB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218448"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_58_psbE.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 21972,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/YL0VSW",
+            "identifier": "https://doi.org/10.25625/MXONJM/YL0VSW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218495"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_59_petL.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 10861,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/WNMXNT",
+            "identifier": "https://doi.org/10.25625/MXONJM/WNMXNT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218445"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_5_matK.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 106403,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/KLE0JS",
+            "identifier": "https://doi.org/10.25625/MXONJM/KLE0JS",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218480"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_60_petG.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 11780,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/RBEVWB",
+            "identifier": "https://doi.org/10.25625/MXONJM/RBEVWB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218424"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_61_trnW-CCA.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 9072,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/TPUEJ1",
+            "identifier": "https://doi.org/10.25625/MXONJM/TPUEJ1",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218514"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_62_trnP-UGG.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 9241,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/JPUCAF",
+            "identifier": "https://doi.org/10.25625/MXONJM/JPUCAF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218492"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_63_psaJ.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 13570,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/BJHBU5",
+            "identifier": "https://doi.org/10.25625/MXONJM/BJHBU5",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218472"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_64_rpl33.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 18392,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/P1ECHD",
+            "identifier": "https://doi.org/10.25625/MXONJM/P1ECHD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218490"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_65_rps18.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 26732,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/1IZWNV",
+            "identifier": "https://doi.org/10.25625/MXONJM/1IZWNV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218466"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_66_rpl20.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 31302,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/HR1YV4",
+            "identifier": "https://doi.org/10.25625/MXONJM/HR1YV4",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218516"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_68_clpP1.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 164091,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/AJGKVX",
+            "identifier": "https://doi.org/10.25625/MXONJM/AJGKVX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218482"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_69_psbB.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 119170,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/YLVTFQ",
+            "identifier": "https://doi.org/10.25625/MXONJM/YLVTFQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218486"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_6_rps16.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 90093,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/WB3OSU",
+            "identifier": "https://doi.org/10.25625/MXONJM/WB3OSU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218506"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_70_psbT.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 10915,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/8BMMUZ",
+            "identifier": "https://doi.org/10.25625/MXONJM/8BMMUZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218434"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_71_psbN.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 13519,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/UESIRG",
+            "identifier": "https://doi.org/10.25625/MXONJM/UESIRG",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218503"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_72_psbH.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 20814,
+            "@id": "https://doi.org/10.25625/MXONJM/0RSMHA",
+            "identifier": "https://doi.org/10.25625/MXONJM/0RSMHA",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218470"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_73_petB.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 115976,
+            "@id": "https://doi.org/10.25625/MXONJM/ZCV4O8",
+            "identifier": "https://doi.org/10.25625/MXONJM/ZCV4O8",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218509"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_74_petD.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 98190,
+            "@id": "https://doi.org/10.25625/MXONJM/O8MOXN",
+            "identifier": "https://doi.org/10.25625/MXONJM/O8MOXN",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218464"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_75_rpoA.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 86611,
+            "@id": "https://doi.org/10.25625/MXONJM/WBC6MX",
+            "identifier": "https://doi.org/10.25625/MXONJM/WBC6MX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218507"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_76_rps11.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 35280,
+            "@id": "https://doi.org/10.25625/MXONJM/PKQIBR",
+            "identifier": "https://doi.org/10.25625/MXONJM/PKQIBR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218455"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_77_rpl36.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 12446,
+            "@id": "https://doi.org/10.25625/MXONJM/IOULXF",
+            "identifier": "https://doi.org/10.25625/MXONJM/IOULXF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218515"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_78_infA.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 9075,
+            "@id": "https://doi.org/10.25625/MXONJM/MTXEOV",
+            "identifier": "https://doi.org/10.25625/MXONJM/MTXEOV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218484"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_79_rps8.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 34343,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/GT29MR",
+            "identifier": "https://doi.org/10.25625/MXONJM/GT29MR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218440"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_7_trnQ-UUG.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 8965,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/U8GOIR",
+            "identifier": "https://doi.org/10.25625/MXONJM/U8GOIR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218471"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_80_rpl14.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 31613,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/E1JAJT",
+            "identifier": "https://doi.org/10.25625/MXONJM/E1JAJT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218430"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_81_rpl16.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 116825,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/7MPFVM",
+            "identifier": "https://doi.org/10.25625/MXONJM/7MPFVM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218441"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_82_rps3.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 54234,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/7EHM5K",
+            "identifier": "https://doi.org/10.25625/MXONJM/7EHM5K",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218422"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_83_rpl22.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 44774,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/I9F7MB",
+            "identifier": "https://doi.org/10.25625/MXONJM/I9F7MB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218478"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_84_rps19.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 25648,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/RGXQ0Q",
+            "identifier": "https://doi.org/10.25625/MXONJM/RGXQ0Q",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218421"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_85_rpl2.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 111429,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/IJAHIK",
+            "identifier": "https://doi.org/10.25625/MXONJM/IJAHIK",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218428"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_88_ycf2.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 466125,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/J8GVFE",
+            "identifier": "https://doi.org/10.25625/MXONJM/J8GVFE",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218433"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_8_psbK.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 17729,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/1QNIKR",
+            "identifier": "https://doi.org/10.25625/MXONJM/1QNIKR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218447"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_96_rrn23.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 196746,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/IOCP3M",
+            "identifier": "https://doi.org/10.25625/MXONJM/IOCP3M",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218499"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "R_euromontani_gene_9_psbI.fas",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 11768,
+            "description": "Chloroplast alignment sequence used to build the chloroplast tree",
+            "@id": "https://doi.org/10.25625/MXONJM/7BW3NN",
+            "identifier": "https://doi.org/10.25625/MXONJM/7BW3NN",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/218469"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "SNPs_extraction.sh",
+            "encodingFormat": "text/x-sh",
+            "contentSize": 2346,
+            "description": "sh file to extract SNPs from multiple fasta files",
+            "@id": "https://doi.org/10.25625/MXONJM/IKREDI",
+            "identifier": "https://doi.org/10.25625/MXONJM/IKREDI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/170545"
+        }
+    ],
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Earth and Environmental Sciences"
+    ]
+}

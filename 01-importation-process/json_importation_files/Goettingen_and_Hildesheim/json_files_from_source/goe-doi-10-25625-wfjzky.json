@@ -1,0 +1,531 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/WFJZKY",
+    "identifier": "https://doi.org/10.25625/WFJZKY",
+    "name": "GEOROC Compilation: Ocean Island Groups",
+    "creator": [
+        {
+            "@type": "Organization",
+            "parentOrganization": {
+                "@type": "Organization",
+                "name": "G\u00f6ttingen University, G\u00f6ttingen, Germany"
+            },
+            "name": "DIGIS Team"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Organization",
+            "parentOrganization": {
+                "@type": "Organization",
+                "name": "G\u00f6ttingen University, G\u00f6ttingen, Germany"
+            },
+            "name": "DIGIS Team"
+        }
+    ],
+    "datePublished": "2021-12-08",
+    "dateModified": "2026-12-16",
+    "version": "14",
+    "description": "Compilation of geochemical and isotopic rock compositions from ocean islands held in the GEOROC database. Results are grouped by ocean island group or chain. Files were generated from the GEOROC database on 2026-12-01.",
+    "keywords": [
+        "Earth and Environmental Sciences"
+    ],
+    "license": "http://creativecommons.org/licenses/by-sa/4.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "funder": [
+        {
+            "@type": "Organization",
+            "name": "Deutsche Forschungsgemeinschaft (DFG)"
+        }
+    ],
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WFJZKY_AHU_VOLCANIC_FIELD.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 29791,
+            "@id": "https://doi.org/10.25625/WFJZKY/AUO0ZZ",
+            "identifier": "https://doi.org/10.25625/WFJZKY/AUO0ZZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274313"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WFJZKY_AMSTERDAM-ST_PAUL.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 73662,
+            "@id": "https://doi.org/10.25625/WFJZKY/WHBEOS",
+            "identifier": "https://doi.org/10.25625/WFJZKY/WHBEOS",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274306"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WFJZKY_ASCENSION.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 273151,
+            "@id": "https://doi.org/10.25625/WFJZKY/FUIO51",
+            "identifier": "https://doi.org/10.25625/WFJZKY/FUIO51",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274300"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WFJZKY_AUSTRAL-COOK_ISLANDS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 723492,
+            "@id": "https://doi.org/10.25625/WFJZKY/0JARLI",
+            "identifier": "https://doi.org/10.25625/WFJZKY/0JARLI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274321"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WFJZKY_AZORES.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 2800082,
+            "@id": "https://doi.org/10.25625/WFJZKY/J2PDJ7",
+            "identifier": "https://doi.org/10.25625/WFJZKY/J2PDJ7",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274301"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WFJZKY_BALLENY_ISLANDS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 15053,
+            "@id": "https://doi.org/10.25625/WFJZKY/KLK6SM",
+            "identifier": "https://doi.org/10.25625/WFJZKY/KLK6SM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274316"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WFJZKY_BOUVET.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 51397,
+            "@id": "https://doi.org/10.25625/WFJZKY/VAPHZ9",
+            "identifier": "https://doi.org/10.25625/WFJZKY/VAPHZ9",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274317"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WFJZKY_CAMEROON_LINE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 194641,
+            "@id": "https://doi.org/10.25625/WFJZKY/ZEFFIP",
+            "identifier": "https://doi.org/10.25625/WFJZKY/ZEFFIP",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274320"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WFJZKY_CANARY_ISLANDS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 5005973,
+            "@id": "https://doi.org/10.25625/WFJZKY/9NMQDT",
+            "identifier": "https://doi.org/10.25625/WFJZKY/9NMQDT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274328"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WFJZKY_CAPE_VERDE_ISLANDS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 3536482,
+            "@id": "https://doi.org/10.25625/WFJZKY/T7ROA5",
+            "identifier": "https://doi.org/10.25625/WFJZKY/T7ROA5",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274293"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WFJZKY_CAROLINE_ISLANDS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 116830,
+            "@id": "https://doi.org/10.25625/WFJZKY/DH7EL9",
+            "identifier": "https://doi.org/10.25625/WFJZKY/DH7EL9",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274327"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WFJZKY_CHRISTMAS_ISLAND_SEAMOUNT_PROVINCE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 33690,
+            "@id": "https://doi.org/10.25625/WFJZKY/4R4C12",
+            "identifier": "https://doi.org/10.25625/WFJZKY/4R4C12",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274307"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WFJZKY_COCOS_ISLAND.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 56443,
+            "@id": "https://doi.org/10.25625/WFJZKY/JCNETB",
+            "identifier": "https://doi.org/10.25625/WFJZKY/JCNETB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274329"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WFJZKY_COMOROS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 511676,
+            "@id": "https://doi.org/10.25625/WFJZKY/STUKLN",
+            "identifier": "https://doi.org/10.25625/WFJZKY/STUKLN",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274297"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WFJZKY_CROZET_ISLANDS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 105731,
+            "@id": "https://doi.org/10.25625/WFJZKY/PGDLZ4",
+            "identifier": "https://doi.org/10.25625/WFJZKY/PGDLZ4",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274318"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WFJZKY_DESVENTURADOS_ISLANDS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 31452,
+            "@id": "https://doi.org/10.25625/WFJZKY/WGEOCS",
+            "identifier": "https://doi.org/10.25625/WFJZKY/WGEOCS",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274326"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WFJZKY_EASTER_SEAMOUNT_CHAIN_SALAS_Y_GOMEZ_RIDGE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 127645,
+            "@id": "https://doi.org/10.25625/WFJZKY/E7UF0W",
+            "identifier": "https://doi.org/10.25625/WFJZKY/E7UF0W",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274282"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WFJZKY_FERNANDO_DE_NORONHA_ARCHIPELAGO.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 215652,
+            "@id": "https://doi.org/10.25625/WFJZKY/LZRB5Y",
+            "identifier": "https://doi.org/10.25625/WFJZKY/LZRB5Y",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274287"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WFJZKY_GALAPAGOS_ISLANDS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1115035,
+            "@id": "https://doi.org/10.25625/WFJZKY/C3KKGY",
+            "identifier": "https://doi.org/10.25625/WFJZKY/C3KKGY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274289"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WFJZKY_GOUGH_CHAIN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 124690,
+            "@id": "https://doi.org/10.25625/WFJZKY/MPQBIP",
+            "identifier": "https://doi.org/10.25625/WFJZKY/MPQBIP",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274308"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WFJZKY_HAWAIIAN-EMPEROR_CHAIN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 74007,
+            "@id": "https://doi.org/10.25625/WFJZKY/DIFLAG",
+            "identifier": "https://doi.org/10.25625/WFJZKY/DIFLAG",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274322"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WFJZKY_HAWAIIAN_ARCH_VOLCANIC_FIELDS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 96795,
+            "@id": "https://doi.org/10.25625/WFJZKY/VOPDR2",
+            "identifier": "https://doi.org/10.25625/WFJZKY/VOPDR2",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274284"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WFJZKY_HAWAIIAN_ISLANDS_part1.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 4921174,
+            "@id": "https://doi.org/10.25625/WFJZKY/UTTLDJ",
+            "identifier": "https://doi.org/10.25625/WFJZKY/UTTLDJ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274302"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WFJZKY_HAWAIIAN_ISLANDS_part2.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 5746623,
+            "@id": "https://doi.org/10.25625/WFJZKY/WIHWLX",
+            "identifier": "https://doi.org/10.25625/WFJZKY/WIHWLX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274315"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WFJZKY_HEARD.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 108916,
+            "@id": "https://doi.org/10.25625/WFJZKY/I2PQSJ",
+            "identifier": "https://doi.org/10.25625/WFJZKY/I2PQSJ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274296"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WFJZKY_ICELAND.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 8602809,
+            "@id": "https://doi.org/10.25625/WFJZKY/BX7UID",
+            "identifier": "https://doi.org/10.25625/WFJZKY/BX7UID",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274298"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WFJZKY_JAN_MAYEN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 297245,
+            "@id": "https://doi.org/10.25625/WFJZKY/OHEUE6",
+            "identifier": "https://doi.org/10.25625/WFJZKY/OHEUE6",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274290"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WFJZKY_JUAN_FERNANDEZ_ISLANDS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 169256,
+            "@id": "https://doi.org/10.25625/WFJZKY/FIBJND",
+            "identifier": "https://doi.org/10.25625/WFJZKY/FIBJND",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274324"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WFJZKY_KERGUELEN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 836925,
+            "@id": "https://doi.org/10.25625/WFJZKY/PSMXKW",
+            "identifier": "https://doi.org/10.25625/WFJZKY/PSMXKW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274291"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WFJZKY_LEIQIONG_VOLCANIC_AREA.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 430991,
+            "@id": "https://doi.org/10.25625/WFJZKY/VPTGOZ",
+            "identifier": "https://doi.org/10.25625/WFJZKY/VPTGOZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274331"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WFJZKY_LEIZHOU_PENINSULA.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 115880,
+            "@id": "https://doi.org/10.25625/WFJZKY/CZVAZQ",
+            "identifier": "https://doi.org/10.25625/WFJZKY/CZVAZQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274330"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WFJZKY_LORD_HOWE_TRACK.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 24106,
+            "@id": "https://doi.org/10.25625/WFJZKY/FBFHXD",
+            "identifier": "https://doi.org/10.25625/WFJZKY/FBFHXD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274285"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WFJZKY_MADEIRA_ARCHIPELAGO.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 312460,
+            "@id": "https://doi.org/10.25625/WFJZKY/GZ2ARD",
+            "identifier": "https://doi.org/10.25625/WFJZKY/GZ2ARD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274310"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WFJZKY_MARION_ISLANDS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 58560,
+            "@id": "https://doi.org/10.25625/WFJZKY/UT4INX",
+            "identifier": "https://doi.org/10.25625/WFJZKY/UT4INX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274288"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WFJZKY_MARQUESAS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 647521,
+            "@id": "https://doi.org/10.25625/WFJZKY/UIWRNR",
+            "identifier": "https://doi.org/10.25625/WFJZKY/UIWRNR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274312"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WFJZKY_MASCARENE_ISLANDS_INCL_REUNION.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1849842,
+            "@id": "https://doi.org/10.25625/WFJZKY/OVVTRI",
+            "identifier": "https://doi.org/10.25625/WFJZKY/OVVTRI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274304"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WFJZKY_MCDONALD_ISLANDS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 6748,
+            "@id": "https://doi.org/10.25625/WFJZKY/CHPBYM",
+            "identifier": "https://doi.org/10.25625/WFJZKY/CHPBYM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274283"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WFJZKY_PETER_I_ISLAND.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 26910,
+            "@id": "https://doi.org/10.25625/WFJZKY/OUMAAW",
+            "identifier": "https://doi.org/10.25625/WFJZKY/OUMAAW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274311"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WFJZKY_PITCAIRN-GAMBIER_CHAIN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 316144,
+            "@id": "https://doi.org/10.25625/WFJZKY/XF6LEA",
+            "identifier": "https://doi.org/10.25625/WFJZKY/XF6LEA",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274314"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WFJZKY_PRINCE_EDWARD_ISLANDS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 45562,
+            "@id": "https://doi.org/10.25625/WFJZKY/KIVUP2",
+            "identifier": "https://doi.org/10.25625/WFJZKY/KIVUP2",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274303"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WFJZKY_REVILLAGIGEDO_ARCHIPELAGO.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 114810,
+            "@id": "https://doi.org/10.25625/WFJZKY/2U4CJK",
+            "identifier": "https://doi.org/10.25625/WFJZKY/2U4CJK",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274299"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WFJZKY_ROSS_ISLAND.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 972404,
+            "@id": "https://doi.org/10.25625/WFJZKY/NO1QMM",
+            "identifier": "https://doi.org/10.25625/WFJZKY/NO1QMM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274323"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WFJZKY_SAMOAN_ISLANDS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 492792,
+            "@id": "https://doi.org/10.25625/WFJZKY/IKRDIC",
+            "identifier": "https://doi.org/10.25625/WFJZKY/IKRDIC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274309"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WFJZKY_SCOTT_ISLAND.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 6383,
+            "@id": "https://doi.org/10.25625/WFJZKY/PWRQ2T",
+            "identifier": "https://doi.org/10.25625/WFJZKY/PWRQ2T",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274294"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WFJZKY_SELVAGEN_ISLANDS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 54375,
+            "@id": "https://doi.org/10.25625/WFJZKY/JRNI7G",
+            "identifier": "https://doi.org/10.25625/WFJZKY/JRNI7G",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274295"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WFJZKY_SOCIETY_ISLANDS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 595113,
+            "@id": "https://doi.org/10.25625/WFJZKY/QOV7MG",
+            "identifier": "https://doi.org/10.25625/WFJZKY/QOV7MG",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274281"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WFJZKY_ST_HELENA_CHAIN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 284862,
+            "@id": "https://doi.org/10.25625/WFJZKY/BG0XIT",
+            "identifier": "https://doi.org/10.25625/WFJZKY/BG0XIT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274286"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WFJZKY_TRINDADE-VITORIA_RISE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 134938,
+            "@id": "https://doi.org/10.25625/WFJZKY/SP0VSB",
+            "identifier": "https://doi.org/10.25625/WFJZKY/SP0VSB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274305"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WFJZKY_TRISTAN_DA_CUNHA_GROUP.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 227760,
+            "@id": "https://doi.org/10.25625/WFJZKY/GUXRBI",
+            "identifier": "https://doi.org/10.25625/WFJZKY/GUXRBI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274292"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WFJZKY_TUAMOTU_ISLANDS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 3351,
+            "@id": "https://doi.org/10.25625/WFJZKY/31ZL2H",
+            "identifier": "https://doi.org/10.25625/WFJZKY/31ZL2H",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274319"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WFJZKY_TUPA_VOLCANIC_FIELD.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 6001,
+            "@id": "https://doi.org/10.25625/WFJZKY/PF1SAC",
+            "identifier": "https://doi.org/10.25625/WFJZKY/PF1SAC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274325"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WFJZKY_UMU_VOLCANIC_FIELD.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 16272,
+            "@id": "https://doi.org/10.25625/WFJZKY/OSLBUY",
+            "identifier": "https://doi.org/10.25625/WFJZKY/OSLBUY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274332"
+        }
+    ],
+    "license_title": "Creative Commons Attribution-ShareAlike 4.0 International",
+    "subjects": [
+        "Earth and Environmental Sciences"
+    ],
+    "publications": [
+        {}
+    ]
+}

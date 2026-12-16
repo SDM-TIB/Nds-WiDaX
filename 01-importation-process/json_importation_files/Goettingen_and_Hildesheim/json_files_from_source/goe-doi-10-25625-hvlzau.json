@@ -1,0 +1,59 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/HVLZAU",
+    "identifier": "https://doi.org/10.25625/HVLZAU",
+    "name": "pathogenic mutations",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Joana",
+            "familyName": "Oschwald",
+            "name": "Oschwald, Joana"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Joana",
+            "familyName": "Oschwald",
+            "name": "Oschwald, Joana"
+        }
+    ],
+    "datePublished": "2026-11-21",
+    "dateModified": "2026-11-21",
+    "version": "1",
+    "description": "Pathogenic mutations with variant allele frequency (VAF) and protein change resulting from the mutation (HGVSp) in primary tumors (PRI), PDXs, CDXs and CDOTs, grouped by patient of origin.",
+    "keywords": [
+        "Medicine, Health and Life Sciences"
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "pathogenic mutations.xlsx",
+            "encodingFormat": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+            "contentSize": 20996,
+            "@id": "https://doi.org/10.25625/HVLZAU/D0DQVA",
+            "identifier": "https://doi.org/10.25625/HVLZAU/D0DQVA",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272448"
+        }
+    ],
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Medicine, Health and Life Sciences"
+    ]
+}

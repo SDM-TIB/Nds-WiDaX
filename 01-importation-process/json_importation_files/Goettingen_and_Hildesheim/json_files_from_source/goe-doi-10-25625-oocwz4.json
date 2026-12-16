@@ -1,0 +1,269 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/OOCWZ4",
+    "identifier": "https://doi.org/10.25625/OOCWZ4",
+    "name": "Replication Data for: 3D Structure of the Mammalian Organ of Corti by X-ray Nano-Holotomography",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Jette",
+            "familyName": "Alfken",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institute for X-ray Physics, Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "name": "Alfken, Jette"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Jette",
+            "familyName": "Alfken",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institute for X-ray Physics, Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "name": "Alfken, Jette"
+        }
+    ],
+    "datePublished": "2026-11-10",
+    "dateModified": "2026-11-10",
+    "version": "1",
+    "description": "Reconstructed data from X-ray phase contrast tomography scans and analysis scripts.",
+    "keywords": [
+        "Medicine, Health and Life Sciences",
+        "Physics"
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "2025-06-20_10-20__OoC_2hOs_B1P1_100nm_tomo01_2bin_slices1_849__volume.tif",
+            "encodingFormat": "image/tiff",
+            "contentSize": 3561144219,
+            "description": "reconstructed data for segmentation",
+            "@id": "https://doi.org/10.25625/OOCWZ4/DLNHMU",
+            "identifier": "https://doi.org/10.25625/OOCWZ4/DLNHMU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/266932"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "basilar_membrane-23.stl",
+            "encodingFormat": "model/stl",
+            "contentSize": 166183384,
+            "description": "Segmentation",
+            "@id": "https://doi.org/10.25625/OOCWZ4/D4KJKW",
+            "identifier": "https://doi.org/10.25625/OOCWZ4/D4KJKW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/266929"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "CellNuclei_IHC-12.stl",
+            "encodingFormat": "model/stl",
+            "contentSize": 10794284,
+            "description": "Segmentation",
+            "@id": "https://doi.org/10.25625/OOCWZ4/DJZK2R",
+            "identifier": "https://doi.org/10.25625/OOCWZ4/DJZK2R",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/266926"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "CellNuclei_OHC_Deiters_Pillar-2.stl",
+            "encodingFormat": "model/stl",
+            "contentSize": 48116884,
+            "description": "Segmentation",
+            "@id": "https://doi.org/10.25625/OOCWZ4/S1VL56",
+            "identifier": "https://doi.org/10.25625/OOCWZ4/S1VL56",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/266923"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "cuticular_plate-22.stl",
+            "encodingFormat": "model/stl",
+            "contentSize": 1235284,
+            "@id": "https://doi.org/10.25625/OOCWZ4/HYBS3B",
+            "identifier": "https://doi.org/10.25625/OOCWZ4/HYBS3B",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/266930"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "DeitersCells-8.stl",
+            "encodingFormat": "model/stl",
+            "contentSize": 30769884,
+            "description": "Segmentation",
+            "@id": "https://doi.org/10.25625/OOCWZ4/8J5FRU",
+            "identifier": "https://doi.org/10.25625/OOCWZ4/8J5FRU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/266922"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Efferenzen-1.stl",
+            "encodingFormat": "model/stl",
+            "contentSize": 1806684,
+            "description": "Segmentation",
+            "@id": "https://doi.org/10.25625/OOCWZ4/ZZIH6Y",
+            "identifier": "https://doi.org/10.25625/OOCWZ4/ZZIH6Y",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/266920"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "fibers-15.stl",
+            "encodingFormat": "model/stl",
+            "contentSize": 2653684,
+            "description": "Segmentation",
+            "@id": "https://doi.org/10.25625/OOCWZ4/6CIAGB",
+            "identifier": "https://doi.org/10.25625/OOCWZ4/6CIAGB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/266927"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "fibers_2-17.stl",
+            "encodingFormat": "model/stl",
+            "contentSize": 182884,
+            "description": "Segmentation",
+            "@id": "https://doi.org/10.25625/OOCWZ4/VRUU4R",
+            "identifier": "https://doi.org/10.25625/OOCWZ4/VRUU4R",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/266925"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "IHC-13.stl",
+            "encodingFormat": "model/stl",
+            "contentSize": 19778184,
+            "description": "Segmentation",
+            "@id": "https://doi.org/10.25625/OOCWZ4/SVQRN6",
+            "identifier": "https://doi.org/10.25625/OOCWZ4/SVQRN6",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/266919"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "lineprofile_v3_grodata.ipynb",
+            "encodingFormat": "application/x-ipynb+json",
+            "contentSize": 1764462,
+            "description": "Python script for line profiles",
+            "@id": "https://doi.org/10.25625/OOCWZ4/SI8SDP",
+            "identifier": "https://doi.org/10.25625/OOCWZ4/SI8SDP",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/267147"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "MIN_OoC_2hOs_B1P1_100nm_tomo01_rec_slicesremoved_1600slices_5umMIP.tif",
+            "encodingFormat": "image/tiff",
+            "contentSize": 2872180430,
+            "description": "MIP Stack for line profiles through stereocilia",
+            "@id": "https://doi.org/10.25625/OOCWZ4/DWYAEP",
+            "identifier": "https://doi.org/10.25625/OOCWZ4/DWYAEP",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/267146"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "OHC-4.stl",
+            "encodingFormat": "model/stl",
+            "contentSize": 45516034,
+            "description": "Segmentation",
+            "@id": "https://doi.org/10.25625/OOCWZ4/OK41ON",
+            "identifier": "https://doi.org/10.25625/OOCWZ4/OK41ON",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/266928"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "OoC_2hOs_B1P1_050nm_tomo01_norec_.vol",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 34359738368,
+            "description": "",
+            "@id": "https://doi.org/10.25625/OOCWZ4/59XQT3",
+            "identifier": "https://doi.org/10.25625/OOCWZ4/59XQT3",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/267383"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "OoC_2hOs_B1P1_100nm_tomo01_rec_.vol",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 84727037952,
+            "description": "",
+            "@id": "https://doi.org/10.25625/OOCWZ4/PICPSC",
+            "identifier": "https://doi.org/10.25625/OOCWZ4/PICPSC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/267384"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "PillarCells-6.stl",
+            "encodingFormat": "model/stl",
+            "contentSize": 50317684,
+            "description": "Segmentation",
+            "@id": "https://doi.org/10.25625/OOCWZ4/NZKKC3",
+            "identifier": "https://doi.org/10.25625/OOCWZ4/NZKKC3",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/266921"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "SlicesY-OoC_1hOs_B1P3_tomo01.tif",
+            "encodingFormat": "image/tiff",
+            "contentSize": 9866609715,
+            "description": "",
+            "@id": "https://doi.org/10.25625/OOCWZ4/PCLP3C",
+            "identifier": "https://doi.org/10.25625/OOCWZ4/PCLP3C",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/267385"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "sonstige-19.stl",
+            "encodingFormat": "model/stl",
+            "contentSize": 123884,
+            "description": "Segmentation",
+            "@id": "https://doi.org/10.25625/OOCWZ4/UEHUAH",
+            "identifier": "https://doi.org/10.25625/OOCWZ4/UEHUAH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/266924"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Stereocilia-14.stl",
+            "encodingFormat": "model/stl",
+            "contentSize": 901284,
+            "description": "Segmentation",
+            "@id": "https://doi.org/10.25625/OOCWZ4/XZBGXR",
+            "identifier": "https://doi.org/10.25625/OOCWZ4/XZBGXR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/266931"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "tomoreco_03_ctf.tif",
+            "encodingFormat": "image/tiff",
+            "contentSize": 1236584806,
+            "description": "TINA reconstructed data (Fig. 3B)",
+            "@id": "https://doi.org/10.25625/OOCWZ4/SPKNC4",
+            "identifier": "https://doi.org/10.25625/OOCWZ4/SPKNC4",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/266918"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "tomo_reco_id0113_t0001.tif",
+            "encodingFormat": "image/tiff",
+            "contentSize": 56518841580,
+            "description": "",
+            "@id": "https://doi.org/10.25625/OOCWZ4/RKESMG",
+            "identifier": "https://doi.org/10.25625/OOCWZ4/RKESMG",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/267386"
+        }
+    ],
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Medicine, Health and Life Sciences",
+        "Physics"
+    ]
+}

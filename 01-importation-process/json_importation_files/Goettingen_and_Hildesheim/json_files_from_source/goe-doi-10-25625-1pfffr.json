@@ -1,0 +1,281 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/1PFFFR",
+    "identifier": "https://doi.org/10.25625/1PFFFR",
+    "name": "Land Surface Temperature Decreases with Increasing Vegetation Complexity on a Hot Day in the Hainich Region",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Marius Gerrit",
+            "familyName": "Heidenreich",
+            "name": "Heidenreich, Marius Gerrit"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Marius Gerrit",
+            "familyName": "Heidenreich",
+            "name": "Heidenreich, Marius Gerrit"
+        }
+    ],
+    "datePublished": "2026-12-10",
+    "dateModified": "2026-12-10",
+    "version": "1",
+    "description": "This data set contains the underlying data of the manuscript 'Land Surface Temperature Decreases with Increasing Vegetation Complexity on a Hot Day in the Hainich Region'",
+    "keywords": [
+        "Earth and Environmental Sciences",
+        "vegetation structural complexity",
+        "land surface temperature",
+        "box-dimension",
+        "airborne laser scanning",
+        "forest",
+        "land-use types"
+    ],
+    "license": "http://creativecommons.org/licenses/by/4.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "README.docx",
+            "encodingFormat": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+            "contentSize": 24193,
+            "@id": "https://doi.org/10.25625/1PFFFR/GV8AA3",
+            "identifier": "https://doi.org/10.25625/1PFFFR/GV8AA3",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/273768"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Figures_3-5_Boxplots.R",
+            "encodingFormat": "type/x-r-syntax",
+            "contentSize": 12425,
+            "@id": "https://doi.org/10.25625/1PFFFR/OLDSRM",
+            "identifier": "https://doi.org/10.25625/1PFFFR/OLDSRM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/273781"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Figures_6_7_S1_SAR_Analysis.R",
+            "encodingFormat": "type/x-r-syntax",
+            "contentSize": 17395,
+            "@id": "https://doi.org/10.25625/1PFFFR/SZFIZ1",
+            "identifier": "https://doi.org/10.25625/1PFFFR/SZFIZ1",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/273770"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "0m_cut_final_LAI.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 1678134,
+            "@id": "https://doi.org/10.25625/1PFFFR/EBPS7O",
+            "identifier": "https://doi.org/10.25625/1PFFFR/EBPS7O",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/273783"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "1m_cut_final_LAI.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 2339308,
+            "@id": "https://doi.org/10.25625/1PFFFR/0W3HKB",
+            "identifier": "https://doi.org/10.25625/1PFFFR/0W3HKB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/273767"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Filter_forest_bl.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 863,
+            "@id": "https://doi.org/10.25625/1PFFFR/BFZXXD",
+            "identifier": "https://doi.org/10.25625/1PFFFR/BFZXXD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/273775"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "SAR_models.RData",
+            "encodingFormat": "application/x-rlang-transport",
+            "contentSize": 1158792,
+            "@id": "https://doi.org/10.25625/1PFFFR/LAOFJF",
+            "identifier": "https://doi.org/10.25625/1PFFFR/LAOFJF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/273771"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Figure_1.jpg",
+            "encodingFormat": "image/jpeg",
+            "contentSize": 5861473,
+            "@id": "https://doi.org/10.25625/1PFFFR/HZNVAN",
+            "identifier": "https://doi.org/10.25625/1PFFFR/HZNVAN",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/273786"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Figure_2.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 86610,
+            "@id": "https://doi.org/10.25625/1PFFFR/IFKHNG",
+            "identifier": "https://doi.org/10.25625/1PFFFR/IFKHNG",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/273776"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Figure_3.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 7075,
+            "@id": "https://doi.org/10.25625/1PFFFR/YASRKN",
+            "identifier": "https://doi.org/10.25625/1PFFFR/YASRKN",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/273784"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Figure_4.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 7026,
+            "@id": "https://doi.org/10.25625/1PFFFR/S3KUYX",
+            "identifier": "https://doi.org/10.25625/1PFFFR/S3KUYX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/273785"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Figure_5.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 7054,
+            "@id": "https://doi.org/10.25625/1PFFFR/7MUDBU",
+            "identifier": "https://doi.org/10.25625/1PFFFR/7MUDBU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/273778"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Figure_6.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 59381,
+            "@id": "https://doi.org/10.25625/1PFFFR/8AI75G",
+            "identifier": "https://doi.org/10.25625/1PFFFR/8AI75G",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/273773"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Figure_7.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 11039,
+            "@id": "https://doi.org/10.25625/1PFFFR/3I4ZGZ",
+            "identifier": "https://doi.org/10.25625/1PFFFR/3I4ZGZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/273777"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Figure_S1.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 47811,
+            "@id": "https://doi.org/10.25625/1PFFFR/QNHOEV",
+            "identifier": "https://doi.org/10.25625/1PFFFR/QNHOEV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/273779"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "1_ECOSTRESS_land_use.R",
+            "encodingFormat": "type/x-r-syntax",
+            "contentSize": 4855,
+            "@id": "https://doi.org/10.25625/1PFFFR/2AQPWG",
+            "identifier": "https://doi.org/10.25625/1PFFFR/2AQPWG",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/273765"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2_Prepare_folder_structure.R",
+            "encodingFormat": "type/x-r-syntax",
+            "contentSize": 4493,
+            "@id": "https://doi.org/10.25625/1PFFFR/OA9ZRQ",
+            "identifier": "https://doi.org/10.25625/1PFFFR/OA9ZRQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/273782"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "3_Height_normalization_single_pixel_segmentation.R",
+            "encodingFormat": "type/x-r-syntax",
+            "contentSize": 2744,
+            "@id": "https://doi.org/10.25625/1PFFFR/CVIVW7",
+            "identifier": "https://doi.org/10.25625/1PFFFR/CVIVW7",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/273780"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "4_Db_calculation.R",
+            "encodingFormat": "type/x-r-syntax",
+            "contentSize": 3727,
+            "@id": "https://doi.org/10.25625/1PFFFR/JPZW91",
+            "identifier": "https://doi.org/10.25625/1PFFFR/JPZW91",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/273762"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "5_Merge_data.R",
+            "encodingFormat": "type/x-r-syntax",
+            "contentSize": 2859,
+            "@id": "https://doi.org/10.25625/1PFFFR/YFDB3S",
+            "identifier": "https://doi.org/10.25625/1PFFFR/YFDB3S",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/273766"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "6_Remove_overlapping_pixels.R",
+            "encodingFormat": "type/x-r-syntax",
+            "contentSize": 3216,
+            "@id": "https://doi.org/10.25625/1PFFFR/OMBR6A",
+            "identifier": "https://doi.org/10.25625/1PFFFR/OMBR6A",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/273769"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "7_Merge_topographic_data.R",
+            "encodingFormat": "type/x-r-syntax",
+            "contentSize": 1486,
+            "@id": "https://doi.org/10.25625/1PFFFR/0CSF52",
+            "identifier": "https://doi.org/10.25625/1PFFFR/0CSF52",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/273763"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "8_Visual_quality_control.R",
+            "encodingFormat": "type/x-r-syntax",
+            "contentSize": 3202,
+            "@id": "https://doi.org/10.25625/1PFFFR/QLJ921",
+            "identifier": "https://doi.org/10.25625/1PFFFR/QLJ921",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/273774"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "9_LAI_processing.md",
+            "encodingFormat": "text/markdown",
+            "contentSize": 3589,
+            "@id": "https://doi.org/10.25625/1PFFFR/BELSV8",
+            "identifier": "https://doi.org/10.25625/1PFFFR/BELSV8",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/273764"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Extract_ECOSTRESS_pixel_data.py",
+            "encodingFormat": "text/x-python",
+            "contentSize": 4601,
+            "@id": "https://doi.org/10.25625/1PFFFR/GBCOLB",
+            "identifier": "https://doi.org/10.25625/1PFFFR/GBCOLB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/273772"
+        }
+    ],
+    "license_title": "Creative Commons Attribution 4.0 International",
+    "subjects": [
+        "Earth and Environmental Sciences"
+    ]
+}

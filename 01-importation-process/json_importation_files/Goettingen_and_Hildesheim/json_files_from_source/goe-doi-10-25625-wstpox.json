@@ -1,0 +1,468 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/WSTPOX",
+    "identifier": "https://doi.org/10.25625/WSTPOX",
+    "name": "GEOROC Compilation: Continental Flood Basalts",
+    "creator": [
+        {
+            "@type": "Organization",
+            "parentOrganization": {
+                "@type": "Organization",
+                "name": "G\u00f6ttingen University, G\u00f6ttingen, Germany"
+            },
+            "name": "DIGIS Team"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Organization",
+            "parentOrganization": {
+                "@type": "Organization",
+                "name": "G\u00f6ttingen University, G\u00f6ttingen, Germany"
+            },
+            "name": "DIGIS Team"
+        }
+    ],
+    "datePublished": "2021-12-08",
+    "dateModified": "2026-12-16",
+    "version": "14",
+    "description": "Compilation of geochemical and isotopic rock compositions from continental flood basalts held in the GEOROC database. Results are grouped by flood basalt province. Files were generated from the GEOROC database on 2026-12-01.",
+    "keywords": [
+        "Earth and Environmental Sciences"
+    ],
+    "license": "http://creativecommons.org/licenses/by-sa/4.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "funder": [
+        {
+            "@type": "Organization",
+            "name": "Deutsche Forschungsgemeinschaft (DFG)"
+        }
+    ],
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WSTPOX_AUSTRALIA.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1116610,
+            "@id": "https://doi.org/10.25625/WSTPOX/DNR9YD",
+            "identifier": "https://doi.org/10.25625/WSTPOX/DNR9YD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274102"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WSTPOX_AVANAVERA_LARGE_IGNEOUS_PROVINCE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 10886,
+            "@id": "https://doi.org/10.25625/WSTPOX/H0SAA0",
+            "identifier": "https://doi.org/10.25625/WSTPOX/H0SAA0",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274082"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WSTPOX_CENTRAL_ATLANTIC_MAGMATIC_PROVINCE_CAMP.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 2933109,
+            "@id": "https://doi.org/10.25625/WSTPOX/DFDHGN",
+            "identifier": "https://doi.org/10.25625/WSTPOX/DFDHGN",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274111"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WSTPOX_CHILCOTIN_PLATEAU_BASALTS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 41549,
+            "@id": "https://doi.org/10.25625/WSTPOX/SXDOKI",
+            "identifier": "https://doi.org/10.25625/WSTPOX/SXDOKI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274081"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WSTPOX_COMEI_LARGE_IGNEOUS_PROVINCE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 177159,
+            "@id": "https://doi.org/10.25625/WSTPOX/QBFFSV",
+            "identifier": "https://doi.org/10.25625/WSTPOX/QBFFSV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274088"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WSTPOX_DECCAN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 3761816,
+            "@id": "https://doi.org/10.25625/WSTPOX/NKNJWM",
+            "identifier": "https://doi.org/10.25625/WSTPOX/NKNJWM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274117"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WSTPOX_EMEISHAN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 2568596,
+            "@id": "https://doi.org/10.25625/WSTPOX/FWB7DL",
+            "identifier": "https://doi.org/10.25625/WSTPOX/FWB7DL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274092"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WSTPOX_ETENDEKA_PROVINCE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1058190,
+            "@id": "https://doi.org/10.25625/WSTPOX/ICDKAY",
+            "identifier": "https://doi.org/10.25625/WSTPOX/ICDKAY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274078"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WSTPOX_ETHIOPIAN_PLATEAU.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 752316,
+            "@id": "https://doi.org/10.25625/WSTPOX/7F2PWC",
+            "identifier": "https://doi.org/10.25625/WSTPOX/7F2PWC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274077"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WSTPOX_FRANKLIN_LARGE_IGNEOUS_PROVINCE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 221150,
+            "@id": "https://doi.org/10.25625/WSTPOX/4B45HB",
+            "identifier": "https://doi.org/10.25625/WSTPOX/4B45HB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274083"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WSTPOX_GUNBARREL_IGNEOUS_EVENT_MAMMOTH-WESTERN_CHANNEL_LARGE_IGNEOUS_PROVINCE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 182032,
+            "@id": "https://doi.org/10.25625/WSTPOX/BWI3GQ",
+            "identifier": "https://doi.org/10.25625/WSTPOX/BWI3GQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274105"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WSTPOX_HIGH_ARCTIC_LARGE_IGNEOUS_PROVINCE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 715606,
+            "@id": "https://doi.org/10.25625/WSTPOX/OZTCEZ",
+            "identifier": "https://doi.org/10.25625/WSTPOX/OZTCEZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274080"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WSTPOX_KAROO_AND_FERRAR_PROVINCES.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 3723755,
+            "@id": "https://doi.org/10.25625/WSTPOX/796CGJ",
+            "identifier": "https://doi.org/10.25625/WSTPOX/796CGJ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274113"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WSTPOX_KUONAMKA_LARGE_IGNEOUS_PROVINCE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 33898,
+            "@id": "https://doi.org/10.25625/WSTPOX/2LAKNU",
+            "identifier": "https://doi.org/10.25625/WSTPOX/2LAKNU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274076"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WSTPOX_KUZNETSK_BASIN_OR_KUZBASS_TRAPS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 51042,
+            "@id": "https://doi.org/10.25625/WSTPOX/AWK2DJ",
+            "identifier": "https://doi.org/10.25625/WSTPOX/AWK2DJ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274086"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WSTPOX_LAKE_VICTORIA_LARGE_IGNEOUS_PROVINCE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 41906,
+            "@id": "https://doi.org/10.25625/WSTPOX/DPKRW0",
+            "identifier": "https://doi.org/10.25625/WSTPOX/DPKRW0",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274094"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WSTPOX_MACKENZIE_LARGE_IGNEOUS_PROVINCE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 837954,
+            "@id": "https://doi.org/10.25625/WSTPOX/80MXT1",
+            "identifier": "https://doi.org/10.25625/WSTPOX/80MXT1",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274107"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WSTPOX_MADAGASCAR_FLOOD_BASALT.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 429259,
+            "@id": "https://doi.org/10.25625/WSTPOX/NH6KJF",
+            "identifier": "https://doi.org/10.25625/WSTPOX/NH6KJF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274100"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WSTPOX_MAIMECHA-KOTUI_PROVINCE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 43883,
+            "@id": "https://doi.org/10.25625/WSTPOX/WFMN92",
+            "identifier": "https://doi.org/10.25625/WSTPOX/WFMN92",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274103"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WSTPOX_MALANI_MAGMATIC_PROVINCE_INDIA.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 338300,
+            "@id": "https://doi.org/10.25625/WSTPOX/LHQFMX",
+            "identifier": "https://doi.org/10.25625/WSTPOX/LHQFMX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274074"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WSTPOX_MARATHON_LARGE_IGNEOUS_PROVINCE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 137697,
+            "@id": "https://doi.org/10.25625/WSTPOX/LHVFND",
+            "identifier": "https://doi.org/10.25625/WSTPOX/LHVFND",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274085"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WSTPOX_MARNDA_MOORN_LARGE_IGNEOUS_PROVINCE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 53582,
+            "@id": "https://doi.org/10.25625/WSTPOX/XMEFUA",
+            "identifier": "https://doi.org/10.25625/WSTPOX/XMEFUA",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274118"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WSTPOX_MATACHEWAN_LARGE_IGNEOUS_PROVINCE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1085456,
+            "@id": "https://doi.org/10.25625/WSTPOX/SYHNY9",
+            "identifier": "https://doi.org/10.25625/WSTPOX/SYHNY9",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274079"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WSTPOX_MIDCONTINENT_RIFT_SYSTEM-KEWEENAWAN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 1175191,
+            "@id": "https://doi.org/10.25625/WSTPOX/FZBUAR",
+            "identifier": "https://doi.org/10.25625/WSTPOX/FZBUAR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274098"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WSTPOX_NANDALING_YANSHAN_BELT.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 42205,
+            "@id": "https://doi.org/10.25625/WSTPOX/3FYECD",
+            "identifier": "https://doi.org/10.25625/WSTPOX/3FYECD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274101"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WSTPOX_NILUFER_UNIT_YENISEHIR_ASSOCIATION_PONTIDES.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 40656,
+            "@id": "https://doi.org/10.25625/WSTPOX/D9YQQ9",
+            "identifier": "https://doi.org/10.25625/WSTPOX/D9YQQ9",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274116"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WSTPOX_NORTH_ATLANTIC_IGNEOUS_PROVINCE_OR_NAIP.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 6070765,
+            "@id": "https://doi.org/10.25625/WSTPOX/K5V6LR",
+            "identifier": "https://doi.org/10.25625/WSTPOX/K5V6LR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274114"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WSTPOX_NORTH_GREENLAND_PROTEROZOIC.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 79600,
+            "@id": "https://doi.org/10.25625/WSTPOX/UOBG4E",
+            "identifier": "https://doi.org/10.25625/WSTPOX/UOBG4E",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274110"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WSTPOX_PANJAL-SOUTH_QIANGTANG_LARGE_IGNEOUS_PROVINCE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 153917,
+            "@id": "https://doi.org/10.25625/WSTPOX/ACJBVZ",
+            "identifier": "https://doi.org/10.25625/WSTPOX/ACJBVZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274089"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WSTPOX_PARANA.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 2535112,
+            "@id": "https://doi.org/10.25625/WSTPOX/60QNHP",
+            "identifier": "https://doi.org/10.25625/WSTPOX/60QNHP",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274109"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WSTPOX_PESHAWAR_PLAIN_ALKALINE_IGNEOUS_PROVINCE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 10603,
+            "@id": "https://doi.org/10.25625/WSTPOX/2BZ0ET",
+            "identifier": "https://doi.org/10.25625/WSTPOX/2BZ0ET",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274112"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WSTPOX_QIANGTANG_FLOOD_BASALT_PROVINCE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 47878,
+            "@id": "https://doi.org/10.25625/WSTPOX/I5GAYX",
+            "identifier": "https://doi.org/10.25625/WSTPOX/I5GAYX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274097"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WSTPOX_RAJAHMUNDRY_TRAPS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 42577,
+            "@id": "https://doi.org/10.25625/WSTPOX/5YO2JQ",
+            "identifier": "https://doi.org/10.25625/WSTPOX/5YO2JQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274091"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WSTPOX_RAJMAHAL-BENGAL-SYLHET.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 390796,
+            "@id": "https://doi.org/10.25625/WSTPOX/8EMAZ4",
+            "identifier": "https://doi.org/10.25625/WSTPOX/8EMAZ4",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274087"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WSTPOX_RAMPUR-GARHWAL-MANDI-DARLA_PROVINCE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 71132,
+            "@id": "https://doi.org/10.25625/WSTPOX/XOWZEA",
+            "identifier": "https://doi.org/10.25625/WSTPOX/XOWZEA",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274093"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WSTPOX_SEILAND_IGNEOUS_PROVINCE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 30359,
+            "@id": "https://doi.org/10.25625/WSTPOX/DKL14S",
+            "identifier": "https://doi.org/10.25625/WSTPOX/DKL14S",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274075"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WSTPOX_SIBERIAN_TRAPS.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 4474709,
+            "@id": "https://doi.org/10.25625/WSTPOX/HWYBG8",
+            "identifier": "https://doi.org/10.25625/WSTPOX/HWYBG8",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274108"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WSTPOX_SOUTH_TETHYAN_SUTURE_ZONE_PAKISTAN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 13844,
+            "@id": "https://doi.org/10.25625/WSTPOX/UOHA5X",
+            "identifier": "https://doi.org/10.25625/WSTPOX/UOHA5X",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274099"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WSTPOX_TARIM_LARGE_IGNEOUS_PROVINCE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 839532,
+            "@id": "https://doi.org/10.25625/WSTPOX/R4NIDM",
+            "identifier": "https://doi.org/10.25625/WSTPOX/R4NIDM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274095"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WSTPOX_TIBESTI_VOLCANIC_PROVINCE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 20467,
+            "@id": "https://doi.org/10.25625/WSTPOX/MZBOHX",
+            "identifier": "https://doi.org/10.25625/WSTPOX/MZBOHX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274115"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WSTPOX_UMKONDO_LARGE_IGNEOUS_PROVINCE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 162312,
+            "@id": "https://doi.org/10.25625/WSTPOX/9YHGVE",
+            "identifier": "https://doi.org/10.25625/WSTPOX/9YHGVE",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274106"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WSTPOX_WRANGELLIA.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 559617,
+            "@id": "https://doi.org/10.25625/WSTPOX/HHU7QX",
+            "identifier": "https://doi.org/10.25625/WSTPOX/HHU7QX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274090"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WSTPOX_YANLIAO_LARGE_IGNEOUS_PROVINCE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 56910,
+            "@id": "https://doi.org/10.25625/WSTPOX/CSYUEP",
+            "identifier": "https://doi.org/10.25625/WSTPOX/CSYUEP",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274104"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WSTPOX_YELLOWSTONE-SNAKE_RIVER_PLAIN_VOLCANIC_PROVINCE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 7739530,
+            "@id": "https://doi.org/10.25625/WSTPOX/HH01XI",
+            "identifier": "https://doi.org/10.25625/WSTPOX/HH01XI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274096"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-WSTPOX_YEMEN_PLATEAU.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 225713,
+            "@id": "https://doi.org/10.25625/WSTPOX/GV5GGU",
+            "identifier": "https://doi.org/10.25625/WSTPOX/GV5GGU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274084"
+        }
+    ],
+    "license_title": "Creative Commons Attribution-ShareAlike 4.0 International",
+    "subjects": [
+        "Earth and Environmental Sciences"
+    ],
+    "publications": [
+        {}
+    ]
+}

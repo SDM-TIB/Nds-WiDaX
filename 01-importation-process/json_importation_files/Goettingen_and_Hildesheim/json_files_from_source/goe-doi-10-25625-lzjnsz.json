@@ -1,0 +1,95 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/LZJNSZ",
+    "identifier": "https://doi.org/10.25625/LZJNSZ",
+    "name": "Combine multi echo data",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Toralf",
+            "familyName": "Mildner",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "MPI-CBS"
+            },
+            "name": "Mildner, Toralf"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Toralf",
+            "familyName": "Mildner",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "MPI-CBS"
+            },
+            "name": "Mildner, Toralf"
+        }
+    ],
+    "datePublished": "2026-09-15",
+    "dateModified": "2026-09-15",
+    "version": "1",
+    "description": "The script was written in MATLAB using the SPM framework.",
+    "keywords": [
+        "Medicine, Health and Life Sciences",
+        "Code"
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "combineMultiEchoData.m",
+            "encodingFormat": "text/plain",
+            "contentSize": 11305,
+            "@id": "https://doi.org/10.25625/LZJNSZ/TVSXKJ",
+            "identifier": "https://doi.org/10.25625/LZJNSZ/TVSXKJ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/245161"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "combineMultiEchoData.sh",
+            "encodingFormat": "text/x-sh",
+            "contentSize": 3034,
+            "@id": "https://doi.org/10.25625/LZJNSZ/H7VIBF",
+            "identifier": "https://doi.org/10.25625/LZJNSZ/H7VIBF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/245159"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "spmDicomConvert12.m",
+            "encodingFormat": "text/plain",
+            "contentSize": 72558,
+            "@id": "https://doi.org/10.25625/LZJNSZ/FXLWVV",
+            "identifier": "https://doi.org/10.25625/LZJNSZ/FXLWVV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/245160"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "startup.m",
+            "encodingFormat": "text/plain",
+            "contentSize": 562,
+            "@id": "https://doi.org/10.25625/LZJNSZ/A6MXHI",
+            "identifier": "https://doi.org/10.25625/LZJNSZ/A6MXHI",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/245162"
+        }
+    ],
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Medicine, Health and Life Sciences"
+    ]
+}

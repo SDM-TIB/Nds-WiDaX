@@ -1,0 +1,155 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/HUPMWJ",
+    "identifier": "https://doi.org/10.25625/HUPMWJ",
+    "name": "Experimental FTIR spectra of TEMPONE, 4-iodobenzyl alcohol and TEMPONE with 4-iodobenzyl alcohol in the range of 4000-2880 cm-1",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Elisabeth",
+            "familyName": "Sennert",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institut f\u00fcr Physikalische Chemie, Georg-August Universit\u00e4t G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0002-1466-4647",
+            "@id": "https://orcid.org/0000-0002-1466-4647",
+            "identifier": "https://orcid.org/0000-0002-1466-4647",
+            "name": "Sennert, Elisabeth"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Martin A.",
+            "familyName": "Suhm",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institut f\u00fcr Physikalische Chemie, Georg-August Universit\u00e4t G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0001-8841-7705",
+            "@id": "https://orcid.org/0000-0001-8841-7705",
+            "identifier": "https://orcid.org/0000-0001-8841-7705",
+            "name": "Suhm, Martin A."
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Elisabeth",
+            "familyName": "Sennert",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institut f\u00fcr Physikalische Chemie, Georg-August Universit\u00e4t G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0002-1466-4647",
+            "@id": "https://orcid.org/0000-0002-1466-4647",
+            "identifier": "https://orcid.org/0000-0002-1466-4647",
+            "name": "Sennert, Elisabeth"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Martin A.",
+            "familyName": "Suhm",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institut f\u00fcr Physikalische Chemie, Georg-August Universit\u00e4t G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0001-8841-7705",
+            "@id": "https://orcid.org/0000-0001-8841-7705",
+            "identifier": "https://orcid.org/0000-0001-8841-7705",
+            "name": "Suhm, Martin A."
+        }
+    ],
+    "datePublished": "2026-09-08",
+    "dateModified": "2026-09-08",
+    "version": "1",
+    "description": "We provide experimental FTIR spectra of supersonic jet expansions for TEMPONE, 4-iodobenzyl alcohol and TEMPONE with 4-iodobenzyl alcohol in the range of 4000-2880 cm-1. The spectra with only TEMPONE were measured at different temperature and chamber setups, see description of files.",
+    "keywords": [
+        "Chemistry",
+        "Physics",
+        "FTIR spectroscopy",
+        "supersonic jet spectroscopy",
+        "gas phase",
+        "radical"
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "funder": [
+        {
+            "@type": "Organization",
+            "name": "Deutsche Forschungsgemeinschaft (DFG, German Research Foundation)"
+        }
+    ],
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "4_Iodobenzylalcohol_115C_135C_He_149.dpt",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 72042,
+            "description": "FTIR spectrum of 4-iodobenzyl alcohol (chamber 115\u00b0C), nozzle @ 135\u00b0C, He, 149 pulses. Range of 4000-2880 cm-1.",
+            "@id": "https://doi.org/10.25625/HUPMWJ/2SQQBT",
+            "identifier": "https://doi.org/10.25625/HUPMWJ/2SQQBT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/188201"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "TEMPONE_100C_120C_He_75.dpt",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 69748,
+            "description": "FTIR spectrum of TEMPONE (chamber 100\u00b0C), nozzle @ 120\u00b0C, He, 75 pulses. Range of 4000-2880 cm-1.",
+            "@id": "https://doi.org/10.25625/HUPMWJ/ZAPX1S",
+            "identifier": "https://doi.org/10.25625/HUPMWJ/ZAPX1S",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/188200"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "TEMPONE_60C_80C_He_247.dpt",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 72073,
+            "description": "FTIR spectrum of TEMPONE (chamber 60\u00b0C), nozzle @ 80\u00b0C, He, 247 pulses. Range of 4000-2880 cm-1.",
+            "@id": "https://doi.org/10.25625/HUPMWJ/1DMEF1",
+            "identifier": "https://doi.org/10.25625/HUPMWJ/1DMEF1",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/188199"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "TEMPONE_70C_4_Iodobenzylalcohol_120C_140C_He_425.dpt",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 72640,
+            "description": "FTIR spectrum of TEMPONE (chamber 70\u00b0C) and 4-iodobenzyl alcohol (chamber 120\u00b0C), nozzle @ 140\u00b0C, He, 425 pulses. Range of 4000-2880 cm-1.",
+            "@id": "https://doi.org/10.25625/HUPMWJ/1FA6ZS",
+            "identifier": "https://doi.org/10.25625/HUPMWJ/1FA6ZS",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/188203"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "TEMPONE_80C_molecularSieve_120C_140C_He_100.dpt",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 72133,
+            "description": "FTIR spectrum of TEMPONE (chamber 80\u00b0C) and molecular sieve (chamber 120\u00b0C), nozzle @ 140\u00b0C, He, 100 pulses. Range of 4000-2880 cm-1.",
+            "@id": "https://doi.org/10.25625/HUPMWJ/YKV2E8",
+            "identifier": "https://doi.org/10.25625/HUPMWJ/YKV2E8",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/188202"
+        }
+    ],
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Chemistry",
+        "Physics"
+    ],
+    "publications": [
+        {}
+    ]
+}

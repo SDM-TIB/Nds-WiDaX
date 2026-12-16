@@ -1,0 +1,157 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/FLUGLK",
+    "identifier": "https://doi.org/10.25625/FLUGLK",
+    "name": "Data sets and R scripts from \"Trade-offs between flowering and nesting resources as well as landscape context influence ground-nesting bees in perennial flower fields\"",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Ricarda",
+            "familyName": "Koch",
+            "name": "Koch, Ricarda"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Emma",
+            "familyName": "Webb",
+            "name": "Webb, Emma"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Julia",
+            "familyName": "Lechtenberg",
+            "name": "Lechtenberg, Julia"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Annika",
+            "familyName": "Hass",
+            "name": "Hass, Annika"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Catrin",
+            "familyName": "Westphal",
+            "name": "Westphal, Catrin"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Ricarda",
+            "familyName": "Koch",
+            "name": "Koch, Ricarda"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Emma",
+            "familyName": "Webb",
+            "name": "Webb, Emma"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Julia",
+            "familyName": "Lechtenberg",
+            "name": "Lechtenberg, Julia"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Annika",
+            "familyName": "Hass",
+            "name": "Hass, Annika"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Catrin",
+            "familyName": "Westphal",
+            "name": "Westphal, Catrin"
+        }
+    ],
+    "datePublished": "2026-10-05",
+    "dateModified": "2026-10-05",
+    "version": "1",
+    "description": "Data sets and R scripts used for the analyses in Koch et al., Trade-offs between flowering and nesting resources as well as landscape context influence ground-nesting bees in perennial flower fields. Data were sampled within the KOOPERATIV project in 2024.",
+    "keywords": [
+        "Agricultural Sciences",
+        "Earth and Environmental Sciences",
+        "soil-nesting bees",
+        "wild bees",
+        "mini emergence traps",
+        "agri-environmental schemes",
+        "biodiversity",
+        "pollinator conservation",
+        "landscape effect"
+    ],
+    "license": "http://creativecommons.org/licenses/by-nc/4.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "GroundNestingBees_Data.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 28188,
+            "description": "Ground-nesting bee richness and nest densities per field and sampling round as well as local and landscape variables per field.",
+            "@id": "https://doi.org/10.25625/FLUGLK/UL7E78",
+            "identifier": "https://doi.org/10.25625/FLUGLK/UL7E78",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/260953"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "GroundNestingBees_Species.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 769,
+            "description": "Ground-nesting bee species abundance matrix per field and soil texture.",
+            "@id": "https://doi.org/10.25625/FLUGLK/NDXFUR",
+            "identifier": "https://doi.org/10.25625/FLUGLK/NDXFUR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/260954"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "RScript_FlowerCover_per_Run.R",
+            "encodingFormat": "type/x-r-syntax",
+            "contentSize": 1815,
+            "description": "R script for analysing flower cover across sampling rounds using linear models.",
+            "@id": "https://doi.org/10.25625/FLUGLK/YZ2EFT",
+            "identifier": "https://doi.org/10.25625/FLUGLK/YZ2EFT",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/260951"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "RScript_RarefactionCurve.R",
+            "encodingFormat": "type/x-r-syntax",
+            "contentSize": 1528,
+            "description": "R script for calculating the estimated species richness and generating rarefaction curves.",
+            "@id": "https://doi.org/10.25625/FLUGLK/CCGDXE",
+            "identifier": "https://doi.org/10.25625/FLUGLK/CCGDXE",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/260952"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "RScript_SEM_GroundNestingBees.R",
+            "encodingFormat": "type/x-r-syntax",
+            "contentSize": 3214,
+            "description": "R script for analysing ground-nesting bee richness and nest densities using structural equation models.",
+            "@id": "https://doi.org/10.25625/FLUGLK/XFWG8M",
+            "identifier": "https://doi.org/10.25625/FLUGLK/XFWG8M",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/260950"
+        }
+    ],
+    "license_title": "Creative Commons Attribution-NonCommercial 4.0 International",
+    "subjects": [
+        "Agricultural Sciences",
+        "Earth and Environmental Sciences"
+    ]
+}

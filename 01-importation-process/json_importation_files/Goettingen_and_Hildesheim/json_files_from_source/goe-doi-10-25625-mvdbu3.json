@@ -1,0 +1,90 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/MVDBU3",
+    "identifier": "https://doi.org/10.25625/MVDBU3",
+    "name": "Raw data",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Thomas",
+            "familyName": "Weskott",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "name": "Weskott, Thomas"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Julie",
+            "familyName": "Goncharov",
+            "name": "Goncharov, Julie"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Thomas",
+            "familyName": "Weskott",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "name": "Weskott, Thomas"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Julie",
+            "familyName": "Goncharov",
+            "name": "Goncharov, Julie"
+        }
+    ],
+    "datePublished": "2026-10-31",
+    "dateModified": "2026-10-31",
+    "version": "1",
+    "description": "Raw data for experiment on intention sensitivity in desire reports",
+    "keywords": [
+        "Arts and Humanities"
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "results_prod_48_2025_09_19.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 4784272,
+            "description": "Raw data from PCIbex ",
+            "@id": "https://doi.org/10.25625/MVDBU3/ADTGHS",
+            "identifier": "https://doi.org/10.25625/MVDBU3/ADTGHS",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270286"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "results_v6_2026_10_31.Rmd",
+            "encodingFormat": "text/x-r-notebook",
+            "contentSize": 37582,
+            "description": "RMarkdown script",
+            "@id": "https://doi.org/10.25625/MVDBU3/JEM14A",
+            "identifier": "https://doi.org/10.25625/MVDBU3/JEM14A",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270287"
+        }
+    ],
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Arts and Humanities"
+    ]
+}

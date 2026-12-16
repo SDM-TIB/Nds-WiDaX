@@ -1,6 +1,7 @@
 from ckan.plugins import toolkit
 import requests
 import json
+import os
 import logging
 import logging.config
 from datetime import date
@@ -62,6 +63,10 @@ class LDM_DatasetImport:
         self.force_organization_update = False
         # Set to True to force organization update just once (Ex. Some profiles assign all datasets to the same Org)
         self.force_organization_update_only_once = False
+        # Skip insertion/update. Used for just save imported datasets as json files
+        self.skip_insertion_and_update = True
+        # Set to True to save each inserted/updated dataset (mapped to the LDM schema) as a json file
+        self.save_json_mapped_to_ldm = False
 
     # AUTOUPDATE IMPORTED DATASETS
     # ****************************
@@ -188,7 +193,12 @@ class LDM_DatasetImport:
                         {'title': 'update_datasets_leuphana',
                          'method': 'TIB_update_imported_datasets_leuphana',
                          'comment': "TIB_update_imported_datasets_leuphana",
-                         'crontab_commands': [".setall('0 0 7 * *')"]},                    
+                         'crontab_commands': [".setall('0 0 7 * *')"]},
+                    'oldenburg':
+                        {'title': 'update_datasets_oldenburg',
+                         'method': 'TIB_update_imported_datasets_oldenburg',
+                         'comment': "TIB_update_imported_datasets_oldenburg",
+                         'crontab_commands': [".setall('0 1 7 * *')"]},
 
         }
 
@@ -345,10 +355,10 @@ class LDM_DatasetImport:
         resumption_token = remote_datasets_res["resumptionToken"]
         
         # import first page
-        # for ds in remote_datasets:
-        #     self._insert_update_skip_dataset(ds)
-        for ds in remote_datasets[:4]:
+        for ds in remote_datasets:
             self._insert_update_skip_dataset(ds)
+        # for ds in remote_datasets[:4]:
+        #     self._insert_update_skip_dataset(ds)
 
         # Import All the rest of pages
         while resumption_token != "":
@@ -370,7 +380,19 @@ class LDM_DatasetImport:
         self.set_log_info("Processing Dataset: " + ds_name + "...")
         dataset = self.get_local_dataset(ds_name)
 
+        if self.skip_insertion_and_update:
+            # save as the json file
+            self.set_log_info("skip_insertion_and_update is set to True. Dataset: " + ds_name + "...")
+            if self.save_json_mapped_to_ldm:
+                self._save_dataset_as_json_file(remote_dataset)
+            # Save Dataset name to KG update list
+            self._save_dataset_into_update_KG_list(remote_dataset.get("name", ""))
+            return
+
         if dataset == {}: # Not Found
+            # Save the dataset as received from the source
+            if self.save_json_mapped_to_ldm:
+                self._save_dataset_as_json_file(remote_dataset)
             # Insert Organization first
             self._insert_skip_organization(remote_dataset['organization'])
             # discard remmote id
@@ -380,6 +402,8 @@ class LDM_DatasetImport:
             self.insert_dataset(remote_dataset)
             self.ds_parser.execute_after_insert_dataset(remote_dataset)
             self.ds_parser.increment_inserted_log()
+            # Save Dataset name to KG update list
+            self._save_dataset_into_update_KG_list(remote_dataset.get("name", ""))
             self.set_log_info("Dataset: " + ds_name + " Inserted")
 
         elif not self.ds_parser.should_be_updated(dataset, remote_dataset):
@@ -388,6 +412,9 @@ class LDM_DatasetImport:
             self.set_log_info("Dataset: "+ ds_name +" Skiped - No changes")
 
         else:
+            # Save the dataset as received from the source
+            if self.save_json_mapped_to_ldm:
+                self._save_dataset_as_json_file(remote_dataset)
             # Update Dataset
             # use local id
             # Organization could change and need to be inserted first
@@ -398,7 +425,31 @@ class LDM_DatasetImport:
             self.update_dataset(remote_dataset)
             self.ds_parser.increment_modified_log()
             self.set_log_info("Dataset: " + ds_name + " Updated" + str(remote_dataset))
+            # Save Dataset name to KG update list
+            self._save_dataset_into_update_KG_list(remote_dataset.get("name", ""))
 
+
+    def _save_dataset_as_json_file(self, remote_dataset):
+        ds_name = remote_dataset['name']
+        self.set_log_info("Saving Dataset as json file. Dataset: " + ds_name + "...")
+        json_dir = os.path.join(os.path.dirname(__file__), 'json_files_mapped')
+        os.makedirs(json_dir, exist_ok=True)
+        json_path = os.path.join(json_dir, ds_name + '.json')
+        with open(json_path, 'w', encoding='utf-8') as json_file:
+            json.dump(remote_dataset, json_file, indent=4, ensure_ascii=False)
+
+    def _save_dataset_into_update_KG_list(self, ds_name):
+        kg_list_path = os.path.join(os.path.dirname(__file__), 'KG_update_list.json')
+        if os.path.exists(kg_list_path):
+            with open(kg_list_path, 'r') as kg_list_file:
+                kg_update_list = json.load(kg_list_file)
+        else:
+            kg_update_list = []
+
+        if ds_name not in kg_update_list:
+            kg_update_list.append(ds_name)
+            with open(kg_list_path, 'w') as kg_list_file:
+                json.dump(kg_update_list, kg_list_file, indent=4)
 
     def _insert_skip_organization(self, org_dict):
         # Search the organization locally

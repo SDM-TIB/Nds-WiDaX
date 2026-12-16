@@ -7,6 +7,7 @@ from ckan.plugins import toolkit
 from ckanext.tibimport.logic2 import DatasetParser
 from ckanext.tibimport.open_licenses import open_access_licenses
 from ckanext.tibimport.metadata_parser import MetadataParser
+from ckanext.tibimport.license_manager import LicenseManager
 
 # Shared state used by kgcreation to measure step 3 and step 4 separately.
 # kgcreation reads insert_start_time at the beginning of after_create:
@@ -44,7 +45,8 @@ class GOETTINGEN_ParserProfile(DatasetParser):
         self.current_dataset_schema = "http://schema.org"        
         
         # Set to True to force update of all datasets
-        self.force_update = False
+        self.force_update = True
+        self.save_source_json_file = False
 
         # Total of datasets available in goettingen
         self.total_goettingen_datasets = 0
@@ -70,22 +72,49 @@ class GOETTINGEN_ParserProfile(DatasetParser):
             "processGOERelatedPublications": self._processGOERelatedPublications,
             "processGoettingenKeywords": self._processGoettingenKeywords,
             "processGoettingenCreators": self._processGoettingenCreators,
-            "getGoettingenOrganization": self._get_goettingen_organization
+            "getGoettingenOrganization": self._get_goettingen_organization,
+            "getGoettingenOwnerOrg": self._get_goettingen_owner_org
             # "buildLUHUrl": self._buildLUHUrl,
             # "excludeDownloadAll": self._excludeDownloadAll
         }
 
         # Create parser with custom functions
-        self.metadata_parser = MetadataParser(self.mapping_config, custom_functions)    
+        self.metadata_parser = MetadataParser(self.mapping_config, custom_functions)
+
+        # License manager
+        self.license_manager = LicenseManager()
 
         self.log_file_prefix = "GOE_"
         super().__init__()
 
         self.profiling_enabled = toolkit.asbool(config.get('tibimport.goettingen_profiling_enabled', False))
-        self.profiling_enabled = True
+
+        # Setup Hildesheim datasets
+        # subtree search includes datasets in nested dataverses (e.g. hilreda/DILRA/...)
+        self.hildesheim_datasets_list_API = "https://data.goettingen-research-online.de/api/search?q=*&type=dataset&subtree=hilreda&per_page=" + str(self.ds_per_page)
+        self.hildesheim_datasets_list = self.get_hildesheim_datasets_list()
+
         self._setup_profiling_logger()
 
-
+    def get_hildesheim_datasets_list(self):
+        # Returns the DOIs (e.g. "10.25625/WHVNDE") of all datasets in the hilreda dataverse
+        doi_list = []
+        start = 0
+        try:
+            while True:
+                response = requests.get(self.hildesheim_datasets_list_API + '&start=' + str(start))
+                response.raise_for_status()
+                data = response.json()['data']
+                items = data.get('items', [])
+                doi_list += [item['global_id'].replace("doi:", "") for item in items if item.get('global_id')]
+                start += len(items)
+                if not items or start >= data.get('total_count', 0):
+                    break
+            return doi_list
+        except Exception as e:
+            self.set_log("error_fetching_hildesheim_datasets", str(e))
+            return []
+        
     def _setup_profiling_logger(self):
         _profiling_context['enabled'] = self.profiling_enabled
         if not self.profiling_enabled:
@@ -231,12 +260,27 @@ class GOETTINGEN_ParserProfile(DatasetParser):
     def check_is_open_license(self, ds_dict):
 
         ds_license = ds_dict.get('license', "").replace('http', 'https')
+
         if ds_license:
             for license in open_access_licenses.values():
                 if ds_license in license['url'] or ds_license in license['legalcode_url']:
                     ds_dict['license_title'] = license['title']
                     return ds_dict
         return {}
+
+
+        # if not ds_license:
+        #     return {}
+
+        # license = self.license_manager.search(url=ds_license)
+        # if license.get('id') is None:
+        #     return {}
+
+        # ds_dict['license_title'] = license['title']
+        # ds_dict['license_id'] = license['id']
+        # ds_dict['license_url'] = license['url']
+        
+        # return ds_dict
 
     def _get_page_of_Datasets(self, url):
 
@@ -300,6 +344,15 @@ class GOETTINGEN_ParserProfile(DatasetParser):
         # Convert dics to LDM-CKAN dicts
         dict_list = []
         for dataset in ds_list:
+
+            # save json in a file
+            if self.save_source_json_file:
+                file_name = self._buildGoettingenName(dataset.get('identifier', ""), {})
+                json_dir = os.path.join(self.this_file_path, 'json_files_from_source')
+                os.makedirs(json_dir, exist_ok=True)
+                with open(os.path.join(json_dir, file_name+ '.json'), 'w') as f:
+                    json.dump(dataset, f, indent=4)
+
             dict_list.append(self.parse_goettingen_RECORD_DICT_to_LDM_CKAN_DICT_using_mapping(dataset))
 
         return {"ds_list": dict_list, "resumptionToken": resumption_token}
@@ -364,8 +417,19 @@ class GOETTINGEN_ParserProfile(DatasetParser):
         return name   
     
     def _get_goettingen_organization(self, value, params):
-        return self._get_goettingen_organization_ckan_dict()
-    
+        # Extract DOI
+        doi = value.replace("https://doi.org/", "").replace("http://doi.org/", "")
+
+        # check if doi is in self.hildesheim_datasets_list
+        if doi in self.hildesheim_datasets_list:
+            return self._get_hildesheim_organization_ckan_dict()
+        else:
+            return self._get_goettingen_organization_ckan_dict()
+
+    def _get_goettingen_owner_org(self, value, params):
+        # owner_org must follow the organization chosen above (goettingen or hilreda)
+        return self._get_goettingen_organization(value, params)['name']
+
     def _processGoettingenCreators(self, value, params):
 
         authors = []
@@ -1263,7 +1327,10 @@ class GOETTINGEN_ParserProfile(DatasetParser):
 
         self.set_log("infos_searching_org", name)
 
-        org_dict = self._get_goettingen_organization_ckan_dict()
+        if name == 'goettingen':
+            org_dict = self._get_goettingen_organization_ckan_dict()
+        elif name == 'hilreda':
+            org_dict = self._get_hildesheim_organization_ckan_dict()
 
         return org_dict
 
@@ -1271,14 +1338,30 @@ class GOETTINGEN_ParserProfile(DatasetParser):
 
         org_dict = {
         "approval_status": "approved",
-        "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
+        "description": "As one of Germany’s oldest and most research-intensive universities, the **[University of Göttingen](https://uni-goettingen.de/)** is a major center for scientific excellence across natural sciences, mathematics, medicine, and the humanities. With a long-standing tradition of innovation and discovery, the university hosts numerous nationally and internationally funded research projects. It actively supports data stewardship, open science, and the long-term preservation of research data in compliance with FAIR principles.\r\n\r\n**[Göttingen Research Online Data (GRO.data)](https://data.goettingen-research-online.de/dataverse/gro)** is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the [Göttingen eResearch Alliance](https://www.eresearch.uni-goettingen.de/), a joint group of [SUB](https://www.sub.uni-goettingen.de/) and [GWDG](https://www.gwdg.de/).",
         "display_name": "GöttingenResearchOnline",
         "image_display_url": "logo-goettingen.png",
         "image_url": "logo-goettingen.png",
         "is_organization": True,
         "name": "goettingen",
         "state": "active",
-        "title": "GöttingenResearchOnline",
+        "title": "GRO.data (Göttingen University)",
+        "type": "organization",
+        }
+        return org_dict
+
+    def _get_hildesheim_organization_ckan_dict(self):
+
+        org_dict = {
+        "approval_status": "approved",
+        "description": "The University of Hildesheim has three research profiles: Education and Social Participation, Aesthetic Practice, and AI in Everyday Life. These profile areas are complemented by inter- and transdisciplinary areas of potential at various stages of development and establishment, as well as by discipline-specific research activities.",
+        "display_name": "University of Hildesheim Research Data Repository",
+        "image_display_url": "logo-hilreda.png",
+        "image_url": "logo-hilreda.png",
+        "is_organization": True,
+        "name": "hilreda",
+        "state": "active",
+        "title": "HilReDa",
         "type": "organization",
         }
         return org_dict
@@ -1304,6 +1387,13 @@ class GOETTINGEN_ParserProfile(DatasetParser):
 
         result = False
         exclude_in_comparison = ['owner_org', 'license_title', 'organization', 'tags', 'isopen', 'description_text']
+
+        # Local owner_org is an id and remote is a name, so compare organization names instead
+        # (moves already imported datasets, e.g. from goettingen to hilreda)
+        local_org = (local_dataset.get('organization') or {}).get('name')
+        remote_org = (remote_dataset.get('organization') or {}).get('name')
+        if local_org != remote_org:
+            return True
 
         for field in remote_dataset.keys():
 
@@ -1426,6 +1516,9 @@ class GOETTINGEN_ParserProfile(DatasetParser):
         def infos_summary_log(data):
             self.logger.message = self.get_summary_log()
 
+        def error_fetching_hildesheim_datasets(data):
+            self.logger.message = "Error fetching Hildesheim datasets: " + data
+
         result = {
             'infos_searching_ds': infos_searching_ds,
             'error_API': error_API,
@@ -1434,7 +1527,8 @@ class GOETTINGEN_ParserProfile(DatasetParser):
             'infos_ds_metadata_found': infos_ds_metadata_found,
             'infos_searching_org': infos_searching_org,
             'infos_org_found': infos_org_found,
-            'infos_org_found': infos_summary_log
+            'infos_org_found': infos_summary_log,
+            'error_fetching_hildesheim_datasets': error_fetching_hildesheim_datasets
         }.get(op)(data)
 
         if op[0:5]=='infos':

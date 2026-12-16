@@ -1,0 +1,59 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/UGMVBM",
+    "identifier": "https://doi.org/10.25625/UGMVBM",
+    "name": "Murine cell type marker gene sets used for snRNA-Seq of CDOTs.",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Joana",
+            "familyName": "Oschwald",
+            "name": "Oschwald, Joana"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Joana",
+            "familyName": "Oschwald",
+            "name": "Oschwald, Joana"
+        }
+    ],
+    "datePublished": "2026-11-24",
+    "dateModified": "2026-11-24",
+    "version": "1",
+    "description": "Murine cell type marker gene sets used for snRNA-Seq of CDOTs as described in the dissertation with the title \"Lineage plasticity in patient-derived models of pancreatic cancer\", submitted 12/2026 by Joana Oschwald.",
+    "keywords": [
+        "Medicine, Health and Life Sciences"
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "snRNA-Seq cell type marker genes.xlsx",
+            "encodingFormat": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+            "contentSize": 12970,
+            "@id": "https://doi.org/10.25625/UGMVBM/AXQ1HP",
+            "identifier": "https://doi.org/10.25625/UGMVBM/AXQ1HP",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272802"
+        }
+    ],
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Medicine, Health and Life Sciences"
+    ]
+}

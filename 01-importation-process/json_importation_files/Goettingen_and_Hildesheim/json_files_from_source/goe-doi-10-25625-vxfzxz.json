@@ -1,0 +1,331 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/VXFZXZ",
+    "identifier": "https://doi.org/10.25625/VXFZXZ",
+    "name": "Replication Data for: Changes in symptoms and health-related quality of life in post-COVID syndrome",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Kousha",
+            "familyName": "Sarpari",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Department of General Practice, University Medical Center G\u00f6ttingen, G\u00f6ttingen, Germany"
+            },
+            "sameAs": "https://orcid.org/0000-0001-8245-6623",
+            "@id": "https://orcid.org/0000-0001-8245-6623",
+            "identifier": "https://orcid.org/0000-0001-8245-6623",
+            "name": "Sarpari, Kousha"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Theresa",
+            "familyName": "Th\u00f6lking",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Department of General Practice, University Medical Center G\u00f6ttingen, G\u00f6ttingen, Germany"
+            },
+            "name": "Th\u00f6lking, Theresa"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Christian",
+            "familyName": "R\u00f6ver",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Department of Medical Statistics, University Medical Center G\u00f6ttingen, G\u00f6ttingen, Germany"
+            },
+            "name": "R\u00f6ver, Christian"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Frank",
+            "familyName": "M\u00fcller",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Department of General Practice, University Medical Center G\u00f6ttingen, G\u00f6ttingen, Germany"
+            },
+            "name": "M\u00fcller, Frank"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Eva",
+            "familyName": "Hummers",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Department of General Practice, University Medical Center G\u00f6ttingen, G\u00f6ttingen, Germany"
+            },
+            "name": "Hummers, Eva"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Omar",
+            "familyName": "Ammous",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Department of Medical Statistics, University Medical Center G\u00f6ttingen, G\u00f6ttingen, Germany"
+            },
+            "name": "Ammous, Omar"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Luca",
+            "familyName": "Wolff",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Department of Rheumatology and Immunology, Hannover Medical School, Hannover, Germany"
+            },
+            "name": "Wolff, Luca"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Tim",
+            "familyName": "Friede",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Department of Medical Statistics, University Medical Center G\u00f6ttingen, G\u00f6ttingen, Germany"
+            },
+            "name": "Friede, Tim"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Georg M.N.",
+            "familyName": "Behrens",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Department of Rheumatology and Immunology, Hannover Medical School, Hannover, Germany"
+            },
+            "name": "Behrens, Georg M.N."
+        },
+        {
+            "@type": "Person",
+            "givenName": "Christine",
+            "familyName": "Happle",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Department of Rheumatology and Immunology, Hannover Medical School, Hannover, Germany"
+            },
+            "name": "Happle, Christine"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Alexandra",
+            "familyName": "Dopfer-Jablonka",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Department of Rheumatology and Immunology, Hannover Medical School, Hannover, Germany"
+            },
+            "name": "Dopfer-Jablonka, Alexandra"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Dominik",
+            "familyName": "Schr\u00f6der",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Department of General Practice, University Medical Center G\u00f6ttingen, G\u00f6ttingen, Germany"
+            },
+            "name": "Schr\u00f6der, Dominik"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Kousha",
+            "familyName": "Sarpari",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Department of General Practice, University Medical Center G\u00f6ttingen, G\u00f6ttingen, Germany"
+            },
+            "sameAs": "https://orcid.org/0000-0001-8245-6623",
+            "@id": "https://orcid.org/0000-0001-8245-6623",
+            "identifier": "https://orcid.org/0000-0001-8245-6623",
+            "name": "Sarpari, Kousha"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Theresa",
+            "familyName": "Th\u00f6lking",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Department of General Practice, University Medical Center G\u00f6ttingen, G\u00f6ttingen, Germany"
+            },
+            "name": "Th\u00f6lking, Theresa"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Christian",
+            "familyName": "R\u00f6ver",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Department of Medical Statistics, University Medical Center G\u00f6ttingen, G\u00f6ttingen, Germany"
+            },
+            "name": "R\u00f6ver, Christian"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Frank",
+            "familyName": "M\u00fcller",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Department of General Practice, University Medical Center G\u00f6ttingen, G\u00f6ttingen, Germany"
+            },
+            "name": "M\u00fcller, Frank"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Eva",
+            "familyName": "Hummers",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Department of General Practice, University Medical Center G\u00f6ttingen, G\u00f6ttingen, Germany"
+            },
+            "name": "Hummers, Eva"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Omar",
+            "familyName": "Ammous",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Department of Medical Statistics, University Medical Center G\u00f6ttingen, G\u00f6ttingen, Germany"
+            },
+            "name": "Ammous, Omar"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Luca",
+            "familyName": "Wolff",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Department of Rheumatology and Immunology, Hannover Medical School, Hannover, Germany"
+            },
+            "name": "Wolff, Luca"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Tim",
+            "familyName": "Friede",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Department of Medical Statistics, University Medical Center G\u00f6ttingen, G\u00f6ttingen, Germany"
+            },
+            "name": "Friede, Tim"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Georg M.N.",
+            "familyName": "Behrens",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Department of Rheumatology and Immunology, Hannover Medical School, Hannover, Germany"
+            },
+            "name": "Behrens, Georg M.N."
+        },
+        {
+            "@type": "Person",
+            "givenName": "Christine",
+            "familyName": "Happle",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Department of Rheumatology and Immunology, Hannover Medical School, Hannover, Germany"
+            },
+            "name": "Happle, Christine"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Alexandra",
+            "familyName": "Dopfer-Jablonka",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Department of Rheumatology and Immunology, Hannover Medical School, Hannover, Germany"
+            },
+            "name": "Dopfer-Jablonka, Alexandra"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Dominik",
+            "familyName": "Schr\u00f6der",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Department of General Practice, University Medical Center G\u00f6ttingen, G\u00f6ttingen, Germany"
+            },
+            "name": "Schr\u00f6der, Dominik"
+        }
+    ],
+    "datePublished": "2026-09-29",
+    "dateModified": "2026-09-29",
+    "version": "1",
+    "description": "This repository contains the extracted study-level data, derived effect-size data, and statistical analysis code supporting the systematic review and meta-analysis \u201cChanges in symptoms and health-related quality of life in post-COVID syndrome.\u201d The review investigates longitudinal changes in fatigue, dyspnoea, depression, sleep problems, and health-related quality of life among adults with post-COVID syndrome (PCS). The deposited materials include study characteristics and longitudinal outcome data, an analysis-ready dataset containing derived effect estimates, and R code used for the quantitative analyses. Analyses are grouped into three follow-up intervals: up to 13 weeks, 14\u201326 weeks, and 27 or more weeks. Changes in the prevalence of fatigue, dyspnoea, depression, and sleep problems are analysed using odds ratios, while changes in symptom severity and health-related quality of life are analysed using standardized mean differences. The R code performs random-effects meta-analyses, generates forest and funnel plots, and conducts moderator analyses for sex, age, study design, and risk of bias when sufficient studies are available. The repository contains aggregate study-level data only and no individual participant data. The systematic review was registered in PROSPERO (CRD420251011612). protocol of the study was published under: 10.1136/bmjopen-2025-106828",
+    "keywords": [
+        "Medicine, Health and Life Sciences",
+        "Post-COVID syndrome",
+        "Long COVID",
+        "systematic review",
+        "meta-analysis",
+        "health-related quality of life"
+    ],
+    "license": "http://creativecommons.org/licenses/by-nc/4.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "funder": [
+        {
+            "@type": "Organization",
+            "name": "Bundesministerium f\u00fcr Gesundheit (BMG)"
+        }
+    ],
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "analyses.R",
+            "encodingFormat": "type/x-r-syntax",
+            "contentSize": 20862,
+            "@id": "https://doi.org/10.25625/VXFZXZ/0LQOVO",
+            "identifier": "https://doi.org/10.25625/VXFZXZ/0LQOVO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/264075"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "effects.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 33937,
+            "@id": "https://doi.org/10.25625/VXFZXZ/S985GX",
+            "identifier": "https://doi.org/10.25625/VXFZXZ/S985GX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/264074"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "PCSJ-extraction.xlsx",
+            "encodingFormat": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+            "contentSize": 71087,
+            "@id": "https://doi.org/10.25625/VXFZXZ/XCXKRR",
+            "identifier": "https://doi.org/10.25625/VXFZXZ/XCXKRR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/264072"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "README_PCSJ.md",
+            "encodingFormat": "text/markdown",
+            "contentSize": 6354,
+            "@id": "https://doi.org/10.25625/VXFZXZ/ZTE5BU",
+            "identifier": "https://doi.org/10.25625/VXFZXZ/ZTE5BU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/264073"
+        }
+    ],
+    "license_title": "Creative Commons Attribution-NonCommercial 4.0 International",
+    "subjects": [
+        "Medicine, Health and Life Sciences"
+    ]
+}

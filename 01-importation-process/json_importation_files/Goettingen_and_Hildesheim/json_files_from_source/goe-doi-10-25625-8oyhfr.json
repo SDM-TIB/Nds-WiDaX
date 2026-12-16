@@ -1,0 +1,112 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/8OYHFR",
+    "identifier": "https://doi.org/10.25625/8OYHFR",
+    "name": "Large 77Se NMR Signal Enhancements in Solutions by Overhauser Dynamic Nuclear Polarization at 9.4 T for Real-time Reaction Monitoring",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Yu",
+            "familyName": "Rao",
+            "name": "Rao, Yu"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Luming",
+            "familyName": "Yang",
+            "name": "Yang, Luming"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Maik",
+            "familyName": "Reinhard",
+            "name": "Reinhard, Maik"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Igor",
+            "familyName": "Tkach",
+            "name": "Tkach, Igor"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Marina",
+            "familyName": "Bennati",
+            "name": "Bennati, Marina"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Yu",
+            "familyName": "Rao",
+            "name": "Rao, Yu"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Luming",
+            "familyName": "Yang",
+            "name": "Yang, Luming"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Maik",
+            "familyName": "Reinhard",
+            "name": "Reinhard, Maik"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Igor",
+            "familyName": "Tkach",
+            "name": "Tkach, Igor"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Marina",
+            "familyName": "Bennati",
+            "name": "Bennati, Marina"
+        }
+    ],
+    "datePublished": "2026-11-20",
+    "dateModified": "2026-11-20",
+    "version": "1",
+    "description": "Here deposits data for the publication entitled \"Large 77Se NMR Signal Enhancements in Solutions by Overhauser Dynamic Nuclear Polarization at 9.4 T for Real-time Reaction Monitoring\"",
+    "keywords": [
+        "Chemistry",
+        "Physics"
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "Se_DNP_rawdata.rar",
+            "encodingFormat": "application/x-compressed",
+            "contentSize": 159980841,
+            "@id": "https://doi.org/10.25625/8OYHFR/Z82H0H",
+            "identifier": "https://doi.org/10.25625/8OYHFR/Z82H0H",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270897"
+        }
+    ],
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Chemistry",
+        "Physics"
+    ],
+    "publications": [
+        {}
+    ]
+}

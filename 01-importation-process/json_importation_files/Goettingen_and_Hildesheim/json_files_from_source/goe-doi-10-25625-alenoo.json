@@ -1,0 +1,277 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/ALENOO",
+    "identifier": "https://doi.org/10.25625/ALENOO",
+    "name": "Replication Data for: Heterogeneous equity responses to forward guidance shocks: An asset pricing perspective",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Shu",
+            "familyName": "Wang",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "University of G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0003-2061-2445",
+            "@id": "https://orcid.org/0000-0003-2061-2445",
+            "identifier": "https://orcid.org/0000-0003-2061-2445",
+            "name": "Wang, Shu"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Helmut",
+            "familyName": "Herwartz",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "University of G\u00f6ttingen"
+            },
+            "name": "Herwartz, Helmut"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Henry",
+            "familyName": "Stade",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "University of G\u00f6ttingen"
+            },
+            "name": "Stade, Henry"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Shu",
+            "familyName": "Wang",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "University of G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0003-2061-2445",
+            "@id": "https://orcid.org/0000-0003-2061-2445",
+            "identifier": "https://orcid.org/0000-0003-2061-2445",
+            "name": "Wang, Shu"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Helmut",
+            "familyName": "Herwartz",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "University of G\u00f6ttingen"
+            },
+            "name": "Herwartz, Helmut"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Henry",
+            "familyName": "Stade",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "University of G\u00f6ttingen"
+            },
+            "name": "Stade, Henry"
+        }
+    ],
+    "datePublished": "2026-05-11",
+    "dateModified": "2026-10-08",
+    "version": "2",
+    "description": "This repository contains the data, code, and results associated with our paper \u201eHeterogeneous equity responses to forward guidance shocks: An asset pricing perspective\u201c. USAGE ----- 1. Open the R scripts in Code/ and adjust the working directory paths if needed. Make sure to set the working directory to .../FGShocks/Data for the data inputs and .../FGShocks/Results for the outputs. 2. Run the scripts. Outputs will be saved automatically to Results/.",
+    "keywords": [
+        "Business and Management",
+        "Social Sciences"
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "cutoff_robustness_hz.R",
+            "encodingFormat": "type/x-r-syntax",
+            "contentSize": 10661,
+            "@id": "https://doi.org/10.25625/ALENOO/ZYEOFO",
+            "identifier": "https://doi.org/10.25625/ALENOO/ZYEOFO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/266279"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "descriptives_tails.R",
+            "encodingFormat": "type/x-r-syntax",
+            "contentSize": 4563,
+            "@id": "https://doi.org/10.25625/ALENOO/CFZ1KW",
+            "identifier": "https://doi.org/10.25625/ALENOO/CFZ1KW",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/266287"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "hac_robustness.R",
+            "encodingFormat": "type/x-r-syntax",
+            "contentSize": 10144,
+            "@id": "https://doi.org/10.25625/ALENOO/PDVEDV",
+            "identifier": "https://doi.org/10.25625/ALENOO/PDVEDV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/266289"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "RoleofFG-Code-BTM.R",
+            "encodingFormat": "type/x-r-syntax",
+            "contentSize": 10878,
+            "@id": "https://doi.org/10.25625/ALENOO/RRHCSL",
+            "identifier": "https://doi.org/10.25625/ALENOO/RRHCSL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/266294"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "RoleofFG-Code-INV.R",
+            "encodingFormat": "type/x-r-syntax",
+            "contentSize": 10889,
+            "@id": "https://doi.org/10.25625/ALENOO/KPSGIY",
+            "identifier": "https://doi.org/10.25625/ALENOO/KPSGIY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/266277"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "RoleofFG-Code-OP.R",
+            "encodingFormat": "type/x-r-syntax",
+            "contentSize": 10882,
+            "@id": "https://doi.org/10.25625/ALENOO/PL9EDQ",
+            "identifier": "https://doi.org/10.25625/ALENOO/PL9EDQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/266286"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "RoleofFG-Code-Robust5x5.R",
+            "encodingFormat": "type/x-r-syntax",
+            "contentSize": 11885,
+            "@id": "https://doi.org/10.25625/ALENOO/UEIWLC",
+            "identifier": "https://doi.org/10.25625/ALENOO/UEIWLC",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/266291"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "RoleofFG-Code-SIZE.R",
+            "encodingFormat": "type/x-r-syntax",
+            "contentSize": 10901,
+            "@id": "https://doi.org/10.25625/ALENOO/ZGD2VV",
+            "identifier": "https://doi.org/10.25625/ALENOO/ZGD2VV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/266284"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "25_Portfolios_5x5_Daily.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 24081844,
+            "@id": "https://doi.org/10.25625/ALENOO/KQWRUP",
+            "identifier": "https://doi.org/10.25625/ALENOO/KQWRUP",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/266276"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "25_Portfolios_ME_INV_5x5_daily.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 15342307,
+            "@id": "https://doi.org/10.25625/ALENOO/ROAVYV",
+            "identifier": "https://doi.org/10.25625/ALENOO/ROAVYV",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/266280"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "25_Portfolios_ME_OP_5x5_Daily.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 15342634,
+            "@id": "https://doi.org/10.25625/ALENOO/HVG4BL",
+            "identifier": "https://doi.org/10.25625/ALENOO/HVG4BL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/266282"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "bravebutterskelley.txt",
+            "encodingFormat": "text/plain",
+            "contentSize": 10596,
+            "@id": "https://doi.org/10.25625/ALENOO/T7NCGO",
+            "identifier": "https://doi.org/10.25625/ALENOO/T7NCGO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/266285"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "NonfarmPayrolls.txt",
+            "encodingFormat": "text/plain",
+            "contentSize": 7977,
+            "@id": "https://doi.org/10.25625/ALENOO/03EHSY",
+            "identifier": "https://doi.org/10.25625/ALENOO/03EHSY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/266281"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Portfolios_Formed_on_BE-ME_Daily.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 9437073,
+            "@id": "https://doi.org/10.25625/ALENOO/FORWJH",
+            "identifier": "https://doi.org/10.25625/ALENOO/FORWJH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/266283"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Portfolios_Formed_on_INV_Daily.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 5383107,
+            "@id": "https://doi.org/10.25625/ALENOO/TPW2W6",
+            "identifier": "https://doi.org/10.25625/ALENOO/TPW2W6",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/266293"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Portfolios_Formed_on_ME_daily.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 9436653,
+            "@id": "https://doi.org/10.25625/ALENOO/EZIW52",
+            "identifier": "https://doi.org/10.25625/ALENOO/EZIW52",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/266278"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Portfolios_Formed_on_OP_Daily.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 5383565,
+            "@id": "https://doi.org/10.25625/ALENOO/WB4SZ9",
+            "identifier": "https://doi.org/10.25625/ALENOO/WB4SZ9",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/266290"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "treasuryslope.txt",
+            "encodingFormat": "text/plain",
+            "contentSize": 131311,
+            "@id": "https://doi.org/10.25625/ALENOO/DGSFZ0",
+            "identifier": "https://doi.org/10.25625/ALENOO/DGSFZ0",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/266292"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "U1sd.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 10745,
+            "@id": "https://doi.org/10.25625/ALENOO/BTXXWP",
+            "identifier": "https://doi.org/10.25625/ALENOO/BTXXWP",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/266288"
+        }
+    ],
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Business and Management",
+        "Social Sciences"
+    ]
+}

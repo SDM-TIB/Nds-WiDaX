@@ -1,0 +1,86 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/WPVGWJ",
+    "identifier": "https://doi.org/10.25625/WPVGWJ",
+    "name": "Replication Data for: Didaktik des Fremden: Differenzerfahrungen als intrareligi\u00f6se Lebensrealit\u00e4t und didaktische Herausforderung der Gegenwart",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Johanna",
+            "familyName": "Rohr",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Universit\u00e4t Hildesheim"
+            },
+            "name": "Rohr, Johanna"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Johanna",
+            "familyName": "Rohr",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Universit\u00e4t Hildesheim"
+            },
+            "name": "Rohr, Johanna"
+        }
+    ],
+    "datePublished": "2026-11-27",
+    "dateModified": "2026-11-27",
+    "version": "1",
+    "description": "Die empirische Erhebung wurde im Schuljahr 2022/2023 an Schulen in der Region Hildesheim und Hannover durchgef\u00fchrt und richtete sich an Sch\u00fclerinnen und Sch\u00fcler der Jahrgangsstufen 10 bis 13, die \u00fcberwiegend am evangelischen, katholischen oder konfessionell-kooperativen Religionsunterricht teilnahmen. Ziel der Untersuchung war es, religi\u00f6s-weltanschauliche Orientierungen sowie Erfahrungen von Vertrautheit, Fremdheit und Differenz gegen\u00fcber dem Christentum zu erfassen. Im November 2022 erfolgte zun\u00e4chst eine quantitative Befragung mittels eines Online-Fragebogens, die im Februar 2023 durch qualitative, semistrukturierte Interviews zur vertiefenden Erschlie\u00dfung individueller Perspektiven erg\u00e4nzt wurde. Die Durchf\u00fchrung der Untersuchung erfolgte nach Genehmigung durch die zust\u00e4ndige Schulbeh\u00f6rde und unter Einholung der erforderlichen Einwilligungen. Die erhobenen Daten wurden anonymisiert und ausschlie\u00dflich im Rahmen des wissenschaftlichen Forschungsvorhabens ausgewertet.",
+    "keywords": [
+        "Other",
+        "Fremdverstehen",
+        "Konfessionell-kooperativer Religionsunterricht",
+        "Niedersachsen"
+    ],
+    "citation": [
+        {
+            "@type": "CreativeWork",
+            "name": "Johanna Rohr (2026) Didaktik des Fremden. Differenzerfahrungen als intrareligi\u00f6se Lebensrealit\u00e4t und didaktische Herausforderung der Gegenwart. Hildesheimer Beitr\u00e4ge zu Theologie und Geschichte, Bd. 17.",
+            "@id": "https://doi.org/10.18442/hibtg-17",
+            "identifier": "https://doi.org/10.18442/hibtg-17",
+            "url": "https://doi.org/10.18442/hibtg-17"
+        }
+    ],
+    "license": "http://creativecommons.org/licenses/by/4.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "Daten_Erhebung_zu_Didaktik_des_Fremden_Differenzerfahrungen_als _intrareligioese_Lebensrealitaet_und_didaktische_Herausforderung_der_Gegenwart.pdf",
+            "encodingFormat": "application/pdf",
+            "contentSize": 1801248,
+            "description": "Ergebnisse der Erhebung: Fragebogenanworten, Analysen, Codesystem und Transkripte",
+            "@id": "https://doi.org/10.25625/WPVGWJ/UJEFDH",
+            "identifier": "https://doi.org/10.25625/WPVGWJ/UJEFDH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272452"
+        }
+    ],
+    "license_title": "Creative Commons Attribution 4.0 International",
+    "subjects": [
+        "Other"
+    ],
+    "publications": [
+        {
+            "citation": "Johanna Rohr (2026) Didaktik des Fremden. Differenzerfahrungen als intrareligi\u00f6se Lebensrealit\u00e4t und didaktische Herausforderung der Gegenwart. Hildesheimer Beitr\u00e4ge zu Theologie und Geschichte, Bd. 17.",
+            "url": "https://doi.org/10.18442/hibtg-17"
+        }
+    ]
+}

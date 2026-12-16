@@ -1,0 +1,112 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/DKOZST",
+    "identifier": "https://doi.org/10.25625/DKOZST",
+    "name": "Pillar 1_SoD",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Ziling",
+            "familyName": "Zhu",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "name": "Zhu, Ziling"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Setayesh",
+            "familyName": "Dashti",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "name": "Dashti, Setayesh"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Ziling",
+            "familyName": "Zhu",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "name": "Zhu, Ziling"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Setayesh",
+            "familyName": "Dashti",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Georg-August-Universit\u00e4t G\u00f6ttingen"
+            },
+            "name": "Dashti, Setayesh"
+        }
+    ],
+    "datePublished": "2026-11-11",
+    "dateModified": "2026-11-11",
+    "version": "1",
+    "description": "Pillar 1 SoD Study stimuli, surveys, and results.",
+    "keywords": [
+        "Arts and Humanities",
+        "Experiment"
+    ],
+    "license": "http://creativecommons.org/licenses/by/4.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "funder": [
+        {
+            "@type": "Organization",
+            "name": "HORIZON-ERC UNPAG (101142366)"
+        }
+    ],
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "dummyfile.txt",
+            "encodingFormat": "text/plain",
+            "contentSize": 0,
+            "@id": "https://doi.org/10.25625/DKOZST/E0MWNU",
+            "identifier": "https://doi.org/10.25625/DKOZST/E0MWNU",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270245"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "dummyfile.txt",
+            "encodingFormat": "text/plain",
+            "contentSize": 0,
+            "@id": "https://doi.org/10.25625/DKOZST/DG5IBR",
+            "identifier": "https://doi.org/10.25625/DKOZST/DG5IBR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270243"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "P1_SoD_Links.txt",
+            "encodingFormat": "text/plain",
+            "contentSize": 673,
+            "@id": "https://doi.org/10.25625/DKOZST/43RD2Z",
+            "identifier": "https://doi.org/10.25625/DKOZST/43RD2Z",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270246"
+        }
+    ],
+    "license_title": "Creative Commons Attribution 4.0 International",
+    "subjects": [
+        "Arts and Humanities"
+    ]
+}

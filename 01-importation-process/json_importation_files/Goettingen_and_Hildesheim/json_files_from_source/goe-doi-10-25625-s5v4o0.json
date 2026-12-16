@@ -1,0 +1,81 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/S5V4O0",
+    "identifier": "https://doi.org/10.25625/S5V4O0",
+    "name": "Replication Package for \"Who's Who? LLM-assisted Software Traceability with Architecture Entity Recognition\" (code-only) [PoC agent 20261104-1823]",
+    "creator": [
+        {
+            "@type": "Person",
+            "name": "Haoyu Liu"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "name": "Haoyu Liu"
+        }
+    ],
+    "datePublished": "2026-11-04",
+    "dateModified": "2026-11-04",
+    "version": "1",
+    "description": "Tooling for the TAAS 2025 paper \"Who's Who? LLM-assisted Software Traceability with Architecture Entity Recognition\" (ArDoCo): the original ICSA 2025 replication package and the updated TAAS 2025 tooling, with integration tests for the ArTEMiS, TransArC, ExArch and ArDoCode evaluations. Code-only edition: benchmark data, raw outputs, results and the LLM cache are omitted; see the public repository for the full package.",
+    "keywords": [
+        "Computer and Information Science"
+    ],
+    "citation": [
+        {
+            "@type": "CreativeWork",
+            "name": "RDMC Citation",
+            "@id": "https://hdl.handle.net/21.T11.9997/NFDIxCS/1463af2f-91c3-4d22-9d9b-875a920d7afe?noredirect",
+            "identifier": "https://hdl.handle.net/21.T11.9997/NFDIxCS/1463af2f-91c3-4d22-9d9b-875a920d7afe?noredirect",
+            "url": "https://hdl.handle.net/21.T11.9997/NFDIxCS/1463af2f-91c3-4d22-9d9b-875a920d7afe?noredirect"
+        }
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "manifest.rdmc",
+            "encodingFormat": "application/octet-stream",
+            "contentSize": 2656,
+            "description": "",
+            "@id": "https://doi.org/10.25625/S5V4O0/FXL4FH",
+            "identifier": "https://doi.org/10.25625/S5V4O0/FXL4FH",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270847"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Source_Code.zip",
+            "encodingFormat": "application/zip",
+            "contentSize": 5994349,
+            "description": "",
+            "@id": "https://doi.org/10.25625/S5V4O0/BM6RDO",
+            "identifier": "https://doi.org/10.25625/S5V4O0/BM6RDO",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/270848"
+        }
+    ],
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Computer and Information Science"
+    ],
+    "publications": [
+        {
+            "citation": "RDMC Citation",
+            "url": "https://hdl.handle.net/21.T11.9997/NFDIxCS/1463af2f-91c3-4d22-9d9b-875a920d7afe?noredirect"
+        }
+    ]
+}

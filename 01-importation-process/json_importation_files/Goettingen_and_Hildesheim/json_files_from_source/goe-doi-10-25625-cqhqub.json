@@ -1,0 +1,98 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/CQHQUB",
+    "identifier": "https://doi.org/10.25625/CQHQUB",
+    "name": "Seibert_TrophicHemiptera2026",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Jochen",
+            "familyName": "Drescher",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Animal Ecology, JFB Institute for of Zoology and Anthropology, University of G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0002-5162-9779",
+            "@id": "https://orcid.org/0000-0002-5162-9779",
+            "identifier": "https://orcid.org/0000-0002-5162-9779",
+            "name": "Drescher, Jochen"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Jochen",
+            "familyName": "Drescher",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Animal Ecology, JFB Institute for of Zoology and Anthropology, University of G\u00f6ttingen"
+            },
+            "sameAs": "https://orcid.org/0000-0002-5162-9779",
+            "@id": "https://orcid.org/0000-0002-5162-9779",
+            "identifier": "https://orcid.org/0000-0002-5162-9779",
+            "name": "Drescher, Jochen"
+        }
+    ],
+    "datePublished": "2026-05-23",
+    "dateModified": "2026-11-24",
+    "version": "3",
+    "description": "R project files for: Title: \"Decline in density and diversity, and changes in trophic niches of arboreal leafhoppers and true bugs after rainforest conversion to cash crop plantations\" Authors: Thorsten Seibert, Kasmiatun, Saskia Lestari S\u00fc\u00df, Tamara R. Hartke, Purnama Hidayat, Damayanti Buchori, Stefan Scheu, Jochen Drescher status: manuscript in revision",
+    "keywords": [
+        "Agricultural Sciences",
+        "Earth and Environmental Sciences",
+        "Medicine, Health and Life Sciences"
+    ],
+    "citation": [
+        {
+            "@type": "CreativeWork",
+            "name": "Title: \"Decline in density and diversity, and changes in trophic niches of arboreal leafhoppers and true bugs after rainforest conversion to cash crop plantations\" Authors: Thorsten Seibert, Kasmiatun, Saskia Lestari S\u00fc\u00df, Tamara R. Hartke, Purnama Hidayat, Damayanti Buchori, Stefan Scheu, Jochen Drescher status: manuscript in rvevision"
+        }
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "Seibert_TrophicHemiptera_2026-06.zip",
+            "encodingFormat": "application/zip",
+            "contentSize": 2979633,
+            "@id": "https://doi.org/10.25625/CQHQUB/WYS9UF",
+            "identifier": "https://doi.org/10.25625/CQHQUB/WYS9UF",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/180902"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Seibert_TrophicHemiptera_2026-06_Revised.zip",
+            "encodingFormat": "application/zip",
+            "contentSize": 9677827,
+            "description": "Updated raw data and R script to:\nDecline in density and diversity, and changes in trophic niches of arboreal leafhoppers and true bugs after rainforest conversion to cash crop plantations",
+            "@id": "https://doi.org/10.25625/CQHQUB/MC0ZKL",
+            "identifier": "https://doi.org/10.25625/CQHQUB/MC0ZKL",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/272834"
+        }
+    ],
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Agricultural Sciences",
+        "Earth and Environmental Sciences",
+        "Medicine, Health and Life Sciences"
+    ],
+    "publications": [
+        {
+            "citation": "Title: \"Decline in density and diversity, and changes in trophic niches of arboreal leafhoppers and true bugs after rainforest conversion to cash crop plantations\" Authors: Thorsten Seibert, Kasmiatun, Saskia Lestari S\u00fc\u00df, Tamara R. Hartke, Purnama Hidayat, Damayanti Buchori, Stefan Scheu, Jochen Drescher status: manuscript in rvevision"
+        }
+    ]
+}

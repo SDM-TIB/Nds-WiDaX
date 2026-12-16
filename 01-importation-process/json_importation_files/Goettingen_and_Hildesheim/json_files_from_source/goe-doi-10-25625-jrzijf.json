@@ -1,0 +1,225 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/JRZIJF",
+    "identifier": "https://doi.org/10.25625/JRZIJF",
+    "name": "GEOROC Compilation: Oceanic Plateaus",
+    "creator": [
+        {
+            "@type": "Organization",
+            "parentOrganization": {
+                "@type": "Organization",
+                "name": "G\u00f6ttingen University, G\u00f6ttingen, Germany"
+            },
+            "name": "DIGIS Team"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Organization",
+            "parentOrganization": {
+                "@type": "Organization",
+                "name": "G\u00f6ttingen University, G\u00f6ttingen, Germany"
+            },
+            "name": "DIGIS Team"
+        }
+    ],
+    "datePublished": "2021-12-08",
+    "dateModified": "2026-12-16",
+    "version": "14",
+    "description": "Compilation of geochemical and isotopic rock compositions from oceanic plateaus held in the GEOROC database. Results are grouped by plateau. Files were generated from the GEOROC database on 2026-12-01.",
+    "keywords": [
+        "Earth and Environmental Sciences"
+    ],
+    "license": "http://creativecommons.org/licenses/by-sa/4.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "funder": [
+        {
+            "@type": "Organization",
+            "name": "Deutsche Forschungsgemeinschaft (DFG)"
+        }
+    ],
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JRZIJF_BERMUDA_RISE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 243978,
+            "@id": "https://doi.org/10.25625/JRZIJF/2UGFYD",
+            "identifier": "https://doi.org/10.25625/JRZIJF/2UGFYD",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274243"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JRZIJF_BRAZIL_BASIN.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 5872,
+            "@id": "https://doi.org/10.25625/JRZIJF/FG2PDX",
+            "identifier": "https://doi.org/10.25625/JRZIJF/FG2PDX",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274234"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JRZIJF_CAPE_VERDE_RISE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 4938,
+            "@id": "https://doi.org/10.25625/JRZIJF/HCVCH8",
+            "identifier": "https://doi.org/10.25625/JRZIJF/HCVCH8",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274235"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JRZIJF_CARIBBEAN-COLOMBIAN_PLATEAU.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 853702,
+            "@id": "https://doi.org/10.25625/JRZIJF/9TPS7M",
+            "identifier": "https://doi.org/10.25625/JRZIJF/9TPS7M",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274249"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JRZIJF_CUVIER_OR_WALLABY_PLATEAU.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 4308,
+            "@id": "https://doi.org/10.25625/JRZIJF/G8NFMM",
+            "identifier": "https://doi.org/10.25625/JRZIJF/G8NFMM",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274245"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JRZIJF_HESS_RISE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 36440,
+            "@id": "https://doi.org/10.25625/JRZIJF/EWOVAQ",
+            "identifier": "https://doi.org/10.25625/JRZIJF/EWOVAQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274248"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JRZIJF_HIKURANGI_PLATEAU.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 24646,
+            "@id": "https://doi.org/10.25625/JRZIJF/ZKK0DR",
+            "identifier": "https://doi.org/10.25625/JRZIJF/ZKK0DR",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274247"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JRZIJF_KERGUELEN_PLATEAU.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 550759,
+            "@id": "https://doi.org/10.25625/JRZIJF/FNYZQB",
+            "identifier": "https://doi.org/10.25625/JRZIJF/FNYZQB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274246"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JRZIJF_MAGELLAN_RISE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 4877,
+            "@id": "https://doi.org/10.25625/JRZIJF/2KJ1XY",
+            "identifier": "https://doi.org/10.25625/JRZIJF/2KJ1XY",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274238"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JRZIJF_MANIHIKI_PLATEAU.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 168952,
+            "@id": "https://doi.org/10.25625/JRZIJF/HDPHAQ",
+            "identifier": "https://doi.org/10.25625/JRZIJF/HDPHAQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274236"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JRZIJF_MASCARENE_PLATEAU.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 14443,
+            "@id": "https://doi.org/10.25625/JRZIJF/FFPKWJ",
+            "identifier": "https://doi.org/10.25625/JRZIJF/FFPKWJ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274244"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JRZIJF_MATSUMAE_PLATEAU.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 3362,
+            "@id": "https://doi.org/10.25625/JRZIJF/R1PSEA",
+            "identifier": "https://doi.org/10.25625/JRZIJF/R1PSEA",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274251"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JRZIJF_MAUD_RISE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 9850,
+            "@id": "https://doi.org/10.25625/JRZIJF/RDHE6A",
+            "identifier": "https://doi.org/10.25625/JRZIJF/RDHE6A",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274240"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JRZIJF_NATURALISTE_PLATEAU.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 22517,
+            "@id": "https://doi.org/10.25625/JRZIJF/6STE2X",
+            "identifier": "https://doi.org/10.25625/JRZIJF/6STE2X",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274250"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JRZIJF_ONTONG_JAVA.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 583703,
+            "@id": "https://doi.org/10.25625/JRZIJF/JZUUEZ",
+            "identifier": "https://doi.org/10.25625/JRZIJF/JZUUEZ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274242"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JRZIJF_RIO_GRANDE_RISE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 33824,
+            "@id": "https://doi.org/10.25625/JRZIJF/LWE5BP",
+            "identifier": "https://doi.org/10.25625/JRZIJF/LWE5BP",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274239"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JRZIJF_SAO_PAULO_PLATEAU.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 3419,
+            "@id": "https://doi.org/10.25625/JRZIJF/6PZKFE",
+            "identifier": "https://doi.org/10.25625/JRZIJF/6PZKFE",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274237"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "2026-12-JRZIJF_SHATSKY_RISE.csv",
+            "encodingFormat": "text/csv",
+            "contentSize": 322443,
+            "@id": "https://doi.org/10.25625/JRZIJF/GQ9TPB",
+            "identifier": "https://doi.org/10.25625/JRZIJF/GQ9TPB",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/274241"
+        }
+    ],
+    "license_title": "Creative Commons Attribution-ShareAlike 4.0 International",
+    "subjects": [
+        "Earth and Environmental Sciences"
+    ],
+    "publications": [
+        {}
+    ]
+}

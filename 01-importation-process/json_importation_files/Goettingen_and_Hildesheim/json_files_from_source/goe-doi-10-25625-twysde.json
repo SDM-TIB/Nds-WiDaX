@@ -1,0 +1,106 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/TWYSDE",
+    "identifier": "https://doi.org/10.25625/TWYSDE",
+    "name": "BachelorArbeit_Aysar_Husein_MatlabProgramm",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Aysar",
+            "familyName": "Husein",
+            "name": "Husein, Aysar"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Aysar",
+            "familyName": "Husein",
+            "name": "Husein, Aysar"
+        }
+    ],
+    "datePublished": "2026-09-18",
+    "dateModified": "2026-09-20",
+    "version": "2",
+    "description": "BachelorArbeit_Aysar_Husein_MatlabProgramm",
+    "keywords": [
+        "Engineering",
+        "Physics"
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "distribution": [
+        {
+            "@type": "DataDownload",
+            "name": "auswertung.m",
+            "encodingFormat": "text/plain",
+            "contentSize": 25179,
+            "@id": "https://doi.org/10.25625/TWYSDE/GINR2E",
+            "identifier": "https://doi.org/10.25625/TWYSDE/GINR2E",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/255973"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "CT_Zeitvergleich_Manuell_vs_System.tab",
+            "encodingFormat": "text/tab-separated-values",
+            "contentSize": 1173,
+            "@id": "https://doi.org/10.25625/TWYSDE/3VITW3",
+            "identifier": "https://doi.org/10.25625/TWYSDE/3VITW3",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/252109"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Gelatine_Rezepte.xlsx",
+            "encodingFormat": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+            "contentSize": 5687,
+            "@id": "https://doi.org/10.25625/TWYSDE/YGRQT0",
+            "identifier": "https://doi.org/10.25625/TWYSDE/YGRQT0",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/252107"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "Log_Zeitmessungen_Software-System_CT.xlsx",
+            "encodingFormat": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+            "contentSize": 8614,
+            "@id": "https://doi.org/10.25625/TWYSDE/QCFOAQ",
+            "identifier": "https://doi.org/10.25625/TWYSDE/QCFOAQ",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/252108"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "OP Analyse Aysar Husein.xlsx",
+            "encodingFormat": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+            "contentSize": 51028,
+            "@id": "https://doi.org/10.25625/TWYSDE/GJVEO1",
+            "identifier": "https://doi.org/10.25625/TWYSDE/GJVEO1",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/252105"
+        },
+        {
+            "@type": "DataDownload",
+            "name": "SISOPS_Studie_Gesamtauswertung_\u00c4rzte_Zeiten_Workload.xlsx",
+            "encodingFormat": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+            "contentSize": 19809,
+            "@id": "https://doi.org/10.25625/TWYSDE/7SPVV4",
+            "identifier": "https://doi.org/10.25625/TWYSDE/7SPVV4",
+            "contentUrl": "https://data.goettingen-research-online.de/api/access/datafile/252110"
+        }
+    ],
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Engineering",
+        "Physics"
+    ]
+}

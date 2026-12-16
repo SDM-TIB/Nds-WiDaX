@@ -1,0 +1,174 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.25625/YUN9TZ",
+    "identifier": "https://doi.org/10.25625/YUN9TZ",
+    "name": "Data and code for \"CFM: confinement force microscopy\u2014a dynamic, precise and stable microconfiner for traction force microscopy in spatial confinement\"",
+    "creator": [
+        {
+            "@type": "Person",
+            "givenName": "Fatemeh",
+            "familyName": "Abbasi",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Third Institute of Physics-Biophysics, Georg August University G\u00f6ttingen, G\u00f6ttingen, Germany"
+            },
+            "name": "Abbasi, Fatemeh"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Katharina",
+            "familyName": "Rieck",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institute of Cell Biology, ZMBE, Medical Faculty, University of M\u00fcnster, M\u00fcnster, Germany"
+            },
+            "name": "Rieck, Katharina"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Matthias",
+            "familyName": "Brandt",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institute of Cell Biology, ZMBE, Medical Faculty, University of M\u00fcnster, M\u00fcnster, Germany"
+            },
+            "name": "Brandt, Matthias"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Maja",
+            "familyName": "Matis",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institute of Cell Biology, ZMBE, Medical Faculty, University of M\u00fcnster, M\u00fcnster, Germany"
+            },
+            "name": "Matis, Maja"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Eva",
+            "familyName": "Kiermaier",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Life and Medical Sciences (LIMES) Institute, Immune and Tumor Biology, University of Bonn, Bonn, Germany"
+            },
+            "name": "Kiermaier, Eva"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Timo",
+            "familyName": "Betz",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Third Institute of Physics-Biophysics, Georg August University G\u00f6ttingen, G\u00f6ttingen, Germany"
+            },
+            "name": "Betz, Timo"
+        }
+    ],
+    "author": [
+        {
+            "@type": "Person",
+            "givenName": "Fatemeh",
+            "familyName": "Abbasi",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Third Institute of Physics-Biophysics, Georg August University G\u00f6ttingen, G\u00f6ttingen, Germany"
+            },
+            "name": "Abbasi, Fatemeh"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Katharina",
+            "familyName": "Rieck",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institute of Cell Biology, ZMBE, Medical Faculty, University of M\u00fcnster, M\u00fcnster, Germany"
+            },
+            "name": "Rieck, Katharina"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Matthias",
+            "familyName": "Brandt",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institute of Cell Biology, ZMBE, Medical Faculty, University of M\u00fcnster, M\u00fcnster, Germany"
+            },
+            "name": "Brandt, Matthias"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Maja",
+            "familyName": "Matis",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institute of Cell Biology, ZMBE, Medical Faculty, University of M\u00fcnster, M\u00fcnster, Germany"
+            },
+            "name": "Matis, Maja"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Eva",
+            "familyName": "Kiermaier",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Life and Medical Sciences (LIMES) Institute, Immune and Tumor Biology, University of Bonn, Bonn, Germany"
+            },
+            "name": "Kiermaier, Eva"
+        },
+        {
+            "@type": "Person",
+            "givenName": "Timo",
+            "familyName": "Betz",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Third Institute of Physics-Biophysics, Georg August University G\u00f6ttingen, G\u00f6ttingen, Germany"
+            },
+            "name": "Betz, Timo"
+        }
+    ],
+    "datePublished": "2026-11-09",
+    "dateModified": "2026-11-09",
+    "version": "1",
+    "description": "This dataset entry contains links to data and code for the publication by Abbasi et al. 2026 \"CFM: confinement force microscopy\u2014a dynamic, precise and stable microconfiner for traction force microscopy in spatial confinement\"",
+    "keywords": [
+        "Physics"
+    ],
+    "citation": [
+        {
+            "@type": "CreativeWork",
+            "name": "Abbasi, Fatemeh; Rieck, Katharina; Brandt, Matthias; Matis, Maja; Kiermaier, Eva; Betz, Timo (2026). CFM: Confinement Force Microscopy-a dynamic, precise and stable microconfiner for traction force microscopy in spatial confinement. figshare."
+        },
+        {
+            "@type": "CreativeWork",
+            "name": "Brandt, M., & Betz, T. (2026). MATLAB Program for Traction Force Measurement [Computer software]. Zenodo."
+        }
+    ],
+    "license": "http://creativecommons.org/publicdomain/zero/1.0",
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "GRO.data",
+        "url": "https://data.goettingen-research-online.de"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "provider": {
+        "@type": "Organization",
+        "name": "GRO.data"
+    },
+    "license_title": "Creative Commons Zero (CC0)",
+    "subjects": [
+        "Physics"
+    ],
+    "publications": [
+        {
+            "citation": "Abbasi, Fatemeh; Rieck, Katharina; Brandt, Matthias; Matis, Maja; Kiermaier, Eva; Betz, Timo (2026). CFM: Confinement Force Microscopy-a dynamic, precise and stable microconfiner for traction force microscopy in spatial confinement. figshare."
+        },
+        {
+            "citation": "Brandt, M., &amp; Betz, T. (2026). MATLAB Program for Traction Force Measurement [Computer software]. Zenodo."
+        }
+    ]
+}
