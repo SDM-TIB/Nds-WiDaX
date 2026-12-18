@@ -12,7 +12,7 @@
   "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
   "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
   "metadata_created": "2026-08-19T09:06:08.999989",
-  "metadata_modified": "2026-08-19T09:06:08.999997",
+  "metadata_modified": "2026-12-16T11:23:37.731374",
   "name": "goe-doi-10-25625-yfxh1h",
   "notes": "This data set contains the latest experimental and computed data for the Qeff  \"Parametrization of nuclear quadrupole coupling constants\" on the qmbench website , inpired by the works of W. C. Bailey (see https://nqcc.wcbailey.net/index.html). All data is available for download directly from the qmbench website, but can also be downloaded here. Files are sorted by their relevant isotope.  Optimization and EFG files are sorted within each isotopic directory. All calculations (structure optimizations, analytical frequencies, and electric field gradients (EFG)) are completed using ORCA version 6.1. (Program Version 6.1.1 - RELEASE -(GIT: $487d211c$)($2025-11-21 10:33:24 +0100$)). Structures are optimized at the B3LYP-D3(BJ,abc)/ma-def2-TZVP level of theory. EFG calculations using the B3LYP functional, both without and with relativistic corrections (exact two-component theory (X2C), finite-nucleus model, and picture change effects), are performed in the isotope-specific inertial principal axis system, employing the x2c-TZVPPall basis set in both cases. Input files for the calculations described above are provided. All calculation methods are referenced in the dataset metadata. Individual references for the experimental data in the dataset can be found in the CSV file \"compiled_NQCC_Website_data.csv\"",
   "num_resources": 0,
@@ -20,10 +20,10 @@
   "organization": {
     "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
     "name": "goettingen",
-    "title": "GöttingenResearchOnline",
+    "title": "GRO.data (Göttingen University)",
     "type": "organization",
-    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
-    "image_url": "logo-goettingen.png",
+    "description": "As one of Germany’s oldest and most research-intensive universities, the **[University of Göttingen](https://uni-goettingen.de/)** is a major center for scientific excellence across natural sciences, mathematics, medicine, and the humanities. With a long-standing tradition of innovation and discovery, the university hosts numerous nationally and internationally funded research projects. It actively supports data stewardship, open science, and the long-term preservation of research data in compliance with FAIR principles.\r\n\r\n**[Göttingen Research Online Data (GRO.data)](https://data.goettingen-research-online.de/dataverse/gro)** is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the [Göttingen eResearch Alliance](https://www.eresearch.uni-goettingen.de/), a joint group of [SUB](https://www.sub.uni-goettingen.de/) and [GWDG](https://www.gwdg.de/).",
+    "image_url": "2026-11-04-125521.168375goettingen-logo.png",
     "created": "2026-06-04T01:25:49.110291",
     "is_organization": true,
     "approval_status": "approved",
@@ -34,7 +34,6 @@
   "publication_year": "2026",
   "repository_name": "Göttingen Research Online Data",
   "resource_type": "Dataset",
-  "services_used_list": "",
   "source_metadata_created": "2026",
   "source_metadata_modified": "",
   "state": "active",
@@ -329,5 +328,6 @@
   "resources": [],
   "groups": [],
   "relationships_as_subject": [],
-  "relationships_as_object": []
+  "relationships_as_object": [],
+  "services_used_list": ""
 }

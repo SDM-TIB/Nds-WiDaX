@@ -12,7 +12,7 @@
   "license_id": "http://creativecommons.org/licenses/by-nc/4.0",
   "license_title": "http://creativecommons.org/licenses/by-nc/4.0",
   "metadata_created": "2026-08-19T09:01:13.773771",
-  "metadata_modified": "2026-08-19T09:01:13.773782",
+  "metadata_modified": "2026-12-16T11:16:15.879814",
   "name": "goe-doi-10-25625-vicwcz",
   "notes": "This data set contains data and code of simulations of the motility-matrix production switch in Bacillus subtilis. The folders is structured using the numbering of the individual Figures in the corresponding publication. The Methods are described in the paper and the code to create the plots can be found in the corresponding folders. Some collections of data that consist of many small files are provided as tar archives. bistability Fig 1 and Fig 2: Includes the code to create the bistability plots 1b and 2c. Fig_1_stochastic contains the code to generate Fig 1c. The entire parameter sweep was created using our local cluster. To facilitate the understanding of the code, two subfolders are included the first one which can be used to create individual trajectories. This is can be done via the python file \"create_trajectory.py\". The exact input parameters can be changed using the in put file which is read in via the function \"getinput\". The created trajectories can be plotted and analysed using \"plot.py\". Fig_2 follows a similar structure. The first folder allows the creation of individual curves. While the second one provides the results if a parameter sweep is done and the corresponding analysis. The code was also used to create the comparasion of analytical and numerical results in the supplements (Fig. S2). Fig_3_4 contains the code and data for the minimal stochastic competition model. gillespie.py is the program containing the Gillespie algorithm and is linked to all other programs in this file. Data for Figures 3A and 3B was computed using the program bursting.py. Fig_5 contains two subfolders. The first one containing the code for the two deterministic cases. The second one for the stochastic case. Since the calculation shown in the paper, takes some calculational time. There are two options to run the file: Either create a new trajectory. For that the parameters of the simulation can be adjusted in the function \"runparameters\" e.g. maximal time etc. Or one can analyse and plot the figures seen in Fig 6. The values for alpha_r and alpha_s are each 30 molecules per minute. The same code was used to create the Supplement figure of Spo0Ap (Fig. S3). Fig_6 contains the code for the figure. Again depending on what is commented out in the main function one can either plot our results and recreate the figure or create a new one with different parameters Fig_S1 contains the code for the reporter protein concentrations in the steady state. by changing the number of seeds used in the root finding algorithm the algorithms success is increased.",
   "num_resources": 0,
@@ -20,10 +20,10 @@
   "organization": {
     "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
     "name": "goettingen",
-    "title": "GöttingenResearchOnline",
+    "title": "GRO.data (Göttingen University)",
     "type": "organization",
-    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
-    "image_url": "logo-goettingen.png",
+    "description": "As one of Germany’s oldest and most research-intensive universities, the **[University of Göttingen](https://uni-goettingen.de/)** is a major center for scientific excellence across natural sciences, mathematics, medicine, and the humanities. With a long-standing tradition of innovation and discovery, the university hosts numerous nationally and internationally funded research projects. It actively supports data stewardship, open science, and the long-term preservation of research data in compliance with FAIR principles.\r\n\r\n**[Göttingen Research Online Data (GRO.data)](https://data.goettingen-research-online.de/dataverse/gro)** is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the [Göttingen eResearch Alliance](https://www.eresearch.uni-goettingen.de/), a joint group of [SUB](https://www.sub.uni-goettingen.de/) and [GWDG](https://www.gwdg.de/).",
+    "image_url": "2026-11-04-125521.168375goettingen-logo.png",
     "created": "2026-06-04T01:25:49.110291",
     "is_organization": true,
     "approval_status": "approved",
@@ -34,7 +34,6 @@
   "publication_year": "2023",
   "repository_name": "Göttingen Research Online Data",
   "resource_type": "Dataset",
-  "services_used_list": "",
   "source_metadata_created": "2023",
   "source_metadata_modified": "",
   "state": "active",
@@ -108,5 +107,6 @@
   "resources": [],
   "groups": [],
   "relationships_as_subject": [],
-  "relationships_as_object": []
+  "relationships_as_object": [],
+  "services_used_list": ""
 }

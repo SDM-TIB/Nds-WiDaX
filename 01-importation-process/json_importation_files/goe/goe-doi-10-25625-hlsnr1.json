@@ -12,7 +12,7 @@
   "license_id": "http://creativecommons.org/licenses/by/4.0",
   "license_title": "http://creativecommons.org/licenses/by/4.0",
   "metadata_created": "2026-08-19T09:06:30.387108",
-  "metadata_modified": "2026-08-19T09:06:30.387115",
+  "metadata_modified": "2026-12-16T11:23:25.004411",
   "name": "goe-doi-10-25625-hlsnr1",
   "notes": "Projektkontext: Im Rahmen einer studentischen Projektarbeit im 6. Semester des Bachelorstudiengangs Informationsmanagement an der Hochschule Hannover (HsH) wurde dieser Selbstlernkurs zum Thema Forschungsdatenmanagement (FDM) entwickelt. Das Projekt wurde durch das Joint Lab Future Libraries & Research Data, einer gemeinsamen Einrichtung der HsH und der TIB – Leibniz-Informationszentrum Technik und Naturwissenschaften, fachlich initiiert und begleitet. Der Kurs (https://liascript.github.io/course/?https://gist.githubusercontent.com/idontknowhelp-fdm/dcbe13346fa69556023c9ccd934c5ccf/raw/65114956d436c26dbf705ccddcbad99019798663/Selbstlernkurs%20Forschungsdatenmanagement%20f%C3%BCr%20Studierende.md#1) stellt eine eigenständige, studierendenzentrierte Ergänzung zum bestehenden FDM-Basiskurs dar. Zielsetzung: Der Selbstlernkurs dient der Vermittlung grundlegender Kompetenzen im Forschungsdatenmanagement im Rahmen des eigenständigen Lernens. Ziel ist es, Studierenden eine strukturierte und niedrigschwellige Einführung in zentrale Aspekte des FDM zu bieten, die sie direkt in ihrem Studienalltag anwenden können. Zielgruppe: Studierende, insbesondere im Studiengang Informationsmanagement sowie in verwandten Disziplinen. Der Kurs ist so konzipiert, dass er ohne Vorkenntnisse genutzt werden kann und sich sowohl zum Einstieg als auch zur Wiederholung eignet. Kursmaterialien: - LiaScript zum Kurs als Textdatei - Readme-Datei zur Be- und Nachnutzung Struktur und Nutzung: Der Kurs ist modular aufgebaut und kann vollständig im Selbststudium bearbeitet werden. Die Inhalte sind in thematische Einheiten gegliedert, die sich am Forschungsdatenlebenszyklus orientieren. Durch die webbasierte Umsetzung ist ein direkter Zugriff ohne Installation möglich. Die Inhalte sind in thematische Einheiten gegliedert, die sich am Forschungsdatenlebenszyklus orientieren. Je Abschnitt werden erreichbare Lernziele aus der Lernzielmatrix zum Forschungsdatenmanagement aufgeführt. Der Kurs kann zudem begleitend zu Lehrveranstaltungen eingesetzt werden. Inhalte: Behandelt werden unter anderem Grundlagen des Forschungsdatenmanagements, Datenorganisation und -dokumentation, Speicher- und Backupstrategien sowie rechtliche und ethische Aspekte im Umgang mit Forschungsdaten. Interaktive Elemente unterstützen den Lernprozess und fördern die eigenständige Auseinandersetzung mit den Inhalten. Lizenz: Die Materialien stehen als Open Educational Resources (OER) unter CC-BY 4.0 Lizenz (sofern nicht anders gekennzeichnet). Einzelne Elemente können abweichende Lizenzen aufweisen; diese sind entsprechend dokumentiert. Weiteres: Der Selbstlernkurs ist Teil eines umfassenderen Lehr-Lern-Angebots zum Forschungsdatenmanagement, das auch Seminarunterlagen für den Einsatz in der Hochschullehre umfasst. Das Projekt wurde für die 114. BiblioCon 2026 in Berlin eingereicht unter dem Titel \"Lehr- und Lernkonzepte für Forschungsdatenmanagement: Open Educational Resources von und für Studierende\".",
   "num_resources": 0,
@@ -20,10 +20,10 @@
   "organization": {
     "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
     "name": "goettingen",
-    "title": "GöttingenResearchOnline",
+    "title": "GRO.data (Göttingen University)",
     "type": "organization",
-    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
-    "image_url": "logo-goettingen.png",
+    "description": "As one of Germany’s oldest and most research-intensive universities, the **[University of Göttingen](https://uni-goettingen.de/)** is a major center for scientific excellence across natural sciences, mathematics, medicine, and the humanities. With a long-standing tradition of innovation and discovery, the university hosts numerous nationally and internationally funded research projects. It actively supports data stewardship, open science, and the long-term preservation of research data in compliance with FAIR principles.\r\n\r\n**[Göttingen Research Online Data (GRO.data)](https://data.goettingen-research-online.de/dataverse/gro)** is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the [Göttingen eResearch Alliance](https://www.eresearch.uni-goettingen.de/), a joint group of [SUB](https://www.sub.uni-goettingen.de/) and [GWDG](https://www.gwdg.de/).",
+    "image_url": "2026-11-04-125521.168375goettingen-logo.png",
     "created": "2026-06-04T01:25:49.110291",
     "is_organization": true,
     "approval_status": "approved",
@@ -34,7 +34,6 @@
   "publication_year": "2026",
   "repository_name": "Göttingen Research Online Data",
   "resource_type": "Dataset",
-  "services_used_list": "",
   "source_metadata_created": "2026",
   "source_metadata_modified": "",
   "state": "active",
@@ -205,5 +204,6 @@
   "resources": [],
   "groups": [],
   "relationships_as_subject": [],
-  "relationships_as_object": []
+  "relationships_as_object": [],
+  "services_used_list": ""
 }

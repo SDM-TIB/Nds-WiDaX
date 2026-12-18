@@ -12,7 +12,7 @@
   "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
   "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
   "metadata_created": "2026-08-19T08:56:46.126769",
-  "metadata_modified": "2026-08-19T08:56:46.126779",
+  "metadata_modified": "2026-12-16T11:22:32.235523",
   "name": "goe-doi-10-25625-nslsg7",
   "notes": "The increasing digitalization of healthcare in Germany presents significant opportuni- ties for data-driven medical research, as more and more data is available to researchers. However, traditional data export models pose substantial security risks once the data leaves the clinical premises. As regularity pressure increases, with the European Health Data Space (EHDS) mandating secure processing environments for secondary data use, so-called Trusted Research Environments (TREs) have emerged as a solution. TREs represent a fundamental shift: instead of providing researchers with direct data downloads, they grant access to a highly secure remote computing environment. Here, sensitive data can be analyzed safely, and no data can be exported without manual review. Simultaneously, the adoption of machine learning in medical research demands significant computational power. Classical High-Performance Computing (HPC) environments, however, lack the security and isolation required for sensitive medical data. This thesis bridges that gap by presenting the design, implementation, and operation of a new HPC-native TRE. Researchers access the environment through a secure, browser-based Linux Virtual Desktop Infrastructure (VDI). Standard programming environments such as JupyterLab (Python) and RStudio are pre-installed, and the environment can be extended with additional software if needed. No internet access is available. The architecture is built upon the Five Safes framework and guided by a zero-trust security model, ensuring that sensitive data remains permanently and end-to-end encrypted. This thesis provides not only the technical implementation for an HPC-based TRE but also the organizational framework for implementing the Five Safes within the unique context of HPC using Germany’s medical data infrastructure. Technical key contributions for the Safe Settings environment include a streaming, client-side encrypting uploader for resumable terabyte-scale uploads, a purpose-built Key Management System (KMS) using an envelope encryption scheme that stores data protected, even from administrators, and an extended fork of the gocryptfs filesystem that enables per-file, multi-user cryptographic access control and a full audit-log. Organizational contributions include defined workflows for data ingestion (Safe Data, Safe Projects), outlines for user agreements and training curricula (Safe People), and output review that integrates directly with existing German Data Integration Centers (DIZ). Finally, this work provides an in-depth security analysis covering standard threat models and worstcase disaster scenarios. As the first HPC-native TREs in Germany and, to our knowledge, the first to implement a user-exclusive, end-to-end envelope encryption scheme, this work provides a valuable blueprint for the design of similar high-security research environments for computeintensive workloads. By centralizing the administrative and technical load, this TRE offers a more productive environment, equipping scientists with powerful computational resources and GPU access for more machine learning. This ultimately enables better medical data science, accelerating progress and enabling greater research.",
   "num_resources": 0,
@@ -20,10 +20,10 @@
   "organization": {
     "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
     "name": "goettingen",
-    "title": "GöttingenResearchOnline",
+    "title": "GRO.data (Göttingen University)",
     "type": "organization",
-    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
-    "image_url": "logo-goettingen.png",
+    "description": "As one of Germany’s oldest and most research-intensive universities, the **[University of Göttingen](https://uni-goettingen.de/)** is a major center for scientific excellence across natural sciences, mathematics, medicine, and the humanities. With a long-standing tradition of innovation and discovery, the university hosts numerous nationally and internationally funded research projects. It actively supports data stewardship, open science, and the long-term preservation of research data in compliance with FAIR principles.\r\n\r\n**[Göttingen Research Online Data (GRO.data)](https://data.goettingen-research-online.de/dataverse/gro)** is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the [Göttingen eResearch Alliance](https://www.eresearch.uni-goettingen.de/), a joint group of [SUB](https://www.sub.uni-goettingen.de/) and [GWDG](https://www.gwdg.de/).",
+    "image_url": "2026-11-04-125521.168375goettingen-logo.png",
     "created": "2026-06-04T01:25:49.110291",
     "is_organization": true,
     "approval_status": "approved",
@@ -34,7 +34,6 @@
   "publication_year": "2025",
   "repository_name": "Göttingen Research Online Data",
   "resource_type": "Dataset",
-  "services_used_list": "",
   "source_metadata_created": "2025",
   "source_metadata_modified": "",
   "state": "active",
@@ -72,5 +71,6 @@
   "resources": [],
   "groups": [],
   "relationships_as_subject": [],
-  "relationships_as_object": []
+  "relationships_as_object": [],
+  "services_used_list": ""
 }

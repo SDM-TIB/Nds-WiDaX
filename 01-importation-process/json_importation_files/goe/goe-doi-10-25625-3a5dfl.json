@@ -12,9 +12,9 @@
   "license_id": "http://creativecommons.org/licenses/by/4.0",
   "license_title": "http://creativecommons.org/licenses/by/4.0",
   "metadata_created": "2026-07-21T11:40:14.602289",
-  "metadata_modified": "2026-08-19T08:59:07.920405",
+  "metadata_modified": "2026-12-16T11:23:30.294546",
   "name": "goe-doi-10-25625-3a5dfl",
-  "notes": "Stimuli for Pillar 1 Ease of Learning study.",
+  "notes": "Pillar 1 Ease of Learning study stimuli, surveys, and results.",
   "num_resources": 0,
   "num_tags": 2,
   "organization": {
@@ -34,10 +34,11 @@
   "publication_year": "2025",
   "repository_name": "Göttingen Research Online Data",
   "resource_type": "Dataset",
+  "services_used_list": "",
   "source_metadata_created": "2025",
   "source_metadata_modified": "",
   "state": "active",
-  "title": "Pillar 1_ease of learning",
+  "title": "Pillar 1_el",
   "type": "dataset",
   "url": "https://doi.org/10.25625/3A5DFL",
   "authors": [
@@ -45,6 +46,12 @@
       "author": "Zhu, Ziling",
       "familyName": "Zhu",
       "givenName": "Ziling",
+      "orcid": ""
+    },
+    {
+      "author": "Dashti, Setayesh",
+      "familyName": "Dashti",
+      "givenName": "Setayesh",
       "orcid": ""
     }
   ],
@@ -68,9 +75,9 @@
       "vocabulary_id": null
     },
     {
-      "display_name": "experiment",
-      "id": "f5b692be-af23-444c-9b6b-73583f753609",
-      "name": "experiment",
+      "display_name": "Experiment",
+      "id": "d1d97d6e-a5ce-494a-9bfb-632b1bdd78bf",
+      "name": "Experiment",
       "state": "active",
       "vocabulary_id": null
     }
@@ -78,6 +85,5 @@
   "resources": [],
   "groups": [],
   "relationships_as_subject": [],
-  "relationships_as_object": [],
-  "services_used_list": ""
+  "relationships_as_object": []
 }

@@ -1,0 +1,87 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/S6FHPE",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "6126c505-3cc8-41c6-92e1-9148c40d2d6a",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
+  "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
+  "metadata_created": "2026-12-16T11:23:30.975044",
+  "metadata_modified": "2026-12-16T11:23:30.975052",
+  "name": "goe-doi-10-25625-s6fhpe",
+  "notes": "PlantAE: Acoustic Emission Dataset for Stress and Cavitation Detection This dataset contains high-frequency Acoustic Emission (AE) recordings collected from plant stems to study physiological responses to environmental stress, particularly drought-induced cavitation. Overview The data was acquired using a direct hardware interface with a PicoScope, capturing discrete acoustic events. Sensors were mounted directly on the plant stem to record high-fidelity waveforms in real-time. The dataset is designed for signal processing and machine learning applications in precision agriculture, botany, and plant physiology. Key Contents Raw Waveforms: Time-domain signal data capturing the exact acoustic events. Frequency Spectra: Frequency-domain data (Fast Fourier Transform). Labels & Metadata: Annotations for plant species, physiological stress states (e.g., Drought vs. Control), and event classification (Genuine Cavitation vs. Environmental Noise). Potential Use Cases Signal vs. Noise Classification: Developing robust models to aggressively filter out background environmental or electrical noise from genuine acoustic signals. Plant Species Identification: Training classification algorithms to predict specific plant species based purely on their acoustic emission signatures. Stress Level Diagnosis: Diagnosing the physiological state of the plant to detect early, invisible signs of water stress. Unsupervised Discovery: Utilizing dimensionality reduction (such as UMAP) and clustering (e.g., HDBSCAN, Isolation Forests) to discover hidden acoustic patterns and anomalies. Data collected utilizing the AE-Lab (Acoustic Emission Laboratory) pipeline infrastructure.",
+  "num_resources": 0,
+  "num_tags": 2,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GRO.data (Göttingen University)",
+    "type": "organization",
+    "description": "As one of Germany’s oldest and most research-intensive universities, the **[University of Göttingen](https://uni-goettingen.de/)** is a major center for scientific excellence across natural sciences, mathematics, medicine, and the humanities. With a long-standing tradition of innovation and discovery, the university hosts numerous nationally and internationally funded research projects. It actively supports data stewardship, open science, and the long-term preservation of research data in compliance with FAIR principles.\r\n\r\n**[Göttingen Research Online Data (GRO.data)](https://data.goettingen-research-online.de/dataverse/gro)** is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the [Göttingen eResearch Alliance](https://www.eresearch.uni-goettingen.de/), a joint group of [SUB](https://www.sub.uni-goettingen.de/) and [GWDG](https://www.gwdg.de/).",
+    "image_url": "2026-11-04-125521.168375goettingen-logo.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Plant acoustic emission dataset for cavitation detection",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/S6FHPE",
+  "authors": [
+    {
+      "author": "Peter, Marius",
+      "familyName": "Peter",
+      "givenName": "Marius",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Agricultural Sciences"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Computer and Information Science"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Agricultural Sciences",
+      "id": "59bd2991-1433-4205-8489-ab50dc6b5af5",
+      "name": "Agricultural Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Computer and Information Science",
+      "id": "d580482c-dc93-4ec2-bc93-d3ce8966a984",
+      "name": "Computer and Information Science",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

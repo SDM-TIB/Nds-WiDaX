@@ -12,7 +12,7 @@
   "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
   "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
   "metadata_created": "2026-07-21T11:44:46.274657",
-  "metadata_modified": "2026-08-19T08:59:09.211924",
+  "metadata_modified": "2026-12-16T11:15:55.528479",
   "name": "goe-doi-10-25625-w5tnoc",
   "notes": "This dataset contains the experimental and statistical data relating to a research project on emotive factives like \"be happy\" and \"regret\", as well as a manuscript. This repository encompasses the following directories: - `paper` contains a manuscript associated with the experiment (`paper/factivity.pdf`) and the proceedings paper cited above. - `data` contains all the experimental data - `scripts` contains the R script that analyzes the data and creates the figures. Note that the R scripts assume the folder structure of this repository - `figs` contains all of the data visualizations generated (as PDF files). Since the theme script is not included here, recreating the images from the associated R code will lead to slightly different aesthetics",
   "num_resources": 0,

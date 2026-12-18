@@ -1,0 +1,157 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/NFH9N3",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "5acdd0d3-4d26-46a5-8882-04e31184189b",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/licenses/by/4.0",
+  "license_title": "http://creativecommons.org/licenses/by/4.0",
+  "metadata_created": "2026-12-16T11:23:32.701445",
+  "metadata_modified": "2026-12-16T11:23:32.701454",
+  "name": "goe-doi-10-25625-nfh9n3",
+  "notes": "This dataset accompanies a study investigating the relationship between alpaca (Vicugna pacos) humming, individual movement, and group spatial dynamics using synchronised animal-borne acoustic recordings and GPS data. The dataset contains a curated corpus of alpaca hum vocalisations; associated acoustic, event, and GPS-derived data; and the inputs and outputs of statistical analyses addressing two hypotheses concerning the potential role of humming in contact reinforcement (H1) and contact maintenance (H2). Additional materials include sensitivity analyses, figure-supporting data, selected examples of raw audio and GPS recordings, and documentation of data processing and variable definitions. Data were collected in February 2025 at the University of Adelaide's Roseworthy campus, South Australia. The H1 and H2 analyses use observations from 4–12 February 2025, excluding the period from 09:20 to 11:21 on 5 February when the alpacas were yarded and handled. The complete curated hum corpus also includes recordings outside the observation periods retained for the biological analyses. The files are organised into seven numbered sections covering shared analysis data, corpus construction, H1 analyses, H2 analyses, attenuation sensitivity, figure-supporting data, and subsamples. The accompanying README, metadata workbook, and variable dictionary document the organisation, variables, and interpretation of the deposited material. The dataset supports examination and reproduction of the reported analyses and is intended to be used together with the separately archived analysis code.",
+  "num_resources": 0,
+  "num_tags": 12,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GRO.data (Göttingen University)",
+    "type": "organization",
+    "description": "As one of Germany’s oldest and most research-intensive universities, the **[University of Göttingen](https://uni-goettingen.de/)** is a major center for scientific excellence across natural sciences, mathematics, medicine, and the humanities. With a long-standing tradition of innovation and discovery, the university hosts numerous nationally and internationally funded research projects. It actively supports data stewardship, open science, and the long-term preservation of research data in compliance with FAIR principles.\r\n\r\n**[Göttingen Research Online Data (GRO.data)](https://data.goettingen-research-online.de/dataverse/gro)** is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the [Göttingen eResearch Alliance](https://www.eresearch.uni-goettingen.de/), a joint group of [SUB](https://www.sub.uni-goettingen.de/) and [GWDG](https://www.gwdg.de/).",
+    "image_url": "2026-11-04-125521.168375goettingen-logo.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Audio–gps data supporting an analysis of alpaca humming and group dynamics",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/NFH9N3",
+  "authors": [
+    {
+      "author": "Ariza Echeverri, Daniel",
+      "familyName": "Ariza Echeverri",
+      "givenName": "Daniel",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Computer and Information Science"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Medicine, Health and Life Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Alpaca",
+      "id": "a75914ed-57ff-416a-a7a8-7bc6d0011320",
+      "name": "Alpaca",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Animal movement",
+      "id": "85ae2cad-efa6-4908-a93d-0e7948235a31",
+      "name": "Animal movement",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Animal vocal communication",
+      "id": "3c77768a-78df-433d-a18f-db6e2c03ebdb",
+      "name": "Animal vocal communication",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Bioacoustics",
+      "id": "dc116507-703c-42e6-bde2-1d16dc9b3179",
+      "name": "Bioacoustics",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Biologging",
+      "id": "98ce914f-4246-4a37-9468-78da1472b468",
+      "name": "Biologging",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Computer and Information Science",
+      "id": "d580482c-dc93-4ec2-bc93-d3ce8966a984",
+      "name": "Computer and Information Science",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Contact calls",
+      "id": "abd2d242-06f1-4378-a7d4-21e293ca034e",
+      "name": "Contact calls",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "GPS tracking",
+      "id": "9c591ae0-5b91-4c19-a3ea-a83bad7506ec",
+      "name": "GPS tracking",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Group cohesion",
+      "id": "45c09ad9-f9f7-47af-a24d-97a29e6a2902",
+      "name": "Group cohesion",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Health and Life Sciences",
+      "id": "ce910145-7c67-457e-8ea9-19de404c9eae",
+      "name": "Health and Life Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Medicine",
+      "id": "6ddf2cb3-ea3c-41ba-9d26-2fb4479fbc7c",
+      "name": "Medicine",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Vicugna pacos",
+      "id": "5e523a14-90d0-4cf5-8a41-aa62623fb7aa",
+      "name": "Vicugna pacos",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

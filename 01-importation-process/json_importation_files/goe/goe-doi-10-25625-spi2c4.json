@@ -12,7 +12,7 @@
   "license_id": "http://creativecommons.org/licenses/by/4.0",
   "license_title": "http://creativecommons.org/licenses/by/4.0",
   "metadata_created": "2026-07-21T11:09:00.919159",
-  "metadata_modified": "2026-08-19T08:59:00.496041",
+  "metadata_modified": "2026-12-16T11:22:40.723577",
   "name": "goe-doi-10-25625-spi2c4",
   "notes": "Daily time series of stem diameter measurements, taken with high-resolution dendrometers (DC2 and DC3, Ecomatik, Munich, Germany). Measurements were taken on the 20 IMP plots of the RTG2300, i.e. quintets 3, 4, 6 and 8. Per plot, four trees per species were equipped with a dendrometer. The data set also contains variables derived from dendrometer data with the treenetproc R package, including growth, maximum daily shrinkage and daily minimum tree water deficit. Additionally, the data set includes environmental variables, which were gathered on the study plots and used for modeling of tree water deficit, such as precipitation, VPD, temperature and soil moisture. For detailed description of the data columns, see the metadata excel-file. Data is processed using the treenetproc R package, which includes exclusion of outliers, correction of jumps and calculation of variables, such as tree water deficit and irreversible growth. Then, it was summarized to daily values and merged with climate data. This data set covers years 2019-2022.",
   "num_resources": 0,

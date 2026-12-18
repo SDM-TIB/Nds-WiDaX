@@ -12,7 +12,7 @@
   "license_id": "http://creativecommons.org/licenses/by-nc/4.0",
   "license_title": "http://creativecommons.org/licenses/by-nc/4.0",
   "metadata_created": "2026-08-19T09:05:29.127919",
-  "metadata_modified": "2026-08-19T09:05:29.127926",
+  "metadata_modified": "2026-12-16T11:17:44.702891",
   "name": "goe-doi-10-25625-utiliz",
   "notes": "This dataset contains the simulation grid data developed during the project “Macro-scale modeling concepts for bacterial growth and transport in advective two-phase porous media systems” (DFG Project number 433108788). To re-simulate the microfluidic experiments a 2D simulation grid at continuum scale was generated based on the pore structure of a micromodel. The 2D design of the micromodel can be found in the file “linear_circle_micromodel.dxf”. The height of the pore structure is 50 µm. For the grid a compromise between having a grid cell size larger than the representative elementary volume (REV) and certain spatial resolution had to be found. The REV is defined to be the smallest volume for which macroscopic properties can represent the measurements. For the pore structure of the micromodel the REV has been determined for the porosity on nine exemplary positions. Assuming that the REV for porosity can also be applied for other properties such as permeability, saturation or microbial density, a grid cell size of 1x1 mm was selected. This results in 9x50=450 elements for the continuum scale grid. For each element an image-analyzing algorithm using Matlab determined the porosity. To determine the permeability, the pore structure was cut out for each element and two pore scale simulations were performed to determine the permeability in x- and y-direction. This was done by using the single phase creeping flow model in COMSOL Multiphysics, which uses the Stokes equations. The model was solved stationary. A flow through the model was described by applying constant pressure boundaries on opposite sides with an inlet pressure of 1000Pa and an outlet pressure of 0Pa. All other boundaries were set to no slip conditions and fluid properties were related to water. The result of each simulation is the volumetric flow rate across the boundary, which was used to calculate the permeability. The resulting properties (porosity and permeability in x- and y-direction) of the simulation grid can be found in the files “mm_porosity.txt”, ““mm_permx.txt” and “mm_permy.txt”. Ordering of the elements starts bottom left going to the right and line by line to the top.",
   "num_resources": 0,
@@ -20,10 +20,10 @@
   "organization": {
     "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
     "name": "goettingen",
-    "title": "GöttingenResearchOnline",
+    "title": "GRO.data (Göttingen University)",
     "type": "organization",
-    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
-    "image_url": "logo-goettingen.png",
+    "description": "As one of Germany’s oldest and most research-intensive universities, the **[University of Göttingen](https://uni-goettingen.de/)** is a major center for scientific excellence across natural sciences, mathematics, medicine, and the humanities. With a long-standing tradition of innovation and discovery, the university hosts numerous nationally and internationally funded research projects. It actively supports data stewardship, open science, and the long-term preservation of research data in compliance with FAIR principles.\r\n\r\n**[Göttingen Research Online Data (GRO.data)](https://data.goettingen-research-online.de/dataverse/gro)** is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the [Göttingen eResearch Alliance](https://www.eresearch.uni-goettingen.de/), a joint group of [SUB](https://www.sub.uni-goettingen.de/) and [GWDG](https://www.gwdg.de/).",
+    "image_url": "2026-11-04-125521.168375goettingen-logo.png",
     "created": "2026-06-04T01:25:49.110291",
     "is_organization": true,
     "approval_status": "approved",
@@ -34,7 +34,6 @@
   "publication_year": "2023",
   "repository_name": "Göttingen Research Online Data",
   "resource_type": "Dataset",
-  "services_used_list": "",
   "source_metadata_created": "2023",
   "source_metadata_modified": "",
   "state": "active",
@@ -123,5 +122,6 @@
   "resources": [],
   "groups": [],
   "relationships_as_subject": [],
-  "relationships_as_object": []
+  "relationships_as_object": [],
+  "services_used_list": ""
 }

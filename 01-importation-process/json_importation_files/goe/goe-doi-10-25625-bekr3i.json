@@ -12,9 +12,9 @@
   "license_id": "http://creativecommons.org/licenses/by-sa/4.0",
   "license_title": "http://creativecommons.org/licenses/by-sa/4.0",
   "metadata_created": "2026-07-21T12:09:08.962126",
-  "metadata_modified": "2026-08-19T09:00:55.530283",
+  "metadata_modified": "2026-12-16T11:23:32.912583",
   "name": "goe-doi-10-25625-bekr3i",
-  "notes": "This dataset contains the data and analysis scripts to for the publication \"Hybrid Frenkel-Wannier excitons facilitate ultrafast energy transfer at a 2D-organic interface\" (arXiv:2411.14993).",
+  "notes": "This dataset contains the data and analysis scripts to for the publication \"Hybrid Frenkel-Wannier excitons facilitate ultrafast energy transfer at a 2D-organic interface\" (https://doi.org/10.1038/s41567-025-03075-5).",
   "num_resources": 0,
   "num_tags": 1,
   "organization": {
@@ -34,6 +34,7 @@
   "publication_year": "2025",
   "repository_name": "Göttingen Research Online Data",
   "resource_type": "Dataset",
+  "services_used_list": "",
   "source_metadata_created": "2025",
   "source_metadata_modified": "",
   "state": "active",
@@ -145,7 +146,7 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "https://arxiv.org/abs/2411.14993",
+      "identifier": "https://doi.org/10.1038/s41567-025-03075-5",
       "identifier_type": "URL",
       "relation_type": "IsPublishedIn",
       "title": "Wiebke Bennecke, Ignacio Gonzalez Oliva, Jan Philipp Bange, Paul Werner, David Schmitt, Marco Merboldt, Anna M. Seiler, Kenji Watanabe, Takashi Taniguchi, Daniel Steil, R. Thomas Weitz, Peter Puschnig, Claudia Draxl, G. S. Matthijs Jansen, Marcel Reutzel, Stefan Mathias"
@@ -169,6 +170,5 @@
   "resources": [],
   "groups": [],
   "relationships_as_subject": [],
-  "relationships_as_object": [],
-  "services_used_list": ""
+  "relationships_as_object": []
 }

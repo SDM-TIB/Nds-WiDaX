@@ -12,7 +12,7 @@
   "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
   "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
   "metadata_created": "2026-07-21T13:05:27.867500",
-  "metadata_modified": "2026-08-19T09:01:08.305862",
+  "metadata_modified": "2026-12-16T11:15:59.921117",
   "name": "goe-doi-10-25625-kzjbji",
   "notes": "Repository accompanying the project \"Low verbs, lower subjects: Word order in Old Italian\". This repository includes the following files and directories: - `CAnDA_poster.pdf` – the poster presented at CAnDA - `subject_position_data.csv` – the annotated dataset (221 clauses) - `models/` – CSV output files from the regression models: - `mdl_focus_aux_tidy.csv` – coefficients for the Focus $\\times$ Auxiliary interaction model - `mdl_contrastive_tidy.csv` – coefficients for the Contrastive-only model - `plots/` – PDF plots generated from the data: - `plot_by_auxiliary_dodged.pdf` – bar chart of preverbal proportions by focus and auxiliary - `plot_contrastive_vs_null.pdf` – bar chart of preverbal proportions of focused subjects by contrastivity - `scripts/` – R scripts for data analysis and visualization: - `models_subject_position.R` – fits the logistic regression models and saves outputs - `plots_subject_position.R` – generates the raw-data plots",
   "num_resources": 0,

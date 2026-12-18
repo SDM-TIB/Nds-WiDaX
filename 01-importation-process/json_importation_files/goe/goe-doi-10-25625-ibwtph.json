@@ -12,7 +12,7 @@
   "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
   "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
   "metadata_created": "2026-07-21T12:53:31.850165",
-  "metadata_modified": "2026-08-19T09:01:05.694933",
+  "metadata_modified": "2026-12-16T11:16:08.981605",
   "name": "goe-doi-10-25625-ibwtph",
   "notes": "Data and code that support findings of the article. Regpy needs to be installed at version v.03. It can e.g. be installed via regpy @ https://github.com/regpy/regpy/releases/tag/v0.3. Furthermore the packages intel-openmp and mkl should be installed in version 2023.2.0 (see also requirements.txt). The jupyter notebooks generate the figures from the article. E.g. tfm_nonlinear2D_force1.ipynb generates the figures for nonlinear 2D TFM with force 1. In the files tfm_linear.py and tfm_nonlinear.py the linear and nonlinear forward operator is defined. The notebook tfm_2Dcomparison.ipynb and tfm2DcomparisonReco.ipynb generate figure 9 which compares the nonlinear and the linear forward model. At the beginning of most notebooks 'saving' can be set to 'True' or 'False'. If 'saving' is 'True', the .vtu files of the gridfunctions are saved in the directory 'VTU'. The directory 'real data' contains the measured displacement data and the computed FTTC solution. Our solution is computed in the notebook real_data.ipynb. The corresponding files are saved in 'VTU/real_data'.",
   "num_resources": 0,

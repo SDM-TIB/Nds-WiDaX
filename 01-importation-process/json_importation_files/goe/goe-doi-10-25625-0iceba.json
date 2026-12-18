@@ -12,7 +12,7 @@
   "license_id": "http://creativecommons.org/licenses/by-nc-sa/4.0",
   "license_title": "http://creativecommons.org/licenses/by-nc-sa/4.0",
   "metadata_created": "2026-07-21T12:49:45.580536",
-  "metadata_modified": "2026-08-19T09:01:04.884826",
+  "metadata_modified": "2026-12-16T11:16:10.604619",
   "name": "goe-doi-10-25625-0iceba",
   "notes": "This benchmark study establishes an underground hydrogen storage (UHS) scenario to evaluate the capabilities of various simulators to predict hydrogen-related processes. The scenario itself comprises a semi-artificial grid representing typical sandstone formations. The gas storage is operated with one well in the formation center. Initially, the formation is saturated with natural gas in a hydrostatic equilibrium. A periodic pressure-controlled injection of hydrogen-containing gas achieves a transformation from a gas reservoir to a UHS. Afterward, four regular storage cycles composing three months of injection and production with idle times are performed. This study considers two cases varying in hydrogen concentration blended to the natural gas stream (10% and 80% H2). The benchmark scenario is provided in Schlumberger Eclipse simulation format, including the relevant files such as the grid, properties, and schedule. Additionally, the commercial simulator Schlumberger Eclipse and the open-source simulator DuMux were compared in a first commit. The corresponding results are part of the current repository to compare futural commits better. Therefore, we invite you to simulate this study by yourself and compare the present results with other open-source or commercial simulators. An updated version of the DuMux source code can be accessed on the Gitlab repository.",
   "num_resources": 0,

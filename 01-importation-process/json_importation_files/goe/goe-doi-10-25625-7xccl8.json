@@ -12,7 +12,7 @@
   "license_id": "http://creativecommons.org/licenses/by/4.0",
   "license_title": "http://creativecommons.org/licenses/by/4.0",
   "metadata_created": "2026-08-19T09:01:13.277456",
-  "metadata_modified": "2026-08-19T09:01:13.277466",
+  "metadata_modified": "2026-12-16T11:15:52.298867",
   "name": "goe-doi-10-25625-7xccl8",
   "notes": "In working package 4 of the HyUSPRe project three different laboratory measuring methods were used to investigate the flow behaviour of hydrogen in underground pore storages. The first experimental series investigated the molecular diffusion for a binary H2-CH4 system in reservoir rocks. Based on the measurement results effective diffusion coefficients were determined. The second experimental series investigated the mechanical dispersion also for a H2-CH4 system. Here, longitudinal dispersivities were determined. The third experimental series investigated unsteady state relative permeabilities for H2-brine systems. Based on this two-phase relative permeability curves were determined under drainage conditions. The measurements were conducted at a range of temperatures, pressures, salinities and with different storage rock samples. The data set available here allows the reinterpretation and further use of the experimental data. It contains in total 29 molecular diffusion, 13 mechanical dispersion and 9 relative permeability measurements. Further details on the methods, measurement conditions and an interpretation of the results can be found in deliverable 4.4 of the HyUSPRe project.",
   "num_resources": 0,
@@ -20,10 +20,10 @@
   "organization": {
     "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
     "name": "goettingen",
-    "title": "GöttingenResearchOnline",
+    "title": "GRO.data (Göttingen University)",
     "type": "organization",
-    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
-    "image_url": "logo-goettingen.png",
+    "description": "As one of Germany’s oldest and most research-intensive universities, the **[University of Göttingen](https://uni-goettingen.de/)** is a major center for scientific excellence across natural sciences, mathematics, medicine, and the humanities. With a long-standing tradition of innovation and discovery, the university hosts numerous nationally and internationally funded research projects. It actively supports data stewardship, open science, and the long-term preservation of research data in compliance with FAIR principles.\r\n\r\n**[Göttingen Research Online Data (GRO.data)](https://data.goettingen-research-online.de/dataverse/gro)** is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the [Göttingen eResearch Alliance](https://www.eresearch.uni-goettingen.de/), a joint group of [SUB](https://www.sub.uni-goettingen.de/) and [GWDG](https://www.gwdg.de/).",
+    "image_url": "2026-11-04-125521.168375goettingen-logo.png",
     "created": "2026-06-04T01:25:49.110291",
     "is_organization": true,
     "approval_status": "approved",
@@ -34,7 +34,6 @@
   "publication_year": "2023",
   "repository_name": "Göttingen Research Online Data",
   "resource_type": "Dataset",
-  "services_used_list": "",
   "source_metadata_created": "2023",
   "source_metadata_modified": "",
   "state": "active",
@@ -125,5 +124,6 @@
   "resources": [],
   "groups": [],
   "relationships_as_subject": [],
-  "relationships_as_object": []
+  "relationships_as_object": [],
+  "services_used_list": ""
 }

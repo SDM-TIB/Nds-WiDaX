@@ -1,0 +1,124 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/8HEBVX",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "605ae949-dfb8-45d4-acb9-aa59ec6249b5",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/licenses/by/4.0",
+  "license_title": "http://creativecommons.org/licenses/by/4.0",
+  "metadata_created": "2026-12-16T11:22:26.241284",
+  "metadata_modified": "2026-12-16T11:22:26.241293",
+  "name": "goe-doi-10-25625-8hebvx",
+  "notes": "Supplementary code and data accompanying “Data-Efficient Generative Modeling of Non-Gaussian Global Climate Fields via Scalable Composite Transformations” by Johannes Brachem, Paul F. V. Wiemann, and Matthias Katzfuss. This deposit contains the replication materials for the article and its appendix, including CESM precipitation data and preparation scripts, code for model fitting and sample generation, retained experimental results and predictive scores, and figure-generation scripts. The retained results allow the submitted figures to be reproduced without rerunning the full experiments. Exact source archives of the software packages and Python and R dependency specifications are included. Installation instructions are provided in README.md, and detailed reproduction instructions are provided in REPRODUCTION.md. The CESM data and bundled third-party software packages are subject to their respective terms.",
+  "num_resources": 0,
+  "num_tags": 5,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GRO.data (Göttingen University)",
+    "type": "organization",
+    "description": "As one of Germany’s oldest and most research-intensive universities, the **[University of Göttingen](https://uni-goettingen.de/)** is a major center for scientific excellence across natural sciences, mathematics, medicine, and the humanities. With a long-standing tradition of innovation and discovery, the university hosts numerous nationally and internationally funded research projects. It actively supports data stewardship, open science, and the long-term preservation of research data in compliance with FAIR principles.\r\n\r\n**[Göttingen Research Online Data (GRO.data)](https://data.goettingen-research-online.de/dataverse/gro)** is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the [Göttingen eResearch Alliance](https://www.eresearch.uni-goettingen.de/), a joint group of [SUB](https://www.sub.uni-goettingen.de/) and [GWDG](https://www.gwdg.de/).",
+    "image_url": "2026-11-04-125521.168375goettingen-logo.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Replication code and data for: data-efficient generative modeling of non-gaussian global climate fields via scalable composite transformations",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/8HEBVX",
+  "authors": [
+    {
+      "author": "Brachem, Johannes",
+      "familyName": "Brachem",
+      "givenName": "Johannes",
+      "orcid": ""
+    },
+    {
+      "author": "Wiemann, Paul F. V.",
+      "familyName": "Wiemann",
+      "givenName": "Paul F. V.",
+      "orcid": ""
+    },
+    {
+      "author": "Katzfuss, Matthias",
+      "familyName": "Katzfuss",
+      "givenName": "Matthias",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.48550/arXiv.2602.23311",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": "Brachem, J., Wiemann, P. F. V., &amp; Katzfuss, M. (in press). Data-efficient generative modeling of non-Gaussian global climate fields via scalable composite transformations. The Annals of Applied Statistics. https://arxiv.org/abs/2602.23311"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Mathematical Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Bayesian transport maps",
+      "id": "3f9147c9-8a3c-4deb-9594-b6fc97f5b8d9",
+      "name": "Bayesian transport maps",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Generative modeling",
+      "id": "e3a972f0-8768-4e80-9553-0c32467e96da",
+      "name": "Generative modeling",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Mathematical Sciences",
+      "id": "ffa85625-cd90-4086-b70a-1f9d954f9ad4",
+      "name": "Mathematical Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Non-Gaussian spatial fields",
+      "id": "3054f546-f853-494e-84fc-ae89eb8fc3e9",
+      "name": "Non-Gaussian spatial fields",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Spatial statistics",
+      "id": "54c1e67d-0548-45dd-b87a-32d1946732ec",
+      "name": "Spatial statistics",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

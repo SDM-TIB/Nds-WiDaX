@@ -1,0 +1,140 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/72TT6Z",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "6cb07c58-d554-4906-9954-c8918896bc25",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/licenses/by-nc-nd/4.0",
+  "license_title": "http://creativecommons.org/licenses/by-nc-nd/4.0",
+  "metadata_created": "2026-12-16T11:23:22.831008",
+  "metadata_modified": "2026-12-16T11:23:22.831015",
+  "name": "goe-doi-10-25625-72tt6z",
+  "notes": "Meteorological Data from the field station CRP Simenti, Senegal Ohrndorf, Lisa; Dal Pesco, Federica; Zinner, Dietmar & Fischer, Julia This data set compiles meteorological data taken at the field site of the CRP Simenti (13°01’34”N, 13°17’41”W) in the Niokolo-Koba National Park, Senegal from 2010 to the first quarter of 2026 (N=4740 entries). For further information on the field site, see Fischer et al. 2017 “Charting the neglected West: The social system of Guinea baboons” published in American Journal of Physical Anthropology https://doi.org/10.1002/ajpa.23144). The data set contains values for minimum and maximum temperature, minimum and maximum relative humidity and precipitation on a daily basis. Please note that from 10/04/2020 to 01/12/2020 the field site was closed due to COVID-19. Acknowledgements We want to thank the Diréction des Parcs Nationaux and Ministère de l’Environnement et de la Protection de la Nature de la République du Sénégal for permission to work in the Niokolo-Koba National Park. We very much appreciate the support the project has received from the conservators of the park over time. We are grateful to all previous and current camp managers, field assistants, students and volunteers who have contributed to this dataset. We want to particularly thank Peter Maciej, Annika Patzelt, Gisela H. Kopp, Urs Kalbitzer, Matthias Klapproth, Adeelia S. Goffe, Ulrike Barnett, Matthis Drolet, Laurianne Faraut, Davide Montanari, Sonia Domínguez Alba, Anaïs Avilés de Diego, Dominique Treschnak, Irene Gutiérrez Díez, Augustin Brouillet, Dame Diallo, and Alfred Oga for resisting scorching heat as well as heavy rain throughout the years.",
+  "num_resources": 0,
+  "num_tags": 7,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GRO.data (Göttingen University)",
+    "type": "organization",
+    "description": "As one of Germany’s oldest and most research-intensive universities, the **[University of Göttingen](https://uni-goettingen.de/)** is a major center for scientific excellence across natural sciences, mathematics, medicine, and the humanities. With a long-standing tradition of innovation and discovery, the university hosts numerous nationally and internationally funded research projects. It actively supports data stewardship, open science, and the long-term preservation of research data in compliance with FAIR principles.\r\n\r\n**[Göttingen Research Online Data (GRO.data)](https://data.goettingen-research-online.de/dataverse/gro)** is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the [Göttingen eResearch Alliance](https://www.eresearch.uni-goettingen.de/), a joint group of [SUB](https://www.sub.uni-goettingen.de/) and [GWDG](https://www.gwdg.de/).",
+    "image_url": "2026-11-04-125521.168375goettingen-logo.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Crp simenti meteorological data",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/72TT6Z",
+  "authors": [
+    {
+      "author": "Ohrndorf, Lisa",
+      "familyName": "Ohrndorf",
+      "givenName": "Lisa",
+      "orcid": ""
+    },
+    {
+      "author": "Dal Pesco, Federica",
+      "familyName": "Dal Pesco",
+      "givenName": "Federica",
+      "orcid": ""
+    },
+    {
+      "author": "Zinner, Dietmar",
+      "familyName": "Zinner",
+      "givenName": "Dietmar",
+      "orcid": ""
+    },
+    {
+      "author": "Fischer, Julia",
+      "familyName": "Fischer",
+      "givenName": "Julia",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Earth and Environmental Sciences"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Medicine, Health and Life Sciences"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "CRP Simenti",
+      "id": "c52d4e7a-c12a-4b45-bd9d-3fec7614186a",
+      "name": "CRP Simenti",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Earth and Environmental Sciences",
+      "id": "04cbafce-78ee-40e6-9129-38ff6c9068df",
+      "name": "Earth and Environmental Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Health and Life Sciences",
+      "id": "ce910145-7c67-457e-8ea9-19de404c9eae",
+      "name": "Health and Life Sciences",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Medicine",
+      "id": "6ddf2cb3-ea3c-41ba-9d26-2fb4479fbc7c",
+      "name": "Medicine",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Meteorological Data",
+      "id": "a4ccb16d-7278-4207-981a-41482268d11a",
+      "name": "Meteorological Data",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Niokolo Koba National Park",
+      "id": "e9cf84ac-e5d1-4305-869a-de59f8d097f8",
+      "name": "Niokolo Koba National Park",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Senegal",
+      "id": "5922aca4-1f53-4da3-9291-f37d8d6ed586",
+      "name": "Senegal",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

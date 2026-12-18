@@ -12,18 +12,18 @@
   "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
   "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
   "metadata_created": "2026-08-19T09:06:35.381329",
-  "metadata_modified": "2026-08-19T09:06:35.381337",
+  "metadata_modified": "2026-12-16T11:23:32.139662",
   "name": "goe-doi-10-25625-v943id",
-  "notes": "Data Repository for paper \"Reconstructing Fish Cohort Mortality from Catch-at-Age Data: A Network–Entropy Approach with Biological Anchoring\"",
+  "notes": "Python-Paket, elf Catch-at-Age-Serien, RAM-Legacy-Auszüge, Analyseskripte, Referenzergebnisse und Tests. Version-4-Hinweis: Replikationspaket zum Biometrics-Manuskript; Version 3 archiviert die frühere Fassung samt Notebooks und Abbildungsskripten.",
   "num_resources": 0,
-  "num_tags": 9,
+  "num_tags": 12,
   "organization": {
     "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
     "name": "goettingen",
-    "title": "GöttingenResearchOnline",
+    "title": "GRO.data (Göttingen University)",
     "type": "organization",
-    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
-    "image_url": "logo-goettingen.png",
+    "description": "As one of Germany’s oldest and most research-intensive universities, the **[University of Göttingen](https://uni-goettingen.de/)** is a major center for scientific excellence across natural sciences, mathematics, medicine, and the humanities. With a long-standing tradition of innovation and discovery, the university hosts numerous nationally and internationally funded research projects. It actively supports data stewardship, open science, and the long-term preservation of research data in compliance with FAIR principles.\r\n\r\n**[Göttingen Research Online Data (GRO.data)](https://data.goettingen-research-online.de/dataverse/gro)** is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the [Göttingen eResearch Alliance](https://www.eresearch.uni-goettingen.de/), a joint group of [SUB](https://www.sub.uni-goettingen.de/) and [GWDG](https://www.gwdg.de/).",
+    "image_url": "2026-11-04-125521.168375goettingen-logo.png",
     "created": "2026-06-04T01:25:49.110291",
     "is_organization": true,
     "approval_status": "approved",
@@ -38,7 +38,7 @@
   "source_metadata_created": "2026",
   "source_metadata_modified": "",
   "state": "active",
-  "title": "Data repository for paper \"reconstructing fish cohort mortality from catch-at-age data: a network–entropy approach with biological anchoring\"",
+  "title": "“cohortflow: catch-at-age data and code for catch-curve mortality estimators”",
   "type": "dataset",
   "url": "https://doi.org/10.25625/V943ID",
   "authors": [
@@ -57,25 +57,22 @@
   "subject_areas": [
     {
       "subject_area_additional": "",
-      "subject_area_name": "Agricultural Sciences"
+      "subject_area_name": "Computer and Information Science"
     },
     {
       "subject_area_additional": "",
       "subject_area_name": "Earth and Environmental Sciences"
+    },
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Mathematical Sciences"
     }
   ],
   "tags": [
     {
-      "display_name": "Agricultural Sciences",
-      "id": "59bd2991-1433-4205-8489-ab50dc6b5af5",
-      "name": "Agricultural Sciences",
-      "state": "active",
-      "vocabulary_id": null
-    },
-    {
-      "display_name": "BevertonHolt",
-      "id": "7da44a4d-1839-4ba4-a557-65ed15b07507",
-      "name": "BevertonHolt",
+      "display_name": "Computer and Information Science",
+      "id": "d580482c-dc93-4ec2-bc93-d3ce8966a984",
+      "name": "Computer and Information Science",
       "state": "active",
       "vocabulary_id": null
     },
@@ -87,30 +84,58 @@
       "vocabulary_id": null
     },
     {
-      "display_name": "catch-at-age analysis",
-      "id": "9ee2c79d-8693-4560-8617-eeb1acea623e",
-      "name": "catch-at-age analysis",
+      "display_name": "Mathematical Sciences",
+      "id": "ffa85625-cd90-4086-b70a-1f9d954f9ad4",
+      "name": "Mathematical Sciences",
       "state": "active",
       "vocabulary_id": null
     },
     {
-      "display_name": "cohort-flow network",
-      "id": "3dd1531d-85f7-4ec5-a3d8-cb9a8a09bcb1",
-      "name": "cohort-flow network",
+      "display_name": "Python",
+      "id": "765b0803-e553-4957-8a02-8cab9457bec5",
+      "name": "Python",
       "state": "active",
       "vocabulary_id": null
     },
     {
-      "display_name": "data-limited stock assessment",
-      "id": "c7deb88b-32c4-424c-b859-e45772251a43",
-      "name": "data-limited stock assessment",
+      "display_name": "RAM Legacy",
+      "id": "0548730d-476a-4847-b940-434947d48483",
+      "name": "RAM Legacy",
       "state": "active",
       "vocabulary_id": null
     },
     {
-      "display_name": "maximum entropy",
-      "id": "bdede798-72a4-477d-a20e-4df6699cbf46",
-      "name": "maximum entropy",
+      "display_name": "catch curve",
+      "id": "0caf105c-eb7e-4263-b183-79a0bcf92e03",
+      "name": "catch curve",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "catch-at-age",
+      "id": "05ccd12a-1d65-42df-95f6-4889db228e5e",
+      "name": "catch-at-age",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "extreme-value bias",
+      "id": "42bb2cc7-e62f-4f43-ab6b-52d1ef2cee98",
+      "name": "extreme-value bias",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "fisheries stock assessment",
+      "id": "e489cb68-1ef9-42f8-ab03-e9ba0468b38b",
+      "name": "fisheries stock assessment",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "identifiability",
+      "id": "8a462650-8f93-4420-8619-f5ed088c12ac",
+      "name": "identifiability",
       "state": "active",
       "vocabulary_id": null
     },
@@ -122,9 +147,9 @@
       "vocabulary_id": null
     },
     {
-      "display_name": "null-space identifiability",
-      "id": "1f47cc6b-1cb9-4117-90bc-4299bde6ce6e",
-      "name": "null-space identifiability",
+      "display_name": "total mortality",
+      "id": "ee42ced5-d3fa-4f68-b05c-ea91a557c299",
+      "name": "total mortality",
       "state": "active",
       "vocabulary_id": null
     }

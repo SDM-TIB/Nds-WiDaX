@@ -12,7 +12,7 @@
   "license_id": "http://creativecommons.org/licenses/by-nc-sa/4.0",
   "license_title": "http://creativecommons.org/licenses/by-nc-sa/4.0",
   "metadata_created": "2026-08-19T09:06:37.476368",
-  "metadata_modified": "2026-08-19T09:06:37.476375",
+  "metadata_modified": "2026-12-16T11:16:17.377548",
   "name": "goe-doi-10-25625-ss9kst",
   "notes": "Oxidoiron(IV) species are crucial intermediates for the functionalization of C–H bonds by biological oxidases and oxygenases, and un-derstanding the relations betweem ligation, electronic structure and reactivity of the FeIV=O unit is key to the rational design of bioin-spired catalysts. Here, a series of FeIV=O complexes based on a macrocyclic tetracarbene ligand and with different anionic trans-axial ligands (Lax = CF3COO−, tBuS−, AdaS−) has been comprehensively characterized, including X-ray crystallography in two cases as well as zero-field and applied-field 57Fe Mössbauer spectroscopy, magnetic susceptibility measurements, magnetic circular dichroism (MCD), and helium tagging infrared photodissociation (IRPD). This establishes a detailed picture of the electronic structures of these ferryl com-plexes featuring a well separated S = 1 ground state, and the influence of the trans-ligand. The confinement to triplet-only pathways in C−H bond activations and comparison with the parent FeIV=O complex (Lax = MeCN) allow to uncover trends in hydrogen atom ab-straction (HAA) ability without perturbations from different extents of two-state reactivity (TSR). Kinetic studies on HAA for C‒H substrates with BDEs up to 78 kcal mol−1 show relatively minor effects of the axial ligands, with rates following an electrophilc trend in the order Lax= MeCN > CF3COO–  RS–. This contrasts the anti-electrophilic found for a related series of tetramethlycyclam (TMC) based FeIV=O complexes for which TSR is dominant. For the present systems, temperature-dependent KIEs in combination with computations at the DFT and ab initio level of theories suggest a semiclassical model with modest tunneling contributions that are most pronounced in case of a strongly donating trans-thiolate. This study thus provides a combined experimental and computational basis for understanding intrinsic axial ligand effects and the effect of a trans-axial thiolate in S = 1 ferryl intermediates.",
   "num_resources": 0,
@@ -20,10 +20,10 @@
   "organization": {
     "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
     "name": "goettingen",
-    "title": "GöttingenResearchOnline",
+    "title": "GRO.data (Göttingen University)",
     "type": "organization",
-    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
-    "image_url": "logo-goettingen.png",
+    "description": "As one of Germany’s oldest and most research-intensive universities, the **[University of Göttingen](https://uni-goettingen.de/)** is a major center for scientific excellence across natural sciences, mathematics, medicine, and the humanities. With a long-standing tradition of innovation and discovery, the university hosts numerous nationally and internationally funded research projects. It actively supports data stewardship, open science, and the long-term preservation of research data in compliance with FAIR principles.\r\n\r\n**[Göttingen Research Online Data (GRO.data)](https://data.goettingen-research-online.de/dataverse/gro)** is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the [Göttingen eResearch Alliance](https://www.eresearch.uni-goettingen.de/), a joint group of [SUB](https://www.sub.uni-goettingen.de/) and [GWDG](https://www.gwdg.de/).",
+    "image_url": "2026-11-04-125521.168375goettingen-logo.png",
     "created": "2026-06-04T01:25:49.110291",
     "is_organization": true,
     "approval_status": "approved",
@@ -34,7 +34,6 @@
   "publication_year": "2026",
   "repository_name": "Göttingen Research Online Data",
   "resource_type": "Dataset",
-  "services_used_list": "",
   "source_metadata_created": "2026",
   "source_metadata_modified": "",
   "state": "active",
@@ -144,5 +143,6 @@
   "resources": [],
   "groups": [],
   "relationships_as_subject": [],
-  "relationships_as_object": []
+  "relationships_as_object": [],
+  "services_used_list": ""
 }

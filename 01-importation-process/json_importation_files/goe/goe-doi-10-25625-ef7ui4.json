@@ -1,0 +1,151 @@
+{
+  "author": null,
+  "author_email": null,
+  "citation": [],
+  "creator_user_id": "c5556ba4-dd81-4dec-96c4-0b68760c0d7c",
+  "doi": "10.25625/EF7UI4",
+  "doi_date_published": "2026",
+  "doi_publisher": "",
+  "doi_status": "True",
+  "id": "b2506c02-fadb-4c2c-9aa4-db20ece08697",
+  "isopen": false,
+  "license_id": "http://creativecommons.org/licenses/by-nc-nd/4.0",
+  "license_title": "http://creativecommons.org/licenses/by-nc-nd/4.0",
+  "metadata_created": "2026-12-16T11:23:32.349018",
+  "metadata_modified": "2026-12-16T11:23:32.349026",
+  "name": "goe-doi-10-25625-ef7ui4",
+  "notes": "Replication Data Experimental Data and Plot Raw Data for Correlating orbital order and photovoltaic effect in Layered Ruddlesden-Popper Pr0.5Ca1.5MnO4 and PrCa2Mn2O7 Experimental Data includes: AFM images, X-Ray measurements, Electric transport measurements, Transmittance and Reflectance data, TEM images and temperature dependent I-V-curves.",
+  "num_resources": 0,
+  "num_tags": 4,
+  "organization": {
+    "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
+    "name": "goettingen",
+    "title": "GRO.data (Göttingen University)",
+    "type": "organization",
+    "description": "As one of Germany’s oldest and most research-intensive universities, the **[University of Göttingen](https://uni-goettingen.de/)** is a major center for scientific excellence across natural sciences, mathematics, medicine, and the humanities. With a long-standing tradition of innovation and discovery, the university hosts numerous nationally and internationally funded research projects. It actively supports data stewardship, open science, and the long-term preservation of research data in compliance with FAIR principles.\r\n\r\n**[Göttingen Research Online Data (GRO.data)](https://data.goettingen-research-online.de/dataverse/gro)** is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the [Göttingen eResearch Alliance](https://www.eresearch.uni-goettingen.de/), a joint group of [SUB](https://www.sub.uni-goettingen.de/) and [GWDG](https://www.gwdg.de/).",
+    "image_url": "2026-11-04-125521.168375goettingen-logo.png",
+    "created": "2026-06-04T01:25:49.110291",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "94dfaed5-c871-40f2-aaed-778e27633b06",
+  "private": false,
+  "publication_year": "2026",
+  "repository_name": "Göttingen Research Online Data",
+  "resource_type": "Dataset",
+  "services_used_list": "",
+  "source_metadata_created": "2026",
+  "source_metadata_modified": "",
+  "state": "active",
+  "title": "Replication data for: correlating orbital order and photovoltaic effect in layered ruddlesden-popper pr0.5ca1.5mno4 and prca2mn2o7",
+  "type": "dataset",
+  "url": "https://doi.org/10.25625/EF7UI4",
+  "authors": [
+    {
+      "author": "Hausmann, Christopher",
+      "familyName": "Hausmann",
+      "givenName": "Christopher",
+      "orcid": ""
+    },
+    {
+      "author": "Annika Dehning",
+      "familyName": "Dehning",
+      "givenName": "Annika",
+      "orcid": ""
+    },
+    {
+      "author": "Qian Ma",
+      "familyName": "Ma",
+      "givenName": "Qian",
+      "orcid": ""
+    },
+    {
+      "author": "Ege Özmen",
+      "familyName": "Özmen",
+      "givenName": "Ege",
+      "orcid": ""
+    },
+    {
+      "author": "Nick Luke Bennewitz",
+      "familyName": "Bennewitz",
+      "givenName": "Nick Luke",
+      "orcid": ""
+    },
+    {
+      "author": "Jörg Hoffmann",
+      "familyName": "Hoffmann",
+      "givenName": "Jörg",
+      "orcid": ""
+    },
+    {
+      "author": "Tobias Meyer",
+      "familyName": "Meyer",
+      "givenName": "Tobias",
+      "orcid": ""
+    },
+    {
+      "author": "Christian Jooss",
+      "familyName": "Jooss",
+      "givenName": "Christian",
+      "orcid": ""
+    },
+    {
+      "author": "Lukas Allen-Rump",
+      "familyName": "Allen-Rump",
+      "givenName": "Lukas",
+      "orcid": ""
+    },
+    {
+      "author": "Peter Blöchl",
+      "familyName": "Blöchl",
+      "givenName": "Peter",
+      "orcid": ""
+    }
+  ],
+  "publishers": [
+    {
+      "publisher": "GRO.data"
+    }
+  ],
+  "subject_areas": [
+    {
+      "subject_area_additional": "",
+      "subject_area_name": "Physics"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "Manganites",
+      "id": "1baa5e15-a49d-4586-94ce-f811b453dd62",
+      "name": "Manganites",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Photovoltaics",
+      "id": "6154ec19-8e63-461b-8fa5-6ee2acd57a22",
+      "name": "Photovoltaics",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Physics",
+      "id": "afd53c77-80de-4b48-8db9-2eb5c09495e8",
+      "name": "Physics",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Thin Film",
+      "id": "0b84234f-be4e-446e-8d8b-c29c80ac3a9d",
+      "name": "Thin Film",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "resources": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

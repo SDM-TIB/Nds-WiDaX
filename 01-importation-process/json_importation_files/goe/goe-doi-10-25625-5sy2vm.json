@@ -12,7 +12,7 @@
   "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
   "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
   "metadata_created": "2026-07-21T12:05:09.834645",
-  "metadata_modified": "2026-08-19T09:00:54.515444",
+  "metadata_modified": "2026-12-16T11:15:46.963599",
   "name": "goe-doi-10-25625-5sy2vm",
   "notes": "This dataset contains supplementary information and code. \"Methods_and_Materials.pdf\" contains supplementary information about the experimental process and data generation. All the code can be found in the folder \"Code\". The code is written in python partly using jupyter notebooks. Additionally to standard python libraries, the package \"NGSolve\" (https://ngsolve.org/installation.html, Version 6.2.2504.) is needed. GENERAL CODE - algorithm.py | Landweber iteration and backtracking line search - pde.py | Implementation of the Stokes problem and its adjoined with Robin and Dirichlet boundary conditions - tools.py | general help functions DATA FOLDERS AND CORRESPONDING FIGURES Every data folder contains a uniquely named jupyter notebook in which the data is generated or loaded in and reconstructs the forces. In relevant folders real data can be found in the sub-folder 'experimental data' as raw data in the Olympus data formats .oib or .oir, as a .avi, and as a flow field after the PIV as a .csv file. Fig. 6 | droplet_synthetic Fig. 7 | bulk_synthetic Fig. 8 | droplet_noisy Fig. 9 | droplet_real_data Fig. 10 | bulk_real_data_45 Fig. 11 | bulk_real_data_40",
   "num_resources": 0,

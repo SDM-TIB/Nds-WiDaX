@@ -12,7 +12,7 @@
   "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
   "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
   "metadata_created": "2026-08-19T09:05:23.076851",
-  "metadata_modified": "2026-08-19T09:05:23.076857",
+  "metadata_modified": "2026-12-16T11:20:28.721619",
   "name": "goe-doi-10-25625-sb1i57",
   "notes": "Abstract: Tropical forest productivity situated on highly weathered soils is increasingly reported to be nutrient-limited. Yet experimental evidence, particularly from Afrotropical forests remains rare. We conducted an ecosystem-scale, full factorial N-P-K addition experiment in a moist forest in Uganda to investigate nutrient controls on fine litter biomass production as well as changes in foliar and litter chemistry. We established 32 (eight treatments (control, N, P, K, NP, NK, PK, NPK) × four replicates) 40 × 40 m plots, and nutrients were added at 125 kg N ha−1year−1, 50 kg P ha−1year−1 and 50 kg K ha−1year−1. After three years, we found K and P limitations on leaf litter production, exhibiting strong links to drought responses in this ecosystem. Specifically, leaf litterfall reduced consistently during dry seasons with K additions but with P additions only following prolonged drought in the first year of the experiment. Furthermore, K additions delayed the timing of leaf litterfall peak, highlighting the key role of K in regulating stomatal aperture and signalling in leaves during water stress conditions, thereby delaying leaf-shedding and enhancing leaf lifespan. We conclude that the productivity and resilience of tropical forests, under extreme drought conditions, may depend on terrestrial K and P availability.",
   "num_resources": 0,
@@ -20,10 +20,10 @@
   "organization": {
     "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
     "name": "goettingen",
-    "title": "GöttingenResearchOnline",
+    "title": "GRO.data (Göttingen University)",
     "type": "organization",
-    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
-    "image_url": "logo-goettingen.png",
+    "description": "As one of Germany’s oldest and most research-intensive universities, the **[University of Göttingen](https://uni-goettingen.de/)** is a major center for scientific excellence across natural sciences, mathematics, medicine, and the humanities. With a long-standing tradition of innovation and discovery, the university hosts numerous nationally and internationally funded research projects. It actively supports data stewardship, open science, and the long-term preservation of research data in compliance with FAIR principles.\r\n\r\n**[Göttingen Research Online Data (GRO.data)](https://data.goettingen-research-online.de/dataverse/gro)** is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the [Göttingen eResearch Alliance](https://www.eresearch.uni-goettingen.de/), a joint group of [SUB](https://www.sub.uni-goettingen.de/) and [GWDG](https://www.gwdg.de/).",
+    "image_url": "2026-11-04-125521.168375goettingen-logo.png",
     "created": "2026-06-04T01:25:49.110291",
     "is_organization": true,
     "approval_status": "approved",
@@ -34,7 +34,6 @@
   "publication_year": "2023",
   "repository_name": "Göttingen Research Online Data",
   "resource_type": "Dataset",
-  "services_used_list": "",
   "source_metadata_created": "2023",
   "source_metadata_modified": "",
   "state": "active",
@@ -96,5 +95,6 @@
   "resources": [],
   "groups": [],
   "relationships_as_subject": [],
-  "relationships_as_object": []
+  "relationships_as_object": [],
+  "services_used_list": ""
 }

@@ -12,7 +12,7 @@
   "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
   "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
   "metadata_created": "2026-08-19T09:05:23.844887",
-  "metadata_modified": "2026-08-19T09:05:23.844892",
+  "metadata_modified": "2026-12-16T11:20:29.275163",
   "name": "goe-doi-10-25625-m7ruly",
   "notes": "This AI Tools Dataset is a comprehensive collection of 4,000 distinct artificial intelligence (AI) tools and software applications meticulously categorized into 50 unique categories. This dataset has been curated with the intention of supporting research and innovation in the field of artificial intelligence across various domains. It serves as a valuable resource for universities, researchers, and data scientists interested in exploring the diverse landscape of AI technologies. COUNT | LINE ----------------------------------------------------- 319 | AI writing tools 201 | AI Productivity tools 182 | AI day-to-day assistant 163 | AI tools for education 153 | AI image generator 148 | AI tools for developer 136 | Social media AI tools 121 | AI startup tools 115 | AI Customer Service tools 113 | AI design tool 110 | AI image editing tool 107 | AI SEO tools 106 | AI HR tools 100 | No code AI tools 98 | AI tools for research 92 | AI Prompt Generator 91 | AI coding tools 90 | AI email assistant 90 | AI tools for art 88 | AI summarizer tools 86 | AI music generator 86 | AI sales tools 86 | AI video Generator tools 76 | AI search engine 74 | AI finance tools 71 | AI efficiency tools 65 | AI Avatar Generators 59 | AI storytelling tools 58 | AI Text To Speech tools 54 | AI transcriber tools 53 | AI video editing tools 50 | AI healthcare tools 49 | AI 3D Model Generator 43 | AI travel tools 42 | AI audio editing tools 41 | AI Spreadsheet Tools 37 | AI experiments Tools 34 | AI Gaming tools 32 | AI e-commerce tools 32 | Fun AI Tools 31 | AI legal assistant 31 | AI presentation tools 27 | AI Dating tools 25 | AI SQL generator tools 25 | AI tools for gift ideas 22 | AI for Real Estate 20 | AI Fitness tools 18 | AI Fashion tools 16 | AI logo generator 12 | AI tools for memory 11 | AI Paraphraser tools 10 | AI Religious Tools ----------------------------------------------------- 3999 | TOTAL LINES 52 | DISTINCT LINES",
   "num_resources": 0,
@@ -20,10 +20,10 @@
   "organization": {
     "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
     "name": "goettingen",
-    "title": "GöttingenResearchOnline",
+    "title": "GRO.data (Göttingen University)",
     "type": "organization",
-    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
-    "image_url": "logo-goettingen.png",
+    "description": "As one of Germany’s oldest and most research-intensive universities, the **[University of Göttingen](https://uni-goettingen.de/)** is a major center for scientific excellence across natural sciences, mathematics, medicine, and the humanities. With a long-standing tradition of innovation and discovery, the university hosts numerous nationally and internationally funded research projects. It actively supports data stewardship, open science, and the long-term preservation of research data in compliance with FAIR principles.\r\n\r\n**[Göttingen Research Online Data (GRO.data)](https://data.goettingen-research-online.de/dataverse/gro)** is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the [Göttingen eResearch Alliance](https://www.eresearch.uni-goettingen.de/), a joint group of [SUB](https://www.sub.uni-goettingen.de/) and [GWDG](https://www.gwdg.de/).",
+    "image_url": "2026-11-04-125521.168375goettingen-logo.png",
     "created": "2026-06-04T01:25:49.110291",
     "is_organization": true,
     "approval_status": "approved",
@@ -34,7 +34,6 @@
   "publication_year": "2023",
   "repository_name": "Göttingen Research Online Data",
   "resource_type": "Dataset",
-  "services_used_list": "",
   "source_metadata_created": "2023",
   "source_metadata_modified": "",
   "state": "active",
@@ -105,5 +104,6 @@
   "resources": [],
   "groups": [],
   "relationships_as_subject": [],
-  "relationships_as_object": []
+  "relationships_as_object": [],
+  "services_used_list": ""
 }

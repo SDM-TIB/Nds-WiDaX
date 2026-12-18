@@ -12,15 +12,13 @@ import sys
 import urllib.request
 import urllib.error
 
-BASE_URL = sys.argv[1]
-API_BASE = f"{BASE_URL}/api/3/action"
 OUTPUT_DIR = "01-importation-process/json_importation_files/"
 
 
-def ckan_get(action: str, **params) -> dict:
+def ckan_get(api_base: str, action: str, **params) -> dict:
     """Call a CKAN API action and return the parsed JSON result."""
     query = "&".join(f"{k}={v}" for k, v in params.items())
-    url = f"{API_BASE}/{action}" + (f"?{query}" if query else "")
+    url = f"{api_base}/{action}" + (f"?{query}" if query else "")
     try:
         with urllib.request.urlopen(url, timeout=30) as resp:
             data = json.loads(resp.read().decode())
@@ -52,12 +50,19 @@ def main():
         action="store_true",
         help="print per-dataset progress and file save messages",
     )
+    parser.add_argument(
+        "--base-url",
+        required=True,
+        help="CKAN base URL",
+    )
     args = parser.parse_args()
+
+    api_base = f"{args.base_url}/api/3/action"
 
     os.makedirs(OUTPUT_DIR, exist_ok=True)
 
     print("Fetching dataset list.")
-    dataset_ids: list[str] = ckan_get("package_list")
+    dataset_ids: list[str] = ckan_get(api_base, "package_list")
     total = len(dataset_ids)
     print(f"Found {total} public datasets. Starting download.\n")
 
@@ -69,7 +74,7 @@ def main():
         if args.verbose:
             print(f"[{i}/{total}] {dataset_id}", end=" ... ", flush=True)
         try:
-            dataset = ckan_get("package_show", id=dataset_id)
+            dataset = ckan_get(api_base, "package_show", id=dataset_id)
             # Use the "name" field from the metadata itself; group into
             # sub-folders by its first 3 letters (e.g. datasets/luh/)
             dataset_name = dataset.get("name") or dataset_id

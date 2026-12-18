@@ -12,7 +12,7 @@
   "license_id": "http://creativecommons.org/licenses/by-nc-sa/4.0",
   "license_title": "http://creativecommons.org/licenses/by-nc-sa/4.0",
   "metadata_created": "2026-08-19T09:02:58.702911",
-  "metadata_modified": "2026-08-19T09:02:58.702918",
+  "metadata_modified": "2026-12-16T11:20:11.811646",
   "name": "goe-doi-10-25625-shzbp8",
   "notes": "The dataset comprises structured behavioral data obtained from preregistered online and developmental studies involving adults and children responding to moral dilemma scenarios. It includes trial-level response data capturing participants’ intentionality judgments and moral evaluations for actions with multiple plausible effects, coded in terms of detailed intentional structure representations (“act tree” response patterns). The dataset contains categorical judgment outcomes, moral acceptability ratings, condition labels specifying dilemma type and intentionality context, and participant identifiers across age groups. The dataset further includes participant demographic information (age, gender), task sequencing and counterbalancing metadata, standardized question and response coding schemes, and complete metadata on experimental design, stimulus materials, and scoring procedures. Data were collected under standardized online experimental protocols and enable systematic, reproducible analyses of subtle and fine-grained action interpretation, intentionality attribution, and moral evaluation across developmental stages.",
   "num_resources": 0,
@@ -20,10 +20,10 @@
   "organization": {
     "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
     "name": "goettingen",
-    "title": "GöttingenResearchOnline",
+    "title": "GRO.data (Göttingen University)",
     "type": "organization",
-    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
-    "image_url": "logo-goettingen.png",
+    "description": "As one of Germany’s oldest and most research-intensive universities, the **[University of Göttingen](https://uni-goettingen.de/)** is a major center for scientific excellence across natural sciences, mathematics, medicine, and the humanities. With a long-standing tradition of innovation and discovery, the university hosts numerous nationally and internationally funded research projects. It actively supports data stewardship, open science, and the long-term preservation of research data in compliance with FAIR principles.\r\n\r\n**[Göttingen Research Online Data (GRO.data)](https://data.goettingen-research-online.de/dataverse/gro)** is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the [Göttingen eResearch Alliance](https://www.eresearch.uni-goettingen.de/), a joint group of [SUB](https://www.sub.uni-goettingen.de/) and [GWDG](https://www.gwdg.de/).",
+    "image_url": "2026-11-04-125521.168375goettingen-logo.png",
     "created": "2026-06-04T01:25:49.110291",
     "is_organization": true,
     "approval_status": "approved",
@@ -34,7 +34,6 @@
   "publication_year": "2026",
   "repository_name": "Göttingen Research Online Data",
   "resource_type": "Dataset",
-  "services_used_list": "",
   "source_metadata_created": "2026",
   "source_metadata_modified": "",
   "state": "active",
@@ -105,5 +104,6 @@
   "resources": [],
   "groups": [],
   "relationships_as_subject": [],
-  "relationships_as_object": []
+  "relationships_as_object": [],
+  "services_used_list": ""
 }

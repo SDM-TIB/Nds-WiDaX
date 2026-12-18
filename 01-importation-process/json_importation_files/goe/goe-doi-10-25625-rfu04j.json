@@ -12,7 +12,7 @@
   "license_id": "http://creativecommons.org/licenses/by-nc-sa/4.0",
   "license_title": "http://creativecommons.org/licenses/by-nc-sa/4.0",
   "metadata_created": "2026-08-19T09:05:58.300860",
-  "metadata_modified": "2026-08-19T09:05:58.300865",
+  "metadata_modified": "2026-12-16T11:16:16.465828",
   "name": "goe-doi-10-25625-rfu04j",
   "notes": "This dataset contains recorded and preprocessed data from two studies on nursing activity recognition. Thirteen nursing activities were performed by trained professional nursing staff. Participants wore 10 inertial measurement units (IMUs) placed on the body (upper arms, wrists, upper and lower back, thighs, and ankles). In addition, a low-resolution thermal camera (24×32 pixels) recorded the activities. For each study, the dataset provides time-synchronized multimodal recordings and a uniform sampling rate of 60 Hz. Each participant completed two runs, which are provided as separate files. The synchronized files include (i) IMU signals, (ii) the activity label per timestamp, and (iii) the corresponding thermal frame per timestamp. In addition to the synchronized recordings, we provide derived windowed data for machine-learning experiments. The windowed data were downsampled to 30 Hz, segmented into 1-second windows with 50% overlap, and windows without relevant target activities were removed. Window labels were assigned using majority vote within each window. Study 2 includes a stress condition: in the second run, participants performed a mental arithmetic task by counting backwards from 1678 in steps of 13, with 10 seconds allowed per step, while conducting the nursing activities. Windowed data for Study 2 are therefore provided separately for run 1 (baseline) and run 2 (stress). Please see README.md for file structure, data schema, label lists, and preprocessing details. This dataset is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0). You may share and adapt the data for non-commercial purposes, provided that you give appropriate credit and distribute contributions under the same license. The preprocessing code included in this record is licensed under the MIT License (see the corresponding LICENSE file in the code folder).",
   "num_resources": 0,
@@ -20,10 +20,10 @@
   "organization": {
     "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
     "name": "goettingen",
-    "title": "GöttingenResearchOnline",
+    "title": "GRO.data (Göttingen University)",
     "type": "organization",
-    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
-    "image_url": "logo-goettingen.png",
+    "description": "As one of Germany’s oldest and most research-intensive universities, the **[University of Göttingen](https://uni-goettingen.de/)** is a major center for scientific excellence across natural sciences, mathematics, medicine, and the humanities. With a long-standing tradition of innovation and discovery, the university hosts numerous nationally and internationally funded research projects. It actively supports data stewardship, open science, and the long-term preservation of research data in compliance with FAIR principles.\r\n\r\n**[Göttingen Research Online Data (GRO.data)](https://data.goettingen-research-online.de/dataverse/gro)** is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the [Göttingen eResearch Alliance](https://www.eresearch.uni-goettingen.de/), a joint group of [SUB](https://www.sub.uni-goettingen.de/) and [GWDG](https://www.gwdg.de/).",
+    "image_url": "2026-11-04-125521.168375goettingen-logo.png",
     "created": "2026-06-04T01:25:49.110291",
     "is_organization": true,
     "approval_status": "approved",
@@ -34,7 +34,6 @@
   "publication_year": "2026",
   "repository_name": "Göttingen Research Online Data",
   "resource_type": "Dataset",
-  "services_used_list": "",
   "source_metadata_created": "2026",
   "source_metadata_modified": "",
   "state": "active",
@@ -124,5 +123,6 @@
   "resources": [],
   "groups": [],
   "relationships_as_subject": [],
-  "relationships_as_object": []
+  "relationships_as_object": [],
+  "services_used_list": ""
 }

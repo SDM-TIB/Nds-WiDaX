@@ -12,7 +12,7 @@
   "license_id": "http://creativecommons.org/licenses/by/4.0",
   "license_title": "http://creativecommons.org/licenses/by/4.0",
   "metadata_created": "2026-07-21T12:10:25.499175",
-  "metadata_modified": "2026-08-19T09:00:55.751395",
+  "metadata_modified": "2026-12-16T11:16:16.366976",
   "name": "goe-doi-10-25625-p7vqtp",
   "notes": "Note: To better find the files to download, select \"Change View: Tree\". This dataset is associated with the paper \"Benchmarking pig detection and tracking under diverse and challenging conditions\" published in Computers and Electronics in Agriculture. The dataset contains: 80 video sequences from conventional pig farming with multi-object tracking annotations together with a 'split.txt' file containing the predefined training, validation and test splits The original mp4 videos of the 80 video sequences A visualization of the annotated bounding boxes for all 80 videos Model weights of MOTRv2 and MOTIP trained for pig tracking. Pre-computed bounding box priors that can be used to train MOTRv2. A thorough explanation of all files contained in this data repository can be found in ReadMe.txt. The github repository associated with this dataset can be found at https://github.com/jonaden94/PigBench. It includes commands to automatically download the files from this data repository that are required for model training, evaluation, and inference.",
   "num_resources": 0,

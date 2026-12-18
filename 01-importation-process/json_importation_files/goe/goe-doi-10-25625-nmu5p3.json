@@ -12,7 +12,7 @@
   "license_id": "http://creativecommons.org/licenses/by/4.0",
   "license_title": "http://creativecommons.org/licenses/by/4.0",
   "metadata_created": "2026-07-21T12:34:31.914228",
-  "metadata_modified": "2026-08-19T09:01:00.849517",
+  "metadata_modified": "2026-12-16T11:15:57.059819",
   "name": "goe-doi-10-25625-nmu5p3",
   "notes": "This dataset contains supplementary material and data used for analysis. Supplemental Figure S1: 'Figure_S1.pdf' Supplemental Figure S2: 'Figure_S2.pdf' Supplemental Figure S3: 'Figure_S3.pdf' Supplemental Table S1: 'Table_S1.pdf' Data from Experiment 1 and 2: 'Experiment_1_data.csv' and 'Experiment_2_data.csv' Rows correspond to trials. Columns correspond to: - participant_id: Participant identifier. - uncertainty: Visual feedback uncertainty condition. 'CRS' for cursor (low uncertainty) and 'CLD' for cloud (high uncertainty). - target_direction: Target direction in degrees. - cycle_num: Cycle number. - hit: Whether trial was considered failed during data collection. 0 for failed and 1 for not failed. - condition: Visuomotor rotation block. 'base' for baseline, 'rot' for rotation and 'wash' for washout. - no_fb: Whether visual feedback was provided during reach. 0 for no-feedback and 1 for feedback. - hand_pksp_ang: Hand angle at peak speed of reach in degrees. - rt: Reaction time in ms. - mt: Movement time in ms.",
   "num_resources": 0,

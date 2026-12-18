@@ -12,7 +12,7 @@
   "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
   "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
   "metadata_created": "2026-07-21T10:52:44.436522",
-  "metadata_modified": "2026-08-19T08:58:56.633435",
+  "metadata_modified": "2026-12-16T11:22:44.144868",
   "name": "goe-doi-10-25625-jgdi8y",
   "notes": "This dataset contains the data files, Cytosim config files and Cytocalc scripts for reproducing the results in \"Viscoelasticity Analysis of Coarse-grained Cytoskeletal Simulations with Cytosim and Cytocalc\". All figures included in the main text can be generated from provided data by running \"generate_figures.sh\". Note Requires installing Cytocalc from https://gitlab.gwdg.de/vadakkeputha/csmparser and vskache (pip install vskache) For convenience and speed, this uses the report files generated from cytosim. However, Cytosim config files for all report files are included in the same directory as the report files. These can be run with cytosim to generate the cmo files. Note The report files provided are of the type \"fiber:rpt\" which is a custom report type selecting a random point per filament. This can be added to simul_report.cpp as shown in https://github.com/vskrishna1082/report-random-cytosim/blob/main/report-random.cpp. Using \"fiber:points\" is another (albeit data heavy) alternative Report (and config) files can be found in the \"out\" or \"out_extended\" directories corresponding to each figure. Analysis scripts using cytocalc are stored in 'analyze' or 'analysis' directories parallel to the 'out' directories.",
   "num_resources": 0,

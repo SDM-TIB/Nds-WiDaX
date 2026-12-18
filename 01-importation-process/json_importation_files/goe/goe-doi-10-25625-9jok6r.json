@@ -12,18 +12,18 @@
   "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
   "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
   "metadata_created": "2026-08-19T09:06:29.535769",
-  "metadata_modified": "2026-08-19T09:06:29.535775",
+  "metadata_modified": "2026-12-16T11:19:06.394876",
   "name": "goe-doi-10-25625-9jok6r",
   "notes": "We provide the raw fitting files as used by H.M. Pickett's spcat and spfit programs. This includes .cat, .int, .lin, .par, .var, .fit and formatted fit files. Conformers are named according to the main text with p referring to '. The 35Cl and 37Cl isotopologues are provided. For the global minimum gG'tG' (gGptGp), fit files for the 20Ne and 22Ne, as well as a combined fit are provided. Additionally, the xyz-files computed at the DCSD-F12b/VDZ-F12 and CCSD(T)-F12c/VDZ-F12 are provided.",
   "num_resources": 0,
-  "num_tags": 2,
+  "num_tags": 13,
   "organization": {
     "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
     "name": "goettingen",
-    "title": "GöttingenResearchOnline",
+    "title": "GRO.data (Göttingen University)",
     "type": "organization",
-    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
-    "image_url": "logo-goettingen.png",
+    "description": "As one of Germany’s oldest and most research-intensive universities, the **[University of Göttingen](https://uni-goettingen.de/)** is a major center for scientific excellence across natural sciences, mathematics, medicine, and the humanities. With a long-standing tradition of innovation and discovery, the university hosts numerous nationally and internationally funded research projects. It actively supports data stewardship, open science, and the long-term preservation of research data in compliance with FAIR principles.\r\n\r\n**[Göttingen Research Online Data (GRO.data)](https://data.goettingen-research-online.de/dataverse/gro)** is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the [Göttingen eResearch Alliance](https://www.eresearch.uni-goettingen.de/), a joint group of [SUB](https://www.sub.uni-goettingen.de/) and [GWDG](https://www.gwdg.de/).",
+    "image_url": "2026-11-04-125521.168375goettingen-logo.png",
     "created": "2026-06-04T01:25:49.110291",
     "is_organization": true,
     "approval_status": "approved",
@@ -60,6 +60,14 @@
       "publisher": "GRO.data"
     }
   ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.1016/j.jms.2026.112134",
+      "identifier_type": "URL",
+      "relation_type": "IsPublishedIn",
+      "title": "Beppo Hartwig, Elena R. Alonso, Aran Insausti, Emilio J. Cocinero, Melanie Schnell and Daniel A. Obenchain, \"Enhanced conformational complexity by mono-chlorination: The case of 3-chloropropane-1,2-diol\", <i>Journal of Molecular Spectroscopy</i>, <b>2026</b>, <i>420-421</i>, 112134."
+    }
+  ],
   "subject_areas": [
     {
       "subject_area_additional": "",
@@ -72,6 +80,27 @@
   ],
   "tags": [
     {
+      "display_name": "2-diol",
+      "id": "66d71569-24c3-4534-9518-9814f6418970",
+      "name": "2-diol",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "3-MCPD",
+      "id": "03bc9b43-e8a0-4985-a117-900bd06a03ed",
+      "name": "3-MCPD",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "3-chloropropane-1",
+      "id": "819db6e8-a582-4e17-9f05-f2efa6bbcb19",
+      "name": "3-chloropropane-1",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
       "display_name": "Chemistry",
       "id": "4b0af288-a727-469d-b9f1-1f54c5ccc30e",
       "name": "Chemistry",
@@ -79,9 +108,65 @@
       "vocabulary_id": null
     },
     {
+      "display_name": "Coupled Cluster",
+      "id": "d0061685-b9cb-4cb4-95ae-bd9470d2dd3f",
+      "name": "Coupled Cluster",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Distinguishable Cluster",
+      "id": "5f2867ea-3065-44d2-a321-1c8fc59d2f42",
+      "name": "Distinguishable Cluster",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Eyperimental Fit",
+      "id": "c29fedc5-2a5e-46a8-8f7a-18534886ffc9",
+      "name": "Eyperimental Fit",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Microwave Spectroscopy",
+      "id": "9d8bc7f3-75e5-44f8-ba97-85f204c042bc",
+      "name": "Microwave Spectroscopy",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Molecular structure",
+      "id": "c533c0d0-458f-48a4-9049-701f8bc24c49",
+      "name": "Molecular structure",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
       "display_name": "Physics",
       "id": "afd53c77-80de-4b48-8db9-2eb5c09495e8",
       "name": "Physics",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Quantum Chemistry",
+      "id": "52be2b82-4aa0-4985-bbe3-43592ac295f0",
+      "name": "Quantum Chemistry",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "Rotational Spectroscopy",
+      "id": "4465d2a7-ae01-4dd3-8bab-61b3261e0006",
+      "name": "Rotational Spectroscopy",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "xyz-Files",
+      "id": "03386ee6-2df6-483c-b188-db5ce55d86a1",
+      "name": "xyz-Files",
       "state": "active",
       "vocabulary_id": null
     }

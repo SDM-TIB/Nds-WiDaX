@@ -12,7 +12,7 @@
   "license_id": "http://creativecommons.org/licenses/by-nc/4.0",
   "license_title": "http://creativecommons.org/licenses/by-nc/4.0",
   "metadata_created": "2026-07-21T12:46:14.463263",
-  "metadata_modified": "2026-08-19T09:01:04.124479",
+  "metadata_modified": "2026-12-16T11:16:07.760767",
   "name": "goe-doi-10-25625-uwf7rb",
   "notes": "Dataset accompanying \"Learning to Predict Structural Vibrations\". Note: To have an initial look at the dataset, we recommend downloading the file G5000_BCFP_1000_test.h5. It contains only 1000 samples which reduces the file size. To better locate the files to download select change view: Tree. The dataset features a total of 12,000 plate geometries, each with an associated numerical solution for 300 frequencies. It is composed of two settings, V-5000 and G-5000. Each setting contains 5,000 training samples and 1,000 test samples. The accompanying paper describes the evaluation procedure for quantifying prediction quality, as well as the mechanical model and process used to generate the dataset. In addition, a dataset with 50,000 plate geometries and associated solutions for only 15 randomly selected frequencies is provided. The data is saved in the hdf5 file format and compressed with the \"Blosc\" compression filter from the hdf5plugin python package. Include \"import hdf5plugin\" to be able to read the files. [\"bead_patterns\", z_vel_mean_sq\", \"z_vel_abs\", \"phy_para\", \"frequencies\"] are the keys to access the mesh geometry, the frequency response, velocity fields, the scalar properties and the frequencies for frequency response and velocity fields respectively.",
   "num_resources": 0,

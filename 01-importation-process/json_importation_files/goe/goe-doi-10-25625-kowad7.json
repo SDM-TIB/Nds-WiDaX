@@ -12,7 +12,7 @@
   "license_id": "http://creativecommons.org/publicdomain/zero/1.0",
   "license_title": "http://creativecommons.org/publicdomain/zero/1.0",
   "metadata_created": "2026-08-19T09:01:12.316334",
-  "metadata_modified": "2026-08-19T09:01:12.316342",
+  "metadata_modified": "2026-12-16T11:15:53.249551",
   "name": "goe-doi-10-25625-kowad7",
   "notes": "This dataset was collected as part of an industrial research project aimed at improving the safety and separation efficiency of conveyor belt systems in barrier eddy current separators. It includes a comprehensive set of images and videos captured under various real-world industrial conditions—including high brightness, low-light scenarios, and strong machine-induced vibrations—while the conveyor belt was in motion. 1- Conveyor Misalignment Detection: Contains annotated images and videos used for detecting and correcting belt misalignment through machine vision. Data were recorded under dynamic industrial conditions to ensure robustness and reliability. 2- Thermal Fire Detection: Includes thermal camera images of the conveyor belt area above the magnetic drum. These images, analyzed for abnormal heat patterns, were used to develop a fire prevention system that detects the presence of ferromagnetic contaminants causing overheating. 3- Edge Detection: Contains both raw and labeled datasets of fine materials (e.g., aluminum, copper, plastic) moving on the conveyor belt. The data are used for detecting sharp-edged versus smooth particles via segmentation and classification models. The labeled dataset is annotated with segmentation masks, while the raw dataset includes original images from a line scan camera.",
   "num_resources": 0,
@@ -20,10 +20,10 @@
   "organization": {
     "id": "94dfaed5-c871-40f2-aaed-778e27633b06",
     "name": "goettingen",
-    "title": "GöttingenResearchOnline",
+    "title": "GRO.data (Göttingen University)",
     "type": "organization",
-    "description": "Göttingen Research Online is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the Göttingen eResearch Alliance, a joint group of SUB and GWDG. .",
-    "image_url": "logo-goettingen.png",
+    "description": "As one of Germany’s oldest and most research-intensive universities, the **[University of Göttingen](https://uni-goettingen.de/)** is a major center for scientific excellence across natural sciences, mathematics, medicine, and the humanities. With a long-standing tradition of innovation and discovery, the university hosts numerous nationally and internationally funded research projects. It actively supports data stewardship, open science, and the long-term preservation of research data in compliance with FAIR principles.\r\n\r\n**[Göttingen Research Online Data (GRO.data)](https://data.goettingen-research-online.de/dataverse/gro)** is an institutional repository for the publication of research data at the Göttingen Campus. It is managed by the [Göttingen eResearch Alliance](https://www.eresearch.uni-goettingen.de/), a joint group of [SUB](https://www.sub.uni-goettingen.de/) and [GWDG](https://www.gwdg.de/).",
+    "image_url": "2026-11-04-125521.168375goettingen-logo.png",
     "created": "2026-06-04T01:25:49.110291",
     "is_organization": true,
     "approval_status": "approved",
@@ -34,7 +34,6 @@
   "publication_year": "2025",
   "repository_name": "Göttingen Research Online Data",
   "resource_type": "Dataset",
-  "services_used_list": "",
   "source_metadata_created": "2025",
   "source_metadata_modified": "",
   "state": "active",
@@ -87,5 +86,6 @@
   "resources": [],
   "groups": [],
   "relationships_as_subject": [],
-  "relationships_as_object": []
+  "relationships_as_object": [],
+  "services_used_list": ""
 }
